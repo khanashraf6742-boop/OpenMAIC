@@ -1,0 +1,467 @@
+{
+  "episode_id": "E15",
+  "title": "FR 46–48-B: fees and honoraria",
+  "objectives": "Distinguish fee, honorarium and professional attendance, including exceptions and crediting rules.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 15,
+  "audio_clip_count": 4,
+  "estimated_seconds": 263,
+  "narration_words": 594,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 15,
+  "inventory_segment_ids": [
+    "FR-46-a",
+    "FR-46-a-note-1",
+    "FR-46-g",
+    "FR-46-h",
+    "FR-46-A-",
+    "FR-47-",
+    "FR-48-",
+    "FR-48-a",
+    "FR-48-b",
+    "FR-48-c",
+    "FR-48-d",
+    "FR-48-e",
+    "FR-48-A-",
+    "FR-48-B-",
+    "FR-48-B--cont-2"
+  ],
+  "slides": [
+    {
+      "citation": "FR 46(a)",
+      "kind": "text",
+      "text": "Fees: Subject to any rule made under Rule 46-A and Rule 47, a Government servant may be permitted, if this can be done without detriment to his official duties and responsibilities, to perform a specified service or series of services for a private person or body or for a public body including a body administering a local fund and to receive a rem uneration therefor, if the service be material, a non-recurring or recurring fee",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-46-a"
+      ],
+      "slide_id": "E15-S001",
+      "narration": "F R 46(a). Fees: Subject to any rule made under Rule 46-A and Rule 47, a Government servant may be permitted, if this can be done without detriment to his official duties and responsibilities, to perform a specified service or series of services for a private person or body or for a public body including a body administering a local fund and to receive a rem uneration therefor, if the service be material, a non-recurring or recurring fee",
+      "estimated_seconds": 35
+    },
+    {
+      "citation": "FR 46(a) — note 1",
+      "kind": "note",
+      "text": "Note: This clause does not apply to the acceptance offees by medical officers in civil employ, for professional attendance which is regulated by the orders of the President.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-46-a-note-1"
+      ],
+      "slide_id": "E15-S002",
+      "narration": "F R 46(a), note 1. Note: This clause does not apply to the acceptance offees by medical officers in civil employ, for professional attendance which is regulated by the orders of the President.",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 46(g)",
+      "kind": "text",
+      "text": "Honoraria: The Central Government may grant or permit a Government servant to receive an honorarium as remuneration for work performed which is occasional or intermittent in character and either so laborious or of such special merit as to justify a special reward. Except when special reasons which should be recorded in writing, exist for a departure from this provision, sanction to the grant of acceptance of an honorarium should not be given unless the work has been undertaken with the prior consent ofthe Central Government and its amount has been settled in advance",
+      "warning": "OCR/working transcription; verify before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-46-g"
+      ],
+      "slide_id": "E15-S003",
+      "narration": "F R 46(g). Honoraria: The Central Government may grant or permit a Government servant to receive an honorarium as remuneration for work performed which is occasional or intermittent in character and either so laborious or of such special merit as to justify a special reward. Except when special reasons which should be recorded in writing, exist for a departure from this provision, sanction to the grant of acceptance of an honorarium should not be given unless the work has been undertaken with the prior consent ofthe Central Government and its amount has been settled in advance",
+      "estimated_seconds": 43
+    },
+    {
+      "citation": "FR 46(h)",
+      "kind": "text",
+      "text": "Fees and Honoraria: In the case of both fees and honoraria, the sanctioning authority shall record in writing that due regard has been paid to the general principle enunciated in Fundamental Rule 11and shall record also the reasons which in his opinion justify the grant of the extra remuneration",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-46-h"
+      ],
+      "slide_id": "E15-S004",
+      "narration": "F R 46(h). Fees and Honoraria: In the case of both fees and honoraria, the sanctioning authority shall record in writing that due regard has been paid to the general principle enunciated in Fundamental Rule 11and shall record also the reasons which in his opinion justify the grant of the extra remuneration",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "FR 46-A",
+      "kind": "text",
+      "text": "The President may make rules prescribing the conditions and limits subject to which a fee may be received by a Medical Officer in civil employ for services other than professional attendance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-46-A-"
+      ],
+      "slide_id": "E15-S005",
+      "narration": "F R 46-A. The President may make rules prescribing the conditions and limits subject to which a fee may be received by a Medical Officer in civil employ for services other than professional attendance",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 47",
+      "kind": "text",
+      "text": "Subject to the provisions of the rules made by the President under Rule 46-A, the Central Government may make rules prescribing the conditions and limits subject to which authorities subordinate to it may sanction the grant or acceptance of honoraria, and the acceptance of fees other than the acceptance of fees by Medical Officers in civil employ for professional attendance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-47-"
+      ],
+      "slide_id": "E15-S006",
+      "narration": "F R 47. Subject to the provisions of the rules made by the President under Rule 46-A, the Central Government may make rules prescribing the conditions and limits subject to which authorities subordinate to it may sanction the grant or acceptance of honoraria, and the acceptance of fees other than the acceptance of fees by Medical Officers in civil employ for professional attendance",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "FR 48",
+      "kind": "text",
+      "text": "Any Government servant is eligible to receive and, except as otherwise provided by a general or special order of the President, to retain without special permission",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-48-"
+      ],
+      "slide_id": "E15-S007",
+      "narration": "F R 48. Any Government servant is eligible to receive and, except as otherwise provided by a general or special order of the President, to retain without special permission",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 48(a)",
+      "kind": "text",
+      "text": "the premium awarded for any essay or plan in public competitions;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-48-a"
+      ],
+      "slide_id": "E15-S008",
+      "narration": "F R 48(a). the premium awarded for any essay or plan in public competitions;",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 48(b)",
+      "kind": "text",
+      "text": "any reward offered for the arrest of a criminal, or for information or special service in connection with the administration of justice;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-48-b"
+      ],
+      "slide_id": "E15-S009",
+      "narration": "F R 48(b). any reward offered for the arrest of a criminal, or for information or special service in connection with the administration of justice;",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 48(c)",
+      "kind": "text",
+      "text": "any reward in accordance with the provisions of any Act or Regulation or rules framed thereunder;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-48-c"
+      ],
+      "slide_id": "E15-S010",
+      "narration": "F R 48(c). any reward in accordance with the provisions of any Act or Regulation or rules framed thereunder;",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 48(d)",
+      "kind": "text",
+      "text": "any reward sanctioned for services in connection with the ifdininistration of the customs and excise laws; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-48-d"
+      ],
+      "slide_id": "E15-S011",
+      "narration": "F R 48(d). any reward sanctioned for services in connection with the ifdininistration of the customs and excise laws; and",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 48(e)",
+      "kind": "text",
+      "text": "any fees payable to a Government servant for duties which he is required to perform in hlsofflcial capacity under anr special or local law or by order of Government",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-48-e"
+      ],
+      "slide_id": "E15-S012",
+      "narration": "F R 48(e). any fees payable to a Government servant for duties which he is required to perform in hlsofflcial capacity under anr special or local law or by order of Government",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 48-A",
+      "kind": "text",
+      "text": "A Government servant whose duties involve the carrying out of scientific or technical research shall not apply for or obtain, cause or permit any other person to apply for or obtain a patent for an invention made by such Government servant save with the permission of the Central Government and in accordance with such conditions as the Central Government may impose",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-48-A-"
+      ],
+      "slide_id": "E15-S013",
+      "narration": "F R 48-A. A Government servant whose duties involve the carrying out of scientific or technical research shall not apply for or obtain, cause or permit any other person to apply for or obtain a patent for an invention made by such Government servant save with the permission of the Central Government and in accordance with such conditions as the Central Government may impose",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "FR 48-B",
+      "kind": "text",
+      "text": "If a question arises whether a Government servant is a Government servant to whom Fundamental Rule 48-A applies, the decision",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-48-B-"
+      ],
+      "slide_id": "E15-S014",
+      "narration": "F R 48-B. If a question arises whether a Government servant is a Government servant to whom Fundamental Rule 48-A applies, the decision",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 48-B — continuation 2",
+      "kind": "text",
+      "text": "of the Central Government will be final",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-48-B--cont-2"
+      ],
+      "slide_id": "E15-S015",
+      "narration": "F R 48-B, continuation 2. of the Central Government will be final",
+      "estimated_seconds": 5
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E15-A01",
+      "file": "audio/01.wav",
+      "text": "F R 46(a). Fees: Subject to any rule made under Rule 46-A and Rule 47, a Government servant may be permitted, if this can be done without detriment to his official duties and responsibilities, to perform a specified service or series of services for a private person or body or for a public body including a body administering a local fund and to receive a rem uneration therefor, if the service be material, a non-recurring or recurring fee\n\nF R 46(a), note 1. Note: This clause does not apply to the acceptance offees by medical officers in civil employ, for professional attendance which is regulated by the orders of the President.",
+      "slide_ids": [
+        "E15-S001",
+        "E15-S002"
+      ],
+      "status": "pending",
+      "character_count": 635
+    },
+    {
+      "clip_id": "E15-A02",
+      "file": "audio/02.wav",
+      "text": "F R 46(g). Honoraria: The Central Government may grant or permit a Government servant to receive an honorarium as remuneration for work performed which is occasional or intermittent in character and either so laborious or of such special merit as to justify a special reward. Except when special reasons which should be recorded in writing, exist for a departure from this provision, sanction to the grant of acceptance of an honorarium should not be given unless the work has been undertaken with the prior consent ofthe Central Government and its amount has been settled in advance\n\nF R 46(h). Fees and Honoraria: In the case of both fees and honoraria, the sanctioning authority shall record in writing that due regard has been paid to the general principle enunciated in Fundamental Rule 11and shall record also the reasons which in his opinion justify the grant of the extra remuneration\n\nF R 46-A. The President may make rules prescribing the conditions and limits subject to which a fee may be received by a Medical Officer in civil employ for services other than professional attendance",
+      "slide_ids": [
+        "E15-S003",
+        "E15-S004",
+        "E15-S005"
+      ],
+      "status": "pending",
+      "character_count": 1094
+    },
+    {
+      "clip_id": "E15-A03",
+      "file": "audio/03.wav",
+      "text": "F R 47. Subject to the provisions of the rules made by the President under Rule 46-A, the Central Government may make rules prescribing the conditions and limits subject to which authorities subordinate to it may sanction the grant or acceptance of honoraria, and the acceptance of fees other than the acceptance of fees by Medical Officers in civil employ for professional attendance\n\nF R 48. Any Government servant is eligible to receive and, except as otherwise provided by a general or special order of the President, to retain without special permission\n\nF R 48(a). the premium awarded for any essay or plan in public competitions;\n\nF R 48(b). any reward offered for the arrest of a criminal, or for information or special service in connection with the administration of justice;\n\nF R 48(c). any reward in accordance with the provisions of any Act or Regulation or rules framed thereunder;\n\nF R 48(d). any reward sanctioned for services in connection with the ifdininistration of the customs and excise laws; and\n\nF R 48(e). any fees payable to a Government servant for duties which he is required to perform in hlsofflcial capacity under anr special or local law or by order of Government",
+      "slide_ids": [
+        "E15-S006",
+        "E15-S007",
+        "E15-S008",
+        "E15-S009",
+        "E15-S010",
+        "E15-S011",
+        "E15-S012"
+      ],
+      "status": "pending",
+      "character_count": 1195
+    },
+    {
+      "clip_id": "E15-A04",
+      "file": "audio/04.wav",
+      "text": "F R 48-A. A Government servant whose duties involve the carrying out of scientific or technical research shall not apply for or obtain, cause or permit any other person to apply for or obtain a patent for an invention made by such Government servant save with the permission of the Central Government and in accordance with such conditions as the Central Government may impose\n\nF R 48-B. If a question arises whether a Government servant is a Government servant to whom Fundamental Rule 48-A applies, the decision\n\nF R 48-B, continuation 2. of the Central Government will be final",
+      "slide_ids": [
+        "E15-S013",
+        "E15-S014",
+        "E15-S015"
+      ],
+      "status": "pending",
+      "character_count": 580
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E15-Q1",
+      "type": "short_answer",
+      "citation": "FR 46(a)",
+      "question": "What does FR 46(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Fees: Subject to any rule made under Rule 46-A and Rule 47, a Government servant may be permitted, if this can be done without detriment to his official duties and responsibilities, to perform a specified service or series of services for a private person or body or for a public body including a body administering a local fund and to receive a rem uneration therefor, if the service be material, a non-recurring or recurring fee",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E15-Q2",
+      "type": "short_answer",
+      "citation": "FR 46(a) — note 1",
+      "question": "What does FR 46(a) — note 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Note: This clause does not apply to the acceptance offees by medical officers in civil employ, for professional attendance which is regulated by the orders of the President.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E15-Q3",
+      "type": "short_answer",
+      "citation": "FR 46(h)",
+      "question": "What does FR 46(h) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Fees and Honoraria: In the case of both fees and honoraria, the sanctioning authority shall record in writing that due regard has been paid to the general principle enunciated in Fundamental Rule 11and shall record also the reasons which in his opinion justify the grant of the extra remuneration",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E15-Q4",
+      "type": "short_answer",
+      "citation": "FR 46-A",
+      "question": "What does FR 46-A provide? Answer with the operative rule and any condition.",
+      "model_answer": "The President may make rules prescribing the conditions and limits subject to which a fee may be received by a Medical Officer in civil employ for services other than professional attendance",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E15-Q5",
+      "type": "short_answer",
+      "citation": "FR 47",
+      "question": "What does FR 47 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Subject to the provisions of the rules made by the President under Rule 46-A, the Central Government may make rules prescribing the conditions and limits subject to which authorities subordinate to it may sanction the grant or acceptance of honoraria, and the acceptance of fees other than the acceptance of fees by Medical Officers in civil employ for professional attendance",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.27",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 4,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

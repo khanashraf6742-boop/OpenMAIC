@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E23-Q1",
+    "type": "short_answer",
+    "citation": "FR 56(j)",
+    "question": "What does FR 56(j) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Notwithstanding anything contained in this rule, the Appropriate Authority shall, if it is of the opinion that it is in the public interest so to do, have the absolute right to retire any Government servant by giving him notice of not less than three months in writing or three months' pay and allowances in lieu of such notice",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E23-Q2",
+    "type": "short_answer",
+    "citation": "FR 56(j)(i)",
+    "question": "What does FR 56(j)(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "If he is, in Group 'A' or Group 'B' service or post in a substantive, quasi-permanent or temporary capacity and had entered Government service before attaining the age of 35 years, after he has attained the age of 50 years;",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E23-Q3",
+    "type": "short_answer",
+    "citation": "FR 56(jj)(i)",
+    "question": "What does FR 56(jj)(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "If on a review of the case either on a representation from the Government servant retired prematurely or otherwise, it is decided to reinstate the Government servant in service, the authority ordering reinstatement may regulate the intervening period between the date of premature retirement and the date of reinstatement by the grant of leave of the kind due and admissible, including extraordinary leave, or by treating it as dies non depending upon the facts and circumstances of the case",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E23-Q4",
+    "type": "short_answer",
+    "citation": "FR 56(jj)(i) — proviso 1",
+    "question": "What does FR 56(jj)(i) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that the intervening period shall be treated as a period spent on duty for all purposes including pay and allowances, if it is specifically held by the authority ordering reinstatement that the premature retirement was itself not justified in the circumstances of the case, or, if the order of premature retirement is set aside by a Court of Law.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E23-Q5",
+    "type": "short_answer",
+    "citation": "FR 56(jj)(ii)",
+    "question": "What does FR 56(jj)(ii) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Where the order of premature retirement is set aside by a Court of Law with specific directions in regard to regulation ofthe period between the date of premature retirement and the date of reinstatement and no further appeal is proposed to be filed, the aforesaid period shall be regulated in accordance with the directions of the Court",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

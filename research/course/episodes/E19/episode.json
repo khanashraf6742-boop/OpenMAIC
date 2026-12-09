@@ -1,0 +1,1237 @@
+{
+  "episode_id": "E19",
+  "title": "FR 54–55: suspension, reinstatement and leave",
+  "objectives": "Distinguish exoneration, procedural defect and other cases; apply the bar on leave during suspension.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 46,
+  "audio_clip_count": 14,
+  "estimated_seconds": 973,
+  "narration_words": 2181,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 44,
+  "inventory_segment_ids": [
+    "FR-54-1",
+    "FR-54-1-a",
+    "FR-54-1-b",
+    "FR-54-2",
+    "FR-54-2-cont-2",
+    "FR-54-2-cont-3",
+    "FR-54-2-proviso-1",
+    "FR-54-3",
+    "FR-54-4",
+    "FR-54-5",
+    "FR-54-5-proviso-1",
+    "FR-54-5-note-1",
+    "FR-54-5-proviso-source-b",
+    "FR-54-6",
+    "FR-54-7",
+    "FR-54-8",
+    "FR-54-A-1",
+    "FR-54-A-2-i",
+    "FR-54-A-2-ii",
+    "FR-54-A-2-ii-cont-2",
+    "FR-54-A-3",
+    "FR-54-A-4",
+    "FR-54-A-5",
+    "FR-54-A-5-cont-2",
+    "FR-54-B-1",
+    "FR-54-B-1-cont-2",
+    "FR-54-B-1-a",
+    "FR-54-B-1-b",
+    "FR-54-B-2",
+    "FR-54-B-3",
+    "FR-54-B-3-proviso-1",
+    "FR-54-B-3-cont-2",
+    "FR-54-B-4",
+    "FR-54-B-5",
+    "FR-54-B-6",
+    "FR-54-B-7",
+    "FR-54-B-7-proviso-1",
+    "FR-54-B-7-note-1",
+    "FR-54-B-7-a",
+    "FR-54-B-7-b",
+    "FR-54-B-8",
+    "FR-54-B-8-cont-2",
+    "FR-54-B-9",
+    "FR-55-"
+  ],
+  "slides": [
+    {
+      "citation": "FR 54(1)",
+      "kind": "text",
+      "text": "When a Government servant who has been dismissed, removed or compulsorily retired is reinstated as a result of appeal or review or would have been so reinstated but for his retirement on superannuation while under suspension or not, the authority competent to order reinstatement shall consider and make a specific order",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-1"
+      ],
+      "slide_id": "E19-S001",
+      "narration": "F R 54(1). When a Government servant who has been dismissed, removed or compulsorily retired is reinstated as a result of appeal or review or would have been so reinstated but for his retirement on superannuation while under suspension or not, the authority competent to order reinstatement shall consider and make a specific order",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 54(1)(a)",
+      "kind": "text",
+      "text": "regarding the pay and allowances to be paid to the Government servant for the period of his absence from duty including the period of suspension preceding his dismissal, removal or compulsory retirement, as the case may be; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-1-a"
+      ],
+      "slide_id": "E19-S002",
+      "narration": "F R 54(1)(a). regarding the pay and allowances to be paid to the Government servant for the period of his absence from duty including the period of suspension preceding his dismissal, removal or compulsory retirement, as the case may be; and",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 54(1)(b)",
+      "kind": "text",
+      "text": "whether or not the said period shall be treated as a period spent on duty",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-1-b"
+      ],
+      "slide_id": "E19-S003",
+      "narration": "F R 54(1)(b). whether or not the said period shall be treated as a period spent on duty",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 54(2)",
+      "kind": "text",
+      "text": "Where the authority competent to order reinstatement is of opinion that the Government servant who had been dismissed, removed or compulsorily retired has been fully exonerated, the Government servant shall, subject to the",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-2"
+      ],
+      "slide_id": "E19-S004",
+      "narration": "F R 54(2). Where the authority competent to order reinstatement is of opinion that the Government servant who had been dismissed, removed or compulsorily retired has been fully exonerated, the Government servant shall, subject to the",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 54(2) — continuation 2",
+      "kind": "text",
+      "text": "provisions of sub-rule (6), be paid the full pay and allowances to which he would have been entitled, had he not been dismissed, removed or",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-2-cont-2"
+      ],
+      "slide_id": "E19-S005",
+      "narration": "F R 54(2), continuation 2. provisions of sub-rule (6), be paid the full pay and allowances to which he would have been entitled, had he not been dismissed, removed or",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 54(2) — continuation 3",
+      "kind": "text",
+      "text": "compulsorily retired or suspended prior to such dismissal, removal or compulsory retirement, as the case may be:",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-2-cont-3"
+      ],
+      "slide_id": "E19-S006",
+      "narration": "F R 54(2), continuation 3. compulsorily retired or suspended prior to such dismissal, removal or compulsory retirement, as the case may be:",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 54(2) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that where such authority is of opinion that the termination of the proceedings instituted against the Government servant had been delayed due to reasons directly, attributable to the Government servant it may, after giving him an opportunity to make his representation within sixty days from the date on which the communication in this regard is served on him and after considering the representation, if any, submitted by him, direct, for reasons to be recorded in writing, that the Government servant shall, subject to the provisions of sub-rule (7), be paid for the period of such delay, only such amount (not being the whole) of such pay and allowances as it may determine.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-2-proviso-1"
+      ],
+      "slide_id": "E19-S007",
+      "narration": "F R 54(2), proviso 1. Provided that where such authority is of opinion that the termination of the proceedings instituted against the Government servant had been delayed due to reasons directly, attributable to the Government servant it may, after giving him an opportunity to make his representation within sixty days from the date on which the communication in this regard is served on him and after considering the representation, if any, submitted by him, direct, for reasons to be recorded in writing, that the Government servant shall, subject to the provisions of sub-rule (7), be paid for the period of such delay, only such amount (not being the whole) of such pay and allowances as it may determine.",
+      "estimated_seconds": 52
+    },
+    {
+      "citation": "FR 54(3)",
+      "kind": "text",
+      "text": "In a case falling under sub-rule (2), the period of absence fromduty including the period of suspension preceding dismissal, removal or compulsory retirement, as the case may be, shall be treated as a period spent on duty for all purposes",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-3"
+      ],
+      "slide_id": "E19-S008",
+      "narration": "F R 54(3). In a case falling under sub-rule (2), the period of absence fromduty including the period of suspension preceding dismissal, removal or compulsory retirement, as the case may be, shall be treated as a period spent on duty for all purposes",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 54(4) — part 1/2",
+      "kind": "text",
+      "text": "In cases other than those covered by sub-rule (2) (including cases where the order of dismissal, removal or compulsory retirement from service is set aside by the appellate or reviewing authority solely on the ground of non-compliance with the requirements of Clause (1) or Clause (2) of Article 311 of the Constitution and no further inquiry is proposed to be held) the Government servant shall, subject to the provisions of subrules (5) and (7), be paid such amount (not being the whole) of the pay and allowances to which he would have been entitled, had he not been dismissed, removed or compulsorily retired or suspended prior to such dismissal, removal or compulsory retirement, as the case may be, as the competent authority may determine, after giving, notice to the Government servant of the quantum proposed and after considering the representation, if any, submitted by him in that",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-4"
+      ],
+      "slide_id": "E19-S009",
+      "narration": "F R 54(4), part 1/2. In cases other than those covered by sub-rule (2) (including cases where the order of dismissal, removal or compulsory retirement from service is set aside by the appellate or reviewing authority solely on the ground of non-compliance with the requirements of Clause (1) or Clause (2) of Article 311 of the Constitution and no further inquiry is proposed to be held) the Government servant shall, subject to the provisions of subrules (5) and (7), be paid such amount (not being the whole) of the pay and allowances to which he would have been entitled, had he not been dismissed, removed or compulsorily retired or suspended prior to such dismissal, removal or compulsory retirement, as the case may be, as the competent authority may determine, after giving, notice to the Government servant of the quantum proposed and after considering the representation, if any, submitted by him in that",
+      "estimated_seconds": 68
+    },
+    {
+      "citation": "FR 54(4) — part 2/2",
+      "kind": "text",
+      "text": "connection within such period (which in no case shall exceed sixty days from the date on which the notice has been served) as may be specified in the notice",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-4"
+      ],
+      "slide_id": "E19-S010",
+      "narration": "F R 54(4), part 2/2. connection within such period (which in no case shall exceed sixty days from the date on which the notice has been served) as may be specified in the notice",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 54(5)",
+      "kind": "text",
+      "text": "In a case falling under sub-rule (4), the period of absence from duty including the period of suspension preceding his dismissal, removal or compulsory retirement, as the case may be, shall not be treated as a period spent on duty, unless the competent authority specifically directs that it shall be treated so for any specified purpose",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-5"
+      ],
+      "slide_id": "E19-S011",
+      "narration": "F R 54(5). In a case falling under sub-rule (4), the period of absence from duty including the period of suspension preceding his dismissal, removal or compulsory retirement, as the case may be, shall not be treated as a period spent on duty, unless the competent authority specifically directs that it shall be treated so for any specified purpose",
+      "estimated_seconds": 26
+    },
+    {
+      "citation": "FR 54(5) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that, if the Government servant so desires, such authority may direct that the period of absence from duty including the period of suspension preceding his dismissal, removal or compulsory retirement, as the case may be, shall be converted into leave of any kind due and admissible to the Government servant.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-5-proviso-1"
+      ],
+      "slide_id": "E19-S012",
+      "narration": "F R 54(5), proviso 1. Provided that, if the Government servant so desires, such authority may direct that the period of absence from duty including the period of suspension preceding his dismissal, removal or compulsory retirement, as the case may be, shall be converted into leave of any kind due and admissible to the Government servant.",
+      "estimated_seconds": 25
+    },
+    {
+      "citation": "FR 54(5) — note 1",
+      "kind": "note",
+      "text": "Note: The order of the competent authority under the preceding proviso shall be absolute and no higher sanction shall be necessary for the grant of extraordinary leave in excess of three months in the case of temporary Government servant; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-5-note-1"
+      ],
+      "slide_id": "E19-S013",
+      "narration": "F R 54(5), note 1. Note: The order of the competent authority under the preceding proviso shall be absolute and no higher sanction shall be necessary for the grant of extraordinary leave in excess of three months in the case of temporary Government servant; and",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 54(5) — proviso 1 — source item (b)",
+      "kind": "source_warning",
+      "text": "(b) leave of any kind in excess of five years in the case of permanent or quasi-permanent Government servant.",
+      "warning": "The working source prints item (b) but omits the preceding item (a). This is preserved as a source defect, not cited as a new Clause FR 54(5)(b).",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-5-proviso-source-b"
+      ],
+      "slide_id": "E19-S014",
+      "narration": "F R 54(5), proviso 1, source item (b). (b) leave of any kind in excess of five years in the case of permanent or quasi-permanent Government servant.",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 54(6)",
+      "kind": "text",
+      "text": "The payment of allowances under sub-rule (2) or sub-rule (4) shall be subject to all other conditions under which such allowances are admissible",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-6"
+      ],
+      "slide_id": "E19-S015",
+      "narration": "F R 54(6). The payment of allowances under sub-rule (2) or sub-rule (4) shall be subject to all other conditions under which such allowances are admissible",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 54(7)",
+      "kind": "text",
+      "text": "The amount determined under the proviso to sub-rule (2) or under sub-rule (4) shall not be less than the subsistence allowance and other allowances admissible under Rule 53",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-7"
+      ],
+      "slide_id": "E19-S016",
+      "narration": "F R 54(7). The amount determined under the proviso to sub-rule (2) or under sub-rule (4) shall not be less than the subsistence allowance and other allowances admissible under Rule 53",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 54(8)",
+      "kind": "text",
+      "text": "Any payment made under this rule to Government servant on his reinstatement shall be subject to adjustment of the amount, if any, earned by him through an employment during the period between the date of removal, dismissal or compulsory retirement, as the case may be, and the date of reinstatement. Where the emoluments admissible under this rule are equal to or less than the amounts earned during the employment elsewhere, nothing shall be paid to the Government servant",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-8"
+      ],
+      "slide_id": "E19-S017",
+      "narration": "F R 54(8). Any payment made under this rule to Government servant on his reinstatement shall be subject to adjustment of the amount, if any, earned by him through an employment during the period between the date of removal, dismissal or compulsory retirement, as the case may be, and the date of reinstatement. Where the emoluments admissible under this rule are equal to or less than the amounts earned during the employment elsewhere, nothing shall be paid to the Government servant",
+      "estimated_seconds": 36
+    },
+    {
+      "citation": "FR 54-A(1)",
+      "kind": "text",
+      "text": "Where the dismissal, removal or compulsory retirement of a Government servant is set aside by a Court of Law and such Government servant is reinstated without holding any further inquiry, the period of absence from duty shall be regularized and the Government servant shall be paid pay and allowances in accordance with the provisions of sub-rule (2) or (3) subject to the directions, if any, of the Court",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-A-1"
+      ],
+      "slide_id": "E19-S018",
+      "narration": "F R 54-A(1). Where the dismissal, removal or compulsory retirement of a Government servant is set aside by a Court of Law and such Government servant is reinstated without holding any further inquiry, the period of absence from duty shall be regularized and the Government servant shall be paid pay and allowances in accordance with the provisions of sub-rule (2) or (3) subject to the directions, if any, of the Court",
+      "estimated_seconds": 32
+    },
+    {
+      "citation": "FR 54-A(2)(i) — part 1/2",
+      "kind": "text",
+      "text": "Where the dismissal, removal or compulsory retirement of a Government servant is set aside by the Court solely on the ground of noncompliance with the requirements of Clause (1) or Clause (2) of Article 311 of the Constitution, and where he is not exonerated on merits, the Government servant shall, subject to the provisions of sub-rule (7) of Rule 54, be paid such amount (not being the whole) of the pay and allowances to which he would have been entitled had he not been dismissed, removed or compulsorily retired, or suspended prior to such dismissal, removal or compulsory retirement, as the case may be, as the competent authority may determine, after giving notice to the Government servant of the quantum proposed and after considering the representation, if any, submitted by him, in that connection within such period (which in no case shall exceed sixty days from the date on which the",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-A-2-i"
+      ],
+      "slide_id": "E19-S019",
+      "narration": "F R 54-A(2)(i), part 1/2. Where the dismissal, removal or compulsory retirement of a Government servant is set aside by the Court solely on the ground of noncompliance with the requirements of Clause (1) or Clause (2) of Article 311 of the Constitution, and where he is not exonerated on merits, the Government servant shall, subject to the provisions of sub-rule (7) of Rule 54, be paid such amount (not being the whole) of the pay and allowances to which he would have been entitled had he not been dismissed, removed or compulsorily retired, or suspended prior to such dismissal, removal or compulsory retirement, as the case may be, as the competent authority may determine, after giving notice to the Government servant of the quantum proposed and after considering the representation, if any, submitted by him, in that connection within such period (which in no case shall exceed sixty days from the date on which the",
+      "estimated_seconds": 69
+    },
+    {
+      "citation": "FR 54-A(2)(i) — part 2/2",
+      "kind": "text",
+      "text": "notice has been served) as may be specified in the notice",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-A-2-i"
+      ],
+      "slide_id": "E19-S020",
+      "narration": "F R 54-A(2)(i), part 2/2. notice has been served) as may be specified in the notice",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 54-A(2)(ii)",
+      "kind": "text",
+      "text": "The period intervening between the date of dismissal, removal or compulsory retirement including the period of suspension preceding such dismissal, removal or compulsory retirement, as the case may be, and the date of judgment of the Court shall be regularized in accordance with the",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-A-2-ii"
+      ],
+      "slide_id": "E19-S021",
+      "narration": "F R 54-A(2)(ii). The period intervening between the date of dismissal, removal or compulsory retirement including the period of suspension preceding such dismissal, removal or compulsory retirement, as the case may be, and the date of judgment of the Court shall be regularized in accordance with the",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 54-A(2)(ii) — continuation 2",
+      "kind": "text",
+      "text": "provisions contained in sub-rule (5) of Rule 54.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-A-2-ii-cont-2"
+      ],
+      "slide_id": "E19-S022",
+      "narration": "F R 54-A(2)(ii), continuation 2. provisions contained in sub-rule (5) of Rule 54.",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 54-A(3)",
+      "kind": "text",
+      "text": "If the dismissal, removal or compulsory retirement of a Government servant is set aside by the Court on the merits of the case, the period intervening between the date of dismissal, removal or compulsory retirement including the period of suspension preceding such dismissal, removal or compulsory retirement, as the case may be, and the date of reinstatement shall be treated as duty for all purposes and he shall be paid the full pay and allowances for the period, to which he would have been entitled, had he not been dismissed, removed or compulsorily retired or suspended prior to such dismissal, removal or compulsory retirement, as the case may be",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-A-3"
+      ],
+      "slide_id": "E19-S023",
+      "narration": "F R 54-A(3). If the dismissal, removal or compulsory retirement of a Government servant is set aside by the Court on the merits of the case, the period intervening between the date of dismissal, removal or compulsory retirement including the period of suspension preceding such dismissal, removal or compulsory retirement, as the case may be, and the date of reinstatement shall be treated as duty for all purposes and he shall be paid the full pay and allowances for the period, to which he would have been entitled, had he not been dismissed, removed or compulsorily retired or suspended prior to such dismissal, removal or compulsory retirement, as the case may be",
+      "estimated_seconds": 50
+    },
+    {
+      "citation": "FR 54-A(4)",
+      "kind": "text",
+      "text": "The payment of allowances under sub-rule (2) or sub-rule (3) shall be subject to all other conditions under which such allowances are admissible",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-A-4"
+      ],
+      "slide_id": "E19-S024",
+      "narration": "F R 54-A(4). The payment of allowances under sub-rule (2) or sub-rule (3) shall be subject to all other conditions under which such allowances are admissible",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 54-A(5)",
+      "kind": "text",
+      "text": "Any payment made under this rule to a Government servant on his reinstatement shall be subject to adjustment of the. amount, if any, earned by him through an employment during the period between the date of dismissal, removal or compulsory retirement and the date of reinstatement",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-A-5"
+      ],
+      "slide_id": "E19-S025",
+      "narration": "F R 54-A(5). Any payment made under this rule to a Government servant on his reinstatement shall be subject to adjustment of the. amount, if any, earned by him through an employment during the period between the date of dismissal, removal or compulsory retirement and the date of reinstatement",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "FR 54-A(5) — continuation 2",
+      "kind": "text",
+      "text": "Where the emoluments admissible under this rule are equal to or less than those earned during the employment elsewhere, nothing shall be paid to the Government servant",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-A-5-cont-2"
+      ],
+      "slide_id": "E19-S026",
+      "narration": "F R 54-A(5), continuation 2. Where the emoluments admissible under this rule are equal to or less than those earned during the employment elsewhere, nothing shall be paid to the Government servant",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 54-B(1)",
+      "kind": "text",
+      "text": "When a Government servant who has been suspended is reinstated or would have been so reinstated but for his retirement (including",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-1"
+      ],
+      "slide_id": "E19-S027",
+      "narration": "F R 54-B(1). When a Government servant who has been suspended is reinstated or would have been so reinstated but for his retirement (including",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 54-B(1) — continuation 2",
+      "kind": "text",
+      "text": "premature retirement) while under suspension, the authority competent to order reinstatement shall consider and make a specific order",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-1-cont-2"
+      ],
+      "slide_id": "E19-S028",
+      "narration": "F R 54-B(1), continuation 2. premature retirement) while under suspension, the authority competent to order reinstatement shall consider and make a specific order",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 54-B(1)(a)",
+      "kind": "text",
+      "text": "regarding the pay and allowances to be paid to the Government servant for the period of suspension ending with reinstatement or the date of his retirement (including premature retirement), as the case may be; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-1-a"
+      ],
+      "slide_id": "E19-S029",
+      "narration": "F R 54-B(1)(a). regarding the pay and allowances to be paid to the Government servant for the period of suspension ending with reinstatement or the date of his retirement (including premature retirement), as the case may be; and",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "FR 54-B(1)(b)",
+      "kind": "text",
+      "text": "whether or not the said period shall be treated as a period spent on duty",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-1-b"
+      ],
+      "slide_id": "E19-S030",
+      "narration": "F R 54-B(1)(b). whether or not the said period shall be treated as a period spent on duty",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 54-B(2)",
+      "kind": "text",
+      "text": "Notwithstanding anything contained in Rule 53, where a Government servant under suspension dies before the disciplinary or the Court proceedings instituted against him are concluded, the period between the date of suspension and the date of death shall be treated as duty for all purposes and his family shall be paid the full pay and allowances for that period to which he would have been entitled had he not been suspended, subject to adjustment in respect of subsistence allowance already paid",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-2"
+      ],
+      "slide_id": "E19-S031",
+      "narration": "F R 54-B(2). Notwithstanding anything contained in Rule 53, where a Government servant under suspension dies before the disciplinary or the Court proceedings instituted against him are concluded, the period between the date of suspension and the date of death shall be treated as duty for all purposes and his family shall be paid the full pay and allowances for that period to which he would have been entitled had he not been suspended, subject to adjustment in respect of subsistence allowance already paid",
+      "estimated_seconds": 37
+    },
+    {
+      "citation": "FR 54-B(3)",
+      "kind": "text",
+      "text": "Where the authority competent to order reinstatement is of the opinion that the suspension was wholly unjustified, the Government servant shall, subject to the provisions of sub-rule (8) be paid the full pay and allowances to which he would .have been entitled, had he not been suspended",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-3"
+      ],
+      "slide_id": "E19-S032",
+      "narration": "F R 54-B(3). Where the authority competent to order reinstatement is of the opinion that the suspension was wholly unjustified, the Government servant shall, subject to the provisions of sub-rule (8) be paid the full pay and allowances to which he would .have been entitled, had he not been suspended",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "FR 54-B(3) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that where such authority is of the opinion that the termination of",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-3-proviso-1"
+      ],
+      "slide_id": "E19-S033",
+      "narration": "F R 54-B(3), proviso 1. Provided that where such authority is of the opinion that the termination of",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 54-B(3) — continuation 2",
+      "kind": "text",
+      "text": "the proceedings instituted against the Government servant had been delayed due to reasons directly attributable to the Government servant, it may, after giving him an opportunity to make his representation within sixty days from the date on which the communication in thisregard is served on him and after considering the representation, if any, submitted by him, direct, for reasons to be recorded in writing, that the Government servant shall be paid for the period of such delay only such amount (not being the whole) of such pay and allowances as it may determine.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-3-cont-2"
+      ],
+      "slide_id": "E19-S034",
+      "narration": "F R 54-B(3), continuation 2. the proceedings instituted against the Government servant had been delayed due to reasons directly attributable to the Government servant, it may, after giving him an opportunity to make his representation within sixty days from the date on which the communication in thisregard is served on him and after considering the representation, if any, submitted by him, direct, for reasons to be recorded in writing, that the Government servant shall be paid for the period of such delay only such amount (not being the whole) of such pay and allowances as it may determine.",
+      "estimated_seconds": 44
+    },
+    {
+      "citation": "FR 54-B(4)",
+      "kind": "text",
+      "text": "In a case falling under sub-rule (3) the period of suspension shall be treated as a period spent on duty for all purposes",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-4"
+      ],
+      "slide_id": "E19-S035",
+      "narration": "F R 54-B(4). In a case falling under sub-rule (3) the period of suspension shall be treated as a period spent on duty for all purposes",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 54-B(5)",
+      "kind": "text",
+      "text": "In cases other than those falling under sub-rules (2) and (3) the Government servant shall, subject to the provisions of sub-rules (8) and (9) be paid such amount (not being the whole) of the pay and allowances to which he would have been entitled had he not been suspended, as the competent authority may determine, after giving notice to the Government servant of the quantum proposed and after considering the representation, if any, submitted by him in that connection within such period (which in no case shall exceed sixty days from the date on which the notice has been served) as may be specified in the notice",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-5"
+      ],
+      "slide_id": "E19-S036",
+      "narration": "F R 54-B(5). In cases other than those falling under sub-rules (2) and (3) the Government servant shall, subject to the provisions of sub-rules (8) and (9) be paid such amount (not being the whole) of the pay and allowances to which he would have been entitled had he not been suspended, as the competent authority may determine, after giving notice to the Government servant of the quantum proposed and after considering the representation, if any, submitted by him in that connection within such period (which in no case shall exceed sixty days from the date on which the notice has been served) as may be specified in the notice",
+      "estimated_seconds": 49
+    },
+    {
+      "citation": "FR 54-B(6)",
+      "kind": "text",
+      "text": "Where suspension is revoked pending finalization of the disciplinary or the Court proceedings, any order passed under sub-rule (1) before the conclusion of the proceedings against the Government servant, shall be reviewed on its own motion after the conclusion of the proceedings by the authority mentioned in sub-rule (1) who shall make an order according to the provisions of sub-rule (3) or sub-rule (5), as the case may be",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-6"
+      ],
+      "slide_id": "E19-S037",
+      "narration": "F R 54-B(6). Where suspension is revoked pending finalization of the disciplinary or the Court proceedings, any order passed under sub-rule (1) before the conclusion of the proceedings against the Government servant, shall be reviewed on its own motion after the conclusion of the proceedings by the authority mentioned in sub-rule (1) who shall make an order according to the provisions of sub-rule (3) or sub-rule (5), as the case may be",
+      "estimated_seconds": 32
+    },
+    {
+      "citation": "FR 54-B(7)",
+      "kind": "text",
+      "text": "In a case falling under sub-rule (5), the period of suspension shall not be treated as a period spent on duty unless the competent authority specifically directs that it shall be so treated for any specified purpose",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-7"
+      ],
+      "slide_id": "E19-S038",
+      "narration": "F R 54-B(7). In a case falling under sub-rule (5), the period of suspension shall not be treated as a period spent on duty unless the competent authority specifically directs that it shall be so treated for any specified purpose",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 54-B(7) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that, if the Government servant so desires such authority may order that the period of suspension shall be converted into leave of any kind due and admissible to the Government servant.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-7-proviso-1"
+      ],
+      "slide_id": "E19-S039",
+      "narration": "F R 54-B(7), proviso 1. Provided that, if the Government servant so desires such authority may order that the period of suspension shall be converted into leave of any kind due and admissible to the Government servant.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 54-B(7) — note 1",
+      "kind": "note",
+      "text": "Note: The order of the competent authority under the preceding proviso shall be absolute and no higher sanction shall be necessary for the grant of",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-7-note-1"
+      ],
+      "slide_id": "E19-S040",
+      "narration": "F R 54-B(7), note 1. Note: The order of the competent authority under the preceding proviso shall be absolute and no higher sanction shall be necessary for the grant of",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 54-B(7)(a)",
+      "kind": "text",
+      "text": "extraordinary leave in excess of three months in the case oftemporary Government servant; and",
+      "warning": "OCR/working transcription; verify before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-7-a"
+      ],
+      "slide_id": "E19-S041",
+      "narration": "F R 54-B(7)(a). extraordinary leave in excess of three months in the case oftemporary Government servant; and",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 54-B(7)(b)",
+      "kind": "text",
+      "text": "leave of any kind in excess of five years in the case ofpermanent or quasi-permanent Government servant",
+      "warning": "OCR/working transcription; verify before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-7-b"
+      ],
+      "slide_id": "E19-S042",
+      "narration": "F R 54-B(7)(b). leave of any kind in excess of five years in the case ofpermanent or quasi-permanent Government servant",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 54-B(8)",
+      "kind": "text",
+      "text": "The payment of allowances under sub-rule (2), sub-rule (3) or sub-rule (5) shall be subject to all other conditions under which such allowances are",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-8"
+      ],
+      "slide_id": "E19-S043",
+      "narration": "F R 54-B(8). The payment of allowances under sub-rule (2), sub-rule (3) or sub-rule (5) shall be subject to all other conditions under which such allowances are",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 54-B(8) — continuation 2",
+      "kind": "text",
+      "text": "admissible.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-8-cont-2"
+      ],
+      "slide_id": "E19-S044",
+      "narration": "F R 54-B(8), continuation 2. admissible.",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 54-B(9)",
+      "kind": "text",
+      "text": "The amount determined under the proviso to sub-rule (3) or under sub-rule (5) shall not be less than the subsistence allowance and other allowances admissible under Rule 53",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-54-B-9"
+      ],
+      "slide_id": "E19-S045",
+      "narration": "F R 54-B(9). The amount determined under the proviso to sub-rule (3) or under sub-rule (5) shall not be less than the subsistence allowance and other allowances admissible under Rule 53",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 55",
+      "kind": "text",
+      "text": "Leave may not be granted to a Government servant under suspension. Leave under suspension",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-55-"
+      ],
+      "slide_id": "E19-S046",
+      "narration": "F R 55. Leave may not be granted to a Government servant under suspension. Leave under suspension",
+      "estimated_seconds": 8
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E19-A01",
+      "file": "audio/01.wav",
+      "text": "F R 54(1). When a Government servant who has been dismissed, removed or compulsorily retired is reinstated as a result of appeal or review or would have been so reinstated but for his retirement on superannuation while under suspension or not, the authority competent to order reinstatement shall consider and make a specific order\n\nF R 54(1)(a). regarding the pay and allowances to be paid to the Government servant for the period of his absence from duty including the period of suspension preceding his dismissal, removal or compulsory retirement, as the case may be; and\n\nF R 54(1)(b). whether or not the said period shall be treated as a period spent on duty\n\nF R 54(2). Where the authority competent to order reinstatement is of opinion that the Government servant who had been dismissed, removed or compulsorily retired has been fully exonerated, the Government servant shall, subject to the\n\nF R 54(2), continuation 2. provisions of sub-rule (6), be paid the full pay and allowances to which he would have been entitled, had he not been dismissed, removed or",
+      "slide_ids": [
+        "E19-S001",
+        "E19-S002",
+        "E19-S003",
+        "E19-S004",
+        "E19-S005"
+      ],
+      "status": "pending",
+      "character_count": 1066
+    },
+    {
+      "clip_id": "E19-A02",
+      "file": "audio/02.wav",
+      "text": "F R 54(2), continuation 3. compulsorily retired or suspended prior to such dismissal, removal or compulsory retirement, as the case may be:\n\nF R 54(2), proviso 1. Provided that where such authority is of opinion that the termination of the proceedings instituted against the Government servant had been delayed due to reasons directly, attributable to the Government servant it may, after giving him an opportunity to make his representation within sixty days from the date on which the communication in this regard is served on him and after considering the representation, if any, submitted by him, direct, for reasons to be recorded in writing, that the Government servant shall, subject to the provisions of sub-rule (7), be paid for the period of such delay, only such amount (not being the whole) of such pay and allowances as it may determine.\n\nF R 54(3). In a case falling under sub-rule (2), the period of absence fromduty including the period of suspension preceding dismissal, removal or compulsory retirement, as the case may be, shall be treated as a period spent on duty for all purposes",
+      "slide_ids": [
+        "E19-S006",
+        "E19-S007",
+        "E19-S008"
+      ],
+      "status": "pending",
+      "character_count": 1101
+    },
+    {
+      "clip_id": "E19-A03",
+      "file": "audio/03.wav",
+      "text": "F R 54(4), part 1/2. In cases other than those covered by sub-rule (2) (including cases where the order of dismissal, removal or compulsory retirement from service is set aside by the appellate or reviewing authority solely on the ground of non-compliance with the requirements of Clause (1) or Clause (2) of Article 311 of the Constitution and no further inquiry is proposed to be held) the Government servant shall, subject to the provisions of subrules (5) and (7), be paid such amount (not being the whole) of the pay and allowances to which he would have been entitled, had he not been dismissed, removed or compulsorily retired or suspended prior to such dismissal, removal or compulsory retirement, as the case may be, as the competent authority may determine, after giving, notice to the Government servant of the quantum proposed and after considering the representation, if any, submitted by him in that\n\nF R 54(4), part 2/2. connection within such period (which in no case shall exceed sixty days from the date on which the notice has been served) as may be specified in the notice",
+      "slide_ids": [
+        "E19-S009",
+        "E19-S010"
+      ],
+      "status": "pending",
+      "character_count": 1092
+    },
+    {
+      "clip_id": "E19-A04",
+      "file": "audio/04.wav",
+      "text": "F R 54(5). In a case falling under sub-rule (4), the period of absence from duty including the period of suspension preceding his dismissal, removal or compulsory retirement, as the case may be, shall not be treated as a period spent on duty, unless the competent authority specifically directs that it shall be treated so for any specified purpose\n\nF R 54(5), proviso 1. Provided that, if the Government servant so desires, such authority may direct that the period of absence from duty including the period of suspension preceding his dismissal, removal or compulsory retirement, as the case may be, shall be converted into leave of any kind due and admissible to the Government servant.\n\nF R 54(5), note 1. Note: The order of the competent authority under the preceding proviso shall be absolute and no higher sanction shall be necessary for the grant of extraordinary leave in excess of three months in the case of temporary Government servant; and\n\nF R 54(5), proviso 1, source item (b). (b) leave of any kind in excess of five years in the case of permanent or quasi-permanent Government servant.",
+      "slide_ids": [
+        "E19-S011",
+        "E19-S012",
+        "E19-S013",
+        "E19-S014"
+      ],
+      "status": "pending",
+      "character_count": 1102
+    },
+    {
+      "clip_id": "E19-A05",
+      "file": "audio/05.wav",
+      "text": "F R 54(6). The payment of allowances under sub-rule (2) or sub-rule (4) shall be subject to all other conditions under which such allowances are admissible\n\nF R 54(7). The amount determined under the proviso to sub-rule (2) or under sub-rule (4) shall not be less than the subsistence allowance and other allowances admissible under Rule 53\n\nF R 54(8). Any payment made under this rule to Government servant on his reinstatement shall be subject to adjustment of the amount, if any, earned by him through an employment during the period between the date of removal, dismissal or compulsory retirement, as the case may be, and the date of reinstatement. Where the emoluments admissible under this rule are equal to or less than the amounts earned during the employment elsewhere, nothing shall be paid to the Government servant",
+      "slide_ids": [
+        "E19-S015",
+        "E19-S016",
+        "E19-S017"
+      ],
+      "status": "pending",
+      "character_count": 826
+    },
+    {
+      "clip_id": "E19-A06",
+      "file": "audio/06.wav",
+      "text": "F R 54-A(1). Where the dismissal, removal or compulsory retirement of a Government servant is set aside by a Court of Law and such Government servant is reinstated without holding any further inquiry, the period of absence from duty shall be regularized and the Government servant shall be paid pay and allowances in accordance with the provisions of sub-rule (2) or (3) subject to the directions, if any, of the Court",
+      "slide_ids": [
+        "E19-S018"
+      ],
+      "status": "pending",
+      "character_count": 418
+    },
+    {
+      "clip_id": "E19-A07",
+      "file": "audio/07.wav",
+      "text": "F R 54-A(2)(i), part 1/2. Where the dismissal, removal or compulsory retirement of a Government servant is set aside by the Court solely on the ground of noncompliance with the requirements of Clause (1) or Clause (2) of Article 311 of the Constitution, and where he is not exonerated on merits, the Government servant shall, subject to the provisions of sub-rule (7) of Rule 54, be paid such amount (not being the whole) of the pay and allowances to which he would have been entitled had he not been dismissed, removed or compulsorily retired, or suspended prior to such dismissal, removal or compulsory retirement, as the case may be, as the competent authority may determine, after giving notice to the Government servant of the quantum proposed and after considering the representation, if any, submitted by him, in that connection within such period (which in no case shall exceed sixty days from the date on which the\n\nF R 54-A(2)(i), part 2/2. notice has been served) as may be specified in the notice",
+      "slide_ids": [
+        "E19-S019",
+        "E19-S020"
+      ],
+      "status": "pending",
+      "character_count": 1008
+    },
+    {
+      "clip_id": "E19-A08",
+      "file": "audio/08.wav",
+      "text": "F R 54-A(2)(ii). The period intervening between the date of dismissal, removal or compulsory retirement including the period of suspension preceding such dismissal, removal or compulsory retirement, as the case may be, and the date of judgment of the Court shall be regularized in accordance with the\n\nF R 54-A(2)(ii), continuation 2. provisions contained in sub-rule (5) of Rule 54.\n\nF R 54-A(3). If the dismissal, removal or compulsory retirement of a Government servant is set aside by the Court on the merits of the case, the period intervening between the date of dismissal, removal or compulsory retirement including the period of suspension preceding such dismissal, removal or compulsory retirement, as the case may be, and the date of reinstatement shall be treated as duty for all purposes and he shall be paid the full pay and allowances for the period, to which he would have been entitled, had he not been dismissed, removed or compulsorily retired or suspended prior to such dismissal, removal or compulsory retirement, as the case may be",
+      "slide_ids": [
+        "E19-S021",
+        "E19-S022",
+        "E19-S023"
+      ],
+      "status": "pending",
+      "character_count": 1052
+    },
+    {
+      "clip_id": "E19-A09",
+      "file": "audio/09.wav",
+      "text": "F R 54-A(4). The payment of allowances under sub-rule (2) or sub-rule (3) shall be subject to all other conditions under which such allowances are admissible\n\nF R 54-A(5). Any payment made under this rule to a Government servant on his reinstatement shall be subject to adjustment of the. amount, if any, earned by him through an employment during the period between the date of dismissal, removal or compulsory retirement and the date of reinstatement\n\nF R 54-A(5), continuation 2. Where the emoluments admissible under this rule are equal to or less than those earned during the employment elsewhere, nothing shall be paid to the Government servant\n\nF R 54-B(1). When a Government servant who has been suspended is reinstated or would have been so reinstated but for his retirement (including\n\nF R 54-B(1), continuation 2. premature retirement) while under suspension, the authority competent to order reinstatement shall consider and make a specific order\n\nF R 54-B(1)(a). regarding the pay and allowances to be paid to the Government servant for the period of suspension ending with reinstatement or the date of his retirement (including premature retirement), as the case may be; and",
+      "slide_ids": [
+        "E19-S024",
+        "E19-S025",
+        "E19-S026",
+        "E19-S027",
+        "E19-S028",
+        "E19-S029"
+      ],
+      "status": "pending",
+      "character_count": 1188
+    },
+    {
+      "clip_id": "E19-A10",
+      "file": "audio/10.wav",
+      "text": "F R 54-B(1)(b). whether or not the said period shall be treated as a period spent on duty\n\nF R 54-B(2). Notwithstanding anything contained in Rule 53, where a Government servant under suspension dies before the disciplinary or the Court proceedings instituted against him are concluded, the period between the date of suspension and the date of death shall be treated as duty for all purposes and his family shall be paid the full pay and allowances for that period to which he would have been entitled had he not been suspended, subject to adjustment in respect of subsistence allowance already paid\n\nF R 54-B(3). Where the authority competent to order reinstatement is of the opinion that the suspension was wholly unjustified, the Government servant shall, subject to the provisions of sub-rule (8) be paid the full pay and allowances to which he would .have been entitled, had he not been suspended\n\nF R 54-B(3), proviso 1. Provided that where such authority is of the opinion that the termination of",
+      "slide_ids": [
+        "E19-S030",
+        "E19-S031",
+        "E19-S032",
+        "E19-S033"
+      ],
+      "status": "pending",
+      "character_count": 1004
+    },
+    {
+      "clip_id": "E19-A11",
+      "file": "audio/11.wav",
+      "text": "F R 54-B(3), continuation 2. the proceedings instituted against the Government servant had been delayed due to reasons directly attributable to the Government servant, it may, after giving him an opportunity to make his representation within sixty days from the date on which the communication in thisregard is served on him and after considering the representation, if any, submitted by him, direct, for reasons to be recorded in writing, that the Government servant shall be paid for the period of such delay only such amount (not being the whole) of such pay and allowances as it may determine.\n\nF R 54-B(4). In a case falling under sub-rule (3) the period of suspension shall be treated as a period spent on duty for all purposes",
+      "slide_ids": [
+        "E19-S034",
+        "E19-S035"
+      ],
+      "status": "pending",
+      "character_count": 733
+    },
+    {
+      "clip_id": "E19-A12",
+      "file": "audio/12.wav",
+      "text": "F R 54-B(5). In cases other than those falling under sub-rules (2) and (3) the Government servant shall, subject to the provisions of sub-rules (8) and (9) be paid such amount (not being the whole) of the pay and allowances to which he would have been entitled had he not been suspended, as the competent authority may determine, after giving notice to the Government servant of the quantum proposed and after considering the representation, if any, submitted by him in that connection within such period (which in no case shall exceed sixty days from the date on which the notice has been served) as may be specified in the notice\n\nF R 54-B(6). Where suspension is revoked pending finalization of the disciplinary or the Court proceedings, any order passed under sub-rule (1) before the conclusion of the proceedings against the Government servant, shall be reviewed on its own motion after the conclusion of the proceedings by the authority mentioned in sub-rule (1) who shall make an order according to the provisions of sub-rule (3) or sub-rule (5), as the case may be",
+      "slide_ids": [
+        "E19-S036",
+        "E19-S037"
+      ],
+      "status": "pending",
+      "character_count": 1072
+    },
+    {
+      "clip_id": "E19-A13",
+      "file": "audio/13.wav",
+      "text": "F R 54-B(7). In a case falling under sub-rule (5), the period of suspension shall not be treated as a period spent on duty unless the competent authority specifically directs that it shall be so treated for any specified purpose\n\nF R 54-B(7), proviso 1. Provided that, if the Government servant so desires such authority may order that the period of suspension shall be converted into leave of any kind due and admissible to the Government servant.\n\nF R 54-B(7), note 1. Note: The order of the competent authority under the preceding proviso shall be absolute and no higher sanction shall be necessary for the grant of\n\nF R 54-B(7)(a). extraordinary leave in excess of three months in the case oftemporary Government servant; and\n\nF R 54-B(7)(b). leave of any kind in excess of five years in the case ofpermanent or quasi-permanent Government servant\n\nF R 54-B(8). The payment of allowances under sub-rule (2), sub-rule (3) or sub-rule (5) shall be subject to all other conditions under which such allowances are\n\nF R 54-B(8), continuation 2. admissible.",
+      "slide_ids": [
+        "E19-S038",
+        "E19-S039",
+        "E19-S040",
+        "E19-S041",
+        "E19-S042",
+        "E19-S043",
+        "E19-S044"
+      ],
+      "status": "pending",
+      "character_count": 1054
+    },
+    {
+      "clip_id": "E19-A14",
+      "file": "audio/14.wav",
+      "text": "F R 54-B(9). The amount determined under the proviso to sub-rule (3) or under sub-rule (5) shall not be less than the subsistence allowance and other allowances admissible under Rule 53\n\nF R 55. Leave may not be granted to a Government servant under suspension. Leave under suspension",
+      "slide_ids": [
+        "E19-S045",
+        "E19-S046"
+      ],
+      "status": "pending",
+      "character_count": 284
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E19-Q1",
+      "type": "short_answer",
+      "citation": "FR 54(1)",
+      "question": "What does FR 54(1) provide? Answer with the operative rule and any condition.",
+      "model_answer": "When a Government servant who has been dismissed, removed or compulsorily retired is reinstated as a result of appeal or review or would have been so reinstated but for his retirement on superannuation while under suspension or not, the authority competent to order reinstatement shall consider and make a specific order",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E19-Q2",
+      "type": "short_answer",
+      "citation": "FR 54(1)(a)",
+      "question": "What does FR 54(1)(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "regarding the pay and allowances to be paid to the Government servant for the period of his absence from duty including the period of suspension preceding his dismissal, removal or compulsory retirement, as the case may be; and",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E19-Q3",
+      "type": "short_answer",
+      "citation": "FR 54(1)(b)",
+      "question": "What does FR 54(1)(b) provide? Answer with the operative rule and any condition.",
+      "model_answer": "whether or not the said period shall be treated as a period spent on duty",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E19-Q4",
+      "type": "short_answer",
+      "citation": "FR 54(2)",
+      "question": "What does FR 54(2) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Where the authority competent to order reinstatement is of opinion that the Government servant who had been dismissed, removed or compulsorily retired has been fully exonerated, the Government servant shall, subject to the",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E19-Q5",
+      "type": "short_answer",
+      "citation": "FR 54(2) — continuation 2",
+      "question": "What does FR 54(2) — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "provisions of sub-rule (6), be paid the full pay and allowances to which he would have been entitled, had he not been dismissed, removed or",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 14,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

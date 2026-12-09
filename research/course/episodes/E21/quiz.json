@@ -1,0 +1,62 @@
+[
+  {
+    "check_id": "E21-Q1",
+    "type": "short_answer",
+    "citation": "FR 56(bb)",
+    "question": "What does FR 56(bb) provide? Answer with the operative rule and any condition.",
+    "model_answer": "The age of superannuation in respect of specialists included in the Teaching, Non-Teaching and Public Health sub-cadres of Central Health Service shall be 62 years",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E21-Q2",
+    "type": "short_answer",
+    "citation": "FR 56(bb) — proviso 1",
+    "question": "What does FR 56(bb) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that for the specialists included in the Teaching sub-cadres of the Central Health Service who are engaged only in teaching activities and not occupying administrative positions, the age of superannuation shall be sixty-five years:",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E21-Q3",
+    "type": "short_answer",
+    "citation": "FR 56(bb) — proviso 2",
+    "question": "What does FR 56(bb) — proviso 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided further that such specialists of the Teaching sub-cadre of Central Health Service who are occupying administrative positions shall have the option of seeking appointment to the teaching positions in case they wish to continue in service up to sixty-five years.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E21-Q4",
+    "type": "short_answer",
+    "citation": "FR 56(bbb) — continuation 2",
+    "question": "What does FR 56(bbb) — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "M.Sc. in Nursing in the Central Government Nursing Institutions shall be 65 years subject to the condition that they continue to function as faculty members after the age of 60 years.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

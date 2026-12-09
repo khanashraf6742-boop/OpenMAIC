@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E10-Q1",
+    "type": "short_answer",
+    "citation": "FR 26",
+    "question": "What does FR 26 provide? Answer with the operative rule and any condition.",
+    "model_answer": "The following provisions prescribe the conditions on which service counts for increments in a time-scale:",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.12",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E10-Q2",
+    "type": "short_answer",
+    "citation": "FR 26(a)",
+    "question": "What does FR 26(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "All duty in a post on a time-scale counts for increments in that time-scale",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.12",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E10-Q3",
+    "type": "short_answer",
+    "citation": "FR 26(a) — proviso 1",
+    "question": "What does FR 26(a) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that, for the purpose of arriving at the date of the next increment in that time-scale, the total of all such periods as do not count for increment in that time-scale, shall be added to the normal date of",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.12",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E10-Q4",
+    "type": "short_answer",
+    "citation": "FR 26(b)(i)",
+    "question": "What does FR 26(b)(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Service in another post, other than a post carrying less pay referred to in 'Clause (a)'of Rule 15, whether in a substantive or officiating capacity, service on deputation out of India and leave except extraordinary leave taken otherwise than on medical certificate shall count for increments in the time-scale applicable to the post on which the Government servant holds a lien, as well as in the time-scale applicable to the post or posts, if any, on which he would hold a lien had his lien not been suspended",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.12",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E10-Q5",
+    "type": "short_answer",
+    "citation": "FR 26(b)(ii)",
+    "question": "What does FR 26(b)(ii) provide? Answer with the operative rule and any condition.",
+    "model_answer": "All leave except extraordinary leave taken otherwise than on medical certificate and the period of deputation out of India shall count for increment in the time-scale applicable to a post in which a Government servant was officiating at the time he proceeded on leave or deputation out of India and would have continued to officiate but forms proceeding on leave or deputation out of India",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.12",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

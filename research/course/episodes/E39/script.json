@@ -1,0 +1,259 @@
+{
+  "episode_id": "E39",
+  "title": "SR 127–140: examinations, leave journeys and joining time",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E39-S001",
+      "citation": "SR 127",
+      "text": "Not printed",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E39-S002",
+      "citation": "SR 128",
+      "text": "Not printed",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E39-S003",
+      "citation": "SR 129",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E39-S004",
+      "citation": "SR 130",
+      "text": "A Government servant is entitled to draw travelling allowance for the journey to and from the place at which he appears for an examination of any of the following kinds:",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 15,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S005",
+      "citation": "SR 130(a)",
+      "text": "An obligatory department or language examination",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S006",
+      "citation": "SR 130(b)",
+      "text": "An examination held under any rules in force in the vernacular language of a frontier or hill tribe",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 9,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S007",
+      "citation": "SR 130(c)",
+      "text": "In the case of a military officer in civil employ, an examination for promotion in military rank",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 9,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S008",
+      "citation": "SR 130(d)",
+      "text": "In the case of civil assistant surgeon or sub-assistant surgeon, an examination designed to test his fitness to rise above an efficiency bar in a time-scale",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 13,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S009",
+      "citation": "SR 130(d) — proviso 1",
+      "text": "Provided that-",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S010",
+      "citation": "SR 130(d)(1)",
+      "text": "Travelling allowance shall not be drawn under this rule more than twice for any particular examination or standard of examination; and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S011",
+      "citation": "SR 130(d)(2)",
+      "text": "A competent authority may disallow travelling allowance under this rule to any candidate who, in its opinion–",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 9,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S012",
+      "citation": "SR 130(d)(2)(ii)",
+      "text": "does not display a reasonable standard of proficiency in an examination which is not obligatory",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S013",
+      "citation": "SR 131",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E39-S014",
+      "citation": "SR 132",
+      "text": "A Competent Authority may permit a Government servant to draw travelling allowance for the journey to and from the place at which he appears for any examination other than those specified in Rule 130",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S015",
+      "citation": "SR 133",
+      "text": "Travelling allowance under this section should be calculated as for a journey on tour, but no allowance may be drawn for halts on the journeys",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 12,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S016",
+      "citation": "SR 134",
+      "text": "Except as otherwise provided in these rules, a Government servant is not entitled to any travelling allowance for a journey made during leave or while proceeding on or returning from leave",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 15,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S017",
+      "citation": "SR 135",
+      "text": "A Competent Authority may, for special reasons which should be recorded, permit any Government servant to draw, for a journey of the kind specified in Rule 134, travelling allowance as for a journey on tour.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 17,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S018",
+      "citation": "SR 135 — note 1",
+      "text": "Note: Travelling Allowance under this Rule will be regulated by the pay and grade of the post which a Government servant would have held had he not proceeded on leave",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S019",
+      "citation": "SR 136",
+      "text": "Deleted.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E39-S020",
+      "citation": "SR 137",
+      "text": "Deleted.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E39-S021",
+      "citation": "SR 138",
+      "text": "Deleted.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E39-S022",
+      "citation": "SR 139",
+      "text": "Deleted.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E39-S023",
+      "citation": "SR 140",
+      "text": "The Surveyor General or an Administrative Superintendent of the Survey of India Department may exercise the following powers:-",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 9,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S024",
+      "citation": "SR 140(a)",
+      "text": "He may grant such bus, rail and steamer fares as he considers necessary to khalasis and other menials in the Survey of India Department proceeding on or returning from leave of any kind including departmental leave and casual leave. Such fares should be paid for the journey to or from the place at which each menial was recruited",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 27,
+      "warning": null
+    },
+    {
+      "slide_id": "E39-S025",
+      "citation": "SR 140(b)",
+      "text": "He may grant such travelling allowance as he considers necessary to surveyors and other subordinates when proceeding on or returning from leave of any kind, including departmental leave and casual leave, if their homes, are more than 500 kilometres from their headquarters",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 20,
+      "warning": null
+    }
+  ]
+}

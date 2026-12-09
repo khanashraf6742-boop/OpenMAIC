@@ -1,0 +1,379 @@
+{
+  "episode_id": "E41",
+  "title": "SR 154–165: witnesses, medical care and training",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E41-S001",
+      "citation": "SR 154",
+      "text": "The following provisions apply to a Government servant who is summoned to give evidence in a criminal case, a case before a court martial, a civil case to which Government is a party or a departmental inquiry held by a properly constituted authority.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 20,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S002",
+      "citation": "SR 154 — proviso 1",
+      "text": "Provided that the facts as to which he is to give evidence have come to his knowledge in the discharge of his public duties –",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 13,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S003",
+      "citation": "SR 154(i)",
+      "text": "He may draw travelling allowance as for a journey on tour attaching to his bill a certificate of attending given by the court or other authority which summoned him",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 14,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S004",
+      "citation": "SR 154(ii)",
+      "text": "When he draws such travelling allowance, he may not accept any payment of his expenses from the court or authority. Any fees which may be deposited in the court for the travelling and subsistence allowance of the witness must be credited to Government",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 20,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S005",
+      "citation": "SR 154(iii)",
+      "text": "If the court in which he gives evidence is situated within eight kilometers of his headquarters and no travelling allowance is, therefore, admissible for the journey, he may, if he be not in receipt of permanent travelling allowance, accept, such payment of actual travellingexpenses as the court may make",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 23,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S006",
+      "citation": "SR 154(iii) — note 1",
+      "text": "Note: A Government servant summoned to give evidence while on leave is entitled to travelling allowance this rule from and to the place from which he is summoned as if he were only duty",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 17,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S007",
+      "citation": "SR 155",
+      "text": "A Government servant summoned to give evidence in circumstances other than those described in Rule 154 or to serve as an",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S008",
+      "citation": "SR 155 — continuation 2",
+      "text": "assessor or juror in a Court of Law is not entitled, by reason of his position as a Government servant, to any payments other than those admissible by the rules of the Court. If the Court pays him any sum as subsistence allowance or compensation, apart from payment for travelling expenses, he must credit that sum to Government before drawing full pay for the day or days of absence",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 33,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E41-S009",
+      "citation": "SR 155-A",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E41-S010",
+      "citation": "SR 155-B",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E41-S011",
+      "citation": "SR 156",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E41-S012",
+      "citation": "SR 156-A",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E41-S013",
+      "citation": "SR 157",
+      "text": "If a Government servant, being stationed where there is no medical officer of Government, is required to obtain a medical certificate from a Medical Officer of Government, he may draw travelling allowance for the journey undertaken to obtain that certificate.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 19,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S014",
+      "citation": "SR 157 — note 1",
+      "text": "Note-1: Travelling allowance is admissible for a journey to obtain a medical certificate in support of an application for an original grant of leave but not for an extension of leave.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S015",
+      "citation": "SR 157 — note 2",
+      "text": "Note-2: A medical officer of Government who considers that a Government servant on whom it is his duty to attend professionally should leave his station to obtain a medical certificate for proceedings on leave, and that it is unsafe for him to travel unattended, may, if he does not himself accompany him, arrange for an attendant to do so and the attendant,",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 30,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S016",
+      "citation": "SR 157(a)",
+      "text": "If a Government servant, shall be deemed to have been travelling on duty and may draw travelling allowance for the outward and return journeys as for a journey on tour, and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 15,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S017",
+      "citation": "SR 157(b)",
+      "text": "If not a Government servant, may draw actual expenses. When the medical officer's opinion as to the necessity for the journey and for an attendant during it cannot be obtained before its commencement, a certificate from him that the journey with an attendant was necessary is sufficient for the purpose",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 24,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S018",
+      "citation": "SR 157-A",
+      "text": "If a Government servant, having obtained a medical certificate in support of an application for an original grant of leave, is required to appear before a medical board, or to appear before a nominated medical officer of Government for further opinion as to the necessity for the leave recommended in that certificate, may draw travelling allowance for the journey undertaken to obtain that opinion.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 30,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S019",
+      "citation": "SR 157-A — note 1",
+      "text": "Note: Travelling allowance is not admissible for a journey to obtain a",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S020",
+      "citation": "SR 157-A — continuation 2",
+      "text": "second medical opinion in support of an application for an extension of leave",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E41-S021",
+      "citation": "SR 158",
+      "text": "The journeys contemplated by Rule 157 should not be undertaken without the previous permission of the controlling officer, if such permission can be obtained without risk to the Government servant requiring medical advice",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S022",
+      "citation": "SR 158-A",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E41-S023",
+      "citation": "SR 159",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E41-S024",
+      "citation": "SR 160(a)",
+      "text": "A Government servant who is directed by his official superior, in the interests of the public service, to apply for an invalid pension may, if he be required to make a journey in order to appear before a medical board, draw his actual travelling expenses, subject to a maximum of the amount of travelling allowance calculated for the journey. If it be necessary for him to return to his headquarters after appearing before the medical board, he may draw his actual expenses subject to the same maximum. In both cases, his travelling allowance bill must be supported by a certificate that he was directed to apply for an invalid pension in the interest of the public service and that he did not voluntarily ask to retire",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 57,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S025",
+      "citation": "SR 160(b)",
+      "text": "A Competent Authority may allowance actual expenses, as limited by Clause (a) of this rule, to be drawn by a Government servant who voluntarily applies for an invalid pension,",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 14,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S026",
+      "citation": "SR 160(b) — proviso 1",
+      "text": "provided that the authority is satisfied that the circumstances of the applicant are such as to justify the concession",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S027",
+      "citation": "SR 161",
+      "text": "Except as provided in Rules 157-A and 160, no travelling allowance is admissible for a journey undertaken in order to appear before a Medical Board",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 12,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S028",
+      "citation": "SR 162",
+      "text": "Travelling allowance under Rules 157, 157-A and 160 (a) should be calculated as for a journey on tour, but no allowance may be drawn for halts on the journeys.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 14,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S029",
+      "citation": "SR 162 — continuation 2",
+      "text": "For orders issued by Government regarding rationalization of travelling allowance under the various Medical Attendance Rules and the CGH Scheme",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E41-S030",
+      "citation": "SR 163",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E41-S031",
+      "citation": "SR 164",
+      "text": "When a Government servant or student not already in Government service is selected to undergo a course of training, a competent authority may decide the scale, if any, on which he shall draw:-",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S032",
+      "citation": "SR 164(a)",
+      "text": "Travelling allowance for the original journey to and the last journey from the place of training, and for halts at such place",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S033",
+      "citation": "SR 164(b)",
+      "text": "In the case of training at a school, college or similar institution, travelling allowance for similar journeys on the occasion of holidays and vacations; and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 12,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S034",
+      "citation": "SR 164(c)",
+      "text": "Travelling allowance for journeys, during the course of training",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 5,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S035",
+      "citation": "SR 164(c) — proviso 1",
+      "text": "Provided that the scale so fixed shall not exceed that admissible to Government servants of similar status on duty at the place of training",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 13,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S036",
+      "citation": "SR 164-A",
+      "text": "A Military officer in civil employ, while detailed to attend a military course of instruction, is entitled to draw mileage and daily allowance at rates admissible to a military officer in military employ in similar circumstances",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 17,
+      "warning": null
+    },
+    {
+      "slide_id": "E41-S037",
+      "citation": "SR 165",
+      "text": "A Government servant who is permitted to attend a levee elsewhere than at his headquarters may draw travelling allowance for journey as for a journey on tour",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 13,
+      "warning": null
+    }
+  ]
+}

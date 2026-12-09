@@ -1,0 +1,989 @@
+{
+  "episode_id": "E45",
+  "title": "SR 206–302-A: leave/joining-time redirection",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E45-S001",
+      "citation": "SR 206",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S002",
+      "citation": "SR 207",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S003",
+      "citation": "SR 208",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S004",
+      "citation": "SR 209",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S005",
+      "citation": "SR 210",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S006",
+      "citation": "SR 211",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S007",
+      "citation": "SR 212",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S008",
+      "citation": "SR 213",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S009",
+      "citation": "SR 214",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S010",
+      "citation": "SR 215",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S011",
+      "citation": "SR 216",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S012",
+      "citation": "SR 217",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S013",
+      "citation": "SR 218",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S014",
+      "citation": "SR 219",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S015",
+      "citation": "SR 220",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S016",
+      "citation": "SR 221",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S017",
+      "citation": "SR 222",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S018",
+      "citation": "SR 223",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S019",
+      "citation": "SR 224",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S020",
+      "citation": "SR 225",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S021",
+      "citation": "SR 226",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S022",
+      "citation": "SR 227",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S023",
+      "citation": "SR 228",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S024",
+      "citation": "SR 229",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S025",
+      "citation": "SR 230",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S026",
+      "citation": "SR 231",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S027",
+      "citation": "SR 232",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S028",
+      "citation": "SR 233",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S029",
+      "citation": "SR 234",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S030",
+      "citation": "SR 235",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S031",
+      "citation": "SR 236",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S032",
+      "citation": "SR 237",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S033",
+      "citation": "SR 238",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S034",
+      "citation": "SR 239",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S035",
+      "citation": "SR 240",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S036",
+      "citation": "SR 241",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S037",
+      "citation": "SR 242",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S038",
+      "citation": "SR 243",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S039",
+      "citation": "SR 244",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S040",
+      "citation": "SR 245",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S041",
+      "citation": "SR 246",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S042",
+      "citation": "SR 247",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S043",
+      "citation": "SR 248",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S044",
+      "citation": "SR 249",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S045",
+      "citation": "SR 250",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S046",
+      "citation": "SR 251",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S047",
+      "citation": "SR 252",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S048",
+      "citation": "SR 253",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S049",
+      "citation": "SR 254",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S050",
+      "citation": "SR 255",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S051",
+      "citation": "SR 256",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S052",
+      "citation": "SR 257",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S053",
+      "citation": "SR 258",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S054",
+      "citation": "SR 259",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S055",
+      "citation": "SR 260",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S056",
+      "citation": "SR 261",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S057",
+      "citation": "SR 262",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S058",
+      "citation": "SR 263",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S059",
+      "citation": "SR 264",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S060",
+      "citation": "SR 265",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S061",
+      "citation": "SR 266",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S062",
+      "citation": "SR 267",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S063",
+      "citation": "SR 268",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S064",
+      "citation": "SR 269",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S065",
+      "citation": "SR 270",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S066",
+      "citation": "SR 271",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S067",
+      "citation": "SR 272",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S068",
+      "citation": "SR 273",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S069",
+      "citation": "SR 274",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S070",
+      "citation": "SR 275",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S071",
+      "citation": "SR 276",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S072",
+      "citation": "SR 277",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S073",
+      "citation": "SR 278",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S074",
+      "citation": "SR 279",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S075",
+      "citation": "SR 280",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S076",
+      "citation": "SR 281",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S077",
+      "citation": "SR 282",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S078",
+      "citation": "SR 283",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S079",
+      "citation": "SR 284",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S080",
+      "citation": "SR 285",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S081",
+      "citation": "SR 286",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S082",
+      "citation": "SR 287",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S083",
+      "citation": "SR 288",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S084",
+      "citation": "SR 289",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S085",
+      "citation": "SR 290",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S086",
+      "citation": "SR 291",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S087",
+      "citation": "SR 292",
+      "text": "Not printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S088",
+      "citation": "SR 293",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S089",
+      "citation": "SR 294",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S090",
+      "citation": "SR 295",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S091",
+      "citation": "SR 296",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S092",
+      "citation": "SR 297",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S093",
+      "citation": "SR 298",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S094",
+      "citation": "SR 299",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S095",
+      "citation": "SR 300",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S096",
+      "citation": "SR 301",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S097",
+      "citation": "SR 302",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    },
+    {
+      "slide_id": "E45-S098",
+      "citation": "SR 302-A",
+      "text": "Not Printed.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": "range heading in CGS working source"
+    }
+  ]
+}

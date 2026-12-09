@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E47-Q1",
+    "type": "short_answer",
+    "citation": "SR 311",
+    "question": "What does SR 311 provide? Answer with the operative rule and any condition.",
+    "model_answer": "When a building owned or leased by Government or a portion thereof has been made available by the Government for use as a residence by an officer under its administrative control, the competent authority may allot such building or part of a building to a post specified in the order of allotment for use as a residence by the incumbent of the post.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.45",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E47-Q2",
+    "type": "short_answer",
+    "citation": "SR 312(1)",
+    "question": "What does SR 312(1) provide? Answer with the operative rule and any condition.",
+    "model_answer": "The incumbent of a post to which a residence has been allotted under Rule 311 shall be considered to be in occupation of the residence during the period of his incumbency unless the allotment is changed or suspended under these rules",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.45",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E47-Q3",
+    "type": "short_answer",
+    "citation": "SR 312(2)",
+    "question": "What does SR 312(2) provide? Answer with the operative rule and any condition.",
+    "model_answer": "An officer shall not be considered to be in occupation of a residence only by reason of the fact that he shares it with an officer who is in occupation thereof",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.45",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E47-Q4",
+    "type": "short_answer",
+    "citation": "SR 312(3)",
+    "question": "What does SR 312(3) provide? Answer with the operative rule and any condition.",
+    "model_answer": "An officer shall be considered to be in occupation of his residence when absent on tour or at hill station where he is permitted, but not required by Government to reside",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.45",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E47-Q5",
+    "type": "short_answer",
+    "citation": "SR 312(4)",
+    "question": "What does SR 312(4) provide? Answer with the operative rule and any condition.",
+    "model_answer": "An officer shall not be considered to be in occupation of a residence when he proceeds on leave, unless the competent authority otherwise directs",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.45",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

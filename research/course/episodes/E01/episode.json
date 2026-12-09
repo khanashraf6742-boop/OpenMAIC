@@ -1,0 +1,156 @@
+{
+  "episode_id": "E01",
+  "title": "How to use this course: authority, scope and verification",
+  "objectives": "Distinguish authoritative law from working transcriptions; navigate citations; identify currentness gaps.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 6,
+  "audio_clip_count": 2,
+  "estimated_seconds": 85,
+  "narration_words": 190,
+  "source_ids": [
+    "DOPT-ARCHIVE-2021"
+  ],
+  "inventory_segment_count": 0,
+  "inventory_segment_ids": [],
+  "slides": [
+    {
+      "citation": "Course orientation — Course scope",
+      "kind": "orientation",
+      "text": "This course covers the printed FR 1–127 and SR 1–335 working corpus, including suffixes, sub-rules, provisos, notes, explanations and source-status entries. It is an educational working course, not a certified current consolidation.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-ARCHIVE-2021",
+          "authority": "official_archive_limited_extract",
+          "locator": "retrieval evidence and limits",
+          "url": "https://dopt.gov.in/acts-archive"
+        }
+      ],
+      "segment_ids": [],
+      "slide_id": "E01-S001",
+      "narration": "Course orientation, Course scope. This course covers the printed FR 1–127 and SR 1–335 working corpus, including suffixes, sub-rules, provisos, notes, explanations and source-status entries. It is an educational working course, not a certified current consolidation.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "Course orientation — Authority hierarchy",
+      "kind": "orientation",
+      "text": "Official Gazette notifications and DoPT OMs outrank secondary transcriptions. The CGS FR/SR files are useful working sources but are not authoritative. Mirrors of official documents are labelled as mirrors.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-ARCHIVE-2021",
+          "authority": "official_archive_limited_extract",
+          "locator": "retrieval evidence and limits",
+          "url": "https://dopt.gov.in/acts-archive"
+        }
+      ],
+      "segment_ids": [],
+      "slide_id": "E01-S002",
+      "narration": "Course orientation, Authority hierarchy. Official Gazette notifications and DoPT OMs outrank secondary transcriptions. The CGS FR/SR files are useful working sources but are not authoritative. Mirrors of official documents are labelled as mirrors.",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "Course orientation — Citation method",
+      "kind": "orientation",
+      "text": "Every slide carries a clause citation and source ID. Use the coverage matrix and clause ledger to trace a slide back to its source and episode.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-ARCHIVE-2021",
+          "authority": "official_archive_limited_extract",
+          "locator": "retrieval evidence and limits",
+          "url": "https://dopt.gov.in/acts-archive"
+        }
+      ],
+      "segment_ids": [],
+      "slide_id": "E01-S003",
+      "narration": "Course orientation, Citation method. Every slide carries a clause citation and source ID. Use the coverage matrix and clause ledger to trace a slide back to its source and episode.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "Course orientation — Currentness limits",
+      "kind": "orientation",
+      "text": "The official archive extraction stops at FR 9(25). No search proves that no later amendment exists. Verify live official orders before administrative reliance.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-ARCHIVE-2021",
+          "authority": "official_archive_limited_extract",
+          "locator": "retrieval evidence and limits",
+          "url": "https://dopt.gov.in/acts-archive"
+        }
+      ],
+      "segment_ids": [],
+      "slide_id": "E01-S004",
+      "narration": "Course orientation, Currentness limits. The official archive extraction stops at FR 9(25). No search proves that no later amendment exists. Verify live official orders before administrative reliance.",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "Course orientation — Known gaps",
+      "kind": "orientation",
+      "text": "The Delhi General Pool entitlement table is obsolete/malformed in the working source; current travel rates, complete appendices and current leave/joining-time rules require separate official verification.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-ARCHIVE-2021",
+          "authority": "official_archive_limited_extract",
+          "locator": "retrieval evidence and limits",
+          "url": "https://dopt.gov.in/acts-archive"
+        }
+      ],
+      "segment_ids": [],
+      "slide_id": "E01-S005",
+      "narration": "Course orientation, Known gaps. The Delhi General Pool entitlement table is obsolete/malformed in the working source; current travel rates, complete appendices and current leave/joining-time rules require separate official verification.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "Course orientation — Learning workflow",
+      "kind": "orientation",
+      "text": "Read the slide, listen to the matching audio clip when available, check the cited source, then answer the episode knowledge check. Do not treat a source-status slide as a repeal finding.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-ARCHIVE-2021",
+          "authority": "official_archive_limited_extract",
+          "locator": "retrieval evidence and limits",
+          "url": "https://dopt.gov.in/acts-archive"
+        }
+      ],
+      "segment_ids": [],
+      "slide_id": "E01-S006",
+      "narration": "Course orientation, Learning workflow. Read the slide, listen to the matching audio clip when available, check the cited source, then answer the episode knowledge check. Do not treat a source-status slide as a repeal finding.",
+      "estimated_seconds": 16
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E01-A01",
+      "file": "audio/01.wav",
+      "text": "Course orientation, Course scope. This course covers the printed FR 1–127 and SR 1–335 working corpus, including suffixes, sub-rules, provisos, notes, explanations and source-status entries. It is an educational working course, not a certified current consolidation.\n\nCourse orientation, Authority hierarchy. Official Gazette notifications and DoPT OMs outrank secondary transcriptions. The CGS FR/SR files are useful working sources but are not authoritative. Mirrors of official documents are labelled as mirrors.\n\nCourse orientation, Citation method. Every slide carries a clause citation and source ID. Use the coverage matrix and clause ledger to trace a slide back to its source and episode.\n\nCourse orientation, Currentness limits. The official archive extraction stops at FR 9(25). No search proves that no later amendment exists. Verify live official orders before administrative reliance.\n\nCourse orientation, Known gaps. The Delhi General Pool entitlement table is obsolete/malformed in the working source; current travel rates, complete appendices and current leave/joining-time rules require separate official verification.",
+      "slide_ids": [
+        "E01-S001",
+        "E01-S002",
+        "E01-S003",
+        "E01-S004",
+        "E01-S005"
+      ],
+      "status": "pending",
+      "character_count": 1136
+    },
+    {
+      "clip_id": "E01-A02",
+      "file": "audio/02.wav",
+      "text": "Course orientation, Learning workflow. Read the slide, listen to the matching audio clip when available, check the cited source, then answer the episode knowledge check. Do not treat a source-status slide as a repeal finding.",
+      "slide_ids": [
+        "E01-S006"
+      ],
+      "status": "pending",
+      "character_count": 225
+    }
+  ],
+  "knowledge_checks": [],
+  "required_audio_clips": 2,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

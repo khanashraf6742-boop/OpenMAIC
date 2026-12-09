@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E32-Q1",
+    "type": "short_answer",
+    "citation": "SR 33",
+    "question": "What does SR 33 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Mileage allowance is differently calculated, as shown in the following rules, according as the journey is, or could be, made by Railway, by sea or river steamer or by road",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.10",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E32-Q2",
+    "type": "short_answer",
+    "citation": "SR 34",
+    "question": "What does SR 34 provide? Answer with the operative rule and any condition.",
+    "model_answer": "For the purpose of calculating mileage allowance, Government servants when travelling by Railways are considered to be entitled to class of accommodation according to his/her entitled scale of pay.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.11",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E32-Q3",
+    "type": "short_answer",
+    "citation": "SR 35",
+    "question": "What does SR 35 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A competent authority may, for special reasons which should be recorded, declare any particular Government servant or class of Government servants to be entitled to accommodation of a higher class than that prescribed for his grade in rule 34",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.11",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E32-Q4",
+    "type": "short_answer",
+    "citation": "SR 36",
+    "question": "What does SR 36 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Except in the case of journeys on transfer, the mileage allowance admissible to a Government servant in respect of a journey by rail, is a single fare of the class of accommodation actually used but not exceeding the fare of the class to which he is entitled, plus an allowance for incidental expenses",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.11",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E32-Q5",
+    "type": "short_answer",
+    "citation": "SR 38",
+    "question": "What does SR 38 provide? Answer with the operative rule and any condition.",
+    "model_answer": "When through booking involves the payment, for part of a journey, of rates for accommodation of a class higher than that to which the Government servant concerned is entitled, the Government servant may draw a single Railway fare for the whole journey at the rate at which he is actually required to pay for the through booking, plus an allowance for incidental expenses at the rates prescribed in SR 36",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.11",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

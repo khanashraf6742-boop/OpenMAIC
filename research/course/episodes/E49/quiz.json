@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E49-Q1",
+    "type": "short_answer",
+    "citation": "SR 317-B-8(1)",
+    "question": "What does SR 317-B-8(1) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Notwithstanding anything contained in these the following pools shall be maintained, namely",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.53",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E49-Q2",
+    "type": "short_answer",
+    "citation": "SR 317-B-8(1)(i)",
+    "question": "What does SR 317-B-8(1)(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Lady Officers' Pools separately for married lady officers and single lady officers; and",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.53",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E49-Q3",
+    "type": "short_answer",
+    "citation": "SR 317-B-8(1)(ii)",
+    "question": "What does SR 317-B-8(1)(ii) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Tenure Officers' Pool for the officers of the Indian Administrative Service, the Indian Forest Service and the Indian Police Service on duty with the Central Government or the Delhi Administration1 on tenure basis or in the office of the Resident Commissioners of various State / UT Government at Delhi",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.53",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E49-Q4",
+    "type": "short_answer",
+    "citation": "SR 317-B-8(1)(ii)(a)",
+    "question": "What does SR 317-B-8(1)(ii)(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "\"married lady officer\" means a lady officer whose marriage is subsisting and who is not judicially separated from her husband;",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.53",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E49-Q5",
+    "type": "short_answer",
+    "citation": "SR 317-B-8(1)(b)",
+    "question": "What does SR 317-B-8(1)(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "\"single lady officer\" means a lady officer who is not a married lady officer",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.53",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

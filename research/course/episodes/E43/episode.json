@@ -1,0 +1,868 @@
+{
+  "episode_id": "E43",
+  "title": "SR 185–195: Government motor cars and TA control",
+  "objectives": "Apply the 32-km motor-car rule, chauffeur entitlement, countersignature, limitation and scrutiny duties.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 32,
+  "audio_clip_count": 7,
+  "estimated_seconds": 552,
+  "narration_words": 1244,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 32,
+  "inventory_segment_ids": [
+    "SR-185-",
+    "SR-185-a",
+    "SR-185-b",
+    "SR-185-c",
+    "SR-186-",
+    "SR-186-A",
+    "SR-187",
+    "SR-188",
+    "SR-189",
+    "SR-190-a",
+    "SR-190-b",
+    "SR-190-c",
+    "SR-191-",
+    "SR-192-",
+    "SR-192--cont-2",
+    "SR-192--note-1",
+    "SR-193-",
+    "SR-193-i",
+    "SR-193-ii",
+    "SR-193-iii",
+    "SR-193-iii-proviso-1",
+    "SR-194-",
+    "SR-194-A-",
+    "SR-195-",
+    "SR-195-a",
+    "SR-195-b",
+    "SR-195-c",
+    "SR-195-c-cont-2",
+    "SR-195-d",
+    "SR-195-e",
+    "SR-195-f",
+    "SR-195-g"
+  ],
+  "slides": [
+    {
+      "citation": "SR 185",
+      "kind": "text",
+      "text": "A Government servant, who travels by a motor car which has been supplied to him at the expense of Government on the condition that he himself bears the ordinary cost of maintenance, may draw travelling allowance as for a journey on tour, but the amount of the mileage allowance which he may draw is limited by the following conditions.:-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-185-"
+      ],
+      "slide_id": "E43-S001",
+      "narration": "S R 185. A Government servant, who travels by a motor car which has been supplied to him at the expense of Government on the condition that he himself bears the ordinary cost of maintenance, may draw travelling allowance as for a journey on tour, but the amount of the mileage allowance which he may draw is limited by the following conditions.:-",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 185(a)",
+      "kind": "text",
+      "text": "If he travels by the motor car more than 32 kilometres in one day, he may draw for the first 32 kilometres the mileage allowance of his grade and for the remainder of the journey three fourths of such mileage allowance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-185-a"
+      ],
+      "slide_id": "E43-S002",
+      "narration": "S R 185(a). If he travels by the motor car more than 32 kilometres in one day, he may draw for the first 32 kilometres the mileage allowance of his grade and for the remainder of the journey three fourths of such mileage allowance",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 185(b)",
+      "kind": "text",
+      "text": "If he combines with a journey by the motor car a road journey by other conveyance, he may draw the mileage allowance admissible for the first 32 kilometres or for the journey by other conveyance, whichever is greater, and for the remainder of the journey three fourths of such mileage allowance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-185-b"
+      ],
+      "slide_id": "E43-S003",
+      "narration": "S R 185(b). If he combines with a journey by the motor car a road journey by other conveyance, he may draw the mileage allowance admissible for the first 32 kilometres or for the journey by other conveyance, whichever is greater, and for the remainder of the journey three fourths of such mileage allowance",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 185(c)",
+      "kind": "text",
+      "text": "If he combines with a journey by road whether made wholly or partly in the motor car, a journey by Railway or steamer, he may draw mileage allowance for the journey by Railway or steamer in addition to the allowances admissible under Clauses (a) and (b) of this rule for the journey by road",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-185-c"
+      ],
+      "slide_id": "E43-S004",
+      "narration": "S R 185(c). If he combines with a journey by road whether made wholly or partly in the motor car, a journey by Railway or steamer, he may draw mileage allowance for the journey by Railway or steamer in addition to the allowances admissible under Clauses (a) and (b) of this rule for the journey by road",
+      "estimated_seconds": 25
+    },
+    {
+      "citation": "SR 186",
+      "kind": "text",
+      "text": "The chauffeur or cleaner of a motor car supplied at the expense of Government, when making a journey by road on the motor car in his charge may draw travelling allowance under the provisions of Rule 182 if the journey involves an absence of at least one night from his headquarters. For a journey which does not involve such an absence he is entitled to no travelling allowance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-186-"
+      ],
+      "slide_id": "E43-S005",
+      "narration": "S R 186. The chauffeur or cleaner of a motor car supplied at the expense of Government, when making a journey by road on the motor car in his charge may draw travelling allowance under the provisions of Rule 182 if the journey involves an absence of at least one night from his headquarters. For a journey which does not involve such an absence he is entitled to no travelling allowance",
+      "estimated_seconds": 32
+    },
+    {
+      "citation": "SR 186-A",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 186-A, printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-186-A"
+      ],
+      "slide_id": "E43-S006",
+      "narration": "Source-status note. S R 186-A. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 187",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 187, printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-187"
+      ],
+      "slide_id": "E43-S007",
+      "narration": "Source-status note. S R 187. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 188",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 188, printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-188"
+      ],
+      "slide_id": "E43-S008",
+      "narration": "Source-status note. S R 188. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 189",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 189, printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-189"
+      ],
+      "slide_id": "E43-S009",
+      "narration": "Source-status note. S R 189. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 190(a)",
+      "kind": "text",
+      "text": "When any person, not being a Government servant, is required to attend any meeting of a commission of inquiry or of a board, conference, committee or departmental inquiry convened under proper authority, or is required to perform any public duties in an honorary capacity, a Competent Authority may grant him travelling allowance for the journey calculated under the ordinary rules for the journey of a Government servant on tour; and for this purpose may, with due regard to such person's position in life, declare by general or special order, the grade to which he shall be considered to belong",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-190-a"
+      ],
+      "slide_id": "E43-S010",
+      "narration": "S R 190(a). When any person, not being a Government servant, is required to attend any meeting of a commission of inquiry or of a board, conference, committee or departmental inquiry convened under proper authority, or is required to perform any public duties in an honorary capacity, a Competent Authority may grant him travelling allowance for the journey calculated under the ordinary rules for the journey of a Government servant on tour; and for this purpose may, with due regard to such person's position in life, declare by general or special order, the grade to which he shall be considered to belong",
+      "estimated_seconds": 45
+    },
+    {
+      "citation": "SR 190(b)",
+      "kind": "text",
+      "text": "In a case of the kind contemplated by Clause (a) of this rule a Competent Authority may, in its discretion, grant to the person concerned his actual travelling, hotel and carriage expenses instead of travelling allowance under that clause, if it considers that such allowance would be inadequate",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-190-b"
+      ],
+      "slide_id": "E43-S011",
+      "narration": "S R 190(b). In a case of the kind contemplated by Clause (a) of this rule a Competent Authority may, in its discretion, grant to the person concerned his actual travelling, hotel and carriage expenses instead of travelling allowance under that clause, if it considers that such allowance would be inadequate",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "SR 190(c)",
+      "kind": "text",
+      "text": "A Competent Authority may delegate the power conferred upon it by clause (a) of this rule or other body which the person concerned is required to attend",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-190-c"
+      ],
+      "slide_id": "E43-S012",
+      "narration": "S R 190(c). A Competent Authority may delegate the power conferred upon it by clause (a) of this rule or other body which the person concerned is required to attend",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 191",
+      "kind": "text",
+      "text": "A competent authority shall declare what authority shall be the Controlling Officer, for travelling allowance purposes, of each Government servant or class of Government servants. It may, if it thinks fit, declare that any particular Government servant shall be his own controlling officer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-191-"
+      ],
+      "slide_id": "E43-S013",
+      "narration": "S R 191. A competent authority shall declare what authority shall be the Controlling Officer, for travelling allowance purposes, of each Government servant or class of Government servants. It may, if it thinks fit, declare that any particular Government servant shall be his own controlling officer",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 192",
+      "kind": "text",
+      "text": "Except as provided in Rule 193, no bill for travelling allowance other than permanent travelling allowance shall be paid unless it be signed or countersigned by the Controlling Officer of the",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-192-"
+      ],
+      "slide_id": "E43-S014",
+      "narration": "S R 192. Except as provided in Rule 193, no bill for travelling allowance other than permanent travelling allowance shall be paid unless it be signed or countersigned by the Controlling Officer of the",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 192 — continuation 2",
+      "kind": "text",
+      "text": "Government servant who presents it.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-192--cont-2"
+      ],
+      "slide_id": "E43-S015",
+      "narration": "S R 192, continuation 2. Government servant who presents it.",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 192 — note 1",
+      "kind": "note",
+      "text": "Note: A certificate to the effect that there has been no change in the nature of duties of the Government servant or the extent of his touring to justify the withdrawal for or a reduction in the rates of the conveyance allowance shall be endorsed by the Controlling Officer on the pay bills of the Government servants concerned for the months of January, April, July and October in each year",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-192--note-1"
+      ],
+      "slide_id": "E43-S016",
+      "narration": "S R 192, note 1. Note: A certificate to the effect that there has been no change in the nature of duties of the Government servant or the extent of his touring to justify the withdrawal for or a reduction in the rates of the conveyance allowance shall be endorsed by the Controlling Officer on the pay bills of the Government servants concerned for the months of January, April, July and October in each year",
+      "estimated_seconds": 33
+    },
+    {
+      "citation": "SR 193",
+      "kind": "text",
+      "text": "The following classes of Government servants may present bills for travelling allowance without the countersignature of the Controlling Officer:-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-193-"
+      ],
+      "slide_id": "E43-S017",
+      "narration": "S R 193. The following classes of Government servants may present bills for travelling allowance without the countersignature of the Controlling Officer:-",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 193(i)",
+      "kind": "text",
+      "text": "Senior Deputy Director, Deputy Directors and Assistant Directors of Audit Defence Services in charge of a Command Officer; Regional Deputy Directors of Commercial Audit, Mumbai, Bangalore, Kolkata, Ranchi and New Delhi",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-193-i"
+      ],
+      "slide_id": "E43-S018",
+      "narration": "S R 193(i). Senior Deputy Director, Deputy Directors and Assistant Directors of Audit Defence Services in charge of a Command Officer; Regional Deputy Directors of Commercial Audit, Mumbai, Bangalore, Kolkata, Ranchi and New Delhi",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 193(ii)",
+      "kind": "text",
+      "text": "Superintendents of Archaeology, Superintendents, Excavations Branch, Museums Branch, Arabic and Persian Inscriptions, Garden Branch, Temple Survey Projects, Pre-history Branch, Archaeological Chemist, Government Epigraphist, Superintendents of Epigraphy;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-193-ii"
+      ],
+      "slide_id": "E43-S019",
+      "narration": "S R 193(ii). Superintendents of Archaeology, Superintendents, Excavations Branch, Museums Branch, Arabic and Persian Inscriptions, Garden Branch, Temple Survey Projects, Pre-history Branch, Archaeological Chemist, Government Epigraphist, Superintendents of Epigraphy;",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 193(iii)",
+      "kind": "text",
+      "text": "Chief Accounts Officer, Telegraph Stores and Workshops, Kolkata;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-193-iii"
+      ],
+      "slide_id": "E43-S020",
+      "narration": "S R 193(iii). Chief Accounts Officer, Telegraph Stores and Workshops, Kolkata;",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 193(iii) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that duplicate bills are at the same time forwarded to the Controlling officers concerned for countersignature and transmission to the Accounts Officer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-193-iii-proviso-1"
+      ],
+      "slide_id": "E43-S021",
+      "narration": "S R 193(iii), proviso 1. Provided that duplicate bills are at the same time forwarded to the Controlling officers concerned for countersignature and transmission to the Accounts Officer",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 194",
+      "kind": "text",
+      "text": "Except where expressly permitted by a Competent Authority, a Controlling Officer may not delegate to a subordinate his duty of countersignature",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-194-"
+      ],
+      "slide_id": "E43-S022",
+      "narration": "S R 194. Except where expressly permitted by a Competent Authority, a Controlling Officer may not delegate to a subordinate his duty of countersignature",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 194-A",
+      "kind": "text",
+      "text": "The right of a Government servant to travelling allowance, including daily allowance, is forfeited or deemed to have been relinquished if the claim for it is not preferred within one year from the date of which it became due",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-194-A-"
+      ],
+      "slide_id": "E43-S023",
+      "narration": "S R 194-A. The right of a Government servant to travelling allowance, including daily allowance, is forfeited or deemed to have been relinquished if the claim for it is not preferred within one year from the date of which it became due",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "SR 195",
+      "kind": "text",
+      "text": "It is the duty of a Controlling Officer, before signing or countersigning a travelling allowance bill,-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-195-"
+      ],
+      "slide_id": "E43-S024",
+      "narration": "S R 195. It is the duty of a Controlling Officer, before signing or countersigning a travelling allowance bill,-",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 195(a)",
+      "kind": "text",
+      "text": "to scrutinize the necessity, frequency and duration of journeys and halts for which travelling allowance is claimed, and to disallow the whole or any part of the travelling allowance claimed for any journey or halt if he considers that a journey was unnecessary or unduly protracted or that a halt was of excessive duration",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-195-a"
+      ],
+      "slide_id": "E43-S025",
+      "narration": "S R 195(a). to scrutinize the necessity, frequency and duration of journeys and halts for which travelling allowance is claimed, and to disallow the whole or any part of the travelling allowance claimed for any journey or halt if he considers that a journey was unnecessary or unduly protracted or that a halt was of excessive duration",
+      "estimated_seconds": 25
+    },
+    {
+      "citation": "SR 195(b)",
+      "kind": "text",
+      "text": "to scrutinize carefully the distances entered in travelling allowance bills",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-195-b"
+      ],
+      "slide_id": "E43-S026",
+      "narration": "S R 195(b). to scrutinize carefully the distances entered in travelling allowance bills",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 195(c)",
+      "kind": "text",
+      "text": "to satisfy himself that mileage allowance for journeys by Railways or steamer, excluding additional fare or fares allowed for incidental",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-195-c"
+      ],
+      "slide_id": "E43-S027",
+      "narration": "S R 195(c). to satisfy himself that mileage allowance for journeys by Railways or steamer, excluding additional fare or fares allowed for incidental",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 195(c) — continuation 2",
+      "kind": "text",
+      "text": "expenses, has been claimed at the rate applicable to the class of accommodation actually used and that concessional return tickets for the journey or journeys charged for in the bill were purchased wherever and whenever possible;",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-195-c-cont-2"
+      ],
+      "slide_id": "E43-S028",
+      "narration": "S R 195(c), continuation 2. expenses, has been claimed at the rate applicable to the class of accommodation actually used and that concessional return tickets for the journey or journeys charged for in the bill were purchased wherever and whenever possible;",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 195(d)",
+      "kind": "text",
+      "text": "to check any tendency to abuse the option of exchanging daily allowance for mileage allowance;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-195-d"
+      ],
+      "slide_id": "E43-S029",
+      "narration": "S R 195(d). to check any tendency to abuse the option of exchanging daily allowance for mileage allowance;",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 195(e)",
+      "kind": "text",
+      "text": "to observe any subsidiary rules or orders which a Competent Authority may make for his guidance;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-195-e"
+      ],
+      "slide_id": "E43-S030",
+      "narration": "S R 195(e). to observe any subsidiary rules or orders which a Competent Authority may make for his guidance;",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 195(f)",
+      "kind": "text",
+      "text": "to satisfy himself before permitting a claim under Rule 38 that the Government servant actually bought a through ticket at the rate claimed and that it was not possible for him to get a through ticket at a cheaper rate by paying only for the appropriate class of accommodation over that portion of 185 the journey where accommodation of that class was available; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-195-f"
+      ],
+      "slide_id": "E43-S031",
+      "narration": "S R 195(f). to satisfy himself before permitting a claim under Rule 38 that the Government servant actually bought a through ticket at the rate claimed and that it was not possible for him to get a through ticket at a cheaper rate by paying only for the appropriate class of accommodation over that portion of 185 the journey where accommodation of that class was available; and",
+      "estimated_seconds": 30
+    },
+    {
+      "citation": "SR 195(g)",
+      "kind": "text",
+      "text": "to satisfy himself that, where the actual cost of transporting personal effects/servants is claimed under these rules, the scale on which such effects/servants were transported was reasonable; and to disallow any claim which, in his opinion, does not fulfill that condition. In respect of claim for transporting personal effects, he shall also scrutinize the details and satisfy himself that the claim is reasonable",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-195-g"
+      ],
+      "slide_id": "E43-S032",
+      "narration": "S R 195(g). to satisfy himself that, where the actual cost of transporting personal effects/servants is claimed under these rules, the scale on which such effects/servants were transported was reasonable; and to disallow any claim which, in his opinion, does not fulfill that condition. In respect of claim for transporting personal effects, he shall also scrutinize the details and satisfy himself that the claim is reasonable",
+      "estimated_seconds": 29
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E43-A01",
+      "file": "audio/01.wav",
+      "text": "S R 185. A Government servant, who travels by a motor car which has been supplied to him at the expense of Government on the condition that he himself bears the ordinary cost of maintenance, may draw travelling allowance as for a journey on tour, but the amount of the mileage allowance which he may draw is limited by the following conditions.:-\n\nS R 185(a). If he travels by the motor car more than 32 kilometres in one day, he may draw for the first 32 kilometres the mileage allowance of his grade and for the remainder of the journey three fourths of such mileage allowance\n\nS R 185(b). If he combines with a journey by the motor car a road journey by other conveyance, he may draw the mileage allowance admissible for the first 32 kilometres or for the journey by other conveyance, whichever is greater, and for the remainder of the journey three fourths of such mileage allowance\n\nS R 185(c). If he combines with a journey by road whether made wholly or partly in the motor car, a journey by Railway or steamer, he may draw mileage allowance for the journey by Railway or steamer in addition to the allowances admissible under Clauses (a) and (b) of this rule for the journey by road",
+      "slide_ids": [
+        "E43-S001",
+        "E43-S002",
+        "E43-S003",
+        "E43-S004"
+      ],
+      "status": "pending",
+      "character_count": 1190
+    },
+    {
+      "clip_id": "E43-A02",
+      "file": "audio/02.wav",
+      "text": "S R 186. The chauffeur or cleaner of a motor car supplied at the expense of Government, when making a journey by road on the motor car in his charge may draw travelling allowance under the provisions of Rule 182 if the journey involves an absence of at least one night from his headquarters. For a journey which does not involve such an absence he is entitled to no travelling allowance\n\nSource-status note. S R 186-A. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 187. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 188. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 189. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E43-S005",
+        "E43-S006",
+        "E43-S007",
+        "E43-S008",
+        "E43-S009"
+      ],
+      "status": "pending",
+      "character_count": 924
+    },
+    {
+      "clip_id": "E43-A03",
+      "file": "audio/03.wav",
+      "text": "S R 190(a). When any person, not being a Government servant, is required to attend any meeting of a commission of inquiry or of a board, conference, committee or departmental inquiry convened under proper authority, or is required to perform any public duties in an honorary capacity, a Competent Authority may grant him travelling allowance for the journey calculated under the ordinary rules for the journey of a Government servant on tour; and for this purpose may, with due regard to such person's position in life, declare by general or special order, the grade to which he shall be considered to belong\n\nS R 190(b). In a case of the kind contemplated by Clause (a) of this rule a Competent Authority may, in its discretion, grant to the person concerned his actual travelling, hotel and carriage expenses instead of travelling allowance under that clause, if it considers that such allowance would be inadequate\n\nS R 190(c). A Competent Authority may delegate the power conferred upon it by clause (a) of this rule or other body which the person concerned is required to attend",
+      "slide_ids": [
+        "E43-S010",
+        "E43-S011",
+        "E43-S012"
+      ],
+      "status": "pending",
+      "character_count": 1083
+    },
+    {
+      "clip_id": "E43-A04",
+      "file": "audio/04.wav",
+      "text": "S R 191. A competent authority shall declare what authority shall be the Controlling Officer, for travelling allowance purposes, of each Government servant or class of Government servants. It may, if it thinks fit, declare that any particular Government servant shall be his own controlling officer\n\nS R 192. Except as provided in Rule 193, no bill for travelling allowance other than permanent travelling allowance shall be paid unless it be signed or countersigned by the Controlling Officer of the\n\nS R 192, continuation 2. Government servant who presents it.\n\nS R 192, note 1. Note: A certificate to the effect that there has been no change in the nature of duties of the Government servant or the extent of his touring to justify the withdrawal for or a reduction in the rates of the conveyance allowance shall be endorsed by the Controlling Officer on the pay bills of the Government servants concerned for the months of January, April, July and October in each year\n\nS R 193. The following classes of Government servants may present bills for travelling allowance without the countersignature of the Controlling Officer:-",
+      "slide_ids": [
+        "E43-S013",
+        "E43-S014",
+        "E43-S015",
+        "E43-S016",
+        "E43-S017"
+      ],
+      "status": "pending",
+      "character_count": 1128
+    },
+    {
+      "clip_id": "E43-A05",
+      "file": "audio/05.wav",
+      "text": "S R 193(i). Senior Deputy Director, Deputy Directors and Assistant Directors of Audit Defence Services in charge of a Command Officer; Regional Deputy Directors of Commercial Audit, Mumbai, Bangalore, Kolkata, Ranchi and New Delhi\n\nS R 193(ii). Superintendents of Archaeology, Superintendents, Excavations Branch, Museums Branch, Arabic and Persian Inscriptions, Garden Branch, Temple Survey Projects, Pre-history Branch, Archaeological Chemist, Government Epigraphist, Superintendents of Epigraphy;\n\nS R 193(iii). Chief Accounts Officer, Telegraph Stores and Workshops, Kolkata;\n\nS R 193(iii), proviso 1. Provided that duplicate bills are at the same time forwarded to the Controlling officers concerned for countersignature and transmission to the Accounts Officer\n\nS R 194. Except where expressly permitted by a Competent Authority, a Controlling Officer may not delegate to a subordinate his duty of countersignature\n\nS R 194-A. The right of a Government servant to travelling allowance, including daily allowance, is forfeited or deemed to have been relinquished if the claim for it is not preferred within one year from the date of which it became due",
+      "slide_ids": [
+        "E43-S018",
+        "E43-S019",
+        "E43-S020",
+        "E43-S021",
+        "E43-S022",
+        "E43-S023"
+      ],
+      "status": "pending",
+      "character_count": 1157
+    },
+    {
+      "clip_id": "E43-A06",
+      "file": "audio/06.wav",
+      "text": "S R 195. It is the duty of a Controlling Officer, before signing or countersigning a travelling allowance bill,-\n\nS R 195(a). to scrutinize the necessity, frequency and duration of journeys and halts for which travelling allowance is claimed, and to disallow the whole or any part of the travelling allowance claimed for any journey or halt if he considers that a journey was unnecessary or unduly protracted or that a halt was of excessive duration\n\nS R 195(b). to scrutinize carefully the distances entered in travelling allowance bills\n\nS R 195(c). to satisfy himself that mileage allowance for journeys by Railways or steamer, excluding additional fare or fares allowed for incidental\n\nS R 195(c), continuation 2. expenses, has been claimed at the rate applicable to the class of accommodation actually used and that concessional return tickets for the journey or journeys charged for in the bill were purchased wherever and whenever possible;\n\nS R 195(d). to check any tendency to abuse the option of exchanging daily allowance for mileage allowance;\n\nS R 195(e). to observe any subsidiary rules or orders which a Competent Authority may make for his guidance;",
+      "slide_ids": [
+        "E43-S024",
+        "E43-S025",
+        "E43-S026",
+        "E43-S027",
+        "E43-S028",
+        "E43-S029",
+        "E43-S030"
+      ],
+      "status": "pending",
+      "character_count": 1165
+    },
+    {
+      "clip_id": "E43-A07",
+      "file": "audio/07.wav",
+      "text": "S R 195(f). to satisfy himself before permitting a claim under Rule 38 that the Government servant actually bought a through ticket at the rate claimed and that it was not possible for him to get a through ticket at a cheaper rate by paying only for the appropriate class of accommodation over that portion of 185 the journey where accommodation of that class was available; and\n\nS R 195(g). to satisfy himself that, where the actual cost of transporting personal effects/servants is claimed under these rules, the scale on which such effects/servants were transported was reasonable; and to disallow any claim which, in his opinion, does not fulfill that condition. In respect of claim for transporting personal effects, he shall also scrutinize the details and satisfy himself that the claim is reasonable",
+      "slide_ids": [
+        "E43-S031",
+        "E43-S032"
+      ],
+      "status": "pending",
+      "character_count": 807
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E43-Q1",
+      "type": "short_answer",
+      "citation": "SR 185",
+      "question": "What does SR 185 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant, who travels by a motor car which has been supplied to him at the expense of Government on the condition that he himself bears the ordinary cost of maintenance, may draw travelling allowance as for a journey on tour, but the amount of the mileage allowance which he may draw is limited by the following conditions.:-",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E43-Q2",
+      "type": "short_answer",
+      "citation": "SR 185(a)",
+      "question": "What does SR 185(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "If he travels by the motor car more than 32 kilometres in one day, he may draw for the first 32 kilometres the mileage allowance of his grade and for the remainder of the journey three fourths of such mileage allowance",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E43-Q3",
+      "type": "short_answer",
+      "citation": "SR 185(b)",
+      "question": "What does SR 185(b) provide? Answer with the operative rule and any condition.",
+      "model_answer": "If he combines with a journey by the motor car a road journey by other conveyance, he may draw the mileage allowance admissible for the first 32 kilometres or for the journey by other conveyance, whichever is greater, and for the remainder of the journey three fourths of such mileage allowance",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E43-Q4",
+      "type": "short_answer",
+      "citation": "SR 185(c)",
+      "question": "What does SR 185(c) provide? Answer with the operative rule and any condition.",
+      "model_answer": "If he combines with a journey by road whether made wholly or partly in the motor car, a journey by Railway or steamer, he may draw mileage allowance for the journey by Railway or steamer in addition to the allowances admissible under Clauses (a) and (b) of this rule for the journey by road",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E43-Q5",
+      "type": "short_answer",
+      "citation": "SR 186",
+      "question": "What does SR 186 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The chauffeur or cleaner of a motor car supplied at the expense of Government, when making a journey by road on the motor car in his charge may draw travelling allowance under the provisions of Rule 182 if the journey involves an absence of at least one night from his headquarters. For a journey which does not involve such an absence he is entitled to no travelling allowance",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.40",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 7,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

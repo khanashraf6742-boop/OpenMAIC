@@ -1,0 +1,271 @@
+{
+  "episode_id": "E12",
+  "title": "FR 37–40: temporary posts and source gaps",
+  "objectives": "Recognize the pay principles for temporary posts and the missing FR 41/43 text in the working source.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 8,
+  "audio_clip_count": 1,
+  "estimated_seconds": 94,
+  "narration_words": 210,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 8,
+  "inventory_segment_ids": [
+    "FR-37-",
+    "FR-38",
+    "FR-39-",
+    "FR-40-",
+    "FR-40--cont-2",
+    "FR-40--cont-3",
+    "FR-40-a",
+    "FR-40-b"
+  ],
+  "slides": [
+    {
+      "citation": "FR 37",
+      "kind": "text",
+      "text": "Personal Pay- Except when the authority sanctioning it orders otherwise, personal pay shall be reduced by any amounts by which the recipient's pay may be increased, and shall cease as Soon as his pay is increased by an amount equal to his personal pay",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-37-"
+      ],
+      "slide_id": "E12-S001",
+      "narration": "F R 37. Personal Pay- Except when the authority sanctioning it orders otherwise, personal pay shall be reduced by any amounts by which the recipient's pay may be increased, and shall cease as Soon as his pay is increased by an amount equal to his personal pay",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 38",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 38, printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-38"
+      ],
+      "slide_id": "E12-S002",
+      "narration": "Source-status note. F R 38. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 39",
+      "kind": "text",
+      "text": "Pay of temporary posts - When a temporary post is created which may have to be filled by a person not already in Government service, the pay of the post shall be fixed with reference to the minimum that is necessary to secure the services of a person capable of discharging efficiently the duties of the post",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-39-"
+      ],
+      "slide_id": "E12-S003",
+      "narration": "F R 39. Pay of temporary posts - When a temporary post is created which may have to be filled by a person not already in Government service, the pay of the post shall be fixed with reference to the minimum that is necessary to secure the services of a person capable of discharging efficiently the duties of the post",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "FR 40",
+      "kind": "text",
+      "text": "When a temporary post is created which will probably be filled by",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-40-"
+      ],
+      "slide_id": "E12-S004",
+      "narration": "F R 40. When a temporary post is created which will probably be filled by",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 40 — continuation 2",
+      "kind": "text",
+      "text": "a person who is already a Government servant, its pay should be fixed by the",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-40--cont-2"
+      ],
+      "slide_id": "E12-S005",
+      "narration": "F R 40, continuation 2. a person who is already a Government servant, its pay should be fixed by the",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 40 — continuation 3",
+      "kind": "text",
+      "text": "Central Government with due regard to",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-40--cont-3"
+      ],
+      "slide_id": "E12-S006",
+      "narration": "F R 40, continuation 3. Central Government with due regard to",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 40(a)",
+      "kind": "text",
+      "text": "the character and responsibility of the works to be performed, and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-40-a"
+      ],
+      "slide_id": "E12-S007",
+      "narration": "F R 40(a). the character and responsibility of the works to be performed, and",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 40(b)",
+      "kind": "text",
+      "text": "the existing pay of Government servants of a status sufficient to warrant their selection for the post",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-40-b"
+      ],
+      "slide_id": "E12-S008",
+      "narration": "F R 40(b). the existing pay of Government servants of a status sufficient to warrant their selection for the post",
+      "estimated_seconds": 9
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E12-A01",
+      "file": "audio/01.wav",
+      "text": "F R 37. Personal Pay- Except when the authority sanctioning it orders otherwise, personal pay shall be reduced by any amounts by which the recipient's pay may be increased, and shall cease as Soon as his pay is increased by an amount equal to his personal pay\n\nSource-status note. F R 38. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nF R 39. Pay of temporary posts - When a temporary post is created which may have to be filled by a person not already in Government service, the pay of the post shall be fixed with reference to the minimum that is necessary to secure the services of a person capable of discharging efficiently the duties of the post\n\nF R 40. When a temporary post is created which will probably be filled by\n\nF R 40, continuation 2. a person who is already a Government servant, its pay should be fixed by the\n\nF R 40, continuation 3. Central Government with due regard to\n\nF R 40(a). the character and responsibility of the works to be performed, and\n\nF R 40(b). the existing pay of Government servants of a status sufficient to warrant their selection for the post",
+      "slide_ids": [
+        "E12-S001",
+        "E12-S002",
+        "E12-S003",
+        "E12-S004",
+        "E12-S005",
+        "E12-S006",
+        "E12-S007",
+        "E12-S008"
+      ],
+      "status": "pending",
+      "character_count": 1141
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E12-Q1",
+      "type": "short_answer",
+      "citation": "FR 37",
+      "question": "What does FR 37 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Personal Pay- Except when the authority sanctioning it orders otherwise, personal pay shall be reduced by any amounts by which the recipient's pay may be increased, and shall cease as Soon as his pay is increased by an amount equal to his personal pay",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E12-Q2",
+      "type": "short_answer",
+      "citation": "FR 39",
+      "question": "What does FR 39 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Pay of temporary posts - When a temporary post is created which may have to be filled by a person not already in Government service, the pay of the post shall be fixed with reference to the minimum that is necessary to secure the services of a person capable of discharging efficiently the duties of the post",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E12-Q3",
+      "type": "short_answer",
+      "citation": "FR 40 — continuation 2",
+      "question": "What does FR 40 — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "a person who is already a Government servant, its pay should be fixed by the",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E12-Q4",
+      "type": "short_answer",
+      "citation": "FR 40(b)",
+      "question": "What does FR 40(b) provide? Answer with the operative rule and any condition.",
+      "model_answer": "the existing pay of Government servants of a status sufficient to warrant their selection for the post",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 1,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

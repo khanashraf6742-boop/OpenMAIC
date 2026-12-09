@@ -1,0 +1,69 @@
+{
+  "episode_id": "E13",
+  "title": "FR 41–45: source gaps, compensatory allowance and rent",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E13-S001",
+      "citation": "FR 41",
+      "text": "Not Printed in the CGS working source.",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 13,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E13-S002",
+      "citation": "FR 42",
+      "text": "Cancelled",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E13-S003",
+      "citation": "FR 43",
+      "text": "Not Printed in the CGS working source.",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 13,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E13-S004",
+      "citation": "FR 44",
+      "text": "Compensatory allowance-Subject to the general rule that the amount of compensatory allowance should be so regulated that the allowance is not on the whole a source of profit to the recipient, the Central Government may grant such allowances to any Governrnent servant under its control and may make rules prescribing their amounts and the conditions under which they may be drawn",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 28,
+      "warning": null
+    },
+    {
+      "slide_id": "E13-S005",
+      "citation": "FR 45",
+      "text": "The Central Government may make rules or issue orders laying down the principles governing the allotment to officers serving under its administrative control, for use by them as residences, of such buildings owned or leased by it, or such portions thereof, as the Central Government may make available for the purpose. Such rules or orders may lay down different",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 28,
+      "warning": null
+    },
+    {
+      "slide_id": "E13-S006",
+      "citation": "FR 45 — continuation 2",
+      "text": "principles for observance in different localities or in respect of different classes of residences, and may prescribe the circumstances in which such an officer shall be considered to be in occupation of a residence",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 17,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E37-Q1",
+    "type": "short_answer",
+    "citation": "SR 114",
+    "question": "What does SR 114 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Travelling allowance may not be drawn under this section by a Government servant on transfer from one station to another unless he is transferred for the public convenience and is entitled to pay during the period occupied by the journey. A transfer at his own request should not be treated as a transfer for the public convenience unless the",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.22",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E37-Q2",
+    "type": "short_answer",
+    "citation": "SR 114 — continuation 2",
+    "question": "What does SR 114 — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "authority sanctioning the transfer, for special reasons which should be recorded otherwise directs",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.22",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E37-Q3",
+    "type": "short_answer",
+    "citation": "SR 115",
+    "question": "What does SR 115 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant may draw mileage allowance for a journey on transfer, including transfer from military to civil employ",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.23",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E37-Q4",
+    "type": "short_answer",
+    "citation": "SR 116(a)(I)(i)",
+    "question": "What does SR 116(a)(I)(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "He may draw actual fare by rail or steamer not exceeding the fare of the entitled class",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.23",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E37-Q5",
+    "type": "short_answer",
+    "citation": "SR 116(a)(I)(i) — note 1",
+    "question": "What does SR 116(a)(I)(i) — note 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Note-1: In case where the Steamer Company has two rates for fare, one inclusive and one exclusive of diet, the word fare in this rule should be held to mean (fare) exclusive of diet.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.23",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

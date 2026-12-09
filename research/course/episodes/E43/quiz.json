@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E43-Q1",
+    "type": "short_answer",
+    "citation": "SR 185",
+    "question": "What does SR 185 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant, who travels by a motor car which has been supplied to him at the expense of Government on the condition that he himself bears the ordinary cost of maintenance, may draw travelling allowance as for a journey on tour, but the amount of the mileage allowance which he may draw is limited by the following conditions.:-",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.39",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E43-Q2",
+    "type": "short_answer",
+    "citation": "SR 185(a)",
+    "question": "What does SR 185(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "If he travels by the motor car more than 32 kilometres in one day, he may draw for the first 32 kilometres the mileage allowance of his grade and for the remainder of the journey three fourths of such mileage allowance",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.39",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E43-Q3",
+    "type": "short_answer",
+    "citation": "SR 185(b)",
+    "question": "What does SR 185(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "If he combines with a journey by the motor car a road journey by other conveyance, he may draw the mileage allowance admissible for the first 32 kilometres or for the journey by other conveyance, whichever is greater, and for the remainder of the journey three fourths of such mileage allowance",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.39",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E43-Q4",
+    "type": "short_answer",
+    "citation": "SR 185(c)",
+    "question": "What does SR 185(c) provide? Answer with the operative rule and any condition.",
+    "model_answer": "If he combines with a journey by road whether made wholly or partly in the motor car, a journey by Railway or steamer, he may draw mileage allowance for the journey by Railway or steamer in addition to the allowances admissible under Clauses (a) and (b) of this rule for the journey by road",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.39",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E43-Q5",
+    "type": "short_answer",
+    "citation": "SR 186",
+    "question": "What does SR 186 provide? Answer with the operative rule and any condition.",
+    "model_answer": "The chauffeur or cleaner of a motor car supplied at the expense of Government, when making a journey by road on the motor car in his charge may draw travelling allowance under the provisions of Rule 182 if the journey involves an absence of at least one night from his headquarters. For a journey which does not involve such an absence he is entitled to no travelling allowance",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.40",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

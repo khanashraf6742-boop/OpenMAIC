@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E25-Q1",
+    "type": "short_answer",
+    "citation": "FR 109",
+    "question": "What does FR 109 provide? Answer with the operative rule and any condition.",
+    "model_answer": "The rules in this chapter apply to those Government servants only who are transferred to foreign service after these rules come into force. Government servants transferred previously will remain subject to the rules in force at the time of transfer",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E25-Q2",
+    "type": "short_answer",
+    "citation": "FR 110(a)",
+    "question": "What does FR 110(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "No Government servant may be transferred to foreign service against his will",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E25-Q3",
+    "type": "short_answer",
+    "citation": "FR 110(a) — proviso 1",
+    "question": "What does FR 110(a) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that this sub-rule shall not apply to the transfer of a Government servant to the service of a body, incorporated or not, which is wholly or substantially owned or controlled by the Government.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E25-Q4",
+    "type": "short_answer",
+    "citation": "FR 110(b)",
+    "question": "What does FR 110(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Transfer to foreign service outside India and in India may be sanctioned by the Central Government subject to any restrictions, which it may deem tit to impose by general or special order",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E25-Q5",
+    "type": "short_answer",
+    "citation": "FR 111(a)",
+    "question": "What does FR 111(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "the duties to be performed after the transfer are such as should, for public reasons, be rendered by a Government servant; and",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

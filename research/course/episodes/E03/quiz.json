@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E03-Q1",
+    "type": "short_answer",
+    "citation": "FR 9",
+    "question": "What does FR 9 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Unless there be something repugnant in the subject or context, the terms defined are used in the rules in the sense here explained:",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E03-Q2",
+    "type": "short_answer",
+    "citation": "FR 9(1-A)",
+    "question": "What does FR 9(1-A) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Administrator : an Administrator of a Union Territory appointed by the President under Article 239 of the constitution and includes the Governor of",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E03-Q3",
+    "type": "short_answer",
+    "citation": "FR 9(1-A) — continuation 2",
+    "question": "What does FR 9(1-A) — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Assam acting as Agent to the President in respect of the North-East Frontier Agency.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E03-Q4",
+    "type": "short_answer",
+    "citation": "FR 9(1-B)",
+    "question": "What does FR 9(1-B) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Allotment : Grant of a license to a Government servant to occupy a house owned, leased or requisitioned by the Government or a portion thereof, for use by him as residence",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E03-Q5",
+    "type": "short_answer",
+    "citation": "FR 9(4)",
+    "question": "What does FR 9(4) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Cadre : The strength of service or a part of service sanctioned as separate unit",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

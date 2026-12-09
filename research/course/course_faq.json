@@ -1,0 +1,694 @@
+{
+  "status": "course_explanations_not_official_faq",
+  "count": 43,
+  "entries": [
+    {
+      "faq_id": "FAQ-01",
+      "category": "general",
+      "question": "Is this course a certified current consolidation of the FR and SR?",
+      "answer": "No. It is an educational working course built from a non-authoritative CGS transcription, a limited official archive extract and labelled official-OM mirrors. Verify the live official rule, amendment and OM before administrative reliance.",
+      "citation": "Course orientation — Currentness limits",
+      "episode": "E01",
+      "source_refs": [
+        {
+          "source_id": "DOPT-ARCHIVE-2021",
+          "authority": "official_archive_limited_extract",
+          "locator": "Course orientation — Currentness limits",
+          "url": "https://web.archive.org/web/20210916140755id_/https://dopt.gov.in/sites/default/files/Compilation_FR_SR_English.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-02",
+      "category": "general",
+      "question": "Does a missing or not-printed rule mean it has been repealed?",
+      "answer": "No. A not-printed or absent entry describes the working corpus only. Do not infer repeal; obtain the current official compilation or order.",
+      "citation": "FR 58",
+      "episode": "E24",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 58, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-03",
+      "category": "general",
+      "question": "What is the authority hierarchy used in this course?",
+      "answer": "Official Gazette notifications and DoPT OMs outrank secondary transcriptions. A mirror of an official document is labelled as a mirror, and the CGS text is labelled non-authoritative.",
+      "citation": "Course orientation — Authority hierarchy",
+      "episode": "E01",
+      "source_refs": [
+        {
+          "source_id": "DOPT-ARCHIVE-2021",
+          "authority": "official_archive_limited_extract",
+          "locator": "Course orientation — Authority hierarchy",
+          "url": "https://web.archive.org/web/20210916140755id_/https://dopt.gov.in/sites/default/files/Compilation_FR_SR_English.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-04",
+      "category": "fr",
+      "question": "What must accompany an FR 5-A relaxation?",
+      "answer": "The Ministry/Department must record reasons in writing, relax only to the necessary extent and conditions, and obtain the concurrence of the Ministry of Finance.",
+      "citation": "FR 5-A — proviso 1",
+      "episode": "E02",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-05",
+      "category": "fr",
+      "question": "How do FR 6 and FR 7 differ?",
+      "answer": "FR 6 permits delegation of specified powers subject to conditions and exceptions. FR 7 separately requires Finance consultation unless Finance has prescribed cases in which consent may be presumed.",
+      "citation": "FR 7",
+      "episode": "E02",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-06",
+      "category": "fr",
+      "question": "When does probationer or apprentice service count as duty?",
+      "answer": "FR 9(6)(a) includes probation/apprenticeship followed by confirmation and joining time. FR 9(6)(b) separately addresses approved training and specified intervals; check the exact conditions.",
+      "citation": "FR 9(6)(a)(i)",
+      "episode": "E03",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-07",
+      "category": "fr",
+      "question": "What is fee under FR 9(6-A)?",
+      "answer": "Fee is a recurring or non-recurring payment from a source other than the specified Consolidated Funds, subject to the exclusions in sub-clauses (a) and (b).",
+      "citation": "FR 9(6-A)",
+      "episode": "E03",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-08",
+      "category": "fr",
+      "question": "What does presumptive pay mean?",
+      "answer": "Use the FR 9(24) definition rather than assuming it means only basic pay; the definition determines the basis for calculations such as additional-charge remuneration.",
+      "citation": "FR 9(24)",
+      "episode": "E04",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-09",
+      "category": "fr",
+      "question": "Why must special pay be reconciled with historical orders?",
+      "answer": "FR 9(25) includes special pay by reference to historical orders and rates. The working corpus is not a current rate table, so the underlying orders must be checked.",
+      "citation": "FR 9(25)",
+      "episode": "E04",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-10",
+      "category": "fr",
+      "question": "How is pay fixed on promotion under the amended FR 22(I)(a)(1)?",
+      "answer": "Give one increment in the lower level and place the servant at the equal cell in the higher level, or the next higher cell if no equal cell exists, subject to the stated exceptions and proviso.",
+      "citation": "FR 22(I)(a)(1)",
+      "episode": "E08",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR22-2018",
+          "authority": "official_gazette_mirror",
+          "locator": "FR 22(I)(a)(1)",
+          "url": "https://dtf.in/wp-content/files/DoPT_Notification_dated_19.11.2018_-_Amendment_to_FR_22I.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-11",
+      "category": "fr",
+      "question": "What is the FR 22 split option?",
+      "answer": "Eligible cases may choose within one month either fixation from the promotion date or initial next-higher-cell fixation followed by re-fixation using two lower-level increments when the next increment accrues. Deputation/ad hoc/direct-recruitment cases are excluded as stated.",
+      "citation": "FR 22(I)(a)(1) — split option",
+      "episode": "E08",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR22-2018",
+          "authority": "official_gazette_mirror",
+          "locator": "FR 22(I)(a)(1) — split option",
+          "url": "https://dtf.in/wp-content/files/DoPT_Notification_dated_19.11.2018_-_Amendment_to_FR_22I.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-12",
+      "category": "fr",
+      "question": "How is a probationer protected under FR 22-B?",
+      "answer": "FR 22-B protects the probationer/apprentice pay position subject to its conditions; read it with FR 22 and the applicable appointment orders.",
+      "citation": "FR 22-B(1)",
+      "episode": "E09",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-13",
+      "category": "fr",
+      "question": "Which service counts for increments under FR 26?",
+      "answer": "FR 26 separately treats duty, other posts/leave/deputation, officiating in higher posts, foreign service and joining time. Apply the specific sub-clause rather than a single general formula.",
+      "citation": "FR 26",
+      "episode": "E10",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-14",
+      "category": "fr",
+      "question": "What happens to pay when an increment penalty is set aside or modified?",
+      "answer": "Under FR 29-A, a set-aside order attracts the difference in pay for the period it was in force; a modified order is regulated as if the modified order had been made initially, subject to the Explanation.",
+      "citation": "FR 29-A(a)",
+      "episode": "E10",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-15",
+      "category": "fr",
+      "question": "When is higher-post pay allowed for a full additional charge in the same office/cadre?",
+      "answer": "Under the 2022 FR 49 overlay, formal full charge of a higher post in the same office and cadre/line allows higher-post pay unless reduced under FR 35; a lower post does not create additional-pay entitlement.",
+      "citation": "FR 49(i)",
+      "episode": "E16",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(i)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-16",
+      "category": "fr",
+      "question": "Is additional pay due for two identical-scale posts in the same cadre/office?",
+      "answer": "No additional pay is due for formal dual charge of two same-cadre, same-office posts with identical scales, regardless of duration; special pay attached to the additional post remains allowable.",
+      "citation": "FR 49(ii)",
+      "episode": "E16",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(ii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-17",
+      "category": "fr",
+      "question": "What is the FR 49 rule for charge of a post outside the office or cadre/line?",
+      "answer": "The overlay provides pay of the higher/highest post plus 10% of presumptive pay when the charge exceeds 45 days but does not exceed three months, with DoPT concurrence required beyond three months.",
+      "citation": "FR 49(iii)",
+      "episode": "E16",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(iii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-18",
+      "category": "fr",
+      "question": "What aggregate cap applies to FR 49 remuneration?",
+      "answer": "For formal full additional charge, aggregate pay and additional pay must not exceed ₹2,25,000 under the 2022 overlay.",
+      "citation": "FR 49(iv)",
+      "episode": "E16",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(iv)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-19",
+      "category": "fr",
+      "question": "Does routine current charge attract FR 49 additional pay?",
+      "answer": "No. Current charge of routine duties of another post or posts carries no additional pay, irrespective of duration.",
+      "citation": "FR 49(v)",
+      "episode": "E16",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(v)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-20",
+      "category": "fr",
+      "question": "Can FR 49 additional pay be given for a PSU or autonomous-body post?",
+      "answer": "No. The 2022 guidelines exclude such posts and require them ordinarily to be filled by regular incumbents; any stopgap additional charge is exceptional and short-term.",
+      "citation": "FR 49 — guideline C(2)",
+      "episode": "E16",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline C(2)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-21",
+      "category": "fr",
+      "question": "How is subsistence allowance calculated during suspension?",
+      "answer": "For the ordinary case, FR 53 uses the leave salary basis of half-average-pay or half-pay leave salary plus admissible dearness allowance, with the rule's other allowances and certificate conditions.",
+      "citation": "FR 53(1)(ii)(a)",
+      "episode": "E18",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-22",
+      "category": "fr",
+      "question": "Can subsistence be varied after three months of suspension?",
+      "answer": "Yes. The competent authority may increase or reduce it by a suitable amount not exceeding 50% for recorded reasons, and DA is based on the varied amount.",
+      "citation": "FR 53(1)(ii)(a) — proviso 1",
+      "episode": "E18",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-23",
+      "category": "fr",
+      "question": "How does reinstatement differ after exoneration and after a procedural defect?",
+      "answer": "FR 54(2) deals with full exoneration and full pay/allowances, subject to its delay proviso. FR 54(4) covers other cases, including specified Article 311 procedural defects, and allows a determined part of pay after notice and representation.",
+      "citation": "FR 54(2)",
+      "episode": "E19",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-24",
+      "category": "fr",
+      "question": "What happens if a suspended servant dies before proceedings conclude?",
+      "answer": "FR 54-B(2) treats the suspension-to-death period as duty for all purposes and directs full pay/allowances to the family, subject to adjustment for subsistence already paid.",
+      "citation": "FR 54-B(2)",
+      "episode": "E19",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-25",
+      "category": "fr",
+      "question": "When does a Government servant normally retire under FR 56(a)?",
+      "answer": "On the afternoon of the last day of the month in which age 60 is attained. If the date of birth is the first of a month, the first proviso moves retirement to the afternoon of the last day of the preceding month.",
+      "citation": "FR 56(a) — first proviso",
+      "episode": "E20",
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(a) — first proviso",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-26",
+      "category": "fr",
+      "question": "What retirement ages apply to specified doctors and nursing teaching faculty?",
+      "answer": "The 2022 overlay explains the specified doctor categories retiring at 62 unless opting for specified functions up to 65, the CAPF/Assam Rifles 65 rule, and M.Sc. Nursing teaching faculty in Central Government Nursing Institutions up to 65 subject to continuing as faculty after 60.",
+      "citation": "FR 56(bb)(i)",
+      "episode": "E20",
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(bb)(i)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-27",
+      "category": "fr",
+      "question": "Can service be extended beyond age 60?",
+      "answer": "Only under the listed FR 56(d) provisos. The 2022 overlay requires public interest, recorded reasons/case-to-case treatment where stated, and observes the two-year or governing Act/rules cap and the specific +3-month/+1-year provisions.",
+      "citation": "FR 56(d) — fifth proviso",
+      "episode": "E22",
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(d) — fifth proviso",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-28",
+      "category": "fr",
+      "question": "Is premature retirement under FR 56(j) a penalty?",
+      "answer": "No. The periodic-review overlay describes it as a public-interest retirement power, not a CCA penalty, with notice or pay/allowances in lieu and the applicable age/service conditions.",
+      "citation": "FR 56(j)",
+      "episode": "E23",
+      "source_refs": [
+        {
+          "source_id": "DOPT-REVIEW-2024",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(j)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_27.06.2024_-_Periodic_Review_of_employees_for_strengthening_of_administration_under_FRjl__Rule_42_of_the_Pension_Rules_2021_-_reg..pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-29",
+      "category": "fr",
+      "question": "What are the age conditions for voluntary retirement under FR 56(k)?",
+      "answer": "The working rule uses age 50 for Group A/B servants who entered service before 35 and age 55 in other cases, with at least three months' written notice, subject to the proviso and exclusions.",
+      "citation": "FR 56(k)(1)",
+      "episode": "E23",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-30",
+      "category": "fr",
+      "question": "Can a voluntary-retirement notice be withdrawn?",
+      "answer": "Under Pension Rule 43(6), withdrawal requires specific approval and a request at least 15 days before intended retirement. The FR 56(k)(2) working proviso is OCR-malformed, so use the official overlay for the operative timing.",
+      "citation": "Pension Rule 43(6)",
+      "episode": "E23",
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "Pension Rule 43(6)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-31",
+      "category": "fr",
+      "question": "What is the 30-year non-pension Group C retirement route?",
+      "answer": "FR 56(l) is compulsory public-interest retirement after 30 years; FR 56(m) is the corresponding voluntary route. Both require at least three months' notice or pay/allowances in lieu as stated and are distinct from Pension Rule 42.",
+      "citation": "FR 56(l)",
+      "episode": "E23",
+      "source_refs": [
+        {
+          "source_id": "DOPT-REVIEW-2024",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(l)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_27.06.2024_-_Periodic_Review_of_employees_for_strengthening_of_administration_under_FRjl__Rule_42_of_the_Pension_Rules_2021_-_reg..pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-32",
+      "category": "om",
+      "question": "What representation timeline applies in periodic review?",
+      "answer": "The guidelines allow three weeks to represent, then two weeks each for cadre examination, Representation Committee recommendation and final orders after the recommendation.",
+      "citation": "Periodic review — representation",
+      "episode": "E23",
+      "source_refs": [
+        {
+          "source_id": "DOPT-REVIEW-2024",
+          "authority": "official_om_mirror",
+          "locator": "Periodic review — representation",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_27.06.2024_-_Periodic_Review_of_employees_for_strengthening_of_administration_under_FRjl__Rule_42_of_the_Pension_Rules_2021_-_reg..pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-33",
+      "category": "om",
+      "question": "What is the latest fetched Representation Committee composition?",
+      "answer": "The 22.05.2025 OM names Shri S.C.L. Das, Secretary, M/o MSME; Shri Satendra Singh, IAS, Additional Secretary, Cabinet Secretariat; and one CCA nominee. It supersedes the 08.03.2024 committee.",
+      "citation": "Representation Committee — 22.05.2025",
+      "episode": "E23",
+      "source_refs": [
+        {
+          "source_id": "DOPT-COMMITTEE-2025",
+          "authority": "official_om_mirror",
+          "locator": "Representation Committee — 22.05.2025",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_22.05.2025-Revised_composition_of_Representation_committee_for_Periodic_Review_of_employees_under_FR_56jI__Pension_Rlule_42.pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-34",
+      "category": "om",
+      "question": "What reporting direction was issued for periodic review in 2024?",
+      "answer": "The 27.06.2024 OM directs monthly reporting from July 2024, and the 26.07.2024 reminder accords top priority. Use the categories and dates stated in the OMs.",
+      "citation": "Periodic review — 2024 reporting",
+      "episode": "E23",
+      "source_refs": [
+        {
+          "source_id": "DOPT-REVIEW-REMINDER-2024",
+          "authority": "official_om_mirror",
+          "locator": "Periodic review — 2024 reporting",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_26.07.2024_-_Periodic_Review_of_employees_for_strengthening_of_administration_under_FRjl__Rule_42_of_the_Pension_Rules_2021_-_reg..pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-35",
+      "category": "sr",
+      "question": "Does SR 116 supply current air/road transfer rates?",
+      "answer": "No. SR 116 contains not-printed entries and refers to later MOF orders. The course preserves those references and the source's missing Note 3 text; obtain the current orders and rates.",
+      "citation": "SR 116(a)(I-A)(ii)",
+      "episode": "E37",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.23",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-36",
+      "category": "sr",
+      "question": "What source gap affects SR 130 examination travelling allowance?",
+      "answer": "The working source jumps from SR 130 proviso (2) to sub-item (ii); the visible sub-item (i) text is missing. Do not reconstruct it without an official source.",
+      "citation": "SR 130(d) — proviso 1",
+      "episode": "E39",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-37",
+      "category": "sr",
+      "question": "Can the SR 317-B-5 table be used for current accommodation entitlement?",
+      "answer": "No. It is visibly obsolete/malformed, with mixed Grade Pay/basic-pay ranges and misaligned rows. Obtain the current Directorate of Estates entitlement table.",
+      "citation": "SR 317-B-5 — source warning",
+      "episode": "E48",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-5, printed pp.50–52",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-38",
+      "category": "sr",
+      "question": "How should the SR 317-B-11 retention table be read?",
+      "answer": "As a warned reconstruction. Event rows and periods were flattened in the CGS extraction; the course joins only semantically explicit pairs and leaves unresolved cells explicit. Verify the official/current table before reliance.",
+      "citation": "SR 317-B-11(2) — table item (v)",
+      "episode": "E49",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-39",
+      "category": "sr",
+      "question": "What retention period is shown for temporary transfer in SR 317-B-11?",
+      "answer": "The reconstructed table associates Item (vii), temporary transfer in India or transfer outside India, with four months, but the row-to-period mapping remains subject to official verification because the source table is flattened.",
+      "citation": "SR 317-B-11(2) — table item (vii)",
+      "episode": "E49",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-40",
+      "category": "sr",
+      "question": "How much notice is required to surrender a Delhi General Pool residence?",
+      "answer": "SR 317-B-14(1) requires intimation to reach the Director of Estates at least ten days before vacation, subject to the Director's power to accept shorter notice.",
+      "citation": "SR 317-B-14(1)",
+      "episode": "E49",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-41",
+      "category": "sr",
+      "question": "What do SR 196–203 require for service books?",
+      "answer": "They cover the service record, annual display/signature and audit entries, including suspension/interruption and foreign-service entries. Apply the specific rule to the event.",
+      "citation": "SR 196",
+      "episode": "E44",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-42",
+      "category": "sr",
+      "question": "What do SR 307–310 cover?",
+      "answer": "They cover foreign-service contributions, travelling allowance and delegation conditions, including contribution deadlines/interest and responsibility for TA.",
+      "citation": "SR 307(1)",
+      "episode": "E46",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "faq_id": "FAQ-43",
+      "category": "sr",
+      "question": "What do SR 311–316-A cover?",
+      "answer": "They cover Government residence allotment, including application, priority, occupation and related conditions. Read them with the Delhi General Pool rules where applicable.",
+      "citation": "SR 311",
+      "episode": "E47",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ]
+}

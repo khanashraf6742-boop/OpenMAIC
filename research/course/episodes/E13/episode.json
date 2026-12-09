@@ -1,0 +1,221 @@
+{
+  "episode_id": "E13",
+  "title": "FR 41–45: source gaps, compensatory allowance and rent",
+  "objectives": "Separate source gaps from repeal and explain compensatory allowance and residential rent principles.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 6,
+  "audio_clip_count": 2,
+  "estimated_seconds": 109,
+  "narration_words": 246,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 6,
+  "inventory_segment_ids": [
+    "FR-41",
+    "FR-42",
+    "FR-43",
+    "FR-44-",
+    "FR-45-",
+    "FR-45--cont-2"
+  ],
+  "slides": [
+    {
+      "citation": "FR 41",
+      "kind": "status",
+      "text": "Not Printed in the CGS working source.",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 41, printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-41"
+      ],
+      "slide_id": "E13-S001",
+      "narration": "Source-status note. F R 41. Not Printed in the CGS working source. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 42",
+      "kind": "status",
+      "text": "Cancelled",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 42, printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-42"
+      ],
+      "slide_id": "E13-S002",
+      "narration": "Source-status note. F R 42. Cancelled This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 43",
+      "kind": "status",
+      "text": "Not Printed in the CGS working source.",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 43, printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-43"
+      ],
+      "slide_id": "E13-S003",
+      "narration": "Source-status note. F R 43. Not Printed in the CGS working source. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 44",
+      "kind": "text",
+      "text": "Compensatory allowance-Subject to the general rule that the amount of compensatory allowance should be so regulated that the allowance is not on the whole a source of profit to the recipient, the Central Government may grant such allowances to any Governrnent servant under its control and may make rules prescribing their amounts and the conditions under which they may be drawn",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-44-"
+      ],
+      "slide_id": "E13-S004",
+      "narration": "F R 44. Compensatory allowance-Subject to the general rule that the amount of compensatory allowance should be so regulated that the allowance is not on the whole a source of profit to the recipient, the Central Government may grant such allowances to any Governrnent servant under its control and may make rules prescribing their amounts and the conditions under which they may be drawn",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "FR 45",
+      "kind": "text",
+      "text": "The Central Government may make rules or issue orders laying down the principles governing the allotment to officers serving under its administrative control, for use by them as residences, of such buildings owned or leased by it, or such portions thereof, as the Central Government may make available for the purpose. Such rules or orders may lay down different",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-"
+      ],
+      "slide_id": "E13-S005",
+      "narration": "F R 45. The Central Government may make rules or issue orders laying down the principles governing the allotment to officers serving under its administrative control, for use by them as residences, of such buildings owned or leased by it, or such portions thereof, as the Central Government may make available for the purpose. Such rules or orders may lay down different",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "FR 45 — continuation 2",
+      "kind": "text",
+      "text": "principles for observance in different localities or in respect of different classes of residences, and may prescribe the circumstances in which such an officer shall be considered to be in occupation of a residence",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45--cont-2"
+      ],
+      "slide_id": "E13-S006",
+      "narration": "F R 45, continuation 2. principles for observance in different localities or in respect of different classes of residences, and may prescribe the circumstances in which such an officer shall be considered to be in occupation of a residence",
+      "estimated_seconds": 17
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E13-A01",
+      "file": "audio/01.wav",
+      "text": "Source-status note. F R 41. Not Printed in the CGS working source. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 42. Cancelled This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 43. Not Printed in the CGS working source. This is a statement about the working source, not a finding that the rule has been repealed.\n\nF R 44. Compensatory allowance-Subject to the general rule that the amount of compensatory allowance should be so regulated that the allowance is not on the whole a source of profit to the recipient, the Central Government may grant such allowances to any Governrnent servant under its control and may make rules prescribing their amounts and the conditions under which they may be drawn",
+      "slide_ids": [
+        "E13-S001",
+        "E13-S002",
+        "E13-S003",
+        "E13-S004"
+      ],
+      "status": "pending",
+      "character_count": 841
+    },
+    {
+      "clip_id": "E13-A02",
+      "file": "audio/02.wav",
+      "text": "F R 45. The Central Government may make rules or issue orders laying down the principles governing the allotment to officers serving under its administrative control, for use by them as residences, of such buildings owned or leased by it, or such portions thereof, as the Central Government may make available for the purpose. Such rules or orders may lay down different\n\nF R 45, continuation 2. principles for observance in different localities or in respect of different classes of residences, and may prescribe the circumstances in which such an officer shall be considered to be in occupation of a residence",
+      "slide_ids": [
+        "E13-S005",
+        "E13-S006"
+      ],
+      "status": "pending",
+      "character_count": 611
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E13-Q1",
+      "type": "short_answer",
+      "citation": "FR 44",
+      "question": "What does FR 44 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Compensatory allowance-Subject to the general rule that the amount of compensatory allowance should be so regulated that the allowance is not on the whole a source of profit to the recipient, the Central Government may grant such allowances to any Governrnent servant under its control and may make rules prescribing their amounts and the conditions under which they may be drawn",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E13-Q2",
+      "type": "short_answer",
+      "citation": "FR 45",
+      "question": "What does FR 45 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The Central Government may make rules or issue orders laying down the principles governing the allotment to officers serving under its administrative control, for use by them as residences, of such buildings owned or leased by it, or such portions thereof, as the Central Government may make available for the purpose. Such rules or orders may lay down different",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E13-Q3",
+      "type": "short_answer",
+      "citation": "FR 45 — continuation 2",
+      "question": "What does FR 45 — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "principles for observance in different localities or in respect of different classes of residences, and may prescribe the circumstances in which such an officer shall be considered to be in occupation of a residence",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 2,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

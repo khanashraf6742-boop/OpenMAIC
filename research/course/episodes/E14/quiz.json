@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E14-Q1",
+    "type": "short_answer",
+    "citation": "FR 45-A(II)",
+    "question": "What does FR 45-A(II) provide? Answer with the operative rule and any condition.",
+    "model_answer": "For the purpose of the assessment of licence fee, the capital cost of a residence owned by Government shall include the cost or value of sanitary, water supply and electric installations and fittings; and shall either",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.17",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E14-Q2",
+    "type": "short_answer",
+    "citation": "FR 45-A(II)(a)",
+    "question": "What does FR 45-A(II)(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "the cost of acquiring or constructing the residence including the cost of site and its preparation and any capital expenditure incurred after acquisition or construction; or, when this is not known,",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.17",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E14-Q3",
+    "type": "short_answer",
+    "citation": "FR 45-A(II)(b) — note 1",
+    "question": "What does FR 45-A(II)(b) — note 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Note: The cost of restoration or special repairs shall not be added to capital cost or present value, unless such restoration or repairs add to accomodation or involve replacement of the existing type of work by work of a more expensive character.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.17",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E14-Q4",
+    "type": "short_answer",
+    "citation": "FR 45-A(II)(b)(i)",
+    "question": "What does FR 45-A(II)(b)(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "the Central Government may make rules providing the manner in which the present value of residence shall be determined;",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.17",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E14-Q5",
+    "type": "short_answer",
+    "citation": "FR 45-A(II)(b)(ii)",
+    "question": "What does FR 45-A(II)(b)(ii) provide? Answer with the operative rule and any condition.",
+    "model_answer": "the Central Government may make rules determining what expenditure is to be regarded, for the purpose of sub-clause (a) above, as expenditure upon the preparation of a site;",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.17",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

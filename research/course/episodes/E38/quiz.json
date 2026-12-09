@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E38-Q1",
+    "type": "short_answer",
+    "citation": "SR 116-A",
+    "question": "What does SR 116-A provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant transferred from one post to another, under the orders' of Competent Authority, if permitted to hand over charge of his old post or to take over charge of the new post at a place other than the headquarters, is entitled to the following concessions:-",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.28",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E38-Q2",
+    "type": "short_answer",
+    "citation": "SR 116-A(a)",
+    "question": "What does SR 116-A(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Travelling Allowance at tour rates for the Government servant's actual journeys",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.28",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E38-Q3",
+    "type": "short_answer",
+    "citation": "SR 116-A(a)(ii)",
+    "question": "What does SR 116-A(a)(ii) provide? Answer with the operative rule and any condition.",
+    "model_answer": "From the place of handing over charge to the place of taking over, and",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.28",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E38-Q4",
+    "type": "short_answer",
+    "citation": "SR 116-A(b)",
+    "question": "What does SR 116-A(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Difference of travelling allowance between transfer and tour scales for the actual distance by the shortest route from the old headquarters, to new headquarters, viz.,",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.28",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E38-Q5",
+    "type": "short_answer",
+    "citation": "SR 116-A(c)",
+    "question": "What does SR 116-A(c) provide? Answer with the operative rule and any condition.",
+    "model_answer": "In addition travelling allowance for the conveyance of family and personal conveyance of family and personal effects will be admissible from the old headquarters to the new headquarters at the prescribed rates and conditions",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.28",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

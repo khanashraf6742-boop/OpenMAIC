@@ -1,0 +1,23 @@
+{
+  "rules_total": 558,
+  "rules_by_family": {
+    "FR": 147,
+    "SR": 411
+  },
+  "rules_by_status": {
+    "active": 299,
+    "deleted": 74,
+    "not_printed": 179,
+    "cancelled": 5,
+    "omitted": 1
+  },
+  "segments_total": 1677,
+  "segments_by_family": {
+    "FR": 611,
+    "SR": 1066
+  },
+  "overlay_segments": 79,
+  "unique_segment_ids": 1756,
+  "missing_rules": 0,
+  "generated_at": "2026-12-09"
+}

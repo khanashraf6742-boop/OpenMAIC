@@ -1,0 +1,427 @@
+{
+  "episode_id": "E05",
+  "title": "FR 10–13: health, whole-time service and lien",
+  "objectives": "Apply medical-certificate rules and explain when lien is retained.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 14,
+  "audio_clip_count": 2,
+  "estimated_seconds": 187,
+  "narration_words": 416,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 14,
+  "inventory_segment_ids": [
+    "FR-10-",
+    "FR-10--cont-2",
+    "FR-11-",
+    "FR-12",
+    "FR-12-A-",
+    "FR-13-",
+    "FR-13-a",
+    "FR-13-b",
+    "FR-13-c",
+    "FR-13-d",
+    "FR-13-e",
+    "FR-13-e-proviso-1",
+    "FR-13-e-i",
+    "FR-13-e-ii"
+  ],
+  "slides": [
+    {
+      "citation": "FR 10",
+      "kind": "text",
+      "text": "Except as provided by this rule, no person may be appointed In India to a post in Government service without a medical certificate of health. The Central Government may make rules prescribing the form in which medical",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.5",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-10-"
+      ],
+      "slide_id": "E05-S001",
+      "narration": "F R 10. Except as provided by this rule, no person may be appointed In India to a post in Government service without a medical certificate of health. The Central Government may make rules prescribing the form in which medical",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 10 — continuation 2",
+      "kind": "text",
+      "text": "certificates should be prepared, and the particular medical or other officers by whom they should be signed. It may, in individual cases, dispense with the production of a certificate, and may by general orders exempt any specified class of Government servants from the operation of this rule",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.5",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-10--cont-2"
+      ],
+      "slide_id": "E05-S002",
+      "narration": "F R 10, continuation 2. certificates should be prepared, and the particular medical or other officers by whom they should be signed. It may, in individual cases, dispense with the production of a certificate, and may by general orders exempt any specified class of Government servants from the operation of this rule",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "FR 11",
+      "kind": "text",
+      "text": "Unless in any case it be otherwise distinctly provided, the whole time of a Government servant is at the disposal of the Government which pays him and he may be employed in any manner required by proper authority, without claim for additional remuneration, whether the services required of him are such as would ordinarily be remunerated from general revenues, from a local fund or from the funds of a body incorporated or not, which is wholly or substantially owned or controlled by the Government",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-11-"
+      ],
+      "slide_id": "E05-S003",
+      "narration": "F R 11. Unless in any case it be otherwise distinctly provided, the whole time of a Government servant is at the disposal of the Government which pays him and he may be employed in any manner required by proper authority, without claim for additional remuneration, whether the services required of him are such as would ordinarily be remunerated from general revenues, from a local fund or from the funds of a body incorporated or not, which is wholly or substantially owned or controlled by the Government",
+      "estimated_seconds": 39
+    },
+    {
+      "citation": "FR 12",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 12, printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-12"
+      ],
+      "slide_id": "E05-S004",
+      "narration": "Source-status note. F R 12. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 12-A",
+      "kind": "text",
+      "text": "Unless in any case it is otherwise provided in these rules, a Government servant on acquiring a lien on a post will cease to hold the lien previously acquired on any other post",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-12-A-"
+      ],
+      "slide_id": "E05-S005",
+      "narration": "F R 12-A. Unless in any case it is otherwise provided in these rules, a Government servant on acquiring a lien on a post will cease to hold the lien previously acquired on any other post",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 13",
+      "kind": "text",
+      "text": "A Government servant who has acquired lien on a post retains the lien on that post;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-13-"
+      ],
+      "slide_id": "E05-S006",
+      "narration": "F R 13. A Government servant who has acquired lien on a post retains the lien on that post;",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 13(a)",
+      "kind": "text",
+      "text": "while performing the duties of that post;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-13-a"
+      ],
+      "slide_id": "E05-S007",
+      "narration": "F R 13(a). while performing the duties of that post;",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 13(b)",
+      "kind": "text",
+      "text": "while on foreign service, or holding a temporary post, or officiating in another post;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-13-b"
+      ],
+      "slide_id": "E05-S008",
+      "narration": "F R 13(b). while on foreign service, or holding a temporary post, or officiating in another post;",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 13(c)",
+      "kind": "text",
+      "text": "during joining time on transfer to another post, unless he is transferred along with his title to a post on lower pay, in which case his lien is transferred to the new post from the date on which he is relieved of his duties in the earlier post;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-13-c"
+      ],
+      "slide_id": "E05-S009",
+      "narration": "F R 13(c). during joining time on transfer to another post, unless he is transferred along with his title to a post on lower pay, in which case his lien is transferred to the new post from the date on which he is relieved of his duties in the earlier post;",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "FR 13(d)",
+      "kind": "text",
+      "text": "while on leave; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-13-d"
+      ],
+      "slide_id": "E05-S010",
+      "narration": "F R 13(d). while on leave; and",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 13(e)",
+      "kind": "text",
+      "text": "while under suspension",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-13-e"
+      ],
+      "slide_id": "E05-S011",
+      "narration": "F R 13(e). while under suspension",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 13(e) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that no lien of a Government servant shall be retained:",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-13-e-proviso-1"
+      ],
+      "slide_id": "E05-S012",
+      "narration": "F R 13(e), proviso 1. Provided that no lien of a Government servant shall be retained:",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 13(e)(i)",
+      "kind": "text",
+      "text": "Where a Government servant has proceeded on immediate absorption basis to a post or service outside his service/cadre/post in the Government from the date of absorption; and,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-13-e-i"
+      ],
+      "slide_id": "E05-S013",
+      "narration": "F R 13(e)(i). Where a Government servant has proceeded on immediate absorption basis to a post or service outside his service/cadre/post in the Government from the date of absorption; and,",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 13(e)(ii)",
+      "kind": "text",
+      "text": "On foreign service/deputation beyond the maximum limit admissible under the orders of the Government issued from time to time",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-13-e-ii"
+      ],
+      "slide_id": "E05-S014",
+      "narration": "F R 13(e)(ii). On foreign service/deputation beyond the maximum limit admissible under the orders of the Government issued from time to time",
+      "estimated_seconds": 10
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E05-A01",
+      "file": "audio/01.wav",
+      "text": "F R 10. Except as provided by this rule, no person may be appointed In India to a post in Government service without a medical certificate of health. The Central Government may make rules prescribing the form in which medical\n\nF R 10, continuation 2. certificates should be prepared, and the particular medical or other officers by whom they should be signed. It may, in individual cases, dispense with the production of a certificate, and may by general orders exempt any specified class of Government servants from the operation of this rule\n\nF R 11. Unless in any case it be otherwise distinctly provided, the whole time of a Government servant is at the disposal of the Government which pays him and he may be employed in any manner required by proper authority, without claim for additional remuneration, whether the services required of him are such as would ordinarily be remunerated from general revenues, from a local fund or from the funds of a body incorporated or not, which is wholly or substantially owned or controlled by the Government\n\nSource-status note. F R 12. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E05-S001",
+        "E05-S002",
+        "E05-S003",
+        "E05-S004"
+      ],
+      "status": "pending",
+      "character_count": 1181
+    },
+    {
+      "clip_id": "E05-A02",
+      "file": "audio/02.wav",
+      "text": "F R 12-A. Unless in any case it is otherwise provided in these rules, a Government servant on acquiring a lien on a post will cease to hold the lien previously acquired on any other post\n\nF R 13. A Government servant who has acquired lien on a post retains the lien on that post;\n\nF R 13(a). while performing the duties of that post;\n\nF R 13(b). while on foreign service, or holding a temporary post, or officiating in another post;\n\nF R 13(c). during joining time on transfer to another post, unless he is transferred along with his title to a post on lower pay, in which case his lien is transferred to the new post from the date on which he is relieved of his duties in the earlier post;\n\nF R 13(d). while on leave; and\n\nF R 13(e). while under suspension\n\nF R 13(e), proviso 1. Provided that no lien of a Government servant shall be retained:\n\nF R 13(e)(i). Where a Government servant has proceeded on immediate absorption basis to a post or service outside his service/cadre/post in the Government from the date of absorption; and,\n\nF R 13(e)(ii). On foreign service/deputation beyond the maximum limit admissible under the orders of the Government issued from time to time",
+      "slide_ids": [
+        "E05-S005",
+        "E05-S006",
+        "E05-S007",
+        "E05-S008",
+        "E05-S009",
+        "E05-S010",
+        "E05-S011",
+        "E05-S012",
+        "E05-S013",
+        "E05-S014"
+      ],
+      "status": "pending",
+      "character_count": 1177
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E05-Q1",
+      "type": "short_answer",
+      "citation": "FR 10",
+      "question": "What does FR 10 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Except as provided by this rule, no person may be appointed In India to a post in Government service without a medical certificate of health. The Central Government may make rules prescribing the form in which medical",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.5",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E05-Q2",
+      "type": "short_answer",
+      "citation": "FR 10 — continuation 2",
+      "question": "What does FR 10 — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "certificates should be prepared, and the particular medical or other officers by whom they should be signed. It may, in individual cases, dispense with the production of a certificate, and may by general orders exempt any specified class of Government servants from the operation of this rule",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.5",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E05-Q3",
+      "type": "short_answer",
+      "citation": "FR 11",
+      "question": "What does FR 11 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Unless in any case it be otherwise distinctly provided, the whole time of a Government servant is at the disposal of the Government which pays him and he may be employed in any manner required by proper authority, without claim for additional remuneration, whether the services required of him are such as would ordinarily be remunerated from general revenues, from a local fund or from the funds of a body incorporated or not, which is wholly or substantially owned or controlled by the Government",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E05-Q4",
+      "type": "short_answer",
+      "citation": "FR 12-A",
+      "question": "What does FR 12-A provide? Answer with the operative rule and any condition.",
+      "model_answer": "Unless in any case it is otherwise provided in these rules, a Government servant on acquiring a lien on a post will cease to hold the lien previously acquired on any other post",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E05-Q5",
+      "type": "short_answer",
+      "citation": "FR 13",
+      "question": "What does FR 13 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant who has acquired lien on a post retains the lien on that post;",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 2,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

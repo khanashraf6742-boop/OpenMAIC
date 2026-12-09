@@ -1,0 +1,859 @@
+{
+  "episode_id": "E32",
+  "title": "SR 33–48-E: rail, steamer, road and air mileage",
+  "objectives": "Apply mode-specific fare limits, through booking, air authorization and return-ticket rules.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 32,
+  "audio_clip_count": 6,
+  "estimated_seconds": 540,
+  "narration_words": 1214,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 32,
+  "inventory_segment_ids": [
+    "SR-33-",
+    "SR-34-",
+    "SR-34--cont-2",
+    "SR-35-",
+    "SR-36-",
+    "SR-37",
+    "SR-38-",
+    "SR-39",
+    "SR-40-",
+    "SR-40--cont-2",
+    "SR-41-",
+    "SR-41--note-1",
+    "SR-41--note-2",
+    "SR-41--note-3",
+    "SR-42-",
+    "SR-43-",
+    "SR-44-",
+    "SR-45-",
+    "SR-46-",
+    "SR-46--cont-2",
+    "SR-46--note-1",
+    "SR-46--note-2",
+    "SR-47-",
+    "SR-48-",
+    "SR-48-A-",
+    "SR-48-B-",
+    "SR-48-C-i",
+    "SR-48-C-ii",
+    "SR-48-C-ii-proviso-1",
+    "SR-48-C-ii-note-1",
+    "SR-48-D-",
+    "SR-48-E-"
+  ],
+  "slides": [
+    {
+      "citation": "SR 33",
+      "kind": "text",
+      "text": "Mileage allowance is differently calculated, as shown in the following rules, according as the journey is, or could be, made by Railway, by sea or river steamer or by road",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.10",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-33-"
+      ],
+      "slide_id": "E32-S001",
+      "narration": "S R 33. Mileage allowance is differently calculated, as shown in the following rules, according as the journey is, or could be, made by Railway, by sea or river steamer or by road",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 34",
+      "kind": "text",
+      "text": "For the purpose of calculating mileage allowance, Government servants when travelling by Railways are considered to be entitled to class of accommodation according to his/her entitled scale of pay.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-34-"
+      ],
+      "slide_id": "E32-S002",
+      "narration": "S R 34. For the purpose of calculating mileage allowance, Government servants when travelling by Railways are considered to be entitled to class of accommodation according to his/her entitled scale of pay.",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 34 — continuation 2",
+      "kind": "text",
+      "text": "[Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-34--cont-2"
+      ],
+      "slide_id": "E32-S003",
+      "narration": "S R 34, continuation 2. [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 35",
+      "kind": "text",
+      "text": "A competent authority may, for special reasons which should be recorded, declare any particular Government servant or class of Government servants to be entitled to accommodation of a higher class than that prescribed for his grade in rule 34",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-35-"
+      ],
+      "slide_id": "E32-S004",
+      "narration": "S R 35. A competent authority may, for special reasons which should be recorded, declare any particular Government servant or class of Government servants to be entitled to accommodation of a higher class than that prescribed for his grade in rule 34",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "SR 36",
+      "kind": "text",
+      "text": "Except in the case of journeys on transfer, the mileage allowance admissible to a Government servant in respect of a journey by rail, is a single fare of the class of accommodation actually used but not exceeding the fare of the class to which he is entitled, plus an allowance for incidental expenses",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-36-"
+      ],
+      "slide_id": "E32-S005",
+      "narration": "S R 36. Except in the case of journeys on transfer, the mileage allowance admissible to a Government servant in respect of a journey by rail, is a single fare of the class of accommodation actually used but not exceeding the fare of the class to which he is entitled, plus an allowance for incidental expenses",
+      "estimated_seconds": 25
+    },
+    {
+      "citation": "SR 37",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 37, printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-37"
+      ],
+      "slide_id": "E32-S006",
+      "narration": "Source-status note. S R 37. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 38",
+      "kind": "text",
+      "text": "When through booking involves the payment, for part of a journey, of rates for accommodation of a class higher than that to which the Government servant concerned is entitled, the Government servant may draw a single Railway fare for the whole journey at the rate at which he is actually required to pay for the through booking, plus an allowance for incidental expenses at the rates prescribed in SR 36",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-38-"
+      ],
+      "slide_id": "E32-S007",
+      "narration": "S R 38. When through booking involves the payment, for part of a journey, of rates for accommodation of a class higher than that to which the Government servant concerned is entitled, the Government servant may draw a single Railway fare for the whole journey at the rate at which he is actually required to pay for the through booking, plus an allowance for incidental expenses at the rates prescribed in SR 36",
+      "estimated_seconds": 32
+    },
+    {
+      "citation": "SR 39",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 39, printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-39"
+      ],
+      "slide_id": "E32-S008",
+      "narration": "Source-status note. S R 39. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 40",
+      "kind": "text",
+      "text": "For the purpose of calculating mileage allowance, Government servants are considered to be entitled to class of accommodation according to his/her entitled scale of pay.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-40-"
+      ],
+      "slide_id": "E32-S009",
+      "narration": "S R 40. For the purpose of calculating mileage allowance, Government servants are considered to be entitled to class of accommodation according to his/her entitled scale of pay.",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 40 — continuation 2",
+      "kind": "text",
+      "text": "[Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-40--cont-2"
+      ],
+      "slide_id": "E32-S010",
+      "narration": "S R 40, continuation 2. [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 41",
+      "kind": "text",
+      "text": "Except in the case of journeys on transfer, the mileage allowance admissible to a Government servant in respect of journeys by Sea or River Steamer is a single fare of the class of accommodation actually used but not exceeding the fare of the class to which he is entitled, plus an allowance for incidental expenses.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-41-"
+      ],
+      "slide_id": "E32-S011",
+      "narration": "S R 41. Except in the case of journeys on transfer, the mileage allowance admissible to a Government servant in respect of journeys by Sea or River Steamer is a single fare of the class of accommodation actually used but not exceeding the fare of the class to which he is entitled, plus an allowance for incidental expenses.",
+      "estimated_seconds": 26
+    },
+    {
+      "citation": "SR 41 — note 1",
+      "kind": "note",
+      "text": "Note-1: Not printed.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-41--note-1"
+      ],
+      "slide_id": "E32-S012",
+      "narration": "S R 41, note 1. Note-1: Not printed.",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 41 — note 2",
+      "kind": "note",
+      "text": "Note-2: In case where the steamer company has two rates of fare, one inclusive and one exclusive of diet, the word \"fare\" should be held to mean the fare exclusive of diet.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-41--note-2"
+      ],
+      "slide_id": "E32-S013",
+      "narration": "S R 41, note 2. Note-2: In case where the steamer company has two rates of fare, one inclusive and one exclusive of diet, the word \"fare\" should be held to mean the fare exclusive of diet.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 41 — note 3",
+      "kind": "note",
+      "text": "Note-3: In cases where a particular class has two or more rates, the term 'entitled class' should be held to mean lower or lowest rate of the entitled class",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-41--note-3"
+      ],
+      "slide_id": "E32-S014",
+      "narration": "S R 41, note 3. Note-3: In cases where a particular class has two or more rates, the term 'entitled class' should be held to mean lower or lowest rate of the entitled class",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 42",
+      "kind": "text",
+      "text": "In cases of doubt or in which, owing to the arrangement of classes on a steamer, the provisions of Rule 40 if strictly construed involve hardship, a Competent Authority may decide, for journeys generally or for particular journeys, to what class of accommodation a Government servant is entitled; and whether, if a concession is sanctioned, he should be granted the full allowance admissible for the higher class in which he is permitted to travel",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-42-"
+      ],
+      "slide_id": "E32-S015",
+      "narration": "S R 42. In cases of doubt or in which, owing to the arrangement of classes on a steamer, the provisions of Rule 40 if strictly construed involve hardship, a Competent Authority may decide, for journeys generally or for particular journeys, to what class of accommodation a Government servant is entitled; and whether, if a concession is sanctioned, he should be granted the full allowance admissible for the higher class in which he is permitted to travel",
+      "estimated_seconds": 34
+    },
+    {
+      "citation": "SR 43",
+      "kind": "text",
+      "text": "The rules in this sub section apply to Government servants who cross a river or arm of the sea by steamer in the course of a journey, unless such crossing occurs during a Railway journey and the charge for it is included in the Railway fare. In the latter case, the crossing is treated as part of the Railway journey",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-43-"
+      ],
+      "slide_id": "E32-S016",
+      "narration": "S R 43. The rules in this sub section apply to Government servants who cross a river or arm of the sea by steamer in the course of a journey, unless such crossing occurs during a Railway journey and the charge for it is included in the Railway fare. In the latter case, the crossing is treated as part of the Railway journey",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 44",
+      "kind": "text",
+      "text": "If suitable accommodation on a Government vessel is offered to a Government servant, he is entitled to travelling allowance under Rule 180 and not to mileage allowance. It is not open to him to refuse to accept such accommodation and to draw mileage allowance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-44-"
+      ],
+      "slide_id": "E32-S017",
+      "narration": "S R 44. If suitable accommodation on a Government vessel is offered to a Government servant, he is entitled to travelling allowance under Rule 180 and not to mileage allowance. It is not open to him to refuse to accept such accommodation and to draw mileage allowance",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 45",
+      "kind": "text",
+      "text": "For the purpose of these rules, travelling by road includes travelling by sea or river in a steam launch or any vessel other than a steamer by travelling by canal",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-45-"
+      ],
+      "slide_id": "E32-S018",
+      "narration": "S R 45. For the purpose of these rules, travelling by road includes travelling by sea or river in a steam launch or any vessel other than a steamer by travelling by canal",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 46",
+      "kind": "text",
+      "text": "For journeys by road, mileage allowance is admissible at the following rates for each kilometer traveled – Not printed.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-46-"
+      ],
+      "slide_id": "E32-S019",
+      "narration": "S R 46. For journeys by road, mileage allowance is admissible at the following rates for each kilometer traveled – Not printed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 46 — continuation 2",
+      "kind": "text",
+      "text": "[Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-46--cont-2"
+      ],
+      "slide_id": "E32-S020",
+      "narration": "S R 46, continuation 2. [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 46 — note 1",
+      "kind": "note",
+      "text": "Note-1: When two or more Government servants travel in a conveyance belonging to one of them, the owner may draw travelling allowance as if he traveled alone and the other Government servant or servants may draw travelling allowance as admissible under Rule 182, even if he or they meet(s) some portion of the cost of propulsion of the conveyance.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-46--note-1"
+      ],
+      "slide_id": "E32-S021",
+      "narration": "S R 46, note 1. Note-1: When two or more Government servants travel in a conveyance belonging to one of them, the owner may draw travelling allowance as if he traveled alone and the other Government servant or servants may draw travelling allowance as admissible under Rule 182, even if he or they meet(s) some portion of the cost of propulsion of the conveyance.",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 46 — note 2",
+      "kind": "note",
+      "text": "Note-2: Not printed",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-46--note-2"
+      ],
+      "slide_id": "E32-S022",
+      "narration": "S R 46, note 2. Note-2: Not printed",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 47",
+      "kind": "text",
+      "text": "A Competent Authority may, for special reasons to be recorded, allow to a particular Government servant or class of Government servants mileage allowance at a higher rate than is prescribed in Rule 46",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-47-"
+      ],
+      "slide_id": "E32-S023",
+      "narration": "S R 47. A Competent Authority may, for special reasons to be recorded, allow to a particular Government servant or class of Government servants mileage allowance at a higher rate than is prescribed in Rule 46",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 48",
+      "kind": "text",
+      "text": "In calculating mileage allowance for journeys by road, fractions of a kilometer should be omitted from the total of a bill for any one journey but not from the various items which make up the bill",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-48-"
+      ],
+      "slide_id": "E32-S024",
+      "narration": "S R 48. In calculating mileage allowance for journeys by road, fractions of a kilometer should be omitted from the total of a bill for any one journey but not from the various items which make up the bill",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 48-A",
+      "kind": "text",
+      "text": "For purpose of the rules in this sub-section, travel by air means journeys performed only in the machines of public air transport companies regularly plying for hire. Journey by private airlines, is however, permitted, in cases where the station to which a Government servant has to go on official duty is not connected at all by Indian Airlines/Vayudoot",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-48-A-"
+      ],
+      "slide_id": "E32-S025",
+      "narration": "S R 48-A. For purpose of the rules in this sub-section, travel by air means journeys performed only in the machines of public air transport companies regularly plying for hire. Journey by private airlines, is however, permitted, in cases where the station to which a Government servant has to go on official duty is not connected at all by Indian Airlines/Vayudoot",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "SR 48-B",
+      "kind": "text",
+      "text": "Travel by air is permissible on tour or on transfer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-48-B-"
+      ],
+      "slide_id": "E32-S026",
+      "narration": "S R 48-B. Travel by air is permissible on tour or on transfer",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 48-C(i)",
+      "kind": "text",
+      "text": "A Government servant of the first grade authorized to travel by air on tour is entitled to mileage allowance equal to one standard air fare for the journey",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.13",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-48-C-i"
+      ],
+      "slide_id": "E32-S027",
+      "narration": "S R 48-C(i). A Government servant of the first grade authorized to travel by air on tour is entitled to mileage allowance equal to one standard air fare for the journey",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 48-C(ii)",
+      "kind": "text",
+      "text": "A Government servant of a grade lower than the first authorized totravel, by air on tour is entitled to one standard air fare for the journey.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.13",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-48-C-ii"
+      ],
+      "slide_id": "E32-S028",
+      "narration": "S R 48-C(ii). A Government servant of a grade lower than the first authorized totravel, by air on tour is entitled to one standard air fare for the journey.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 48-C(ii) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that is at either end of the journey by air, a Government servant has to perform a connected journey by rail, road, or steamer, he may draw the mileage allowance admissible for such journeys",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.13",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-48-C-ii-proviso-1"
+      ],
+      "slide_id": "E32-S029",
+      "narration": "S R 48-C(ii), proviso 1. Provided that is at either end of the journey by air, a Government servant has to perform a connected journey by rail, road, or steamer, he may draw the mileage allowance admissible for such journeys",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 48-C(ii) — note 1",
+      "kind": "note",
+      "text": "Note-1: Standard air fare means actual single journey air fare payable for the service by which the journey is performed",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.13",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-48-C-ii-note-1"
+      ],
+      "slide_id": "E32-S030",
+      "narration": "S R 48-C(ii), note 1. Note-1: Standard air fare means actual single journey air fare payable for the service by which the journey is performed",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 48-D",
+      "kind": "text",
+      "text": "A Government servant who is not authorized to travel by air but who performs a journey by air on tour can draw only the mileage allowance to which he would have been entitled, if he had traveled by rail, road or steamer or the mileage allowance as calculated under SR 48-C, whichever is less",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.13",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-48-D-"
+      ],
+      "slide_id": "E32-S031",
+      "narration": "S R 48-D. A Government servant who is not authorized to travel by air but who performs a journey by air on tour can draw only the mileage allowance to which he would have been entitled, if he had traveled by rail, road or steamer or the mileage allowance as calculated under SR 48-C, whichever is less",
+      "estimated_seconds": 25
+    },
+    {
+      "citation": "SR 48-E",
+      "kind": "text",
+      "text": "If available, return tickets at reduced rates should always be purchased when an officer expects to perform the return journey by air within the period during which a return ticket is available. The mileage allowance by the forward and the return journeys when such return tickets are available, will, however, be the actual cost of the return ticket plus an allowance for incidental expenses calculated under SR 48-C as for a single journey each way",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.13",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-48-E-"
+      ],
+      "slide_id": "E32-S032",
+      "narration": "S R 48-E. If available, return tickets at reduced rates should always be purchased when an officer expects to perform the return journey by air within the period during which a return ticket is available. The mileage allowance by the forward and the return journeys when such return tickets are available, will, however, be the actual cost of the return ticket plus an allowance for incidental expenses calculated under SR 48-C as for a single journey each way",
+      "estimated_seconds": 35
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E32-A01",
+      "file": "audio/01.wav",
+      "text": "S R 33. Mileage allowance is differently calculated, as shown in the following rules, according as the journey is, or could be, made by Railway, by sea or river steamer or by road\n\nS R 34. For the purpose of calculating mileage allowance, Government servants when travelling by Railways are considered to be entitled to class of accommodation according to his/her entitled scale of pay.\n\nS R 34, continuation 2. [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]\n\nS R 35. A competent authority may, for special reasons which should be recorded, declare any particular Government servant or class of Government servants to be entitled to accommodation of a higher class than that prescribed for his grade in rule 34\n\nS R 36. Except in the case of journeys on transfer, the mileage allowance admissible to a Government servant in respect of a journey by rail, is a single fare of the class of accommodation actually used but not exceeding the fare of the class to which he is entitled, plus an allowance for incidental expenses\n\nSource-status note. S R 37. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E32-S001",
+        "E32-S002",
+        "E32-S003",
+        "E32-S004",
+        "E32-S005",
+        "E32-S006"
+      ],
+      "status": "pending",
+      "character_count": 1171
+    },
+    {
+      "clip_id": "E32-A02",
+      "file": "audio/02.wav",
+      "text": "S R 38. When through booking involves the payment, for part of a journey, of rates for accommodation of a class higher than that to which the Government servant concerned is entitled, the Government servant may draw a single Railway fare for the whole journey at the rate at which he is actually required to pay for the through booking, plus an allowance for incidental expenses at the rates prescribed in SR 36\n\nSource-status note. S R 39. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 40. For the purpose of calculating mileage allowance, Government servants are considered to be entitled to class of accommodation according to his/her entitled scale of pay.\n\nS R 40, continuation 2. [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]\n\nS R 41. Except in the case of journeys on transfer, the mileage allowance admissible to a Government servant in respect of journeys by Sea or River Steamer is a single fare of the class of accommodation actually used but not exceeding the fare of the class to which he is entitled, plus an allowance for incidental expenses.\n\nS R 41, note 1. Note-1: Not printed.",
+      "slide_ids": [
+        "E32-S007",
+        "E32-S008",
+        "E32-S009",
+        "E32-S010",
+        "E32-S011",
+        "E32-S012"
+      ],
+      "status": "pending",
+      "character_count": 1176
+    },
+    {
+      "clip_id": "E32-A03",
+      "file": "audio/03.wav",
+      "text": "S R 41, note 2. Note-2: In case where the steamer company has two rates of fare, one inclusive and one exclusive of diet, the word \"fare\" should be held to mean the fare exclusive of diet.\n\nS R 41, note 3. Note-3: In cases where a particular class has two or more rates, the term 'entitled class' should be held to mean lower or lowest rate of the entitled class\n\nS R 42. In cases of doubt or in which, owing to the arrangement of classes on a steamer, the provisions of Rule 40 if strictly construed involve hardship, a Competent Authority may decide, for journeys generally or for particular journeys, to what class of accommodation a Government servant is entitled; and whether, if a concession is sanctioned, he should be granted the full allowance admissible for the higher class in which he is permitted to travel\n\nS R 43. The rules in this sub section apply to Government servants who cross a river or arm of the sea by steamer in the course of a journey, unless such crossing occurs during a Railway journey and the charge for it is included in the Railway fare. In the latter case, the crossing is treated as part of the Railway journey",
+      "slide_ids": [
+        "E32-S013",
+        "E32-S014",
+        "E32-S015",
+        "E32-S016"
+      ],
+      "status": "pending",
+      "character_count": 1145
+    },
+    {
+      "clip_id": "E32-A04",
+      "file": "audio/04.wav",
+      "text": "S R 44. If suitable accommodation on a Government vessel is offered to a Government servant, he is entitled to travelling allowance under Rule 180 and not to mileage allowance. It is not open to him to refuse to accept such accommodation and to draw mileage allowance\n\nS R 45. For the purpose of these rules, travelling by road includes travelling by sea or river in a steam launch or any vessel other than a steamer by travelling by canal\n\nS R 46. For journeys by road, mileage allowance is admissible at the following rates for each kilometer traveled – Not printed.\n\nS R 46, continuation 2. [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]\n\nS R 46, note 1. Note-1: When two or more Government servants travel in a conveyance belonging to one of them, the owner may draw travelling allowance as if he traveled alone and the other Government servant or servants may draw travelling allowance as admissible under Rule 182, even if he or they meet(s) some portion of the cost of propulsion of the conveyance.\n\nS R 46, note 2. Note-2: Not printed",
+      "slide_ids": [
+        "E32-S017",
+        "E32-S018",
+        "E32-S019",
+        "E32-S020",
+        "E32-S021",
+        "E32-S022"
+      ],
+      "status": "pending",
+      "character_count": 1058
+    },
+    {
+      "clip_id": "E32-A05",
+      "file": "audio/05.wav",
+      "text": "S R 47. A Competent Authority may, for special reasons to be recorded, allow to a particular Government servant or class of Government servants mileage allowance at a higher rate than is prescribed in Rule 46\n\nS R 48. In calculating mileage allowance for journeys by road, fractions of a kilometer should be omitted from the total of a bill for any one journey but not from the various items which make up the bill\n\nS R 48-A. For purpose of the rules in this sub-section, travel by air means journeys performed only in the machines of public air transport companies regularly plying for hire. Journey by private airlines, is however, permitted, in cases where the station to which a Government servant has to go on official duty is not connected at all by Indian Airlines/Vayudoot\n\nS R 48-B. Travel by air is permissible on tour or on transfer\n\nS R 48-C(i). A Government servant of the first grade authorized to travel by air on tour is entitled to mileage allowance equal to one standard air fare for the journey\n\nS R 48-C(ii). A Government servant of a grade lower than the first authorized totravel, by air on tour is entitled to one standard air fare for the journey.",
+      "slide_ids": [
+        "E32-S023",
+        "E32-S024",
+        "E32-S025",
+        "E32-S026",
+        "E32-S027",
+        "E32-S028"
+      ],
+      "status": "pending",
+      "character_count": 1171
+    },
+    {
+      "clip_id": "E32-A06",
+      "file": "audio/06.wav",
+      "text": "S R 48-C(ii), proviso 1. Provided that is at either end of the journey by air, a Government servant has to perform a connected journey by rail, road, or steamer, he may draw the mileage allowance admissible for such journeys\n\nS R 48-C(ii), note 1. Note-1: Standard air fare means actual single journey air fare payable for the service by which the journey is performed\n\nS R 48-D. A Government servant who is not authorized to travel by air but who performs a journey by air on tour can draw only the mileage allowance to which he would have been entitled, if he had traveled by rail, road or steamer or the mileage allowance as calculated under SR 48-C, whichever is less\n\nS R 48-E. If available, return tickets at reduced rates should always be purchased when an officer expects to perform the return journey by air within the period during which a return ticket is available. The mileage allowance by the forward and the return journeys when such return tickets are available, will, however, be the actual cost of the return ticket plus an allowance for incidental expenses calculated under SR 48-C as for a single journey each way",
+      "slide_ids": [
+        "E32-S029",
+        "E32-S030",
+        "E32-S031",
+        "E32-S032"
+      ],
+      "status": "pending",
+      "character_count": 1133
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E32-Q1",
+      "type": "short_answer",
+      "citation": "SR 33",
+      "question": "What does SR 33 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Mileage allowance is differently calculated, as shown in the following rules, according as the journey is, or could be, made by Railway, by sea or river steamer or by road",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.10",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E32-Q2",
+      "type": "short_answer",
+      "citation": "SR 34",
+      "question": "What does SR 34 provide? Answer with the operative rule and any condition.",
+      "model_answer": "For the purpose of calculating mileage allowance, Government servants when travelling by Railways are considered to be entitled to class of accommodation according to his/her entitled scale of pay.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E32-Q3",
+      "type": "short_answer",
+      "citation": "SR 35",
+      "question": "What does SR 35 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A competent authority may, for special reasons which should be recorded, declare any particular Government servant or class of Government servants to be entitled to accommodation of a higher class than that prescribed for his grade in rule 34",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E32-Q4",
+      "type": "short_answer",
+      "citation": "SR 36",
+      "question": "What does SR 36 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Except in the case of journeys on transfer, the mileage allowance admissible to a Government servant in respect of a journey by rail, is a single fare of the class of accommodation actually used but not exceeding the fare of the class to which he is entitled, plus an allowance for incidental expenses",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E32-Q5",
+      "type": "short_answer",
+      "citation": "SR 38",
+      "question": "What does SR 38 provide? Answer with the operative rule and any condition.",
+      "model_answer": "When through booking involves the payment, for part of a journey, of rates for accommodation of a class higher than that to which the Government servant concerned is entitled, the Government servant may draw a single Railway fare for the whole journey at the rate at which he is actually required to pay for the through booking, plus an allowance for incidental expenses at the rates prescribed in SR 36",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.11",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 6,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

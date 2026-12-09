@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E34-Q1",
+    "type": "short_answer",
+    "citation": "SR 66(a)",
+    "question": "What does SR 66(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "A competent authority may prescribe the scale of Government tents to be supplied to any Government servant or class of Government servants for office or, if it thinks fit, for personal use",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.15",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E34-Q2",
+    "type": "short_answer",
+    "citation": "SR 66(b)",
+    "question": "What does SR 66(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "When such tents are used by a Government servant on tour for office purposes only, they may be carried at Government expense. When used partly for office and partly for private purposes, the Government servant must, except as provided in Rule 81, pay half the cost of carriage. When used wholly for private purposes, the Government servant must, except as provided in Rule 81, pay the entire cost of carriage",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.15",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E34-Q3",
+    "type": "short_answer",
+    "citation": "SR 67",
+    "question": "What does SR 67 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A permanent travelling allowance is intended to cover the cost of all journeys within the sphere of duty of the Government servant who draws it, and such Government servant may not draw any other travelling allowance in place of or in addition to permanent travelling allowance for such journey",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.15",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E34-Q4",
+    "type": "short_answer",
+    "citation": "SR 67(1)",
+    "question": "What does SR 67(1) provide? Answer with the operative rule and any condition.",
+    "model_answer": "a class of Government servants to which a Competent Authority may extend this concession may draw, in addition to permanent travelling allowance, single fare for a journey by rail, and",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.15",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E34-Q5",
+    "type": "short_answer",
+    "citation": "SR 67(2)",
+    "question": "What does SR 67(2) provide? Answer with the operative rule and any condition.",
+    "model_answer": "a Competent Authority may, by general or special order, permit a Government servant whose sphere of duty extends beyond the limits of a single district to draw, in addition to permanent travelling allowance, whenever his actual travelling expenses for a duly authorized journey by public conveyance exceed double the amount of his permanent travelling allowance for the period occupied in such journey, the difference between such double permanent travelling allowance and the mileage allowance calculated for the journey",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.15",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

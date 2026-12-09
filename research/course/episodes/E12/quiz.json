@@ -1,0 +1,62 @@
+[
+  {
+    "check_id": "E12-Q1",
+    "type": "short_answer",
+    "citation": "FR 37",
+    "question": "What does FR 37 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Personal Pay- Except when the authority sanctioning it orders otherwise, personal pay shall be reduced by any amounts by which the recipient's pay may be increased, and shall cease as Soon as his pay is increased by an amount equal to his personal pay",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.16",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E12-Q2",
+    "type": "short_answer",
+    "citation": "FR 39",
+    "question": "What does FR 39 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Pay of temporary posts - When a temporary post is created which may have to be filled by a person not already in Government service, the pay of the post shall be fixed with reference to the minimum that is necessary to secure the services of a person capable of discharging efficiently the duties of the post",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.16",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E12-Q3",
+    "type": "short_answer",
+    "citation": "FR 40 — continuation 2",
+    "question": "What does FR 40 — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "a person who is already a Government servant, its pay should be fixed by the",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.16",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E12-Q4",
+    "type": "short_answer",
+    "citation": "FR 40(b)",
+    "question": "What does FR 40(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "the existing pay of Government servants of a status sufficient to warrant their selection for the post",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.16",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

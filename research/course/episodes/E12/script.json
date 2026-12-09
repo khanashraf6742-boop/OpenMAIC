@@ -1,0 +1,89 @@
+{
+  "episode_id": "E12",
+  "title": "FR 37–40: temporary posts and source gaps",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E12-S001",
+      "citation": "FR 37",
+      "text": "Personal Pay- Except when the authority sanctioning it orders otherwise, personal pay shall be reduced by any amounts by which the recipient's pay may be increased, and shall cease as Soon as his pay is increased by an amount equal to his personal pay",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 21,
+      "warning": null
+    },
+    {
+      "slide_id": "E12-S002",
+      "citation": "FR 38",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E12-S003",
+      "citation": "FR 39",
+      "text": "Pay of temporary posts - When a temporary post is created which may have to be filled by a person not already in Government service, the pay of the post shall be fixed with reference to the minimum that is necessary to secure the services of a person capable of discharging efficiently the duties of the post",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 27,
+      "warning": null
+    },
+    {
+      "slide_id": "E12-S004",
+      "citation": "FR 40",
+      "text": "When a temporary post is created which will probably be filled by",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 7,
+      "warning": null
+    },
+    {
+      "slide_id": "E12-S005",
+      "citation": "FR 40 — continuation 2",
+      "text": "a person who is already a Government servant, its pay should be fixed by the",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 9,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E12-S006",
+      "citation": "FR 40 — continuation 3",
+      "text": "Central Government with due regard to",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 5,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E12-S007",
+      "citation": "FR 40(a)",
+      "text": "the character and responsibility of the works to be performed, and",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 6,
+      "warning": null
+    },
+    {
+      "slide_id": "E12-S008",
+      "citation": "FR 40(b)",
+      "text": "the existing pay of Government servants of a status sufficient to warrant their selection for the post",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 9,
+      "warning": null
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "episode_id": "E44",
+  "title": "SR 196–205: service books",
+  "objectives": "Maintain, attest, audit and annually display service books, including suspension and foreign-service entries.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 13,
+  "audio_clip_count": 4,
+  "estimated_seconds": 322,
+  "narration_words": 724,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 13,
+  "inventory_segment_ids": [
+    "SR-196-",
+    "SR-197-",
+    "SR-197-a",
+    "SR-197-b",
+    "SR-197-c",
+    "SR-198-",
+    "SR-199-",
+    "SR-200-",
+    "SR-201-",
+    "SR-202-",
+    "SR-203-",
+    "SR-204",
+    "SR-205"
+  ],
+  "slides": [
+    {
+      "citation": "SR 196",
+      "kind": "text",
+      "text": "A record of the services of a Gazetted Government servant will be kept by such Audit Officer and in such form as the Comptroller and Auditor-General may prescribe. [Rules made under F.R. 74 (a) (iv)]",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-196-"
+      ],
+      "slide_id": "E44-S001",
+      "narration": "S R 196. A record of the services of a Gazetted Government servant will be kept by such Audit Officer and in such form as the Comptroller and Auditor-General may prescribe. [Rules made under F.R. 74 (a) (iv)]",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 197",
+      "kind": "text",
+      "text": "A Service Book in such form as the Comptroller and Auditor-General may prescribe must be maintained for every non-Gazetted Government servant holding a substantive post on a permanent establishment or officiating in a post or holding a temporary post with the following exceptions:-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-197-"
+      ],
+      "slide_id": "E44-S002",
+      "narration": "S R 197. A Service Book in such form as the Comptroller and Auditor-General may prescribe must be maintained for every non-Gazetted Government servant holding a substantive post on a permanent establishment or officiating in a post or holding a temporary post with the following exceptions:-",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 197(a)",
+      "kind": "text",
+      "text": "Government servants the particulars of whose service are recorded in a history of services or a service register maintained by an Audit Officer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-197-a"
+      ],
+      "slide_id": "E44-S003",
+      "narration": "S R 197(a). Government servants the particulars of whose service are recorded in a history of services or a service register maintained by an Audit Officer",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 197(b)",
+      "kind": "text",
+      "text": "Government servants officiating in posts or holding temporary posts, who are recruited for purely temporary or officiating vacancies not likely to last for more than one year and are not eligible for permanent appointment",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-197-b"
+      ],
+      "slide_id": "E44-S004",
+      "narration": "S R 197(b). Government servants officiating in posts or holding temporary posts, who are recruited for purely temporary or officiating vacancies not likely to last for more than one year and are not eligible for permanent appointment",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 197(c)",
+      "kind": "text",
+      "text": "Permanent subordinate non-pensionable servants in State Railways, for whom a special form of record has been prescribed",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-197-c"
+      ],
+      "slide_id": "E44-S005",
+      "narration": "S R 197(c). Permanent subordinate non-pensionable servants in State Railways, for whom a special form of record has been prescribed",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "SR 198",
+      "kind": "text",
+      "text": "In all cases in which a Service Book is necessary under Rule 197, such a book shall be maintained for a Government servant from the date of his first appointment to Government service. It must be kept in the custody of the Head of the Office in which he is serving and transferred with him from office to office",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-198-"
+      ],
+      "slide_id": "E44-S006",
+      "narration": "S R 198. In all cases in which a Service Book is necessary under Rule 197, such a book shall be maintained for a Government servant from the date of his first appointment to Government service. It must be kept in the custody of the Head of the Office in which he is serving and transferred with him from office to office",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 199",
+      "kind": "text",
+      "text": "Every step in a Government servant's official life must be recorded in his Service Book and each entry must be attested by the Head of his Office, or, if he himself is the Head of an Office, by his immediate superior. The Head of the Office must see that all entries are duly made and attested and that the book contains no erasure or overwriting, all corrections being neatly made and properly attested",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-199-"
+      ],
+      "slide_id": "E44-S007",
+      "narration": "S R 199. Every step in a Government servant's official life must be recorded in his Service Book and each entry must be attested by the Head of his Office, or, if he himself is the Head of an Office, by his immediate superior. The Head of the Office must see that all entries are duly made and attested and that the book contains no erasure or overwriting, all corrections being neatly made and properly attested",
+      "estimated_seconds": 34
+    },
+    {
+      "citation": "SR 200",
+      "kind": "text",
+      "text": "Every period of suspension from employment and every other interruption of service must be noted, with full details of its duration, in an entry made across the page of the Service Book and must be attested by the Attesting Officer. It is the duty of the Attesting Officer to see that such entries are promptly made",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.43",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-200-"
+      ],
+      "slide_id": "E44-S008",
+      "narration": "S R 200. Every period of suspension from employment and every other interruption of service must be noted, with full details of its duration, in an entry made across the page of the Service Book and must be attested by the Attesting Officer. It is the duty of the Attesting Officer to see that such entries are promptly made",
+      "estimated_seconds": 26
+    },
+    {
+      "citation": "SR 201",
+      "kind": "text",
+      "text": "Personal certificates of character must not, unless the Head of the Department so directs, be entered in a Service Book but, if a Government servant is reduced to a lower substantive post, the reason of the reduction must be briefly shown",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.43",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-201-"
+      ],
+      "slide_id": "E44-S009",
+      "narration": "S R 201. Personal certificates of character must not, unless the Head of the Department so directs, be entered in a Service Book but, if a Government servant is reduced to a lower substantive post, the reason of the reduction must be briefly shown",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 202",
+      "kind": "text",
+      "text": "It shall be the duty of every Head of Office to initiate action to show the Service Books to the Government servants under his administrative control every year and to obtain their signature therein in token of their having inspected the Service Books. A certificate to the effect that he has done so in respect to the preceding financial year should be submitted by him to his next superior officer by the end of every September. The Government servants shall inter alia ensure before affixing their signature that their services have been duly verified and certified as such. In the case of a Government servant on foreign service, his signature shall be obtained in his Service Book after the Audit Officer has made therein necessary entries connected with his foreign service",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.43",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-202-"
+      ],
+      "slide_id": "E44-S010",
+      "narration": "S R 202. It shall be the duty of every Head of Office to initiate action to show the Service Books to the Government servants under his administrative control every year and to obtain their signature therein in token of their having inspected the Service Books. A certificate to the effect that he has done so in respect to the preceding financial year should be submitted by him to his next superior officer by the end of every September. The Government servants shall inter alia ensure before affixing their signature that their services have been duly verified and certified as such. In the case of a Government servant on foreign service, his signature shall be obtained in his Service Book after the Audit Officer has made therein necessary entries connected with his foreign service",
+      "estimated_seconds": 60
+    },
+    {
+      "citation": "SR 203",
+      "kind": "text",
+      "text": "If a Government servant is transferred to foreign service, the Head of his Office or Department must send his Service Book to the Audit Officer. The Audit Officer will return it after noting in it, under his signature, the order sanctioning the transfer, the effect of the transfer in regard to leave admissible during foreign service and any other particulars which he may consider to be necessary. On the Government servant's re-transfer to Government service, his ServiceBook must again be sent to the Audit Officer, who will then note in it, over his signature, all necessary particulars connected with the foreign service including the fact of recovery of leave and pension contributions. No entry relating to the time spent in foreign service may be attested by any authority other than the Audit Officer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.43",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-203-"
+      ],
+      "slide_id": "E44-S011",
+      "narration": "S R 203. If a Government servant is transferred to foreign service, the Head of his Office or Department must send his Service Book to the Audit Officer. The Audit Officer will return it after noting in it, under his signature, the order sanctioning the transfer, the effect of the transfer in regard to leave admissible during foreign service and any other particulars which he may consider to be necessary. On the Government servant's re-transfer to Government service, his ServiceBook must again be sent to the Audit Officer, who will then note in it, over his signature, all necessary particulars connected with the foreign service including the fact of recovery of leave and pension contributions. No entry relating to the time spent in foreign service may be attested by any authority other than the Audit Officer",
+      "estimated_seconds": 60
+    },
+    {
+      "citation": "SR 204",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 204, printed p.43",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-204"
+      ],
+      "slide_id": "E44-S012",
+      "narration": "Source-status note. S R 204. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 205",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 205, printed p.43",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-205"
+      ],
+      "slide_id": "E44-S013",
+      "narration": "Source-status note. S R 205. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E44-A01",
+      "file": "audio/01.wav",
+      "text": "S R 196. A record of the services of a Gazetted Government servant will be kept by such Audit Officer and in such form as the Comptroller and Auditor-General may prescribe. [Rules made under F.R. 74 (a) (iv)]\n\nS R 197. A Service Book in such form as the Comptroller and Auditor-General may prescribe must be maintained for every non-Gazetted Government servant holding a substantive post on a permanent establishment or officiating in a post or holding a temporary post with the following exceptions:-\n\nS R 197(a). Government servants the particulars of whose service are recorded in a history of services or a service register maintained by an Audit Officer\n\nS R 197(b). Government servants officiating in posts or holding temporary posts, who are recruited for purely temporary or officiating vacancies not likely to last for more than one year and are not eligible for permanent appointment\n\nS R 197(c). Permanent subordinate non-pensionable servants in State Railways, for whom a special form of record has been prescribed",
+      "slide_ids": [
+        "E44-S001",
+        "E44-S002",
+        "E44-S003",
+        "E44-S004",
+        "E44-S005"
+      ],
+      "status": "pending",
+      "character_count": 1026
+    },
+    {
+      "clip_id": "E44-A02",
+      "file": "audio/02.wav",
+      "text": "S R 198. In all cases in which a Service Book is necessary under Rule 197, such a book shall be maintained for a Government servant from the date of his first appointment to Government service. It must be kept in the custody of the Head of the Office in which he is serving and transferred with him from office to office\n\nS R 199. Every step in a Government servant's official life must be recorded in his Service Book and each entry must be attested by the Head of his Office, or, if he himself is the Head of an Office, by his immediate superior. The Head of the Office must see that all entries are duly made and attested and that the book contains no erasure or overwriting, all corrections being neatly made and properly attested\n\nS R 200. Every period of suspension from employment and every other interruption of service must be noted, with full details of its duration, in an entry made across the page of the Service Book and must be attested by the Attesting Officer. It is the duty of the Attesting Officer to see that such entries are promptly made",
+      "slide_ids": [
+        "E44-S006",
+        "E44-S007",
+        "E44-S008"
+      ],
+      "status": "pending",
+      "character_count": 1060
+    },
+    {
+      "clip_id": "E44-A03",
+      "file": "audio/03.wav",
+      "text": "S R 201. Personal certificates of character must not, unless the Head of the Department so directs, be entered in a Service Book but, if a Government servant is reduced to a lower substantive post, the reason of the reduction must be briefly shown\n\nS R 202. It shall be the duty of every Head of Office to initiate action to show the Service Books to the Government servants under his administrative control every year and to obtain their signature therein in token of their having inspected the Service Books. A certificate to the effect that he has done so in respect to the preceding financial year should be submitted by him to his next superior officer by the end of every September. The Government servants shall inter alia ensure before affixing their signature that their services have been duly verified and certified as such. In the case of a Government servant on foreign service, his signature shall be obtained in his Service Book after the Audit Officer has made therein necessary entries connected with his foreign service",
+      "slide_ids": [
+        "E44-S009",
+        "E44-S010"
+      ],
+      "status": "pending",
+      "character_count": 1037
+    },
+    {
+      "clip_id": "E44-A04",
+      "file": "audio/04.wav",
+      "text": "S R 203. If a Government servant is transferred to foreign service, the Head of his Office or Department must send his Service Book to the Audit Officer. The Audit Officer will return it after noting in it, under his signature, the order sanctioning the transfer, the effect of the transfer in regard to leave admissible during foreign service and any other particulars which he may consider to be necessary. On the Government servant's re-transfer to Government service, his ServiceBook must again be sent to the Audit Officer, who will then note in it, over his signature, all necessary particulars connected with the foreign service including the fact of recovery of leave and pension contributions. No entry relating to the time spent in foreign service may be attested by any authority other than the Audit Officer\n\nSource-status note. S R 204. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 205. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E44-S011",
+        "E44-S012",
+        "E44-S013"
+      ],
+      "status": "pending",
+      "character_count": 1081
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E44-Q1",
+      "type": "short_answer",
+      "citation": "SR 196",
+      "question": "What does SR 196 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A record of the services of a Gazetted Government servant will be kept by such Audit Officer and in such form as the Comptroller and Auditor-General may prescribe. [Rules made under F.R. 74 (a) (iv)]",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E44-Q2",
+      "type": "short_answer",
+      "citation": "SR 197",
+      "question": "What does SR 197 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Service Book in such form as the Comptroller and Auditor-General may prescribe must be maintained for every non-Gazetted Government servant holding a substantive post on a permanent establishment or officiating in a post or holding a temporary post with the following exceptions:-",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E44-Q3",
+      "type": "short_answer",
+      "citation": "SR 197(a)",
+      "question": "What does SR 197(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Government servants the particulars of whose service are recorded in a history of services or a service register maintained by an Audit Officer",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E44-Q4",
+      "type": "short_answer",
+      "citation": "SR 197(b)",
+      "question": "What does SR 197(b) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Government servants officiating in posts or holding temporary posts, who are recruited for purely temporary or officiating vacancies not likely to last for more than one year and are not eligible for permanent appointment",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E44-Q5",
+      "type": "short_answer",
+      "citation": "SR 197(c)",
+      "question": "What does SR 197(c) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Permanent subordinate non-pensionable servants in State Railways, for whom a special form of record has been prescribed",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 4,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

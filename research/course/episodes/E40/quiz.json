@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E40-Q1",
+    "type": "short_answer",
+    "citation": "SR 142(a)",
+    "question": "What does SR 142(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "When a Government servant is compulsorily recalled to duty before the expiry of his leave and the leave is thereby curtailed by",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.31",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E40-Q2",
+    "type": "short_answer",
+    "citation": "SR 142(a) — continuation 2",
+    "question": "What does SR 142(a) — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "not less than one month, he is entitled to draw mileage allowance for the journey from the place at which the order of recall reaches him, or, if the journey involves travelling by sea, from the port at which he lands in India to the Station to which he is recalled. If the period by which the leave is curtailed is less than a month, mileage allowance may be allowed at the discretion of the authority recalling the Government servant.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.31",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E40-Q3",
+    "type": "short_answer",
+    "citation": "SR 142(b)",
+    "question": "What does SR 142(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "If the Government servant recalled to duty is entitled to travelling allowance under rule 124, he may not draw mileage allowance under Clause (a) unless he abandons his claims to the mileage allowance specified in Rules 115 and 116 (a) I (i) and II (i)",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.31",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E40-Q4",
+    "type": "short_answer",
+    "citation": "SR 143",
+    "question": "What does SR 143 provide? Answer with the operative rule and any condition.",
+    "model_answer": "If a non-Gazetted Government servant, on compulsory recall from leave exceeding four months is posted to a station other than that from which he went on leave, he may, if his pay after transfer does not exceed Rs. 400(as per second pay commission) and if his new station is distant more than 350 kilometres from his old station, draw, in addition to the allowance admissible under Rule 126, travelling allowance for his family under Rule 116 for the journey from the place at which the order of recall reaches him to the new station;",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.32",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E40-Q5",
+    "type": "short_answer",
+    "citation": "SR 143 — proviso 1",
+    "question": "What does SR 143 — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "provided that the amount so drawn, shall not exceed the amount admissible under Rule 116 for the journey from the old to the new station",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.32",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

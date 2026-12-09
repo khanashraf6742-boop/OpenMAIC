@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E50-Q1",
+    "type": "short_answer",
+    "citation": "SR 317-B-16",
+    "question": "What does SR 317-B-16 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Notwithstanding anything contained in SR 317-B-15, an officer may be allowed a change of residence on the death of any member of his family, if he applies for a change within three months of such occurrence,",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.60",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E50-Q2",
+    "type": "short_answer",
+    "citation": "SR 317-B-16 — proviso 1",
+    "question": "What does SR 317-B-16 — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "provided that the change will be given in the same type of residence and on the same floor as the residence already allotted to the officer.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.60",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E50-Q3",
+    "type": "short_answer",
+    "citation": "SR 317-B-17",
+    "question": "What does SR 317-B-17 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Officers to whom residences of the same type have been allotted under these rules may apply for permission to mutually exchange their residences. Permission for mutual exchanges may be granted, if both the officers are reasonably expected to be on duty in Delhi and to reside in their mutually exchanged residences for at least six months from the date of approval of such exchange.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.60",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E50-Q4",
+    "type": "short_answer",
+    "citation": "SR 317-B-18",
+    "question": "What does SR 317-B-18 provide? Answer with the operative rule and any condition.",
+    "model_answer": "If an officer is transferred to a station where he is not permitted or advised by Government to take his family with him and the residence allotted to him under these rules is required by the family for the bona fide educational needs of his children, he may be allowed, on request, to retain the residence on payment of licence fee under FR 45-A, till the end of current academic session of his children in Delhi.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.60",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E50-Q5",
+    "type": "short_answer",
+    "citation": "SR 317-B-20(1)",
+    "question": "What does SR 317-B-20(1) provide? Answer with the operative rule and any condition.",
+    "model_answer": "No officer shall share the residence allotted to him or any of the outhouses, garages and stables appurtenant thereto except with the",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.60",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

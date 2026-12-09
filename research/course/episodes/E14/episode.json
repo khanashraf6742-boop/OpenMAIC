@@ -1,0 +1,3340 @@
+{
+  "episode_id": "E14",
+  "title": "FR 45-A–45-C: residence valuation and licence fee",
+  "objectives": "Trace capital cost, standard licence fee, fittings, services and recalculation.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 137,
+  "audio_clip_count": 25,
+  "estimated_seconds": 1979,
+  "narration_words": 4409,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 137,
+  "inventory_segment_ids": [
+    "FR-45-A-I",
+    "FR-45-A-II",
+    "FR-45-A-II-a",
+    "FR-45-A-II-b",
+    "FR-45-A-II-b-note-1",
+    "FR-45-A-II-b-proviso-1",
+    "FR-45-A-II-b-i",
+    "FR-45-A-II-b-ii",
+    "FR-45-A-II-b-iii",
+    "FR-45-A-II-b-iv",
+    "FR-45-A-II-b-v",
+    "FR-45-A-II-b-v-1",
+    "FR-45-A-II-b-v-2",
+    "FR-45-A-II-b-vi",
+    "FR-45-A-III",
+    "FR-45-A-III-a",
+    "FR-45-A-III-b",
+    "FR-45-A-III-b-i",
+    "FR-45-A-III-b-ii",
+    "FR-45-A-III-bb",
+    "FR-45-A-III-c",
+    "FR-45-A-III-c-note-1",
+    "FR-45-A-III-c-cont-2",
+    "FR-45-A-III-c-note-2",
+    "FR-45-A-IV",
+    "FR-45-A-IV-cont-2",
+    "FR-45-A-IV-a",
+    "FR-45-A-IV-b",
+    "FR-45-A-IV-b-cont-2",
+    "FR-45-A-IV-b-i",
+    "FR-45-A-IV-b-ii",
+    "FR-45-A-IV-b-iii",
+    "FR-45-A-IV-c",
+    "FR-45-A-IV-c-i",
+    "FR-45-A-IV-c-i-1",
+    "FR-45-A-IV-c-i-2",
+    "FR-45-A-IV-c-ii",
+    "FR-45-A-IV-c-iii",
+    "FR-45-A-IV-c-iii-1",
+    "FR-45-A-IV-c-iii-2",
+    "FR-45-A-IV-c-iii-3",
+    "FR-45-A-IV-c-iii-4",
+    "FR-45-A-IV-c-iii-4-cont-2",
+    "FR-45-A-IV-c-iii-5",
+    "FR-45-A-IV-c-iii-6",
+    "FR-45-A-IV-c-iii-7",
+    "FR-45-A-IV-c-iii-8",
+    "FR-45-A-IV-c-iii-8-explanation-1",
+    "FR-45-A-IV-c-iii-8-a",
+    "FR-45-A-IV-c-iii-8-a-note-1",
+    "FR-45-A-IV-c-iii-8-b",
+    "FR-45-A-IV-c-iii-8-c",
+    "FR-45-A-IV-c-iii-8-d",
+    "FR-45-A-IV-d",
+    "FR-45-A-IV-e-i",
+    "FR-45-A-IV-e-i-cont-2",
+    "FR-45-A-IV-e-ii",
+    "FR-45-A-IV-e-iii",
+    "FR-45-A-IV-f",
+    "FR-45-A-V",
+    "FR-45-A-V-a",
+    "FR-45-A-V-a-cont-2",
+    "FR-45-A-V-b",
+    "FR-45-A-V-c",
+    "FR-45-A-VI",
+    "FR-45-A-VI-cont-2",
+    "FR-45-A-VII",
+    "FR-45-A-VIII",
+    "FR-45-A-schedule",
+    "FR-45-B-I",
+    "FR-45-B-II",
+    "FR-45-B-II-a",
+    "FR-45-B-II-a-cont-2",
+    "FR-45-B-II-a-cont-3",
+    "FR-45-B-II-b",
+    "FR-45-B-II-b-note-1",
+    "FR-45-B-II-b-proviso-1",
+    "FR-45-B-II-b-i",
+    "FR-45-B-II-b-ii",
+    "FR-45-B-II-b-iii",
+    "FR-45-B-II-b-iv",
+    "FR-45-B-II-b-iv-1",
+    "FR-45-B-II-b-v",
+    "FR-45-B-II-b-v-cont-2",
+    "FR-45-B-II-b-v-1",
+    "FR-45-B-II-b-v-2",
+    "FR-45-B-II-b-vi",
+    "FR-45-B-III",
+    "FR-45-B-III-a-i",
+    "FR-45-B-III-a-ii",
+    "FR-45-B-III-a-ii-cont-2",
+    "FR-45-B-III-b",
+    "FR-45-B-III-bb",
+    "FR-45-B-III-c",
+    "FR-45-B-III-c-cont-2",
+    "FR-45-B-III-c-note-1",
+    "FR-45-B-III-c-note-2",
+    "FR-45-B-IV",
+    "FR-45-B-IV-a",
+    "FR-45-B-IV-b",
+    "FR-45-B-IV-b-i",
+    "FR-45-B-IV-b-ii",
+    "FR-45-B-IV-b-iii",
+    "FR-45-B-IV-c",
+    "FR-45-B-IV-c-i",
+    "FR-45-B-IV-c-i-1",
+    "FR-45-B-IV-c-i-2",
+    "FR-45-B-IV-c-ii",
+    "FR-45-B-IV-c-ii-1",
+    "FR-45-B-IV-c-ii-2",
+    "FR-45-B-IV-c-ii-3",
+    "FR-45-B-IV-c-ii-4",
+    "FR-45-B-IV-d",
+    "FR-45-B-IV-e-i",
+    "FR-45-B-IV-e-ii",
+    "FR-45-B-IV-e-iii",
+    "FR-45-B-IV-f",
+    "FR-45-B-V",
+    "FR-45-B-V-a",
+    "FR-45-B-V-a-cont-2",
+    "FR-45-B-V-b",
+    "FR-45-B-V-c",
+    "FR-45-B-VI",
+    "FR-45-B-VII",
+    "FR-45-C-",
+    "FR-45-C-i",
+    "FR-45-C-ii",
+    "FR-45-C-iii",
+    "FR-45-C-iv",
+    "FR-45-C-v",
+    "FR-45-C-vi",
+    "FR-45-C-vi-proviso-1",
+    "FR-45-C-vi-cont-2",
+    "FR-45-C-vi-cont-3",
+    "FR-45-C-Note-1",
+    "FR-45-C-Note-2",
+    "FR-45-C-Note-3"
+  ],
+  "slides": [
+    {
+      "citation": "FR 45-A(I)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-I"
+      ],
+      "slide_id": "E14-S001",
+      "narration": "F R 45-A(I). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-A(II)",
+      "kind": "text",
+      "text": "For the purpose of the assessment of licence fee, the capital cost of a residence owned by Government shall include the cost or value of sanitary, water supply and electric installations and fittings; and shall either",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II"
+      ],
+      "slide_id": "E14-S002",
+      "narration": "F R 45-A(II). For the purpose of the assessment of licence fee, the capital cost of a residence owned by Government shall include the cost or value of sanitary, water supply and electric installations and fittings; and shall either",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "FR 45-A(II)(a)",
+      "kind": "text",
+      "text": "the cost of acquiring or constructing the residence including the cost of site and its preparation and any capital expenditure incurred after acquisition or construction; or, when this is not known,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-a"
+      ],
+      "slide_id": "E14-S003",
+      "narration": "F R 45-A(II)(a). the cost of acquiring or constructing the residence including the cost of site and its preparation and any capital expenditure incurred after acquisition or construction; or, when this is not known,",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 45-A(II)(b)",
+      "kind": "text",
+      "text": "the present value of the residence, including the value of the site",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b"
+      ],
+      "slide_id": "E14-S004",
+      "narration": "F R 45-A(II)(b). the present value of the residence, including the value of the site",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 45-A(II)(b) — note 1",
+      "kind": "note",
+      "text": "Note: The cost of restoration or special repairs shall not be added to capital cost or present value, unless such restoration or repairs add to accomodation or involve replacement of the existing type of work by work of a more expensive character.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b-note-1"
+      ],
+      "slide_id": "E14-S005",
+      "narration": "F R 45-A(II)(b), note 1. Note: The cost of restoration or special repairs shall not be added to capital cost or present value, unless such restoration or repairs add to accomodation or involve replacement of the existing type of work by work of a more expensive character.",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 45-A(II)(b) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b-proviso-1"
+      ],
+      "slide_id": "E14-S006",
+      "narration": "F R 45-A(II)(b), proviso 1. Provided that",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-A(II)(b)(i)",
+      "kind": "text",
+      "text": "the Central Government may make rules providing the manner in which the present value of residence shall be determined;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b-i"
+      ],
+      "slide_id": "E14-S007",
+      "narration": "F R 45-A(II)(b)(i). the Central Government may make rules providing the manner in which the present value of residence shall be determined;",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 45-A(II)(b)(ii)",
+      "kind": "text",
+      "text": "the Central Government may make rules determining what expenditure is to be regarded, for the purpose of sub-clause (a) above, as expenditure upon the preparation of a site;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b-ii"
+      ],
+      "slide_id": "E14-S008",
+      "narration": "F R 45-A(II)(b)(ii). the Central Government may make rules determining what expenditure is to be regarded, for the purpose of sub-clause (a) above, as expenditure upon the preparation of a site;",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 45-A(II)(b)(iii)",
+      "kind": "text",
+      "text": "the Central Government may, for reasons which should be recorded, authorize a revaluation of all residences of a specified class or classes within a specified area to be conducted under the rules referred to in proviso (i) above, and may revise the capital cost of any or all such residences on the basis of such revaluation",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b-iii"
+      ],
+      "slide_id": "E14-S009",
+      "narration": "F R 45-A(II)(b)(iii). the Central Government may, for reasons which should be recorded, authorize a revaluation of all residences of a specified class or classes within a specified area to be conducted under the rules referred to in proviso (i) above, and may revise the capital cost of any or all such residences on the basis of such revaluation",
+      "estimated_seconds": 26
+    },
+    {
+      "citation": "FR 45-A(II)(b)(iv)",
+      "kind": "text",
+      "text": "the capital costs, howsoever calculated, shall not take into consideration (1) any charges on account of establishment and tools and plant other than such as were actually charged direct to the work in cases in which the residence was constructed by Government, or (2) in other cases, the estimated amount of such charges;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b-iv"
+      ],
+      "slide_id": "E14-S010",
+      "narration": "F R 45-A(II)(b)(iv). the capital costs, howsoever calculated, shall not take into consideration (1) any charges on account of establishment and tools and plant other than such as were actually charged direct to the work in cases in which the residence was constructed by Government, or (2) in other cases, the estimated amount of such charges;",
+      "estimated_seconds": 25
+    },
+    {
+      "citation": "FR 45-A(II)(b)(v)",
+      "kind": "text",
+      "text": "the Central Government may, for reasons which should be recorded, write off a specified portion of the capital cost of a residence",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b-v"
+      ],
+      "slide_id": "E14-S011",
+      "narration": "F R 45-A(II)(b)(v). the Central Government may, for reasons which should be recorded, write off a specified portion of the capital cost of a residence",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 45-A(II)(b)(v)(1)",
+      "kind": "text",
+      "text": "when a portion of the residence must be set aside, by the officer to whom the residence is allotted, for the reception of official and non-official visitors visiting him on business, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b-v-1"
+      ],
+      "slide_id": "E14-S012",
+      "narration": "F R 45-A(II)(b)(v)(1). when a portion of the residence must be set aside, by the officer to whom the residence is allotted, for the reception of official and non-official visitors visiting him on business, or",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 45-A(II)(b)(v)(2)",
+      "kind": "text",
+      "text": "when it is satisfied that the capital cost, as determined under the above rules, would be greatly in excess of the proper value of the accommodation provided;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b-v-2"
+      ],
+      "slide_id": "E14-S013",
+      "narration": "F R 45-A(II)(b)(v)(2). when it is satisfied that the capital cost, as determined under the above rules, would be greatly in excess of the proper value of the accommodation provided;",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 45-A(II)(b)(vi)",
+      "kind": "text",
+      "text": "in assessing the cost or value of the sanitary, water supply and electric installations and fittings, the Central Government may by rules determine what are to be regarded as fittings for this purpose",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-II-b-vi"
+      ],
+      "slide_id": "E14-S014",
+      "narration": "F R 45-A(II)(b)(vi). in assessing the cost or value of the sanitary, water supply and electric installations and fittings, the Central Government may by rules determine what are to be regarded as fittings for this purpose",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 45-A(III)",
+      "kind": "text",
+      "text": "The standard licence fee of a residence shall be calculated as follows",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-III"
+      ],
+      "slide_id": "E14-S015",
+      "narration": "F R 45-A(III). The standard licence fee of a residence shall be calculated as follows",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 45-A(III)(a)",
+      "kind": "text",
+      "text": "in the case of a leased residence and a requisitioned residence, which is according to and within the entitlement of an officer, the standard licence fee shall be the same as in the case of residence of similar range of living area owned by the Government. The condition (No. 9) mentioned in Column 4 against Item No. 16 of the Annexure to Schedule V of Delegation of Financial Powers Rules, 1978, will be kept in mind while hiring the private accommodation",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-III-a"
+      ],
+      "slide_id": "E14-S016",
+      "narration": "F R 45-A(III)(a). in the case of a leased residence and a requisitioned residence, which is according to and within the entitlement of an officer, the standard licence fee shall be the same as in the case of residence of similar range of living area owned by the Government. The condition (No. 9) mentioned in Column 4 against Item No. 16 of the Annexure to Schedule V of Delegation of Financial Powers Rules, 1978, will be kept in mind while hiring the private accommodation",
+      "estimated_seconds": 37
+    },
+    {
+      "citation": "FR 45-A(III)(b)",
+      "kind": "text",
+      "text": "in the case of residences owned by Government, the standard licence fee shall be calculated on the capital cost of the residence, and shall be either",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-III-b"
+      ],
+      "slide_id": "E14-S017",
+      "narration": "F R 45-A(III)(b). in the case of residences owned by Government, the standard licence fee shall be calculated on the capital cost of the residence, and shall be either",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 45-A(III)(b)(i)",
+      "kind": "text",
+      "text": "a percentage of such capital cost equal to such rate of interest as may from time to time be fixed by the President plus an addition for municipal and other taxes in the nature of house or property tax payable by Government in respect of the residence and for both ordinary and special maintenance and repairs, such addition being determined under rules which the Central Government may make, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-III-b-i"
+      ],
+      "slide_id": "E14-S018",
+      "narration": "F R 45-A(III)(b)(i). a percentage of such capital cost equal to such rate of interest as may from time to time be fixed by the President plus an addition for municipal and other taxes in the nature of house or property tax payable by Government in respect of the residence and for both ordinary and special maintenance and repairs, such addition being determined under rules which the Central Government may make, or",
+      "estimated_seconds": 32
+    },
+    {
+      "citation": "FR 45-A(III)(b)(ii)",
+      "kind": "text",
+      "text": "6 per cent per annum of such capital cost, whichever is less",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-III-b-ii"
+      ],
+      "slide_id": "E14-S019",
+      "narration": "F R 45-A(III)(b)(ii). 6 per cent per annum of such capital cost, whichever is less",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 45-A(III)(bb)",
+      "kind": "text",
+      "text": "In the case of a residence gifted to Government or leased on a nominal licence fee or on a licence fee-free basis to Government, the standard licence fee shall be the same as in the case of a residence owned by Government ;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-III-bb"
+      ],
+      "slide_id": "E14-S020",
+      "narration": "F R 45-A(III)(bb). In the case of a residence gifted to Government or leased on a nominal licence fee or on a licence fee-free basis to Government, the standard licence fee shall be the same as in the case of a residence owned by Government ;",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 45-A(III)(c)",
+      "kind": "text",
+      "text": "In all cases, standard licence fee shall be expressed as standard for a calendar month and shall be equal to one-twelfth of the annual licence fee as calculated above, subject to the proviso that, in special localities or in respect of special classes of residence, the Central Government may fix a standard licence fee to cover a period greater than one month, but not greater than one year.Where the Central Government takes action under this proviso, standard licence fee so fixed shall not be a larger proportion of the annual licence fee than the proportion which the period of occupation as prescribed under Rule 45 above bears to one year",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-III-c"
+      ],
+      "slide_id": "E14-S021",
+      "narration": "F R 45-A(III)(c). In all cases, standard licence fee shall be expressed as standard for a calendar month and shall be equal to one-twelfth of the annual licence fee as calculated above, subject to the proviso that, in special localities or in respect of special classes of residence, the Central Government may fix a standard licence fee to cover a period greater than one month, but not greater than one year.Where the Central Government takes action under this proviso, standard licence fee so fixed shall not be a larger proportion of the annual licence fee than the proportion which the period of occupation as prescribed under Rule 45 above bears to one year",
+      "estimated_seconds": 50
+    },
+    {
+      "citation": "FR 45-A(III)(c) — note 1",
+      "kind": "note",
+      "text": "Note-1: For the purpose of sub-clauses (a), (b) and (bb) above, the additions for",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-III-c-note-1"
+      ],
+      "slide_id": "E14-S022",
+      "narration": "F R 45-A(III)(c), note 1. Note-1: For the purpose of sub-clauses (a), (b) and (bb) above, the additions for",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 45-A(III)(c) — continuation 2",
+      "kind": "text",
+      "text": "both ordinary and special maintenance and repairs shall not include anything for the establishment and tools and plant charges, except to the extent allowed under proviso (iv) to Clause II.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-III-c-cont-2"
+      ],
+      "slide_id": "E14-S023",
+      "narration": "F R 45-A(III)(c), continuation 2. both ordinary and special maintenance and repairs shall not include anything for the establishment and tools and plant charges, except to the extent allowed under proviso (iv) to Clause II.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 45-A(III)(c) — note 2",
+      "kind": "note",
+      "text": "Note-2: The Central Government may, by rule, permit minor addtions and alterations the cost of which does not exceed a prescribed percentage of the capital cost of the residence, to be made during such period as the rule may determine, without the licence fee of the residence being increased.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-III-c-note-2"
+      ],
+      "slide_id": "E14-S024",
+      "narration": "F R 45-A(III)(c), note 2. Note-2: The Central Government may, by rule, permit minor addtions and alterations the cost of which does not exceed a prescribed percentage of the capital cost of the residence, to be made during such period as the rule may determine, without the licence fee of the residence being increased.",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 45-A(IV)",
+      "kind": "text",
+      "text": "When Government supplies an officer with a residence leased or requisitioned or owned by Government, the following conditions shall be",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV"
+      ],
+      "slide_id": "E14-S025",
+      "narration": "F R 45-A(IV). When Government supplies an officer with a residence leased or requisitioned or owned by Government, the following conditions shall be",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 45-A(IV) — continuation 2",
+      "kind": "text",
+      "text": "observed:",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-cont-2"
+      ],
+      "slide_id": "E14-S026",
+      "narration": "F R 45-A(IV), continuation 2. observed:",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-A(IV)(a)",
+      "kind": "text",
+      "text": "The scale of accommodation supplied shall not, except at the officer's own request, exceed that which is appropriate to the status of the occupant",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-a"
+      ],
+      "slide_id": "E14-S027",
+      "narration": "F R 45-A(IV)(a). The scale of accommodation supplied shall not, except at the officer's own request, exceed that which is appropriate to the status of the occupant",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 45-A(IV)(b)",
+      "kind": "text",
+      "text": "Unless in any case it be otherwise expressly provided in these rules,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-b"
+      ],
+      "slide_id": "E14-S028",
+      "narration": "F R 45-A(IV)(b). Unless in any case it be otherwise expressly provided in these rules,",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 45-A(IV)(b) — continuation 2",
+      "kind": "text",
+      "text": "he shall pay-",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-b-cont-2"
+      ],
+      "slide_id": "E14-S029",
+      "narration": "F R 45-A(IV)(b), continuation 2. he shall pay-",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-A(IV)(b)(i)",
+      "kind": "text",
+      "text": "licence fee for the residence, such licence fee being the standard licence fee as defined in Clause III above or 10 percent of his monthly emoluments, whichever is less",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-b-i"
+      ],
+      "slide_id": "E14-S030",
+      "narration": "F R 45-A(IV)(b)(i). licence fee for the residence, such licence fee being the standard licence fee as defined in Clause III above or 10 percent of his monthly emoluments, whichever is less",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 45-A(IV)(b)(ii)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-b-ii"
+      ],
+      "slide_id": "E14-S031",
+      "narration": "F R 45-A(IV)(b)(ii). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-A(IV)(b)(iii)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-b-iii"
+      ],
+      "slide_id": "E14-S032",
+      "narration": "F R 45-A(IV)(b)(iii). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-A(IV)(c)",
+      "kind": "text",
+      "text": "Notwithstanding anything contained in sub-clause (b) above, the Central Government may",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c"
+      ],
+      "slide_id": "E14-S033",
+      "narration": "F R 45-A(IV)(c). Notwithstanding anything contained in sub-clause (b) above, the Central Government may",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(i)",
+      "kind": "text",
+      "text": "at any time, after the standard licence fees have been calculated under the provisions of Clause III above, group a number of residences, whether in a particular area or of a particular class or classes, for the purpose of assessment of licence fee, subject to the following conditions being fulfilled",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-i"
+      ],
+      "slide_id": "E14-S034",
+      "narration": "F R 45-A(IV)(c)(i). at any time, after the standard licence fees have been calculated under the provisions of Clause III above, group a number of residences, whether in a particular area or of a particular class or classes, for the purpose of assessment of licence fee, subject to the following conditions being fulfilled",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(i)(1)",
+      "kind": "text",
+      "text": "that the basis of assessment is uniform; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-i-1"
+      ],
+      "slide_id": "E14-S035",
+      "narration": "F R 45-A(IV)(c)(i)(1). that the basis of assessment is uniform; and",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(i)(2)",
+      "kind": "text",
+      "text": "that the amount taken from any officer shall not exceed 10 per cent of his monthly emoluments;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-i-2"
+      ],
+      "slide_id": "E14-S036",
+      "narration": "F R 45-A(IV)(c)(i)(2). that the amount taken from any officer shall not exceed 10 per cent of his monthly emoluments;",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(ii)",
+      "kind": "text",
+      "text": "prescribe flat rate of monthly licence fee applicable throughout the country based on the cost of construction and plinth area, living area of the type of accommodation allotted to the employees, subject to the condition that the amount taken from any officer shall not exceed 10 per cent of his monthly emoluments",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-ii"
+      ],
+      "slide_id": "E14-S037",
+      "narration": "F R 45-A(IV)(c)(ii). prescribe flat rate of monthly licence fee applicable throughout the country based on the cost of construction and plinth area, living area of the type of accommodation allotted to the employees, subject to the condition that the amount taken from any officer shall not exceed 10 per cent of his monthly emoluments",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)",
+      "kind": "text",
+      "text": "by general or special order, provide for taking a licence fee in excess of that prescribed in sub-clause (b) or sub-clause (c) (i) above from an officer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii"
+      ],
+      "slide_id": "E14-S038",
+      "narration": "F R 45-A(IV)(c)(iii). by general or special order, provide for taking a licence fee in excess of that prescribed in sub-clause (b) or sub-clause (c) (i) above from an officer",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(1)",
+      "kind": "text",
+      "text": "who is not required or permitted to reside on duty at the station at which the residence is supplied to him, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-1"
+      ],
+      "slide_id": "E14-S039",
+      "narration": "F R 45-A(IV)(c)(iii)(1). who is not required or permitted to reside on duty at the station at which the residence is supplied to him, or",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(2)",
+      "kind": "text",
+      "text": "who, at his own request, is supplied with accommodation which exceeds that which is appropriate to the status of the post held by him, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-2"
+      ],
+      "slide_id": "E14-S040",
+      "narration": "F R 45-A(IV)(c)(iii)(2). who, at his own request, is supplied with accommodation which exceeds that which is appropriate to the status of the post held by him, or",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(3)",
+      "kind": "text",
+      "text": "who is in receipt of a compensatory allowance granted on account of dearness of living, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-3"
+      ],
+      "slide_id": "E14-S041",
+      "narration": "F R 45-A(IV)(c)(iii)(3). who is in receipt of a compensatory allowance granted on account of dearness of living, or",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(4)",
+      "kind": "text",
+      "text": "who is permitted to sub-let the residence supplied to him,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-4"
+      ],
+      "slide_id": "E14-S042",
+      "narration": "F R 45-A(IV)(c)(iii)(4). who is permitted to sub-let the residence supplied to him,",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(4) — continuation 2",
+      "kind": "text",
+      "text": "or",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-4-cont-2"
+      ],
+      "slide_id": "E14-S043",
+      "narration": "F R 45-A(IV)(c)(iii)(4), continuation 2. or",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(5)",
+      "kind": "text",
+      "text": "who sub-lets without permission the residence supplied to him, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-5"
+      ],
+      "slide_id": "E14-S044",
+      "narration": "F R 45-A(IV)(c)(iii)(5). who sub-lets without permission the residence supplied to him, or",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(6)",
+      "kind": "text",
+      "text": "who does not vacate the residence after the cancellation of allotment, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-6"
+      ],
+      "slide_id": "E14-S045",
+      "narration": "F R 45-A(IV)(c)(iii)(6). who does not vacate the residence after the cancellation of allotment, or",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(7)",
+      "kind": "text",
+      "text": "at whose request additions or alterations are made in the residence supplied to him",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-7"
+      ],
+      "slide_id": "E14-S046",
+      "narration": "F R 45-A(IV)(c)(iii)(7). at whose request additions or alterations are made in the residence supplied to him",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(8)",
+      "kind": "text",
+      "text": "who or any member of his family owns a house or has any interest in a house belonging to a Hindu undivided family of which he is a member,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-8"
+      ],
+      "slide_id": "E14-S047",
+      "narration": "F R 45-A(IV)(c)(iii)(8). who or any member of his family owns a house or has any interest in a house belonging to a Hindu undivided family of which he is a member,",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(8) — explanation 1",
+      "kind": "explanation",
+      "text": "Explanation: For the purpose of Item (8),",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-8-explanation-1"
+      ],
+      "slide_id": "E14-S048",
+      "narration": "F R 45-A(IV)(c)(iii)(8), explanation 1. Explanation: For the purpose of Item (8),",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(8)(a)",
+      "kind": "text",
+      "text": "\"house\", in relation to an officer or member of his family, means a building or part thereof used for residential purposes and situated within the jurisdiction of a local municipality or of any municipality contiguous to a local municipality ;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-8-a"
+      ],
+      "slide_id": "E14-S049",
+      "narration": "F R 45-A(IV)(c)(iii)(8)(a). \"house\", in relation to an officer or member of his family, means a building or part thereof used for residential purposes and situated within the jurisdiction of a local municipality or of any municipality contiguous to a local municipality ;",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(8)(a) — note 1",
+      "kind": "note",
+      "text": "Note: A building, part of which is used for residential purposes, shall be deemed to be a house notwithstanding that any part of it is used for non-residential purposes;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-8-a-note-1"
+      ],
+      "slide_id": "E14-S050",
+      "narration": "F R 45-A(IV)(c)(iii)(8)(a), note 1. Note: A building, part of which is used for residential purposes, shall be deemed to be a house notwithstanding that any part of it is used for non-residential purposes;",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(8)(b)",
+      "kind": "text",
+      "text": "\"local municipality\", in relation to an officer, means the municipality within whose jurisdiction his office is located;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-8-b"
+      ],
+      "slide_id": "E14-S051",
+      "narration": "F R 45-A(IV)(c)(iii)(8)(b). \"local municipality\", in relation to an officer, means the municipality within whose jurisdiction his office is located;",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(8)(c)",
+      "kind": "text",
+      "text": "\"member of his family\", in relation to an officer means the wife or husband, as the case may be, or a dependent child of the officer ;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-8-c"
+      ],
+      "slide_id": "E14-S052",
+      "narration": "F R 45-A(IV)(c)(iii)(8)(c). \"member of his family\", in relation to an officer means the wife or husband, as the case may be, or a dependent child of the officer ;",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 45-A(IV)(c)(iii)(8)(d)",
+      "kind": "text",
+      "text": "\"municipality\" includes a municipal corporation, a municipal committee or board, a town area committee, a notified area committee and a cantonment board;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-c-iii-8-d"
+      ],
+      "slide_id": "E14-S053",
+      "narration": "F R 45-A(IV)(c)(iii)(8)(d). \"municipality\" includes a municipal corporation, a municipal committee or board, a town area committee, a notified area committee and a cantonment board;",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 45-A(IV)(d)",
+      "kind": "text",
+      "text": "When licence fee has been recovered short through an error in calculation of standard licence fee or through mistake or inadvertence, the Government servant shall pay the defieieney on demand made within 12 months from the date on the short recovery was made, in such number of instalments as the Government may direct;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-d"
+      ],
+      "slide_id": "E14-S054",
+      "narration": "F R 45-A(IV)(d). When licence fee has been recovered short through an error in calculation of standard licence fee or through mistake or inadvertence, the Government servant shall pay the defieieney on demand made within 12 months from the date on the short recovery was made, in such number of instalments as the Government may direct;",
+      "estimated_seconds": 25
+    },
+    {
+      "citation": "FR 45-A(IV)(e)(i)",
+      "kind": "text",
+      "text": "Where a standard licence fee of a residence cannot be determined for reasons to be recorded in writing at the time of its allotment, the Government servant shall pay such licence fee as may be fixed by the",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-e-i"
+      ],
+      "slide_id": "E14-S055",
+      "narration": "F R 45-A(IV)(e)(i). Where a standard licence fee of a residence cannot be determined for reasons to be recorded in writing at the time of its allotment, the Government servant shall pay such licence fee as may be fixed by the",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 45-A(IV)(e)(i) — continuation 2",
+      "kind": "text",
+      "text": "Government on the basis of the actual expenditure on the construction or the cost of acquisition of the building, the cost of fittings therein and the known and anticipated liabilities relating thereto plus 10% of the amount so arrived at or 10% of his monthly emoluments, whichever is less :",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-e-i-cont-2"
+      ],
+      "slide_id": "E14-S056",
+      "narration": "F R 45-A(IV)(e)(i), continuation 2. Government on the basis of the actual expenditure on the construction or the cost of acquisition of the building, the cost of fittings therein and the known and anticipated liabilities relating thereto plus 10% of the amount so arrived at or 10% of his monthly emoluments, whichever is less :",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 45-A(IV)(e)(ii)",
+      "kind": "text",
+      "text": "The licence fee so fixed shall remain effective until the last date of the calendar month in which the standard licence fee for that residence is determined",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-e-ii"
+      ],
+      "slide_id": "E14-S057",
+      "narration": "F R 45-A(IV)(e)(ii). The licence fee so fixed shall remain effective until the last date of the calendar month in which the standard licence fee for that residence is determined",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 45-A(IV)(e)(iii)",
+      "kind": "text",
+      "text": "In addition to the licence fee referred to in sub-clause (e)(i), a Government servant shall pay municipal and other taxes payable by the Government in respect of the residence, not being in the nature of house or property tax, and compensation for the charges payable by the Government in respect of the services provided for the residence",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-e-iii"
+      ],
+      "slide_id": "E14-S058",
+      "narration": "F R 45-A(IV)(e)(iii). In addition to the licence fee referred to in sub-clause (e)(i), a Government servant shall pay municipal and other taxes payable by the Government in respect of the residence, not being in the nature of house or property tax, and compensation for the charges payable by the Government in respect of the services provided for the residence",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "FR 45-A(IV)(f)",
+      "kind": "text",
+      "text": "Notwithstanding anything contained in sub-clause (e) (i), if recovery for licence fee is made from a Government servant in respect of the residence allotted to him in accordance with that sub-clause or on any other basis adopted before the 4th June, 1963, in respect of that residence and the standard licence fee for that residence has not been determined, the licence fee so recovered shall be deemed to be the licence fee for that residence recoverable under the rules",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-IV-f"
+      ],
+      "slide_id": "E14-S059",
+      "narration": "F R 45-A(IV)(f). Notwithstanding anything contained in sub-clause (e) (i), if recovery for licence fee is made from a Government servant in respect of the residence allotted to him in accordance with that sub-clause or on any other basis adopted before the 4th June, 1963, in respect of that residence and the standard licence fee for that residence has not been determined, the licence fee so recovered shall be deemed to be the licence fee for that residence recoverable under the rules",
+      "estimated_seconds": 36
+    },
+    {
+      "citation": "FR 45-A(V)",
+      "kind": "text",
+      "text": "In special circumstances, for reasons which should be recorded, the Central Government",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-V"
+      ],
+      "slide_id": "E14-S060",
+      "narration": "F R 45-A(V). In special circumstances, for reasons which should be recorded, the Central Government",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 45-A(V)(a)",
+      "kind": "text",
+      "text": "may, by general or special order, grant licence fee-free accommodation",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-V-a"
+      ],
+      "slide_id": "E14-S061",
+      "narration": "F R 45-A(V)(a). may, by general or special order, grant licence fee-free accommodation",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-A(V)(a) — continuation 2",
+      "kind": "text",
+      "text": "to any officer or class of officers, or",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-V-a-cont-2"
+      ],
+      "slide_id": "E14-S062",
+      "narration": "F R 45-A(V)(a), continuation 2. to any officer or class of officers, or",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-A(V)(b)",
+      "kind": "text",
+      "text": "may, by special order, waive or reduce the amount of licence fee to be recovered from any officer, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-V-b"
+      ],
+      "slide_id": "E14-S063",
+      "narration": "F R 45-A(V)(b). may, by special order, waive or reduce the amount of licence fee to be recovered from any officer, or",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 45-A(V)(c)",
+      "kind": "text",
+      "text": "may, by general or special order, waive or reduce the amount of municipal and other taxes, not being in the nature of house or property tax, to be recovered from any officer or class of officers",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-V-c"
+      ],
+      "slide_id": "E14-S064",
+      "narration": "F R 45-A(V)(c). may, by general or special order, waive or reduce the amount of municipal and other taxes, not being in the nature of house or property tax, to be recovered from any officer or class of officers",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "FR 45-A(VI)",
+      "kind": "text",
+      "text": "If a residence is supplied with services, other than water supply, sanitary or electric installations and fittings, such as furniture, tennis court or garden maintained at the cost of Government, licence fee shall be charged for these in addition to the licence fee payable under Clause IV",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-VI"
+      ],
+      "slide_id": "E14-S065",
+      "narration": "F R 45-A(VI). If a residence is supplied with services, other than water supply, sanitary or electric installations and fittings, such as furniture, tennis court or garden maintained at the cost of Government, licence fee shall be charged for these in addition to the licence fee payable under Clause IV",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "FR 45-A(VI) — continuation 2",
+      "kind": "text",
+      "text": "The tenant will also be required to pay the cost of the water, electric energy, etc., consumed. The Central Government may make rules prescribing how the additional licence fees and charges shall be determined, and such rules may also authorize the remission or reduction of the additional licence fee or charge in special circumstances for reasons which should be recorded .",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-VI-cont-2"
+      ],
+      "slide_id": "E14-S066",
+      "narration": "F R 45-A(VI), continuation 2. The tenant will also be required to pay the cost of the water, electric energy, etc., consumed. The Central Government may make rules prescribing how the additional licence fees and charges shall be determined, and such rules may also authorize the remission or reduction of the additional licence fee or charge in special circumstances for reasons which should be recorded .",
+      "estimated_seconds": 29
+    },
+    {
+      "citation": "FR 45-A(VII)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-VII"
+      ],
+      "slide_id": "E14-S067",
+      "narration": "F R 45-A(VII). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-A(VIII)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-VIII"
+      ],
+      "slide_id": "E14-S068",
+      "narration": "F R 45-A(VIII). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-A — Schedule",
+      "kind": "status",
+      "text": "Schedule. Deleted",
+      "warning": "Deleted schedule in working source.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-A-schedule"
+      ],
+      "slide_id": "E14-S069",
+      "narration": "Source-status note. F R 45-A, Schedule. Schedule. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 45-B(I)",
+      "kind": "text",
+      "text": "This rule applies to Government servants other than those to whom Rule 45-A applies or than those occupying residences belonging to the Indian Railway or rented at the cost of railway revenues",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-I"
+      ],
+      "slide_id": "E14-S070",
+      "narration": "F R 45-B(I). This rule applies to Government servants other than those to whom Rule 45-A applies or than those occupying residences belonging to the Indian Railway or rented at the cost of railway revenues",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 45-B(II)",
+      "kind": "text",
+      "text": "For the purpose of sub-clause (b) Clause III, the capital cost of a residence owned by Government shall not include the cost or value of such special services and installations (including furniture, tennis courts and sanitary, water supply or electric installations and fittings) as it may contain; and shall be either",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II"
+      ],
+      "slide_id": "E14-S071",
+      "narration": "F R 45-B(II). For the purpose of sub-clause (b) Clause III, the capital cost of a residence owned by Government shall not include the cost or value of such special services and installations (including furniture, tennis courts and sanitary, water supply or electric installations and fittings) as it may contain; and shall be either",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 45-B(II)(a)",
+      "kind": "text",
+      "text": "the cost of acquiring or constructing the residence, including the",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-a"
+      ],
+      "slide_id": "E14-S072",
+      "narration": "F R 45-B(II)(a). the cost of acquiring or constructing the residence, including the",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-B(II)(a) — continuation 2",
+      "kind": "text",
+      "text": "cost of site and its preparation and any capital expenditure incurred after",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-a-cont-2"
+      ],
+      "slide_id": "E14-S073",
+      "narration": "F R 45-B(II)(a), continuation 2. cost of site and its preparation and any capital expenditure incurred after",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 45-B(II)(a) — continuation 3",
+      "kind": "text",
+      "text": "acquisition or construction; or, when this is not known,",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-a-cont-3"
+      ],
+      "slide_id": "E14-S074",
+      "narration": "F R 45-B(II)(a), continuation 3. acquisition or construction; or, when this is not known,",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-B(II)(b)",
+      "kind": "text",
+      "text": "the present value of the residence including the value of site",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b"
+      ],
+      "slide_id": "E14-S075",
+      "narration": "F R 45-B(II)(b). the present value of the residence including the value of site",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-B(II)(b) — note 1",
+      "kind": "note",
+      "text": "Note: The cost of restoration or special repairs shall not be added to capital cost or present value, unless such restoration or repairs add to accommodation or involve replacement of the existing type of work by work of a more expensive character.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-note-1"
+      ],
+      "slide_id": "E14-S076",
+      "narration": "F R 45-B(II)(b), note 1. Note: The cost of restoration or special repairs shall not be added to capital cost or present value, unless such restoration or repairs add to accommodation or involve replacement of the existing type of work by work of a more expensive character.",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 45-B(II)(b) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-proviso-1"
+      ],
+      "slide_id": "E14-S077",
+      "narration": "F R 45-B(II)(b), proviso 1. Provided that",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-B(II)(b)(i)",
+      "kind": "text",
+      "text": "the Central Government may make rules providing the manner in which the present value of residences, including sites, shall be determined;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-i"
+      ],
+      "slide_id": "E14-S078",
+      "narration": "F R 45-B(II)(b)(i). the Central Government may make rules providing the manner in which the present value of residences, including sites, shall be determined;",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 45-B(II)(b)(ii)",
+      "kind": "text",
+      "text": "the Central Government may make rules determining what expenditure is to be regarded for the purpose of sub-clause (a) above as expenditure upon the preparation of a site;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-ii"
+      ],
+      "slide_id": "E14-S079",
+      "narration": "F R 45-B(II)(b)(ii). the Central Government may make rules determining what expenditure is to be regarded for the purpose of sub-clause (a) above as expenditure upon the preparation of a site;",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 45-B(II)(b)(iii)",
+      "kind": "text",
+      "text": "the Central Government may, for reasons which should be recorded, authorize a revaluation of all residences of a specified class or classes within a specified area to be conducted under the rules referred to in proviso (i) above, and may revise the capital cost of any or all such residences on the basis of such revaluation;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-iii"
+      ],
+      "slide_id": "E14-S080",
+      "narration": "F R 45-B(II)(b)(iii). the Central Government may, for reasons which should be recorded, authorize a revaluation of all residences of a specified class or classes within a specified area to be conducted under the rules referred to in proviso (i) above, and may revise the capital cost of any or all such residences on the basis of such revaluation;",
+      "estimated_seconds": 26
+    },
+    {
+      "citation": "FR 45-B(II)(b)(iv)",
+      "kind": "text",
+      "text": "the capital cost, howsoever calculated, shall not take into consideration",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-iv"
+      ],
+      "slide_id": "E14-S081",
+      "narration": "F R 45-B(II)(b)(iv). the capital cost, howsoever calculated, shall not take into consideration",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-B(II)(b)(iv)(1)",
+      "kind": "text",
+      "text": "any charges on account of establishment and tools and plant other than such as were actually charged direct to the work in cases in which the residence was constructed by Government, or (2) in other cases, the estimated amount of such charges;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-iv-1"
+      ],
+      "slide_id": "E14-S082",
+      "narration": "F R 45-B(II)(b)(iv)(1). any charges on account of establishment and tools and plant other than such as were actually charged direct to the work in cases in which the residence was constructed by Government, or (2) in other cases, the estimated amount of such charges;",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 45-B(II)(b)(v)",
+      "kind": "text",
+      "text": "the Central Government may, for reasons which should be recorded,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-v"
+      ],
+      "slide_id": "E14-S083",
+      "narration": "F R 45-B(II)(b)(v). the Central Government may, for reasons which should be recorded,",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-B(II)(b)(v) — continuation 2",
+      "kind": "text",
+      "text": "write off a specified portion of the capital cost of a residence",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-v-cont-2"
+      ],
+      "slide_id": "E14-S084",
+      "narration": "F R 45-B(II)(b)(v), continuation 2. write off a specified portion of the capital cost of a residence",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 45-B(II)(b)(v)(1)",
+      "kind": "text",
+      "text": "when a portion of the residence must be set aside, by the Government servant to whom the residence is allotted, for the reception of official and non-official visitors visiting him on business, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-v-1"
+      ],
+      "slide_id": "E14-S085",
+      "narration": "F R 45-B(II)(b)(v)(1). when a portion of the residence must be set aside, by the Government servant to whom the residence is allotted, for the reception of official and non-official visitors visiting him on business, or",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 45-B(II)(b)(v)(2)",
+      "kind": "text",
+      "text": "when it is satisfied that the capital cost, as determined under the above rules, would be greatly in excess of the proper value of the accommodation provided;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-v-2"
+      ],
+      "slide_id": "E14-S086",
+      "narration": "F R 45-B(II)(b)(v)(2). when it is satisfied that the capital cost, as determined under the above rules, would be greatly in excess of the proper value of the accommodation provided;",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 45-B(II)(b)(vi)",
+      "kind": "text",
+      "text": "in assessing the cost or value of the sanitary, water supply and electric installations and fittings, the Central Government may, by rules, determine what are to be regarded as fittings for this purpose",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-II-b-vi"
+      ],
+      "slide_id": "E14-S087",
+      "narration": "F R 45-B(II)(b)(vi). in assessing the cost or value of the sanitary, water supply and electric installations and fittings, the Central Government may, by rules, determine what are to be regarded as fittings for this purpose",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 45-B(III)",
+      "kind": "text",
+      "text": "The standard licence fee of a residence shall be calculated as follows",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-III"
+      ],
+      "slide_id": "E14-S088",
+      "narration": "F R 45-B(III). The standard licence fee of a residence shall be calculated as follows",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 45-B(III)(a)(i)",
+      "kind": "text",
+      "text": "In the case of a leased residence, the standard licence fee shall be the sum paid to the lessor;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-III-a-i"
+      ],
+      "slide_id": "E14-S089",
+      "narration": "F R 45-B(III)(a)(i). In the case of a leased residence, the standard licence fee shall be the sum paid to the lessor;",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 45-B(III)(a)(ii)",
+      "kind": "text",
+      "text": "In the case of a requisitioned residence, the standard licence fee shall be the compensation payable to the owner of the building;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-III-a-ii"
+      ],
+      "slide_id": "E14-S090",
+      "narration": "F R 45-B(III)(a)(ii). In the case of a requisitioned residence, the standard licence fee shall be the compensation payable to the owner of the building;",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 45-B(III)(a)(ii) — continuation 2",
+      "kind": "text",
+      "text": "plus in both cases an additiondetermined under rules which the Central Government may make, for meeting, during the period of lease or requisition, as the case may be, such charges for both ordinary and special maintenance and repairs and for capital expenditure on additions or alterations as may be a charge on Government and for interest on such capital expenditure as also for municipal and other taxes in the nature of house or property tax, payable by Government in respect of such residence.",
+      "warning": "OCR/working transcription; verify before reliance.; Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-III-a-ii-cont-2"
+      ],
+      "slide_id": "E14-S091",
+      "narration": "F R 45-B(III)(a)(ii), continuation 2. plus in both cases an additiondetermined under rules which the Central Government may make, for meeting, during the period of lease or requisition, as the case may be, such charges for both ordinary and special maintenance and repairs and for capital expenditure on additions or alterations as may be a charge on Government and for interest on such capital expenditure as also for municipal and other taxes in the nature of house or property tax, payable by Government in respect of such residence.",
+      "estimated_seconds": 39
+    },
+    {
+      "citation": "FR 45-B(III)(b)",
+      "kind": "text",
+      "text": "In the case of residences owned by Government, the standard licence fee shall be calculated on the capital cost of the residence (including cost of additions or alterations, if any) and shall be a percentage of such capital cost equal to such rate of interest as may from time to time be fixed by the President plus an addition for municipal and other taxes in the nature of house or property tax payable by Government in respect of the residence and for both ordinary and special maintenance and repairs, such addition being determined under rules which the Central Government may make",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-III-b"
+      ],
+      "slide_id": "E14-S092",
+      "narration": "F R 45-B(III)(b). In the case of residences owned by Government, the standard licence fee shall be calculated on the capital cost of the residence (including cost of additions or alterations, if any) and shall be a percentage of such capital cost equal to such rate of interest as may from time to time be fixed by the President plus an addition for municipal and other taxes in the nature of house or property tax payable by Government in respect of the residence and for both ordinary and special maintenance and repairs, such addition being determined under rules which the Central Government may make",
+      "estimated_seconds": 46
+    },
+    {
+      "citation": "FR 45-B(III)(bb)",
+      "kind": "text",
+      "text": "In the case of a residence gifted or leased on a nominal licence fee or a licence fee-free basis to Government, the standard licence fee for the residence shall be calculated as in the case of residence owned by Government;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-III-bb"
+      ],
+      "slide_id": "E14-S093",
+      "narration": "F R 45-B(III)(bb). In the case of a residence gifted or leased on a nominal licence fee or a licence fee-free basis to Government, the standard licence fee for the residence shall be calculated as in the case of residence owned by Government;",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 45-B(III)(c)",
+      "kind": "text",
+      "text": "In all cases, standard licence fee shall be expressed as standard for a calendar month and shall be equal to one-twelfth of the annual licence fee as calculated above, subject to the proviso that, in special",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-III-c"
+      ],
+      "slide_id": "E14-S094",
+      "narration": "F R 45-B(III)(c). In all cases, standard licence fee shall be expressed as standard for a calendar month and shall be equal to one-twelfth of the annual licence fee as calculated above, subject to the proviso that, in special",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "FR 45-B(III)(c) — continuation 2",
+      "kind": "text",
+      "text": "localities or in respect of special classes of residence, the Central Government may fix a standard licence fee to cover a period greater than one month, but not greater than one year. Where the Central Government takes action under this proviso, standard licence fee so fixed shall not be a larger proportion of the annual licence fee than the proportion which the period of occupation as prescribed under Rule 4S above bears to one year.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-III-c-cont-2"
+      ],
+      "slide_id": "E14-S095",
+      "narration": "F R 45-B(III)(c), continuation 2. localities or in respect of special classes of residence, the Central Government may fix a standard licence fee to cover a period greater than one month, but not greater than one year. Where the Central Government takes action under this proviso, standard licence fee so fixed shall not be a larger proportion of the annual licence fee than the proportion which the period of occupation as prescribed under Rule 4S above bears to one year.",
+      "estimated_seconds": 36
+    },
+    {
+      "citation": "FR 45-B(III)(c) — note 1",
+      "kind": "note",
+      "text": "Note-1: For the purpose of sub-clauses (a), (b), and (bb) above, the additions for both ordinary and special maintenance and repairs shall not include anything for the establishment and tools and plant charges, except to the extent allowed under proviso (iv) to Clause II.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-III-c-note-1"
+      ],
+      "slide_id": "E14-S096",
+      "narration": "F R 45-B(III)(c), note 1. Note-1: For the purpose of sub-clauses (a), (b), and (bb) above, the additions for both ordinary and special maintenance and repairs shall not include anything for the establishment and tools and plant charges, except to the extent allowed under proviso (iv) to Clause II.",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "FR 45-B(III)(c) — note 2",
+      "kind": "note",
+      "text": "Note-2: The Central Government may, by rule permit minor additions and alterations, the cost of which does not exceed a prescribed percentage of the capital cost of the residence, to be made during such period as the rule may determine, without the licence fee of the residence being increased.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-III-c-note-2"
+      ],
+      "slide_id": "E14-S097",
+      "narration": "F R 45-B(III)(c), note 2. Note-2: The Central Government may, by rule permit minor additions and alterations, the cost of which does not exceed a prescribed percentage of the capital cost of the residence, to be made during such period as the rule may determine, without the licence fee of the residence being increased.",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 45-B(IV)",
+      "kind": "text",
+      "text": "When Government supplies a Government servant with a residence leased or requisitioned or owned by Government, the following conditions shall be observed",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV"
+      ],
+      "slide_id": "E14-S098",
+      "narration": "F R 45-B(IV). When Government supplies a Government servant with a residence leased or requisitioned or owned by Government, the following conditions shall be observed",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 45-B(IV)(a)",
+      "kind": "text",
+      "text": "The scale of accommodation supplied shall not, except at the officer's own request, exceed that which is appropriate to the status of the occupant",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-a"
+      ],
+      "slide_id": "E14-S099",
+      "narration": "F R 45-B(IV)(a). The scale of accommodation supplied shall not, except at the officer's own request, exceed that which is appropriate to the status of the occupant",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 45-B(IV)(b)",
+      "kind": "text",
+      "text": "Unless in any case it be otherwise expressly provided in these rules, he shall pay",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-b"
+      ],
+      "slide_id": "E14-S100",
+      "narration": "F R 45-B(IV)(b). Unless in any case it be otherwise expressly provided in these rules, he shall pay",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 45-B(IV)(b)(i)",
+      "kind": "text",
+      "text": "licence fee for the residence, such licence fee being the standard licence fee as defined in Clause III above or 10 percent of his monthly emoluments, whichever is less;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-b-i"
+      ],
+      "slide_id": "E14-S101",
+      "narration": "F R 45-B(IV)(b)(i). licence fee for the residence, such licence fee being the standard licence fee as defined in Clause III above or 10 percent of his monthly emoluments, whichever is less;",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 45-B(IV)(b)(ii)",
+      "kind": "text",
+      "text": "municipal and other taxes payable by the Government in respect of the residence not being in the nature of house or property tax; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-b-ii"
+      ],
+      "slide_id": "E14-S102",
+      "narration": "F R 45-B(IV)(b)(ii). municipal and other taxes payable by the Government in respect of the residence not being in the nature of house or property tax; and",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 45-B(IV)(b)(iii)",
+      "kind": "text",
+      "text": "compensation for the charges payable by the Government in respect of the services provided for the residence",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-b-iii"
+      ],
+      "slide_id": "E14-S103",
+      "narration": "F R 45-B(IV)(b)(iii). compensation for the charges payable by the Government in respect of the services provided for the residence",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 45-B(IV)(c)",
+      "kind": "text",
+      "text": "Notwithstanding anything contained in sub-clause (b) above, the Central Government may",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-c"
+      ],
+      "slide_id": "E14-S104",
+      "narration": "F R 45-B(IV)(c). Notwithstanding anything contained in sub-clause (b) above, the Central Government may",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-B(IV)(c)(i)",
+      "kind": "text",
+      "text": "at any time, after the standard licence fees have been calculated under the provisions of Clause III above, group a number of residences, whether in a particular area, or of a particular class or classes for the purpose of assessment of licence fee, subject to the following conditions being fulfilled",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-c-i"
+      ],
+      "slide_id": "E14-S105",
+      "narration": "F R 45-B(IV)(c)(i). at any time, after the standard licence fees have been calculated under the provisions of Clause III above, group a number of residences, whether in a particular area, or of a particular class or classes for the purpose of assessment of licence fee, subject to the following conditions being fulfilled",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 45-B(IV)(c)(i)(1)",
+      "kind": "text",
+      "text": "that the basis of assessment is uniform, and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-c-i-1"
+      ],
+      "slide_id": "E14-S106",
+      "narration": "F R 45-B(IV)(c)(i)(1). that the basis of assessment is uniform, and",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 45-B(IV)(c)(i)(2)",
+      "kind": "text",
+      "text": "that the amount taken from any Government servant shall not exceed 10 per cent of his emoluments",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-c-i-2"
+      ],
+      "slide_id": "E14-S107",
+      "narration": "F R 45-B(IV)(c)(i)(2). that the amount taken from any Government servant shall not exceed 10 per cent of his emoluments",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 45-B(IV)(c)(ii)",
+      "kind": "text",
+      "text": "by general or special order, provide for taking a licence fee in excess of 10 per cent of his emoluments from a Government servant",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-c-ii"
+      ],
+      "slide_id": "E14-S108",
+      "narration": "F R 45-B(IV)(c)(ii). by general or special order, provide for taking a licence fee in excess of 10 per cent of his emoluments from a Government servant",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 45-B(IV)(c)(ii)(1)",
+      "kind": "text",
+      "text": "who is not under his own administrative control, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-c-ii-1"
+      ],
+      "slide_id": "E14-S109",
+      "narration": "F R 45-B(IV)(c)(ii)(1). who is not under his own administrative control, or",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 45-B(IV)(c)(ii)(2)",
+      "kind": "text",
+      "text": "who is not required or permitted to reside on duty at the station at which the residence is supplied to him, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-c-ii-2"
+      ],
+      "slide_id": "E14-S110",
+      "narration": "F R 45-B(IV)(c)(ii)(2). who is not required or permitted to reside on duty at the station at which the residence is supplied to him, or",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 45-B(IV)(c)(ii)(3)",
+      "kind": "text",
+      "text": "who, at his own request, is supplied with accommodation which exceeds that which is appropriate to the status of the post held by him, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-c-ii-3"
+      ],
+      "slide_id": "E14-S111",
+      "narration": "F R 45-B(IV)(c)(ii)(3). who, at his own request, is supplied with accommodation which exceeds that which is appropriate to the status of the post held by him, or",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 45-B(IV)(c)(ii)(4)",
+      "kind": "text",
+      "text": "who is in receipt of a compensatory allowance granted on account of dearness of living",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-c-ii-4"
+      ],
+      "slide_id": "E14-S112",
+      "narration": "F R 45-B(IV)(c)(ii)(4). who is in receipt of a compensatory allowance granted on account of dearness of living",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 45-B(IV)(d)",
+      "kind": "text",
+      "text": "When licence fee has been recovered short through an error in calculation of standard licence fee or through mistake or inadvertence, the Government servant shall pay the deficiency on demand made within 12 months from the date on which the short recovery was made, in such number of instalments as the Government may direct",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-d"
+      ],
+      "slide_id": "E14-S113",
+      "narration": "F R 45-B(IV)(d). When licence fee has been recovered short through an error in calculation of standard licence fee or through mistake or inadvertence, the Government servant shall pay the deficiency on demand made within 12 months from the date on which the short recovery was made, in such number of instalments as the Government may direct",
+      "estimated_seconds": 25
+    },
+    {
+      "citation": "FR 45-B(IV)(e)(i)",
+      "kind": "text",
+      "text": "Where the standard licence fee of a residence cannot be determined for reasons to be recorded in writing at the time of its allotment, the Government servant shall pay such, licence fee as may be fixed by the Government on the basis of the actual expenditure on the construction, or the cost of fittings therein and the known and anticipated liablities relating thereto plus 10% of the amount so arrived at or 10% of his monthly emoluments, whichever is less",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-e-i"
+      ],
+      "slide_id": "E14-S114",
+      "narration": "F R 45-B(IV)(e)(i). Where the standard licence fee of a residence cannot be determined for reasons to be recorded in writing at the time of its allotment, the Government servant shall pay such, licence fee as may be fixed by the Government on the basis of the actual expenditure on the construction, or the cost of fittings therein and the known and anticipated liablities relating thereto plus 10% of the amount so arrived at or 10% of his monthly emoluments, whichever is less",
+      "estimated_seconds": 37
+    },
+    {
+      "citation": "FR 45-B(IV)(e)(ii)",
+      "kind": "text",
+      "text": "The licence fee so fixed shall remain effective until the last date of the calendar month in which the standard licence fee for that residence is determined",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-e-ii"
+      ],
+      "slide_id": "E14-S115",
+      "narration": "F R 45-B(IV)(e)(ii). The licence fee so fixed shall remain effective until the last date of the calendar month in which the standard licence fee for that residence is determined",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 45-B(IV)(e)(iii)",
+      "kind": "text",
+      "text": "In addition to the licence fee referred to in sub-clause (e)(i), a Government servant shall pay municipal and other taxes payable by the Government in respect of the residence, not being in the nature of house or property tax, and compensation for the charges payable by the Government in respect of the services provided for the residence",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-e-iii"
+      ],
+      "slide_id": "E14-S116",
+      "narration": "F R 45-B(IV)(e)(iii). In addition to the licence fee referred to in sub-clause (e)(i), a Government servant shall pay municipal and other taxes payable by the Government in respect of the residence, not being in the nature of house or property tax, and compensation for the charges payable by the Government in respect of the services provided for the residence",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "FR 45-B(IV)(f)",
+      "kind": "text",
+      "text": "Notwithstanding anything contained in sub-clause (e) (i), if recovery for licence fee is made from a Government servant in respect of the residence allotted to him in accordance with that subclause or on any other basis adopted bp-fore the 4th June, 1963, in respect of that residence and the standard licence fee for that residence has not been determined, the licence fee so recovered shall be deemed to be the licence fee for that residence recoverable under the rules",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-IV-f"
+      ],
+      "slide_id": "E14-S117",
+      "narration": "F R 45-B(IV)(f). Notwithstanding anything contained in sub-clause (e) (i), if recovery for licence fee is made from a Government servant in respect of the residence allotted to him in accordance with that subclause or on any other basis adopted bp-fore the 4th June, 1963, in respect of that residence and the standard licence fee for that residence has not been determined, the licence fee so recovered shall be deemed to be the licence fee for that residence recoverable under the rules",
+      "estimated_seconds": 36
+    },
+    {
+      "citation": "FR 45-B(V)",
+      "kind": "text",
+      "text": "In special circumstances, for reasons which should be recorded, the Central Government",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-V"
+      ],
+      "slide_id": "E14-S118",
+      "narration": "F R 45-B(V). In special circumstances, for reasons which should be recorded, the Central Government",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 45-B(V)(a)",
+      "kind": "text",
+      "text": "may, by general or special order, grant licence fee-free accommodation",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-V-a"
+      ],
+      "slide_id": "E14-S119",
+      "narration": "F R 45-B(V)(a). may, by general or special order, grant licence fee-free accommodation",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-B(V)(a) — continuation 2",
+      "kind": "text",
+      "text": "to any Government servant or class of Government servants, or",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-V-a-cont-2"
+      ],
+      "slide_id": "E14-S120",
+      "narration": "F R 45-B(V)(a), continuation 2. to any Government servant or class of Government servants, or",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 45-B(V)(b)",
+      "kind": "text",
+      "text": "may, by special order, waive, or reduce the amount of licence fee to be recovered from any Government servant, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-V-b"
+      ],
+      "slide_id": "E14-S121",
+      "narration": "F R 45-B(V)(b). may, by special order, waive, or reduce the amount of licence fee to be recovered from any Government servant, or",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 45-B(V)(c)",
+      "kind": "text",
+      "text": "may, by general or special order, waive or reduce the amount of municipal and other taxes, not being in the nature of house or property tax to be recovered from any Government servant or class of Government servants",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-V-c"
+      ],
+      "slide_id": "E14-S122",
+      "narration": "F R 45-B(V)(c). may, by general or special order, waive or reduce the amount of municipal and other taxes, not being in the nature of house or property tax to be recovered from any Government servant or class of Government servants",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 45-B(VI)",
+      "kind": "text",
+      "text": "If a residence is supplied with one or more of the following or similar services, furniture, installations (including fittings) for water or electricity supply or for sanitary purposes, tennis court or garden maintained at the cost of Government, licence fee shall be charged for these inaddition to the licence fee payable under Clause IV. The tenant will also be required to pay the cost of the water, electric energy, etc., consumed. The Central Government may make rules prescribing how the additional licence fee and charges shall be determined, and such rules may also authorize the remission or reduction of the additional licence fee or charge in special circumstances for reasons which should be recorded",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-VI"
+      ],
+      "slide_id": "E14-S123",
+      "narration": "F R 45-B(VI). If a residence is supplied with one or more of the following or similar services, furniture, installations (including fittings) for water or electricity supply or for sanitary purposes, tennis court or garden maintained at the cost of Government, licence fee shall be charged for these inaddition to the licence fee payable under Clause IV. The tenant will also be required to pay the cost of the water, electric energy, etc., consumed. The Central Government may make rules prescribing how the additional licence fee and charges shall be determined, and such rules may also authorize the remission or reduction of the additional licence fee or charge in special circumstances for reasons which should be recorded",
+      "estimated_seconds": 52
+    },
+    {
+      "citation": "FR 45-B(VII)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-B-VII"
+      ],
+      "slide_id": "E14-S124",
+      "narration": "F R 45-B(VII). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-C",
+      "kind": "text",
+      "text": "For the purpose of Rules 45-A and 45-B, \"emoluments\" means",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-"
+      ],
+      "slide_id": "E14-S125",
+      "narration": "F R 45-C. For the purpose of Rules 45-A and 45-B, \"emoluments\" means",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 45-C(i)",
+      "kind": "text",
+      "text": "Pay;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-i"
+      ],
+      "slide_id": "E14-S126",
+      "narration": "F R 45-C(i). Pay;",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-C(ii)",
+      "kind": "text",
+      "text": "Payments from general revenues and fees, if such payments or fees are received in the shape of a fixed addition to monthly payand allowances as part of the authorized remuneration of a post;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-ii"
+      ],
+      "slide_id": "E14-S127",
+      "narration": "F R 45-C(ii). Payments from general revenues and fees, if such payments or fees are received in the shape of a fixed addition to monthly payand allowances as part of the authorized remuneration of a post;",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 45-C(iii)",
+      "kind": "text",
+      "text": "Compensatory allowances, other than travelling allowance, Children's Educational Allowance, uniform allowance, clothing allowance, outfit allowance, special outfit allowance, uniform grant and grant for horse and saddlery, whether drawn from the Consolidated Fund of India or of a State or from a local fund;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-iii"
+      ],
+      "slide_id": "E14-S128",
+      "narration": "F R 45-C(iii). Compensatory allowances, other than travelling allowance, Children's Educational Allowance, uniform allowance, clothing allowance, outfit allowance, special outfit allowance, uniform grant and grant for horse and saddlery, whether drawn from the Consolidated Fund of India or of a State or from a local fund;",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 45-C(iv)",
+      "kind": "text",
+      "text": "Exchange Compensation Allowance;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-iv"
+      ],
+      "slide_id": "E14-S129",
+      "narration": "F R 45-C(iv). Exchange Compensation Allowance;",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 45-C(v)",
+      "kind": "text",
+      "text": "Pension, other than a pension drawn under the provisions of Chapter XXXVIII, Civil Service Regulations, or compensation received under the Workmen's Compensation Act, 1923, as subsequently amended;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-v"
+      ],
+      "slide_id": "E14-S130",
+      "narration": "F R 45-C(v). Pension, other than a pension drawn under the provisions of Chapter XXXVIII, Civil Service Regulations, or compensation received under the Workmen's Compensation Act, 1923, as subsequently amended;",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 45-C(vi)",
+      "kind": "text",
+      "text": "In the case of a Government servant under suspension and in receipt of a subsistence grant, the amount of the subsistence grant,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-vi"
+      ],
+      "slide_id": "E14-S131",
+      "narration": "F R 45-C(vi). In the case of a Government servant under suspension and in receipt of a subsistence grant, the amount of the subsistence grant,",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 45-C(vi) — proviso 1",
+      "kind": "proviso",
+      "text": "provided that, if such Government servant is subsequently allowed to draw pay for the period of suspension the difference between the licence fee recovered on the basis of the subsistence grant and the licence fee due on the basis of the emoluments",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-vi-proviso-1"
+      ],
+      "slide_id": "E14-S132",
+      "narration": "F R 45-C(vi), proviso 1. provided that, if such Government servant is subsequently allowed to draw pay for the period of suspension the difference between the licence fee recovered on the basis of the subsistence grant and the licence fee due on the basis of the emoluments",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 45-C(vi) — continuation 2",
+      "kind": "text",
+      "text": "ultimately drawn shall be recovered from him.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-vi-cont-2"
+      ],
+      "slide_id": "E14-S133",
+      "narration": "F R 45-C(vi), continuation 2. ultimately drawn shall be recovered from him.",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 45-C(vi) — continuation 3",
+      "kind": "text",
+      "text": "It does not include allowances attached to the Indian Police Medal.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-vi-cont-3"
+      ],
+      "slide_id": "E14-S134",
+      "narration": "F R 45-C(vi), continuation 3. It does not include allowances attached to the Indian Police Medal.",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 45-C — Note 1",
+      "kind": "note",
+      "text": "Note-1: The emoluments of a Government servant paid at piece-work rates shall be determined in such a manner as the Central Government may prescribe.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-Note-1"
+      ],
+      "slide_id": "E14-S135",
+      "narration": "F R 45-C, Note 1. Note-1: The emoluments of a Government servant paid at piece-work rates shall be determined in such a manner as the Central Government may prescribe.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 45-C — Note 2",
+      "kind": "note",
+      "text": "Note-2: The emoluments of an officer on leave mean the emoluments drawn by him for the last complete calendar month of duty performed by him prior to his departure on leave.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-Note-2"
+      ],
+      "slide_id": "E14-S136",
+      "narration": "F R 45-C, Note 2. Note-2: The emoluments of an officer on leave mean the emoluments drawn by him for the last complete calendar month of duty performed by him prior to his departure on leave.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 45-C — Note 3",
+      "kind": "note",
+      "text": "Note-3: The amount of pension to be taken into account will be the amount originally sanctioned, i.e., before commutation, if any, and will also include the pension equivalent of retirement gratuity and other forms of retirement benefits, if any, e.g., Government's contribution to a Contributory Provident Fund, commuted value of pension, etc",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.26",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-45-C-Note-3"
+      ],
+      "slide_id": "E14-S137",
+      "narration": "F R 45-C, Note 3. Note-3: The amount of pension to be taken into account will be the amount originally sanctioned, i.e., before commutation, if any, and will also include the pension equivalent of retirement gratuity and other forms of retirement benefits, if any, e.g., Government's contribution to a Contributory Provident Fund, commuted value of pension, etc",
+      "estimated_seconds": 25
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E14-A01",
+      "file": "audio/01.wav",
+      "text": "F R 45-A(I). Deleted\n\nF R 45-A(II). For the purpose of the assessment of licence fee, the capital cost of a residence owned by Government shall include the cost or value of sanitary, water supply and electric installations and fittings; and shall either\n\nF R 45-A(II)(a). the cost of acquiring or constructing the residence including the cost of site and its preparation and any capital expenditure incurred after acquisition or construction; or, when this is not known,\n\nF R 45-A(II)(b). the present value of the residence, including the value of the site\n\nF R 45-A(II)(b), note 1. Note: The cost of restoration or special repairs shall not be added to capital cost or present value, unless such restoration or repairs add to accomodation or involve replacement of the existing type of work by work of a more expensive character.\n\nF R 45-A(II)(b), proviso 1. Provided that\n\nF R 45-A(II)(b)(i). the Central Government may make rules providing the manner in which the present value of residence shall be determined;",
+      "slide_ids": [
+        "E14-S001",
+        "E14-S002",
+        "E14-S003",
+        "E14-S004",
+        "E14-S005",
+        "E14-S006",
+        "E14-S007"
+      ],
+      "status": "pending",
+      "character_count": 1014
+    },
+    {
+      "clip_id": "E14-A02",
+      "file": "audio/02.wav",
+      "text": "F R 45-A(II)(b)(ii). the Central Government may make rules determining what expenditure is to be regarded, for the purpose of sub-clause (a) above, as expenditure upon the preparation of a site;\n\nF R 45-A(II)(b)(iii). the Central Government may, for reasons which should be recorded, authorize a revaluation of all residences of a specified class or classes within a specified area to be conducted under the rules referred to in proviso (i) above, and may revise the capital cost of any or all such residences on the basis of such revaluation\n\nF R 45-A(II)(b)(iv). the capital costs, howsoever calculated, shall not take into consideration (1) any charges on account of establishment and tools and plant other than such as were actually charged direct to the work in cases in which the residence was constructed by Government, or (2) in other cases, the estimated amount of such charges;\n\nF R 45-A(II)(b)(v). the Central Government may, for reasons which should be recorded, write off a specified portion of the capital cost of a residence",
+      "slide_ids": [
+        "E14-S008",
+        "E14-S009",
+        "E14-S010",
+        "E14-S011"
+      ],
+      "status": "pending",
+      "character_count": 1039
+    },
+    {
+      "clip_id": "E14-A03",
+      "file": "audio/03.wav",
+      "text": "F R 45-A(II)(b)(v)(1). when a portion of the residence must be set aside, by the officer to whom the residence is allotted, for the reception of official and non-official visitors visiting him on business, or\n\nF R 45-A(II)(b)(v)(2). when it is satisfied that the capital cost, as determined under the above rules, would be greatly in excess of the proper value of the accommodation provided;\n\nF R 45-A(II)(b)(vi). in assessing the cost or value of the sanitary, water supply and electric installations and fittings, the Central Government may by rules determine what are to be regarded as fittings for this purpose\n\nF R 45-A(III). The standard licence fee of a residence shall be calculated as follows\n\nF R 45-A(III)(a). in the case of a leased residence and a requisitioned residence, which is according to and within the entitlement of an officer, the standard licence fee shall be the same as in the case of residence of similar range of living area owned by the Government. The condition (No. 9) mentioned in Column 4 against Item No. 16 of the Annexure to Schedule V of Delegation of Financial Powers Rules, 1978, will be kept in mind while hiring the private accommodation",
+      "slide_ids": [
+        "E14-S012",
+        "E14-S013",
+        "E14-S014",
+        "E14-S015",
+        "E14-S016"
+      ],
+      "status": "pending",
+      "character_count": 1178
+    },
+    {
+      "clip_id": "E14-A04",
+      "file": "audio/04.wav",
+      "text": "F R 45-A(III)(b). in the case of residences owned by Government, the standard licence fee shall be calculated on the capital cost of the residence, and shall be either\n\nF R 45-A(III)(b)(i). a percentage of such capital cost equal to such rate of interest as may from time to time be fixed by the President plus an addition for municipal and other taxes in the nature of house or property tax payable by Government in respect of the residence and for both ordinary and special maintenance and repairs, such addition being determined under rules which the Central Government may make, or\n\nF R 45-A(III)(b)(ii). 6 per cent per annum of such capital cost, whichever is less\n\nF R 45-A(III)(bb). In the case of a residence gifted to Government or leased on a nominal licence fee or on a licence fee-free basis to Government, the standard licence fee shall be the same as in the case of a residence owned by Government ;",
+      "slide_ids": [
+        "E14-S017",
+        "E14-S018",
+        "E14-S019",
+        "E14-S020"
+      ],
+      "status": "pending",
+      "character_count": 913
+    },
+    {
+      "clip_id": "E14-A05",
+      "file": "audio/05.wav",
+      "text": "F R 45-A(III)(c). In all cases, standard licence fee shall be expressed as standard for a calendar month and shall be equal to one-twelfth of the annual licence fee as calculated above, subject to the proviso that, in special localities or in respect of special classes of residence, the Central Government may fix a standard licence fee to cover a period greater than one month, but not greater than one year.Where the Central Government takes action under this proviso, standard licence fee so fixed shall not be a larger proportion of the annual licence fee than the proportion which the period of occupation as prescribed under Rule 45 above bears to one year\n\nF R 45-A(III)(c), note 1. Note-1: For the purpose of sub-clauses (a), (b) and (bb) above, the additions for\n\nF R 45-A(III)(c), continuation 2. both ordinary and special maintenance and repairs shall not include anything for the establishment and tools and plant charges, except to the extent allowed under proviso (iv) to Clause II.",
+      "slide_ids": [
+        "E14-S021",
+        "E14-S022",
+        "E14-S023"
+      ],
+      "status": "pending",
+      "character_count": 997
+    },
+    {
+      "clip_id": "E14-A06",
+      "file": "audio/06.wav",
+      "text": "F R 45-A(III)(c), note 2. Note-2: The Central Government may, by rule, permit minor addtions and alterations the cost of which does not exceed a prescribed percentage of the capital cost of the residence, to be made during such period as the rule may determine, without the licence fee of the residence being increased.\n\nF R 45-A(IV). When Government supplies an officer with a residence leased or requisitioned or owned by Government, the following conditions shall be\n\nF R 45-A(IV), continuation 2. observed:\n\nF R 45-A(IV)(a). The scale of accommodation supplied shall not, except at the officer's own request, exceed that which is appropriate to the status of the occupant\n\nF R 45-A(IV)(b). Unless in any case it be otherwise expressly provided in these rules,\n\nF R 45-A(IV)(b), continuation 2. he shall pay-\n\nF R 45-A(IV)(b)(i). licence fee for the residence, such licence fee being the standard licence fee as defined in Clause III above or 10 percent of his monthly emoluments, whichever is less\n\nF R 45-A(IV)(b)(ii). Deleted\n\nF R 45-A(IV)(b)(iii). Deleted\n\nF R 45-A(IV)(c). Notwithstanding anything contained in sub-clause (b) above, the Central Government may",
+      "slide_ids": [
+        "E14-S024",
+        "E14-S025",
+        "E14-S026",
+        "E14-S027",
+        "E14-S028",
+        "E14-S029",
+        "E14-S030",
+        "E14-S031",
+        "E14-S032",
+        "E14-S033"
+      ],
+      "status": "pending",
+      "character_count": 1167
+    },
+    {
+      "clip_id": "E14-A07",
+      "file": "audio/07.wav",
+      "text": "F R 45-A(IV)(c)(i). at any time, after the standard licence fees have been calculated under the provisions of Clause III above, group a number of residences, whether in a particular area or of a particular class or classes, for the purpose of assessment of licence fee, subject to the following conditions being fulfilled\n\nF R 45-A(IV)(c)(i)(1). that the basis of assessment is uniform; and\n\nF R 45-A(IV)(c)(i)(2). that the amount taken from any officer shall not exceed 10 per cent of his monthly emoluments;\n\nF R 45-A(IV)(c)(ii). prescribe flat rate of monthly licence fee applicable throughout the country based on the cost of construction and plinth area, living area of the type of accommodation allotted to the employees, subject to the condition that the amount taken from any officer shall not exceed 10 per cent of his monthly emoluments\n\nF R 45-A(IV)(c)(iii). by general or special order, provide for taking a licence fee in excess of that prescribed in sub-clause (b) or sub-clause (c) (i) above from an officer\n\nF R 45-A(IV)(c)(iii)(1). who is not required or permitted to reside on duty at the station at which the residence is supplied to him, or",
+      "slide_ids": [
+        "E14-S034",
+        "E14-S035",
+        "E14-S036",
+        "E14-S037",
+        "E14-S038",
+        "E14-S039"
+      ],
+      "status": "pending",
+      "character_count": 1160
+    },
+    {
+      "clip_id": "E14-A08",
+      "file": "audio/08.wav",
+      "text": "F R 45-A(IV)(c)(iii)(2). who, at his own request, is supplied with accommodation which exceeds that which is appropriate to the status of the post held by him, or\n\nF R 45-A(IV)(c)(iii)(3). who is in receipt of a compensatory allowance granted on account of dearness of living, or\n\nF R 45-A(IV)(c)(iii)(4). who is permitted to sub-let the residence supplied to him,\n\nF R 45-A(IV)(c)(iii)(4), continuation 2. or\n\nF R 45-A(IV)(c)(iii)(5). who sub-lets without permission the residence supplied to him, or\n\nF R 45-A(IV)(c)(iii)(6). who does not vacate the residence after the cancellation of allotment, or\n\nF R 45-A(IV)(c)(iii)(7). at whose request additions or alterations are made in the residence supplied to him\n\nF R 45-A(IV)(c)(iii)(8). who or any member of his family owns a house or has any interest in a house belonging to a Hindu undivided family of which he is a member,\n\nF R 45-A(IV)(c)(iii)(8), explanation 1. Explanation: For the purpose of Item (8),",
+      "slide_ids": [
+        "E14-S040",
+        "E14-S041",
+        "E14-S042",
+        "E14-S043",
+        "E14-S044",
+        "E14-S045",
+        "E14-S046",
+        "E14-S047",
+        "E14-S048"
+      ],
+      "status": "pending",
+      "character_count": 959
+    },
+    {
+      "clip_id": "E14-A09",
+      "file": "audio/09.wav",
+      "text": "F R 45-A(IV)(c)(iii)(8)(a). \"house\", in relation to an officer or member of his family, means a building or part thereof used for residential purposes and situated within the jurisdiction of a local municipality or of any municipality contiguous to a local municipality ;\n\nF R 45-A(IV)(c)(iii)(8)(a), note 1. Note: A building, part of which is used for residential purposes, shall be deemed to be a house notwithstanding that any part of it is used for non-residential purposes;\n\nF R 45-A(IV)(c)(iii)(8)(b). \"local municipality\", in relation to an officer, means the municipality within whose jurisdiction his office is located;\n\nF R 45-A(IV)(c)(iii)(8)(c). \"member of his family\", in relation to an officer means the wife or husband, as the case may be, or a dependent child of the officer ;\n\nF R 45-A(IV)(c)(iii)(8)(d). \"municipality\" includes a municipal corporation, a municipal committee or board, a town area committee, a notified area committee and a cantonment board;",
+      "slide_ids": [
+        "E14-S049",
+        "E14-S050",
+        "E14-S051",
+        "E14-S052",
+        "E14-S053"
+      ],
+      "status": "pending",
+      "character_count": 975
+    },
+    {
+      "clip_id": "E14-A10",
+      "file": "audio/10.wav",
+      "text": "F R 45-A(IV)(d). When licence fee has been recovered short through an error in calculation of standard licence fee or through mistake or inadvertence, the Government servant shall pay the defieieney on demand made within 12 months from the date on the short recovery was made, in such number of instalments as the Government may direct;\n\nF R 45-A(IV)(e)(i). Where a standard licence fee of a residence cannot be determined for reasons to be recorded in writing at the time of its allotment, the Government servant shall pay such licence fee as may be fixed by the\n\nF R 45-A(IV)(e)(i), continuation 2. Government on the basis of the actual expenditure on the construction or the cost of acquisition of the building, the cost of fittings therein and the known and anticipated liabilities relating thereto plus 10% of the amount so arrived at or 10% of his monthly emoluments, whichever is less :\n\nF R 45-A(IV)(e)(ii). The licence fee so fixed shall remain effective until the last date of the calendar month in which the standard licence fee for that residence is determined",
+      "slide_ids": [
+        "E14-S054",
+        "E14-S055",
+        "E14-S056",
+        "E14-S057"
+      ],
+      "status": "pending",
+      "character_count": 1072
+    },
+    {
+      "clip_id": "E14-A11",
+      "file": "audio/11.wav",
+      "text": "F R 45-A(IV)(e)(iii). In addition to the licence fee referred to in sub-clause (e)(i), a Government servant shall pay municipal and other taxes payable by the Government in respect of the residence, not being in the nature of house or property tax, and compensation for the charges payable by the Government in respect of the services provided for the residence\n\nF R 45-A(IV)(f). Notwithstanding anything contained in sub-clause (e) (i), if recovery for licence fee is made from a Government servant in respect of the residence allotted to him in accordance with that sub-clause or on any other basis adopted before the 4th June, 1963, in respect of that residence and the standard licence fee for that residence has not been determined, the licence fee so recovered shall be deemed to be the licence fee for that residence recoverable under the rules\n\nF R 45-A(V). In special circumstances, for reasons which should be recorded, the Central Government\n\nF R 45-A(V)(a). may, by general or special order, grant licence fee-free accommodation\n\nF R 45-A(V)(a), continuation 2. to any officer or class of officers, or",
+      "slide_ids": [
+        "E14-S058",
+        "E14-S059",
+        "E14-S060",
+        "E14-S061",
+        "E14-S062"
+      ],
+      "status": "pending",
+      "character_count": 1113
+    },
+    {
+      "clip_id": "E14-A12",
+      "file": "audio/12.wav",
+      "text": "F R 45-A(V)(b). may, by special order, waive or reduce the amount of licence fee to be recovered from any officer, or\n\nF R 45-A(V)(c). may, by general or special order, waive or reduce the amount of municipal and other taxes, not being in the nature of house or property tax, to be recovered from any officer or class of officers\n\nF R 45-A(VI). If a residence is supplied with services, other than water supply, sanitary or electric installations and fittings, such as furniture, tennis court or garden maintained at the cost of Government, licence fee shall be charged for these in addition to the licence fee payable under Clause IV\n\nF R 45-A(VI), continuation 2. The tenant will also be required to pay the cost of the water, electric energy, etc., consumed. The Central Government may make rules prescribing how the additional licence fees and charges shall be determined, and such rules may also authorize the remission or reduction of the additional licence fee or charge in special circumstances for reasons which should be recorded .\n\nF R 45-A(VII). Deleted\n\nF R 45-A(VIII). Deleted",
+      "slide_ids": [
+        "E14-S063",
+        "E14-S064",
+        "E14-S065",
+        "E14-S066",
+        "E14-S067",
+        "E14-S068"
+      ],
+      "status": "pending",
+      "character_count": 1090
+    },
+    {
+      "clip_id": "E14-A13",
+      "file": "audio/13.wav",
+      "text": "Source-status note. F R 45-A, Schedule. Schedule. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nF R 45-B(I). This rule applies to Government servants other than those to whom Rule 45-A applies or than those occupying residences belonging to the Indian Railway or rented at the cost of railway revenues\n\nF R 45-B(II). For the purpose of sub-clause (b) Clause III, the capital cost of a residence owned by Government shall not include the cost or value of such special services and installations (including furniture, tennis courts and sanitary, water supply or electric installations and fittings) as it may contain; and shall be either\n\nF R 45-B(II)(a). the cost of acquiring or constructing the residence, including the\n\nF R 45-B(II)(a), continuation 2. cost of site and its preparation and any capital expenditure incurred after\n\nF R 45-B(II)(a), continuation 3. acquisition or construction; or, when this is not known,\n\nF R 45-B(II)(b). the present value of the residence including the value of site",
+      "slide_ids": [
+        "E14-S069",
+        "E14-S070",
+        "E14-S071",
+        "E14-S072",
+        "E14-S073",
+        "E14-S074",
+        "E14-S075"
+      ],
+      "status": "pending",
+      "character_count": 1058
+    },
+    {
+      "clip_id": "E14-A14",
+      "file": "audio/14.wav",
+      "text": "F R 45-B(II)(b), note 1. Note: The cost of restoration or special repairs shall not be added to capital cost or present value, unless such restoration or repairs add to accommodation or involve replacement of the existing type of work by work of a more expensive character.\n\nF R 45-B(II)(b), proviso 1. Provided that\n\nF R 45-B(II)(b)(i). the Central Government may make rules providing the manner in which the present value of residences, including sites, shall be determined;\n\nF R 45-B(II)(b)(ii). the Central Government may make rules determining what expenditure is to be regarded for the purpose of sub-clause (a) above as expenditure upon the preparation of a site;\n\nF R 45-B(II)(b)(iii). the Central Government may, for reasons which should be recorded, authorize a revaluation of all residences of a specified class or classes within a specified area to be conducted under the rules referred to in proviso (i) above, and may revise the capital cost of any or all such residences on the basis of such revaluation;\n\nF R 45-B(II)(b)(iv). the capital cost, howsoever calculated, shall not take into consideration",
+      "slide_ids": [
+        "E14-S076",
+        "E14-S077",
+        "E14-S078",
+        "E14-S079",
+        "E14-S080",
+        "E14-S081"
+      ],
+      "status": "pending",
+      "character_count": 1115
+    },
+    {
+      "clip_id": "E14-A15",
+      "file": "audio/15.wav",
+      "text": "F R 45-B(II)(b)(iv)(1). any charges on account of establishment and tools and plant other than such as were actually charged direct to the work in cases in which the residence was constructed by Government, or (2) in other cases, the estimated amount of such charges;\n\nF R 45-B(II)(b)(v). the Central Government may, for reasons which should be recorded,\n\nF R 45-B(II)(b)(v), continuation 2. write off a specified portion of the capital cost of a residence\n\nF R 45-B(II)(b)(v)(1). when a portion of the residence must be set aside, by the Government servant to whom the residence is allotted, for the reception of official and non-official visitors visiting him on business, or\n\nF R 45-B(II)(b)(v)(2). when it is satisfied that the capital cost, as determined under the above rules, would be greatly in excess of the proper value of the accommodation provided;\n\nF R 45-B(II)(b)(vi). in assessing the cost or value of the sanitary, water supply and electric installations and fittings, the Central Government may, by rules, determine what are to be regarded as fittings for this purpose\n\nF R 45-B(III). The standard licence fee of a residence shall be calculated as follows",
+      "slide_ids": [
+        "E14-S082",
+        "E14-S083",
+        "E14-S084",
+        "E14-S085",
+        "E14-S086",
+        "E14-S087",
+        "E14-S088"
+      ],
+      "status": "pending",
+      "character_count": 1172
+    },
+    {
+      "clip_id": "E14-A16",
+      "file": "audio/16.wav",
+      "text": "F R 45-B(III)(a)(i). In the case of a leased residence, the standard licence fee shall be the sum paid to the lessor;\n\nF R 45-B(III)(a)(ii). In the case of a requisitioned residence, the standard licence fee shall be the compensation payable to the owner of the building;\n\nF R 45-B(III)(a)(ii), continuation 2. plus in both cases an additiondetermined under rules which the Central Government may make, for meeting, during the period of lease or requisition, as the case may be, such charges for both ordinary and special maintenance and repairs and for capital expenditure on additions or alterations as may be a charge on Government and for interest on such capital expenditure as also for municipal and other taxes in the nature of house or property tax, payable by Government in respect of such residence.",
+      "slide_ids": [
+        "E14-S089",
+        "E14-S090",
+        "E14-S091"
+      ],
+      "status": "pending",
+      "character_count": 809
+    },
+    {
+      "clip_id": "E14-A17",
+      "file": "audio/17.wav",
+      "text": "F R 45-B(III)(b). In the case of residences owned by Government, the standard licence fee shall be calculated on the capital cost of the residence (including cost of additions or alterations, if any) and shall be a percentage of such capital cost equal to such rate of interest as may from time to time be fixed by the President plus an addition for municipal and other taxes in the nature of house or property tax payable by Government in respect of the residence and for both ordinary and special maintenance and repairs, such addition being determined under rules which the Central Government may make\n\nF R 45-B(III)(bb). In the case of a residence gifted or leased on a nominal licence fee or a licence fee-free basis to Government, the standard licence fee for the residence shall be calculated as in the case of residence owned by Government;\n\nF R 45-B(III)(c). In all cases, standard licence fee shall be expressed as standard for a calendar month and shall be equal to one-twelfth of the annual licence fee as calculated above, subject to the proviso that, in special",
+      "slide_ids": [
+        "E14-S092",
+        "E14-S093",
+        "E14-S094"
+      ],
+      "status": "pending",
+      "character_count": 1075
+    },
+    {
+      "clip_id": "E14-A18",
+      "file": "audio/18.wav",
+      "text": "F R 45-B(III)(c), continuation 2. localities or in respect of special classes of residence, the Central Government may fix a standard licence fee to cover a period greater than one month, but not greater than one year. Where the Central Government takes action under this proviso, standard licence fee so fixed shall not be a larger proportion of the annual licence fee than the proportion which the period of occupation as prescribed under Rule 4S above bears to one year.\n\nF R 45-B(III)(c), note 1. Note-1: For the purpose of sub-clauses (a), (b), and (bb) above, the additions for both ordinary and special maintenance and repairs shall not include anything for the establishment and tools and plant charges, except to the extent allowed under proviso (iv) to Clause II.\n\nF R 45-B(III)(c), note 2. Note-2: The Central Government may, by rule permit minor additions and alterations, the cost of which does not exceed a prescribed percentage of the capital cost of the residence, to be made during such period as the rule may determine, without the licence fee of the residence being increased.",
+      "slide_ids": [
+        "E14-S095",
+        "E14-S096",
+        "E14-S097"
+      ],
+      "status": "pending",
+      "character_count": 1095
+    },
+    {
+      "clip_id": "E14-A19",
+      "file": "audio/19.wav",
+      "text": "F R 45-B(IV). When Government supplies a Government servant with a residence leased or requisitioned or owned by Government, the following conditions shall be observed\n\nF R 45-B(IV)(a). The scale of accommodation supplied shall not, except at the officer's own request, exceed that which is appropriate to the status of the occupant\n\nF R 45-B(IV)(b). Unless in any case it be otherwise expressly provided in these rules, he shall pay\n\nF R 45-B(IV)(b)(i). licence fee for the residence, such licence fee being the standard licence fee as defined in Clause III above or 10 percent of his monthly emoluments, whichever is less;\n\nF R 45-B(IV)(b)(ii). municipal and other taxes payable by the Government in respect of the residence not being in the nature of house or property tax; and\n\nF R 45-B(IV)(b)(iii). compensation for the charges payable by the Government in respect of the services provided for the residence\n\nF R 45-B(IV)(c). Notwithstanding anything contained in sub-clause (b) above, the Central Government may",
+      "slide_ids": [
+        "E14-S098",
+        "E14-S099",
+        "E14-S100",
+        "E14-S101",
+        "E14-S102",
+        "E14-S103",
+        "E14-S104"
+      ],
+      "status": "pending",
+      "character_count": 1017
+    },
+    {
+      "clip_id": "E14-A20",
+      "file": "audio/20.wav",
+      "text": "F R 45-B(IV)(c)(i). at any time, after the standard licence fees have been calculated under the provisions of Clause III above, group a number of residences, whether in a particular area, or of a particular class or classes for the purpose of assessment of licence fee, subject to the following conditions being fulfilled\n\nF R 45-B(IV)(c)(i)(1). that the basis of assessment is uniform, and\n\nF R 45-B(IV)(c)(i)(2). that the amount taken from any Government servant shall not exceed 10 per cent of his emoluments\n\nF R 45-B(IV)(c)(ii). by general or special order, provide for taking a licence fee in excess of 10 per cent of his emoluments from a Government servant\n\nF R 45-B(IV)(c)(ii)(1). who is not under his own administrative control, or\n\nF R 45-B(IV)(c)(ii)(2). who is not required or permitted to reside on duty at the station at which the residence is supplied to him, or\n\nF R 45-B(IV)(c)(ii)(3). who, at his own request, is supplied with accommodation which exceeds that which is appropriate to the status of the post held by him, or\n\nF R 45-B(IV)(c)(ii)(4). who is in receipt of a compensatory allowance granted on account of dearness of living",
+      "slide_ids": [
+        "E14-S105",
+        "E14-S106",
+        "E14-S107",
+        "E14-S108",
+        "E14-S109",
+        "E14-S110",
+        "E14-S111",
+        "E14-S112"
+      ],
+      "status": "pending",
+      "character_count": 1153
+    },
+    {
+      "clip_id": "E14-A21",
+      "file": "audio/21.wav",
+      "text": "F R 45-B(IV)(d). When licence fee has been recovered short through an error in calculation of standard licence fee or through mistake or inadvertence, the Government servant shall pay the deficiency on demand made within 12 months from the date on which the short recovery was made, in such number of instalments as the Government may direct\n\nF R 45-B(IV)(e)(i). Where the standard licence fee of a residence cannot be determined for reasons to be recorded in writing at the time of its allotment, the Government servant shall pay such, licence fee as may be fixed by the Government on the basis of the actual expenditure on the construction, or the cost of fittings therein and the known and anticipated liablities relating thereto plus 10% of the amount so arrived at or 10% of his monthly emoluments, whichever is less\n\nF R 45-B(IV)(e)(ii). The licence fee so fixed shall remain effective until the last date of the calendar month in which the standard licence fee for that residence is determined",
+      "slide_ids": [
+        "E14-S113",
+        "E14-S114",
+        "E14-S115"
+      ],
+      "status": "pending",
+      "character_count": 1000
+    },
+    {
+      "clip_id": "E14-A22",
+      "file": "audio/22.wav",
+      "text": "F R 45-B(IV)(e)(iii). In addition to the licence fee referred to in sub-clause (e)(i), a Government servant shall pay municipal and other taxes payable by the Government in respect of the residence, not being in the nature of house or property tax, and compensation for the charges payable by the Government in respect of the services provided for the residence\n\nF R 45-B(IV)(f). Notwithstanding anything contained in sub-clause (e) (i), if recovery for licence fee is made from a Government servant in respect of the residence allotted to him in accordance with that subclause or on any other basis adopted bp-fore the 4th June, 1963, in respect of that residence and the standard licence fee for that residence has not been determined, the licence fee so recovered shall be deemed to be the licence fee for that residence recoverable under the rules\n\nF R 45-B(V). In special circumstances, for reasons which should be recorded, the Central Government\n\nF R 45-B(V)(a). may, by general or special order, grant licence fee-free accommodation\n\nF R 45-B(V)(a), continuation 2. to any Government servant or class of Government servants, or",
+      "slide_ids": [
+        "E14-S116",
+        "E14-S117",
+        "E14-S118",
+        "E14-S119",
+        "E14-S120"
+      ],
+      "status": "pending",
+      "character_count": 1135
+    },
+    {
+      "clip_id": "E14-A23",
+      "file": "audio/23.wav",
+      "text": "F R 45-B(V)(b). may, by special order, waive, or reduce the amount of licence fee to be recovered from any Government servant, or\n\nF R 45-B(V)(c). may, by general or special order, waive or reduce the amount of municipal and other taxes, not being in the nature of house or property tax to be recovered from any Government servant or class of Government servants\n\nF R 45-B(VI). If a residence is supplied with one or more of the following or similar services, furniture, installations (including fittings) for water or electricity supply or for sanitary purposes, tennis court or garden maintained at the cost of Government, licence fee shall be charged for these inaddition to the licence fee payable under Clause IV. The tenant will also be required to pay the cost of the water, electric energy, etc., consumed. The Central Government may make rules prescribing how the additional licence fee and charges shall be determined, and such rules may also authorize the remission or reduction of the additional licence fee or charge in special circumstances for reasons which should be recorded\n\nF R 45-B(VII). Deleted\n\nF R 45-C. For the purpose of Rules 45-A and 45-B, \"emoluments\" means",
+      "slide_ids": [
+        "E14-S121",
+        "E14-S122",
+        "E14-S123",
+        "E14-S124",
+        "E14-S125"
+      ],
+      "status": "pending",
+      "character_count": 1185
+    },
+    {
+      "clip_id": "E14-A24",
+      "file": "audio/24.wav",
+      "text": "F R 45-C(i). Pay;\n\nF R 45-C(ii). Payments from general revenues and fees, if such payments or fees are received in the shape of a fixed addition to monthly payand allowances as part of the authorized remuneration of a post;\n\nF R 45-C(iii). Compensatory allowances, other than travelling allowance, Children's Educational Allowance, uniform allowance, clothing allowance, outfit allowance, special outfit allowance, uniform grant and grant for horse and saddlery, whether drawn from the Consolidated Fund of India or of a State or from a local fund;\n\nF R 45-C(iv). Exchange Compensation Allowance;\n\nF R 45-C(v). Pension, other than a pension drawn under the provisions of Chapter XXXVIII, Civil Service Regulations, or compensation received under the Workmen's Compensation Act, 1923, as subsequently amended;\n\nF R 45-C(vi). In the case of a Government servant under suspension and in receipt of a subsistence grant, the amount of the subsistence grant,",
+      "slide_ids": [
+        "E14-S126",
+        "E14-S127",
+        "E14-S128",
+        "E14-S129",
+        "E14-S130",
+        "E14-S131"
+      ],
+      "status": "pending",
+      "character_count": 952
+    },
+    {
+      "clip_id": "E14-A25",
+      "file": "audio/25.wav",
+      "text": "F R 45-C(vi), proviso 1. provided that, if such Government servant is subsequently allowed to draw pay for the period of suspension the difference between the licence fee recovered on the basis of the subsistence grant and the licence fee due on the basis of the emoluments\n\nF R 45-C(vi), continuation 2. ultimately drawn shall be recovered from him.\n\nF R 45-C(vi), continuation 3. It does not include allowances attached to the Indian Police Medal.\n\nF R 45-C, Note 1. Note-1: The emoluments of a Government servant paid at piece-work rates shall be determined in such a manner as the Central Government may prescribe.\n\nF R 45-C, Note 2. Note-2: The emoluments of an officer on leave mean the emoluments drawn by him for the last complete calendar month of duty performed by him prior to his departure on leave.\n\nF R 45-C, Note 3. Note-3: The amount of pension to be taken into account will be the amount originally sanctioned, i.e., before commutation, if any, and will also include the pension equivalent of retirement gratuity and other forms of retirement benefits, if any, e.g., Government's contribution to a Contributory Provident Fund, commuted value of pension, etc",
+      "slide_ids": [
+        "E14-S132",
+        "E14-S133",
+        "E14-S134",
+        "E14-S135",
+        "E14-S136",
+        "E14-S137"
+      ],
+      "status": "pending",
+      "character_count": 1174
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E14-Q1",
+      "type": "short_answer",
+      "citation": "FR 45-A(II)",
+      "question": "What does FR 45-A(II) provide? Answer with the operative rule and any condition.",
+      "model_answer": "For the purpose of the assessment of licence fee, the capital cost of a residence owned by Government shall include the cost or value of sanitary, water supply and electric installations and fittings; and shall either",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E14-Q2",
+      "type": "short_answer",
+      "citation": "FR 45-A(II)(a)",
+      "question": "What does FR 45-A(II)(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "the cost of acquiring or constructing the residence including the cost of site and its preparation and any capital expenditure incurred after acquisition or construction; or, when this is not known,",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E14-Q3",
+      "type": "short_answer",
+      "citation": "FR 45-A(II)(b) — note 1",
+      "question": "What does FR 45-A(II)(b) — note 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Note: The cost of restoration or special repairs shall not be added to capital cost or present value, unless such restoration or repairs add to accomodation or involve replacement of the existing type of work by work of a more expensive character.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E14-Q4",
+      "type": "short_answer",
+      "citation": "FR 45-A(II)(b)(i)",
+      "question": "What does FR 45-A(II)(b)(i) provide? Answer with the operative rule and any condition.",
+      "model_answer": "the Central Government may make rules providing the manner in which the present value of residence shall be determined;",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E14-Q5",
+      "type": "short_answer",
+      "citation": "FR 45-A(II)(b)(ii)",
+      "question": "What does FR 45-A(II)(b)(ii) provide? Answer with the operative rule and any condition.",
+      "model_answer": "the Central Government may make rules determining what expenditure is to be regarded, for the purpose of sub-clause (a) above, as expenditure upon the preparation of a site;",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.17",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 25,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

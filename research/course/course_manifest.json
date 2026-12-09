@@ -1,0 +1,977 @@
+{
+  "course": "Fundamental Rules 1922 and Supplementary Rules — clause-level working course",
+  "schema_version": "2.0",
+  "generated_at": "2026-12-09",
+  "authority_warning": "Educational working course; not a certified current consolidation.",
+  "inventory": "clause_inventory.json",
+  "coverage_matrix": "coverage_matrix.csv",
+  "episodes": [
+    {
+      "episode_id": "E01",
+      "title": "How to use this course: authority, scope and verification",
+      "objectives": "Distinguish authoritative law from working transcriptions; navigate citations; identify currentness gaps.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 6,
+      "audio_clip_count": 2,
+      "estimated_seconds": 85,
+      "narration_words": 190,
+      "source_ids": [
+        "DOPT-ARCHIVE-2021"
+      ],
+      "path": "episodes/E01",
+      "required_audio_clips": 2,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E02",
+      "title": "FR 1–8: commencement, application, relaxation and delegation",
+      "objectives": "Explain who is covered, the FR 5-A relaxation limits, and the separate FR 6/7 controls.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 12,
+      "audio_clip_count": 2,
+      "estimated_seconds": 160,
+      "narration_words": 359,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E02",
+      "required_audio_clips": 2,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E03",
+      "title": "FR 9(1)–(20): core definitions",
+      "objectives": "Define duty, fee, foreign service, honorarium, joining time, lien and related terms.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 42,
+      "audio_clip_count": 5,
+      "estimated_seconds": 448,
+      "narration_words": 962,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E03",
+      "required_audio_clips": 5,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E04",
+      "title": "FR 9(21)–(32): pay, posts and travelling allowance",
+      "objectives": "Use presumptive pay, special pay, substantive pay and time-scale definitions accurately.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 23,
+      "audio_clip_count": 4,
+      "estimated_seconds": 283,
+      "narration_words": 623,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E04",
+      "required_audio_clips": 4,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E05",
+      "title": "FR 10–13: health, whole-time service and lien",
+      "objectives": "Apply medical-certificate rules and explain when lien is retained.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 14,
+      "audio_clip_count": 2,
+      "estimated_seconds": 187,
+      "narration_words": 416,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E05",
+      "required_audio_clips": 2,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E06",
+      "title": "FR 14–17-A: lien termination, transfer and unauthorized absence",
+      "objectives": "Identify safeguards against leaving a servant without lien and the effect of unauthorized absence.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 21,
+      "audio_clip_count": 3,
+      "estimated_seconds": 264,
+      "narration_words": 579,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E06",
+      "required_audio_clips": 3,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E07",
+      "title": "FR 18–21: leave limit, pay ceiling and deleted rules",
+      "objectives": "Apply the five-year continuous-leave limit and the limit on pay exceeding sanctioned post pay.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 4,
+      "audio_clip_count": 1,
+      "estimated_seconds": 77,
+      "narration_words": 175,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E07",
+      "required_audio_clips": 1,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E08",
+      "title": "FR 22: initial pay and the 2018 split option",
+      "objectives": "Work through one-increment fixation, equal/next-higher-cell placement, split option and exceptions.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 31,
+      "audio_clip_count": 9,
+      "estimated_seconds": 725,
+      "narration_words": 1624,
+      "source_ids": [
+        "CGS-FR-2023",
+        "DOPT-FR22-2018"
+      ],
+      "path": "episodes/E08",
+      "required_audio_clips": 9,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E09",
+      "title": "FR 22-A–24: probationers, deleted rules and increments",
+      "objectives": "Explain probationer pay protection and the requirements for withholding an increment.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 17,
+      "audio_clip_count": 4,
+      "estimated_seconds": 347,
+      "narration_words": 780,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E09",
+      "required_audio_clips": 4,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E10",
+      "title": "FR 25–29-A: increment service and penalties",
+      "objectives": "Determine counting service and distinguish reduction to lower stage/time-scale from other penalties.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 35,
+      "audio_clip_count": 8,
+      "estimated_seconds": 650,
+      "narration_words": 1453,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E10",
+      "required_audio_clips": 8,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E11",
+      "title": "FR 30–36: officiating pay and reductions",
+      "objectives": "Apply personal-pay limits, premature increments and pay regulation on reduction/reversion.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 9,
+      "audio_clip_count": 2,
+      "estimated_seconds": 124,
+      "narration_words": 282,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E11",
+      "required_audio_clips": 2,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E12",
+      "title": "FR 37–40: temporary posts and source gaps",
+      "objectives": "Recognize the pay principles for temporary posts and the missing FR 41/43 text in the working source.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 8,
+      "audio_clip_count": 1,
+      "estimated_seconds": 94,
+      "narration_words": 210,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E12",
+      "required_audio_clips": 1,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E13",
+      "title": "FR 41–45: source gaps, compensatory allowance and rent",
+      "objectives": "Separate source gaps from repeal and explain compensatory allowance and residential rent principles.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 6,
+      "audio_clip_count": 2,
+      "estimated_seconds": 109,
+      "narration_words": 246,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E13",
+      "required_audio_clips": 2,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E14",
+      "title": "FR 45-A–45-C: residence valuation and licence fee",
+      "objectives": "Trace capital cost, standard licence fee, fittings, services and recalculation.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 137,
+      "audio_clip_count": 25,
+      "estimated_seconds": 1979,
+      "narration_words": 4409,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E14",
+      "required_audio_clips": 25,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E15",
+      "title": "FR 46–48-B: fees and honoraria",
+      "objectives": "Distinguish fee, honorarium and professional attendance, including exceptions and crediting rules.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 15,
+      "audio_clip_count": 4,
+      "estimated_seconds": 263,
+      "narration_words": 594,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E15",
+      "required_audio_clips": 4,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E16",
+      "title": "FR 49: additional charge and remuneration",
+      "objectives": "Choose the correct FR 49 clause and avoid paying additional charge where it is barred.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 32,
+      "audio_clip_count": 6,
+      "estimated_seconds": 460,
+      "narration_words": 1027,
+      "source_ids": [
+        "CGS-FR-2023",
+        "DOPT-FR49-2022"
+      ],
+      "path": "episodes/E16",
+      "required_audio_clips": 6,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E17",
+      "title": "FR 50–52: dearness, compensatory and children’s allowances",
+      "objectives": "Explain allowance admissibility during leave, transfer and joining time.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 8,
+      "audio_clip_count": 2,
+      "estimated_seconds": 163,
+      "narration_words": 369,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E17",
+      "required_audio_clips": 2,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E18",
+      "title": "FR 53: subsistence during suspension",
+      "objectives": "Calculate the subsistence basis and apply the three-month variation and representation rules.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 13,
+      "audio_clip_count": 4,
+      "estimated_seconds": 272,
+      "narration_words": 607,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E18",
+      "required_audio_clips": 4,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E19",
+      "title": "FR 54–55: suspension, reinstatement and leave",
+      "objectives": "Distinguish exoneration, procedural defect and other cases; apply the bar on leave during suspension.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 46,
+      "audio_clip_count": 14,
+      "estimated_seconds": 973,
+      "narration_words": 2181,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E19",
+      "required_audio_clips": 14,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E20",
+      "title": "FR 56(a)–(b): superannuation and workmen",
+      "objectives": "Calculate the retirement date, including the first-of-month proviso and workman definition.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 19,
+      "audio_clip_count": 4,
+      "estimated_seconds": 260,
+      "narration_words": 583,
+      "source_ids": [
+        "CGS-FR-2023",
+        "DOPT-RET-2022"
+      ],
+      "path": "episodes/E20",
+      "required_audio_clips": 4,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E21",
+      "title": "FR 56(bb)–(bbb): doctors and nursing faculty",
+      "objectives": "Identify the specified doctor categories, option functions, CAPF rule and M.Sc. Nursing faculty condition.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 5,
+      "audio_clip_count": 1,
+      "estimated_seconds": 72,
+      "narration_words": 164,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E21",
+      "required_audio_clips": 1,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E22",
+      "title": "FR 56(d)–(i): extensions and cessation",
+      "objectives": "Apply each extension proviso, caps, recorded-reasons requirements and early-termination notice.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 32,
+      "audio_clip_count": 6,
+      "estimated_seconds": 422,
+      "narration_words": 915,
+      "source_ids": [
+        "CGS-FR-2023",
+        "DOPT-RET-2022"
+      ],
+      "path": "episodes/E22",
+      "required_audio_clips": 6,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E23",
+      "title": "FR 56(j)–(m) and Pension Rule 43: review and voluntary retirement",
+      "objectives": "Distinguish premature retirement from penalty and follow review, representation and voluntary-retirement procedures.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 73,
+      "audio_clip_count": 16,
+      "estimated_seconds": 1107,
+      "narration_words": 2483,
+      "source_ids": [
+        "CGS-FR-2023",
+        "DOPT-COMMITTEE-2025",
+        "DOPT-RET-2022",
+        "DOPT-REVIEW-2024",
+        "DOPT-REVIEW-REMINDER-2024"
+      ],
+      "path": "episodes/E23",
+      "required_audio_clips": 16,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E24",
+      "title": "FR 57–108: leave/joining-time scope and source gaps",
+      "objectives": "Recognize the working-source gap and avoid inferring repeal; understand FR 108 joining-time overstay.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 52,
+      "audio_clip_count": 7,
+      "estimated_seconds": 583,
+      "narration_words": 1274,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E24",
+      "required_audio_clips": 7,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E25",
+      "title": "FR 108-A–114: private-employment joining time and foreign service",
+      "objectives": "Apply FR 108-A’s pay cap and the conditions governing transfer to foreign service.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 13,
+      "audio_clip_count": 3,
+      "estimated_seconds": 266,
+      "narration_words": 599,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E25",
+      "required_audio_clips": 3,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E26",
+      "title": "FR 115–120: foreign-service contributions and leave",
+      "objectives": "Explain pension/leave contributions, remission and the consequences of counting foreign service.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 14,
+      "audio_clip_count": 3,
+      "estimated_seconds": 210,
+      "narration_words": 473,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E26",
+      "required_audio_clips": 3,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E27",
+      "title": "FR 121–127: foreign employer benefits, reversion and cost recovery",
+      "objectives": "Apply restrictions on foreign pensions, reversion-date rules and recovery of additional-establishment cost.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 14,
+      "audio_clip_count": 3,
+      "estimated_seconds": 253,
+      "narration_words": 567,
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "path": "episodes/E27",
+      "required_audio_clips": 3,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E28",
+      "title": "SR 1–4-A: application, definitions and medical fitness",
+      "objectives": "Use SR definitions and identify who signs or is exempt from medical fitness certification.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 56,
+      "audio_clip_count": 10,
+      "estimated_seconds": 748,
+      "narration_words": 1642,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E28",
+      "required_audio_clips": 10,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E29",
+      "title": "SR 5–12: allowances, medical fees and outside work",
+      "objectives": "Apply compensatory-allowance cessation and the sanctions/crediting rules for fees and outside work.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 33,
+      "audio_clip_count": 9,
+      "estimated_seconds": 672,
+      "narration_words": 1505,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E29",
+      "required_audio_clips": 9,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E30",
+      "title": "SR 13–20: cancelled rules, pay grades and part-time service",
+      "objectives": "Read the SR 17 grouping instruction without treating not-printed text as a live rate table.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 8,
+      "audio_clip_count": 2,
+      "estimated_seconds": 122,
+      "narration_words": 278,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E30",
+      "required_audio_clips": 2,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E31",
+      "title": "SR 21–32-A: travelling allowance foundations",
+      "objectives": "Classify travelling allowances and determine shortest route, duty point and actual-class entitlement.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 28,
+      "audio_clip_count": 6,
+      "estimated_seconds": 448,
+      "narration_words": 985,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E31",
+      "required_audio_clips": 6,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E32",
+      "title": "SR 33–48-E: rail, steamer, road and air mileage",
+      "objectives": "Apply mode-specific fare limits, through booking, air authorization and return-ticket rules.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 32,
+      "audio_clip_count": 6,
+      "estimated_seconds": 540,
+      "narration_words": 1214,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E32",
+      "required_audio_clips": 6,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E33",
+      "title": "SR 49–65: daily allowance and actual expenses",
+      "objectives": "Determine daily-allowance eligibility, headquarters, tour status and exceptional actual-cost claims.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 21,
+      "audio_clip_count": 6,
+      "estimated_seconds": 436,
+      "narration_words": 982,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E33",
+      "required_audio_clips": 6,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E34",
+      "title": "SR 66–82: tents, permanent allowance and railway travel",
+      "objectives": "Apply tentage carriage, permanent-travelling-allowance exchange and constant-railway-travel concessions.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 38,
+      "audio_clip_count": 8,
+      "estimated_seconds": 658,
+      "narration_words": 1474,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E34",
+      "required_audio_clips": 8,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E35",
+      "title": "SR 83–92: departmental concessions and local journeys",
+      "objectives": "Handle postal, Survey of India and geological concessions, ferry/toll claims and camp-equipage maintenance.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 33,
+      "audio_clip_count": 9,
+      "estimated_seconds": 647,
+      "narration_words": 1454,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E35",
+      "required_audio_clips": 9,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E36",
+      "title": "SR 93–113: luggage, first appointment and transfer eligibility",
+      "objectives": "Identify deleted/not-printed rules and apply the public-convenience condition for transfer TA.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 24,
+      "audio_clip_count": 4,
+      "estimated_seconds": 312,
+      "narration_words": 708,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E36",
+      "required_audio_clips": 4,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E37",
+      "title": "SR 114–116: transfer journey rates",
+      "objectives": "Work through rail/steamer, air and road transfer claims, family fares, effects and certificates.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 72,
+      "audio_clip_count": 14,
+      "estimated_seconds": 1154,
+      "narration_words": 2565,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E37",
+      "required_audio_clips": 14,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E38",
+      "title": "SR 116-A–126-A: handover, changed HQ and leave in transit",
+      "objectives": "Apply tour/transfer differences, changed headquarters and short/long leave in transit.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 29,
+      "audio_clip_count": 6,
+      "estimated_seconds": 433,
+      "narration_words": 980,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E38",
+      "required_audio_clips": 6,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E39",
+      "title": "SR 127–140: examinations, leave journeys and joining time",
+      "objectives": "Determine examination TA, recall from leave, post-retirement journeys and Survey concessions.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 25,
+      "audio_clip_count": 4,
+      "estimated_seconds": 296,
+      "narration_words": 666,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E39",
+      "required_audio_clips": 4,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E40",
+      "title": "SR 141–153-A: recall, death, retirement and suspension journeys",
+      "objectives": "Apply recall curtailment thresholds, family journeys, retirement/dismissal TA and enquiry attendance.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 33,
+      "audio_clip_count": 7,
+      "estimated_seconds": 520,
+      "narration_words": 1170,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E40",
+      "required_audio_clips": 7,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E41",
+      "title": "SR 154–165: witnesses, medical care and training",
+      "objectives": "Distinguish official-knowledge evidence, court payments, medical-board journeys and training travel.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 37,
+      "audio_clip_count": 7,
+      "estimated_seconds": 593,
+      "narration_words": 1344,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E41",
+      "required_audio_clips": 7,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E42",
+      "title": "SR 166–184: reserved/free transit and Government conveyances",
+      "objectives": "Apply fare deductions, free-pass reductions and incidental allowances for free locomotion.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 28,
+      "audio_clip_count": 6,
+      "estimated_seconds": 514,
+      "narration_words": 1161,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E42",
+      "required_audio_clips": 6,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E43",
+      "title": "SR 185–195: Government motor cars and TA control",
+      "objectives": "Apply the 32-km motor-car rule, chauffeur entitlement, countersignature, limitation and scrutiny duties.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 32,
+      "audio_clip_count": 7,
+      "estimated_seconds": 552,
+      "narration_words": 1244,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E43",
+      "required_audio_clips": 7,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E44",
+      "title": "SR 196–205: service books",
+      "objectives": "Maintain, attest, audit and annually display service books, including suspension and foreign-service entries.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 13,
+      "audio_clip_count": 4,
+      "estimated_seconds": 322,
+      "narration_words": 724,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E44",
+      "required_audio_clips": 4,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E45",
+      "title": "SR 206–302-A: leave/joining-time redirection",
+      "objectives": "Recognize not-printed/deleted ranges and the need to consult CCS Leave/Joining Time rules.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 98,
+      "audio_clip_count": 13,
+      "estimated_seconds": 1078,
+      "narration_words": 2352,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E45",
+      "required_audio_clips": 13,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E46",
+      "title": "SR 303–310: joining-time deletions and foreign-service delegations",
+      "objectives": "Apply contribution deadlines/interest, TA responsibility and delegation conditions.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 22,
+      "audio_clip_count": 4,
+      "estimated_seconds": 311,
+      "narration_words": 693,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E46",
+      "required_audio_clips": 4,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E47",
+      "title": "SR 311–317: Government residence allotment",
+      "objectives": "Apply allotment, occupation, suspension, exchange, storage and cancellation rules.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 28,
+      "audio_clip_count": 5,
+      "estimated_seconds": 405,
+      "narration_words": 902,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E47",
+      "required_audio_clips": 5,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E48",
+      "title": "SR 317-B-1–7: Delhi General Pool definitions and allotment",
+      "objectives": "Use definitions and application/allotment priority while treating the entitlement table as unresolved.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 118,
+      "audio_clip_count": 17,
+      "estimated_seconds": 1352,
+      "narration_words": 3011,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E48",
+      "required_audio_clips": 17,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E49",
+      "title": "SR 317-B-8–15: pools, offers, retention and surrender",
+      "objectives": "Apply special pools, refusal consequences, retention periods, licence-fee liability and ten-day surrender notice.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 86,
+      "audio_clip_count": 17,
+      "estimated_seconds": 1329,
+      "narration_words": 2979,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E49",
+      "required_audio_clips": 17,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E50",
+      "title": "SR 317-B-16–26: changes, breaches and overstay",
+      "objectives": "Apply change/exchange, family education, maintenance, subletting, cancellation, damages and relaxation rules.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 43,
+      "audio_clip_count": 11,
+      "estimated_seconds": 755,
+      "narration_words": 1698,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E50",
+      "required_audio_clips": 11,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E51",
+      "title": "SR 318–326: FR 45-A residence valuation",
+      "objectives": "Calculate site cost, fittings, standard licence fee, alterations and service charges.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 68,
+      "audio_clip_count": 12,
+      "estimated_seconds": 1002,
+      "narration_words": 2236,
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "path": "episodes/E51",
+      "required_audio_clips": 12,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    },
+    {
+      "episode_id": "E52",
+      "title": "SR 327–335: FR 45-B and course synthesis",
+      "objectives": "Contrast FR 45-B valuation with FR 45-A and integrate the full FR/SR workflow.",
+      "status": "text_complete_audio_video_pending",
+      "slide_count": 65,
+      "audio_clip_count": 11,
+      "estimated_seconds": 863,
+      "narration_words": 1918,
+      "source_ids": [
+        "CGS-SR-2023",
+        "DOPT-ARCHIVE-2021"
+      ],
+      "path": "episodes/E52",
+      "required_audio_clips": 11,
+      "generated_audio_clips": 0,
+      "rendered_videos": 0,
+      "production_status": "text_complete_audio_video_pending"
+    }
+  ],
+  "stats": {
+    "episodes": 52,
+    "slides": 1771,
+    "required_audio_clips": 348,
+    "narration_words": 60029,
+    "estimated_hours": 7.47,
+    "knowledge_checks": 239,
+    "generated_audio_clips": 0,
+    "rendered_videos": 0,
+    "status": "text_packages_complete_audio_video_pending"
+  },
+  "production": {
+    "episodes": 52,
+    "slides": 1771,
+    "required_audio_clips": 348,
+    "narration_words": 60029,
+    "estimated_hours": 7.47,
+    "knowledge_checks": 239,
+    "generated_audio_clips": 0,
+    "rendered_videos": 0,
+    "status": "text_packages_complete_audio_video_pending"
+  }
+}

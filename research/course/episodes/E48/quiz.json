@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E48-Q1",
+    "type": "short_answer",
+    "citation": "SR 317-B-1(1)",
+    "question": "What does SR 317-B-1(1) provide? Answer with the operative rule and any condition.",
+    "model_answer": "The rules in this Division may be called the Allotment of Government Residences (General Pool in Delhi) Rules, 1963",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.47",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E48-Q2",
+    "type": "short_answer",
+    "citation": "SR 317-B-2(a)",
+    "question": "What does SR 317-B-2(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "\"Allotment\" means the grant of a licence to occupy a residence in accordance with the provisions of these rules;",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.47",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E48-Q3",
+    "type": "short_answer",
+    "citation": "SR 317-B-2(b)",
+    "question": "What does SR 317-B-2(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "\"Allotment Year\" means the year beginning on 1st January or such other period as may be notified by the President;",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.47",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E48-Q4",
+    "type": "short_answer",
+    "citation": "SR 317-B-2(c)",
+    "question": "What does SR 317-B-2(c) provide? Answer with the operative rule and any condition.",
+    "model_answer": "\"Delhi\" means the areas within the limits of the Union Territory of Delhi which the Government may declare as conferring eligibility for the allotment of general pool accommodation;",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.47",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E48-Q5",
+    "type": "short_answer",
+    "citation": "SR 317-B-2(d)",
+    "question": "What does SR 317-B-2(d) provide? Answer with the operative rule and any condition.",
+    "model_answer": "\"Director of Estates\" means the Director of Estates to the Government of India and includes an Additional, Deputy and Assistant Director of Estates;",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.47",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

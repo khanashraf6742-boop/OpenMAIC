@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E09-Q1",
+    "type": "short_answer",
+    "citation": "FR 22-B(1)",
+    "question": "What does FR 22-B(1) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Notwithstanding anything contained in these Rules, the following provisions shall govern the pay of a Government servant who is appointed as a probationer in another service or cadre, and subsequently confirmed in that service or cadre",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.11",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E09-Q2",
+    "type": "short_answer",
+    "citation": "FR 22-B(1)(a)",
+    "question": "What does FR 22-B(1)(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "during the period of probation, he shall draw pay at the minimum of the time-scale or at the probationary stages of the time-scale of the service or post, as the case may be",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.11",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E09-Q3",
+    "type": "short_answer",
+    "citation": "FR 22-B(1)(a) — proviso 1",
+    "question": "What does FR 22-B(1)(a) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that if the presumptive pay of the permanent post on which he holds a lien or would hold a lien had his lien not been suspended, should at any time be greater than the pay fixed under this clause, he shall draw the presumptive pay of the permanent post.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.11",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E09-Q4",
+    "type": "short_answer",
+    "citation": "FR 22-B(1)(b)",
+    "question": "What does FR 22-B(1)(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "on confirmation in the service or post after the expiry of the period of probation, the pay of the Government servant shall be fixed in the time-scale of the service or post in accordance with the provisions of Rule 22 or Rule 22-C, as the case may be",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.11",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E09-Q5",
+    "type": "short_answer",
+    "citation": "FR 22-B(1)(b) — proviso 1",
+    "question": "What does FR 22-B(1)(b) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that the pay of Government servant shall not be so fixed under Rule 22 or Rule 22-C with reference to the pay that he would have drawn in the previous post which he was holding in a temporary capacity, but he shall continue to draw the pay in the time-scale of the service or post.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.11",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

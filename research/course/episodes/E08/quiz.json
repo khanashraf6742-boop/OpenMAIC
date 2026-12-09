@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E08-Q1",
+    "type": "short_answer",
+    "citation": "FR 22(I)",
+    "question": "What does FR 22(I) provide? Answer with the operative rule and any condition.",
+    "model_answer": "The initial pay of a Government servant who is appointed to a post on a time-scale of pay is regulated as follows",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E08-Q2",
+    "type": "short_answer",
+    "citation": "FR 22(I)(a)(1) — continuation 3",
+    "question": "What does FR 22(I)(a)(1) — continuation 3 provide? Answer with the operative rule and any condition.",
+    "model_answer": "from the date of initial appointment / promotion, to be exercised within in one month from the date of such regular appointment. (See also GIOs( 1 -A) and (1-B) below this Rule).",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E08-Q3",
+    "type": "short_answer",
+    "citation": "FR 22(I)(a)(1) — proviso 1",
+    "question": "What does FR 22(I)(a)(1) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that where a Government servant is, immediately before his promotion or appointment on regular basis to a higher post, drawing pay at the maximum of the time-scale of the lower post, his initial pay in the time-scale of the higher post shall be fixed at the stage next above the pay notionally arrived at by increasing his pay in respect of the lower post held by him on regular basis by an amount equal to the last increment in the time-scale of the lower post or rupees one hundred, whichever is more.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E08-Q4",
+    "type": "short_answer",
+    "citation": "FR 22(I)(a)(2)",
+    "question": "What does FR 22(I)(a)(2) provide? Answer with the operative rule and any condition.",
+    "model_answer": "When the appointment to the new post does not involve such assumption of duties and responsibilities of greater importance, he shall draw as initial pay, the stage of the time-scale which is equal to his pay in respect of the old post held by him on regular basis, or, if there is no such stage, the stage next above his pay in respect of the old post held by him on regular basis",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E08-Q5",
+    "type": "short_answer",
+    "citation": "FR 22(I)(a)(2) — proviso 1",
+    "question": "What does FR 22(I)(a)(2) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that where the minimum pay of the time-scale of the new post is higher than his pay in respect of the post held by him regularly, he shall draw the minimum as the initial pay:",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

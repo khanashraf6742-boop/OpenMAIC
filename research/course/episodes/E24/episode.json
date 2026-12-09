@@ -1,0 +1,1248 @@
+{
+  "episode_id": "E24",
+  "title": "FR 57–108: leave/joining-time scope and source gaps",
+  "objectives": "Recognize the working-source gap and avoid inferring repeal; understand FR 108 joining-time overstay.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 52,
+  "audio_clip_count": 7,
+  "estimated_seconds": 583,
+  "narration_words": 1274,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 52,
+  "inventory_segment_ids": [
+    "FR-57",
+    "FR-58",
+    "FR-59",
+    "FR-60",
+    "FR-61",
+    "FR-62",
+    "FR-63",
+    "FR-64",
+    "FR-65",
+    "FR-66",
+    "FR-67",
+    "FR-68",
+    "FR-69",
+    "FR-70",
+    "FR-71",
+    "FR-72",
+    "FR-73",
+    "FR-74",
+    "FR-75",
+    "FR-76",
+    "FR-77",
+    "FR-78",
+    "FR-79",
+    "FR-80",
+    "FR-81",
+    "FR-82",
+    "FR-83",
+    "FR-84",
+    "FR-85",
+    "FR-86",
+    "FR-87",
+    "FR-88",
+    "FR-89",
+    "FR-90",
+    "FR-91",
+    "FR-92",
+    "FR-93",
+    "FR-94",
+    "FR-95",
+    "FR-96",
+    "FR-97",
+    "FR-98",
+    "FR-99",
+    "FR-100",
+    "FR-101",
+    "FR-102",
+    "FR-103",
+    "FR-104",
+    "FR-105",
+    "FR-106",
+    "FR-107",
+    "FR-108-"
+  ],
+  "slides": [
+    {
+      "citation": "FR 57",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 57, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-57"
+      ],
+      "slide_id": "E24-S001",
+      "narration": "Source-status note. F R 57. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 58",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 58, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-58"
+      ],
+      "slide_id": "E24-S002",
+      "narration": "Source-status note. F R 58. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 59",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 59, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-59"
+      ],
+      "slide_id": "E24-S003",
+      "narration": "Source-status note. F R 59. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 60",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 60, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-60"
+      ],
+      "slide_id": "E24-S004",
+      "narration": "Source-status note. F R 60. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 61",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 61, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-61"
+      ],
+      "slide_id": "E24-S005",
+      "narration": "Source-status note. F R 61. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 62",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 62, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-62"
+      ],
+      "slide_id": "E24-S006",
+      "narration": "Source-status note. F R 62. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 63",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 63, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-63"
+      ],
+      "slide_id": "E24-S007",
+      "narration": "Source-status note. F R 63. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 64",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 64, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-64"
+      ],
+      "slide_id": "E24-S008",
+      "narration": "Source-status note. F R 64. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 65",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 65, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-65"
+      ],
+      "slide_id": "E24-S009",
+      "narration": "Source-status note. F R 65. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 66",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 66, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-66"
+      ],
+      "slide_id": "E24-S010",
+      "narration": "Source-status note. F R 66. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 67",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 67, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-67"
+      ],
+      "slide_id": "E24-S011",
+      "narration": "Source-status note. F R 67. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 68",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 68, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-68"
+      ],
+      "slide_id": "E24-S012",
+      "narration": "Source-status note. F R 68. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 69",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 69, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-69"
+      ],
+      "slide_id": "E24-S013",
+      "narration": "Source-status note. F R 69. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 70",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 70, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-70"
+      ],
+      "slide_id": "E24-S014",
+      "narration": "Source-status note. F R 70. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 71",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 71, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-71"
+      ],
+      "slide_id": "E24-S015",
+      "narration": "Source-status note. F R 71. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 72",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 72, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-72"
+      ],
+      "slide_id": "E24-S016",
+      "narration": "Source-status note. F R 72. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 73",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 73, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-73"
+      ],
+      "slide_id": "E24-S017",
+      "narration": "Source-status note. F R 73. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 74",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 74, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-74"
+      ],
+      "slide_id": "E24-S018",
+      "narration": "Source-status note. F R 74. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 75",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 75, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-75"
+      ],
+      "slide_id": "E24-S019",
+      "narration": "Source-status note. F R 75. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 76",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 76, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-76"
+      ],
+      "slide_id": "E24-S020",
+      "narration": "Source-status note. F R 76. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 77",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 77, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-77"
+      ],
+      "slide_id": "E24-S021",
+      "narration": "Source-status note. F R 77. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 78",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 78, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-78"
+      ],
+      "slide_id": "E24-S022",
+      "narration": "Source-status note. F R 78. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 79",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 79, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-79"
+      ],
+      "slide_id": "E24-S023",
+      "narration": "Source-status note. F R 79. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 80",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 80, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-80"
+      ],
+      "slide_id": "E24-S024",
+      "narration": "Source-status note. F R 80. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 81",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 81, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-81"
+      ],
+      "slide_id": "E24-S025",
+      "narration": "Source-status note. F R 81. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 82",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 82, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-82"
+      ],
+      "slide_id": "E24-S026",
+      "narration": "Source-status note. F R 82. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 83",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 83, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-83"
+      ],
+      "slide_id": "E24-S027",
+      "narration": "Source-status note. F R 83. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 84",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 84, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-84"
+      ],
+      "slide_id": "E24-S028",
+      "narration": "Source-status note. F R 84. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 85",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 85, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-85"
+      ],
+      "slide_id": "E24-S029",
+      "narration": "Source-status note. F R 85. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 86",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 86, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-86"
+      ],
+      "slide_id": "E24-S030",
+      "narration": "Source-status note. F R 86. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 87",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 87, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-87"
+      ],
+      "slide_id": "E24-S031",
+      "narration": "Source-status note. F R 87. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 88",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 88, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-88"
+      ],
+      "slide_id": "E24-S032",
+      "narration": "Source-status note. F R 88. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 89",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 89, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-89"
+      ],
+      "slide_id": "E24-S033",
+      "narration": "Source-status note. F R 89. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 90",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 90, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-90"
+      ],
+      "slide_id": "E24-S034",
+      "narration": "Source-status note. F R 90. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 91",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 91, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-91"
+      ],
+      "slide_id": "E24-S035",
+      "narration": "Source-status note. F R 91. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 92",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 92, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-92"
+      ],
+      "slide_id": "E24-S036",
+      "narration": "Source-status note. F R 92. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 93",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 93, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-93"
+      ],
+      "slide_id": "E24-S037",
+      "narration": "Source-status note. F R 93. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 94",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 94, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-94"
+      ],
+      "slide_id": "E24-S038",
+      "narration": "Source-status note. F R 94. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 95",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 95, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-95"
+      ],
+      "slide_id": "E24-S039",
+      "narration": "Source-status note. F R 95. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 96",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 96, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-96"
+      ],
+      "slide_id": "E24-S040",
+      "narration": "Source-status note. F R 96. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 97",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 97, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-97"
+      ],
+      "slide_id": "E24-S041",
+      "narration": "Source-status note. F R 97. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 98",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 98, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-98"
+      ],
+      "slide_id": "E24-S042",
+      "narration": "Source-status note. F R 98. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 99",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 99, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-99"
+      ],
+      "slide_id": "E24-S043",
+      "narration": "Source-status note. F R 99. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 100",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 100, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-100"
+      ],
+      "slide_id": "E24-S044",
+      "narration": "Source-status note. F R 100. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 101",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 101, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-101"
+      ],
+      "slide_id": "E24-S045",
+      "narration": "Source-status note. F R 101. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 102",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 102, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-102"
+      ],
+      "slide_id": "E24-S046",
+      "narration": "Source-status note. F R 102. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 103",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 103, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-103"
+      ],
+      "slide_id": "E24-S047",
+      "narration": "Source-status note. F R 103. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 104",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 104, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-104"
+      ],
+      "slide_id": "E24-S048",
+      "narration": "Source-status note. F R 104. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 105",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 105, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-105"
+      ],
+      "slide_id": "E24-S049",
+      "narration": "Source-status note. F R 105. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 106",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 106, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-106"
+      ],
+      "slide_id": "E24-S050",
+      "narration": "Source-status note. F R 106. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 107",
+      "kind": "status",
+      "text": "Not Printed.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 107, printed p.41",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-107"
+      ],
+      "slide_id": "E24-S051",
+      "narration": "Source-status note. F R 107. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 108",
+      "kind": "text",
+      "text": "A Government servant who does not join his post within his joining time is entitled to no pay or leave salary after the end of the joining time. Wilful absence from duty after the expiry of joining time may be treated as misbehaviour forthe purpose of Rule 15",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-108-"
+      ],
+      "slide_id": "E24-S052",
+      "narration": "F R 108. A Government servant who does not join his post within his joining time is entitled to no pay or leave salary after the end of the joining time. Wilful absence from duty after the expiry of joining time may be treated as misbehaviour forthe purpose of Rule 15",
+      "estimated_seconds": 23
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E24-A01",
+      "file": "audio/01.wav",
+      "text": "Source-status note. F R 57. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 58. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 59. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 60. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 61. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 62. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 63. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 64. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E24-S001",
+        "E24-S002",
+        "E24-S003",
+        "E24-S004",
+        "E24-S005",
+        "E24-S006",
+        "E24-S007",
+        "E24-S008"
+      ],
+      "status": "pending",
+      "character_count": 1073
+    },
+    {
+      "clip_id": "E24-A02",
+      "file": "audio/02.wav",
+      "text": "Source-status note. F R 65. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 66. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 67. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 68. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 69. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 70. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 71. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 72. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E24-S009",
+        "E24-S010",
+        "E24-S011",
+        "E24-S012",
+        "E24-S013",
+        "E24-S014",
+        "E24-S015",
+        "E24-S016"
+      ],
+      "status": "pending",
+      "character_count": 1078
+    },
+    {
+      "clip_id": "E24-A03",
+      "file": "audio/03.wav",
+      "text": "Source-status note. F R 73. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 74. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 75. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 76. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 77. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 78. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 79. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 80. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E24-S017",
+        "E24-S018",
+        "E24-S019",
+        "E24-S020",
+        "E24-S021",
+        "E24-S022",
+        "E24-S023",
+        "E24-S024"
+      ],
+      "status": "pending",
+      "character_count": 1078
+    },
+    {
+      "clip_id": "E24-A04",
+      "file": "audio/04.wav",
+      "text": "Source-status note. F R 81. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 82. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 83. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 84. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 85. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 86. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 87. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 88. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E24-S025",
+        "E24-S026",
+        "E24-S027",
+        "E24-S028",
+        "E24-S029",
+        "E24-S030",
+        "E24-S031",
+        "E24-S032"
+      ],
+      "status": "pending",
+      "character_count": 1078
+    },
+    {
+      "clip_id": "E24-A05",
+      "file": "audio/05.wav",
+      "text": "Source-status note. F R 89. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 90. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 91. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 92. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 93. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 94. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 95. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 96. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E24-S033",
+        "E24-S034",
+        "E24-S035",
+        "E24-S036",
+        "E24-S037",
+        "E24-S038",
+        "E24-S039",
+        "E24-S040"
+      ],
+      "status": "pending",
+      "character_count": 1078
+    },
+    {
+      "clip_id": "E24-A06",
+      "file": "audio/06.wav",
+      "text": "Source-status note. F R 97. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 98. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 99. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 100. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 101. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 102. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 103. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 104. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E24-S041",
+        "E24-S042",
+        "E24-S043",
+        "E24-S044",
+        "E24-S045",
+        "E24-S046",
+        "E24-S047",
+        "E24-S048"
+      ],
+      "status": "pending",
+      "character_count": 1083
+    },
+    {
+      "clip_id": "E24-A07",
+      "file": "audio/07.wav",
+      "text": "Source-status note. F R 105. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 106. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 107. Not Printed. This is a statement about the working source, not a finding that the rule has been repealed.\n\nF R 108. A Government servant who does not join his post within his joining time is entitled to no pay or leave salary after the end of the joining time. Wilful absence from duty after the expiry of joining time may be treated as misbehaviour forthe purpose of Rule 15",
+      "slide_ids": [
+        "E24-S049",
+        "E24-S050",
+        "E24-S051",
+        "E24-S052"
+      ],
+      "status": "pending",
+      "character_count": 676
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E24-Q1",
+      "type": "short_answer",
+      "citation": "FR 108",
+      "question": "What does FR 108 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant who does not join his post within his joining time is entitled to no pay or leave salary after the end of the joining time. Wilful absence from duty after the expiry of joining time may be treated as misbehaviour forthe purpose of Rule 15",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 7,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

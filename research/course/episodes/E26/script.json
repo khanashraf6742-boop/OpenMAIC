@@ -1,0 +1,149 @@
+{
+  "episode_id": "E26",
+  "title": "FR 115–120: foreign-service contributions and leave",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E26-S001",
+      "citation": "FR 115(a)",
+      "text": "While a Government servant is in foreign service, contribution towards the cost of his pension must be paid to general revenues on his behalf",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 12,
+      "warning": null
+    },
+    {
+      "slide_id": "E26-S002",
+      "citation": "FR 115(d)",
+      "text": "If the foreign service is in India, contributions must be paid on account of the cost of leave salary also",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": null
+    },
+    {
+      "slide_id": "E26-S003",
+      "citation": "FR 115(c)",
+      "text": "Contributions due under Clauses (a) and (b) above shall be paid by the Government servant himself, unless the foreign employer consents to pay them. They shall not be payable during leave taken while in foreign service",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 17,
+      "warning": null
+    },
+    {
+      "slide_id": "E26-S004",
+      "citation": "FR 115(d) — continuation 2",
+      "text": "By special arrangement made under Rule 123 (b), contributions on account of leave salary may be required in the case of foreign service out ofIndia also, the contributions being paid by the foreign employer",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 17,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E26-S005",
+      "citation": "FR 115(d) — note 1",
+      "text": "Note-1: Pensions, throughout this Chapter, include Government contribution, if any, payable to a Government servant's credit in a Provident Fund.",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": null
+    },
+    {
+      "slide_id": "E26-S006",
+      "citation": "FR 115(d) — note 2",
+      "text": "Note- 2: Deleted",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E26-S007",
+      "citation": "FR 116",
+      "text": "The rate of contributions payable on account of pension and leave salary shall be such as the President may by general order prescribe",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 12,
+      "warning": null
+    },
+    {
+      "slide_id": "E26-S008",
+      "citation": "FR 117(a)",
+      "text": "The rates of pension contribution prescribed under Rule 116 will be designed to secure to the Government servant the pension that he would have earned by service under the Government if he had not been transferred to foreign service",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 19,
+      "warning": null
+    },
+    {
+      "slide_id": "E26-S009",
+      "citation": "FR 117(b)",
+      "text": "The rates of contribution for leave salary will be designed to secure to the Government servant leave salary on the scale and under the conditions applicable to him. In calculating the rate of leave salary admissible, the pay drawn in foreign service, less in the case of Government servants paying their",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 24,
+      "warning": null
+    },
+    {
+      "slide_id": "E26-S010",
+      "citation": "FR 117(b) — continuation 2",
+      "text": "own contributions, such part of pay as may be paid as contributions, will count as pay for the purpose of Fundamental Rule 9 (2)",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 13,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E26-S011",
+      "citation": "FR 118",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E26-S012",
+      "citation": "FR 119",
+      "text": "In the case of transfer to foreign service, the Central Government may(a) remit the contributions due in any specified case or class of cases; and",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 12,
+      "warning": null
+    },
+    {
+      "slide_id": "E26-S013",
+      "citation": "FR 119(b)",
+      "text": "make rules prescribing the rate of interest, if any, to be levied on overdue contributions",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    },
+    {
+      "slide_id": "E26-S014",
+      "citation": "FR 120",
+      "text": "A Government servant in foreign service may not elect to withhold contributions and to forfeit the right to count as duty in Government service the time spent in foreign employ. The contribution paid on his behalf maintains his claim to pension, or to pension and leave salary, as the case may be, in accordance with the rules of the service of which he is a member. Neither he nor the foreign employer has any right of property in a contribution paid and no claim for refund can be entertained",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 41,
+      "warning": null
+    }
+  ]
+}

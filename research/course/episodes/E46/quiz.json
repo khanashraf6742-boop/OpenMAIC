@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E46-Q1",
+    "type": "short_answer",
+    "citation": "SR 307(2)",
+    "question": "What does SR 307(2) provide? Answer with the operative rule and any condition.",
+    "model_answer": "The leave salary and pension contributions should be paid separately as they are creditable to different Heads of Accounts and no dues recoverable from Government, on any account, should be set off against these contributions",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.44",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E46-Q2",
+    "type": "short_answer",
+    "citation": "SR 307-A",
+    "question": "What does SR 307-A provide? Answer with the operative rule and any condition.",
+    "model_answer": "The Travelling allowance of a Government servant both in respect of the journey on transfer to foreign service and the journey on reversion therefrom to Government service will be borne by the foreign employer",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.44",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E46-Q3",
+    "type": "short_answer",
+    "citation": "SR 308(a)",
+    "question": "What does SR 308(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "The delegations of powers made by the President under Fundamental Rules 4 and 6",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.44",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E46-Q4",
+    "type": "short_answer",
+    "citation": "SR 308(b)",
+    "question": "What does SR 308(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "The authorities subordinate to the President which exercise the powers of a competent authority under the various Supplementary Rules made under the Fundamental Rules by the President",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.44",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E46-Q5",
+    "type": "short_answer",
+    "citation": "SR 308(c)",
+    "question": "What does SR 308(c) provide? Answer with the operative rule and any condition.",
+    "model_answer": "For convenience of reference, cases in which the Ministry of Finance has declared, under Fundamental Rule 7, that its consent may be presumed to have been given to the exercise by a Ministry or Department of the Government of India of powers conferred by the Fundamental Rules upon the Central Government have been included as delegations in both Appendices",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.44",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

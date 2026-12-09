@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E44-Q1",
+    "type": "short_answer",
+    "citation": "SR 196",
+    "question": "What does SR 196 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A record of the services of a Gazetted Government servant will be kept by such Audit Officer and in such form as the Comptroller and Auditor-General may prescribe. [Rules made under F.R. 74 (a) (iv)]",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E44-Q2",
+    "type": "short_answer",
+    "citation": "SR 197",
+    "question": "What does SR 197 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Service Book in such form as the Comptroller and Auditor-General may prescribe must be maintained for every non-Gazetted Government servant holding a substantive post on a permanent establishment or officiating in a post or holding a temporary post with the following exceptions:-",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E44-Q3",
+    "type": "short_answer",
+    "citation": "SR 197(a)",
+    "question": "What does SR 197(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Government servants the particulars of whose service are recorded in a history of services or a service register maintained by an Audit Officer",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E44-Q4",
+    "type": "short_answer",
+    "citation": "SR 197(b)",
+    "question": "What does SR 197(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Government servants officiating in posts or holding temporary posts, who are recruited for purely temporary or officiating vacancies not likely to last for more than one year and are not eligible for permanent appointment",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E44-Q5",
+    "type": "short_answer",
+    "citation": "SR 197(c)",
+    "question": "What does SR 197(c) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Permanent subordinate non-pensionable servants in State Railways, for whom a special form of record has been prescribed",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

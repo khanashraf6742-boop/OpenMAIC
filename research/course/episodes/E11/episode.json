@@ -1,0 +1,317 @@
+{
+  "episode_id": "E11",
+  "title": "FR 30–36: officiating pay and reductions",
+  "objectives": "Apply personal-pay limits, premature increments and pay regulation on reduction/reversion.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 9,
+  "audio_clip_count": 2,
+  "estimated_seconds": 124,
+  "narration_words": 282,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 9,
+  "inventory_segment_ids": [
+    "FR-30",
+    "FR-31",
+    "FR-31-A-",
+    "FR-32",
+    "FR-33-",
+    "FR-33--cont-2",
+    "FR-34",
+    "FR-35-",
+    "FR-36-"
+  ],
+  "slides": [
+    {
+      "citation": "FR 30",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 30, printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-30"
+      ],
+      "slide_id": "E11-S001",
+      "narration": "Source-status note. F R 30. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 31",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 31, printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-31"
+      ],
+      "slide_id": "E11-S002",
+      "narration": "Source-status note. F R 31. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 31-A",
+      "kind": "text",
+      "text": "Notwithstanding the provisions contained in these rules, the pay of a Government servant whose promotion or appointment to a post is found to be or to have been erroneous, shall be regulated in accordance with any general or special orders issued by the President in this behalf",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-31-A-"
+      ],
+      "slide_id": "E11-S003",
+      "narration": "F R 31-A. Notwithstanding the provisions contained in these rules, the pay of a Government servant whose promotion or appointment to a post is found to be or to have been erroneous, shall be regulated in accordance with any general or special orders issued by the President in this behalf",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "FR 32",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 32, printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-32"
+      ],
+      "slide_id": "E11-S004",
+      "narration": "Source-status note. F R 32. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 33",
+      "kind": "text",
+      "text": "When a Government servant officiates in a post the pay of which has been fixed at a rate personal to another Government servant, the Central Government may permit him to draw pay at any rate not exceeding the rate so fixed or, if the rate so fixed be a time-scale may grant him initial pay not",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-33-"
+      ],
+      "slide_id": "E11-S005",
+      "narration": "F R 33. When a Government servant officiates in a post the pay of which has been fixed at a rate personal to another Government servant, the Central Government may permit him to draw pay at any rate not exceeding the rate so fixed or, if the rate so fixed be a time-scale may grant him initial pay not",
+      "estimated_seconds": 26
+    },
+    {
+      "citation": "FR 33 — continuation 2",
+      "kind": "text",
+      "text": "exceeding the lowest stage of that time-scale and future increments not exceeding those of the sanctioned scale",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-33--cont-2"
+      ],
+      "slide_id": "E11-S006",
+      "narration": "F R 33, continuation 2. exceeding the lowest stage of that time-scale and future increments not exceeding those of the sanctioned scale",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 34",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 34, printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-34"
+      ],
+      "slide_id": "E11-S007",
+      "narration": "Source-status note. F R 34. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 35",
+      "kind": "text",
+      "text": "The Central Government may fix the pay of an officiating Government servant at an amount less than that admissible under these rules",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-35-"
+      ],
+      "slide_id": "E11-S008",
+      "narration": "F R 35. The Central Government may fix the pay of an officiating Government servant at an amount less than that admissible under these rules",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 36",
+      "kind": "text",
+      "text": "The Central Government may issue general or special orders allowing acting promotions to be made in the place of Government servants who are treated as on duty under Rule 9 (6)(b)",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-36-"
+      ],
+      "slide_id": "E11-S009",
+      "narration": "F R 36. The Central Government may issue general or special orders allowing acting promotions to be made in the place of Government servants who are treated as on duty under Rule 9 (6)(b)",
+      "estimated_seconds": 15
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E11-A01",
+      "file": "audio/01.wav",
+      "text": "Source-status note. F R 30. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 31. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nF R 31-A. Notwithstanding the provisions contained in these rules, the pay of a Government servant whose promotion or appointment to a post is found to be or to have been erroneous, shall be regulated in accordance with any general or special orders issued by the President in this behalf\n\nSource-status note. F R 32. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nF R 33. When a Government servant officiates in a post the pay of which has been fixed at a rate personal to another Government servant, the Central Government may permit him to draw pay at any rate not exceeding the rate so fixed or, if the rate so fixed be a time-scale may grant him initial pay not\n\nF R 33, continuation 2. exceeding the lowest stage of that time-scale and future increments not exceeding those of the sanctioned scale",
+      "slide_ids": [
+        "E11-S001",
+        "E11-S002",
+        "E11-S003",
+        "E11-S004",
+        "E11-S005",
+        "E11-S006"
+      ],
+      "status": "pending",
+      "character_count": 1118
+    },
+    {
+      "clip_id": "E11-A02",
+      "file": "audio/02.wav",
+      "text": "Source-status note. F R 34. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nF R 35. The Central Government may fix the pay of an officiating Government servant at an amount less than that admissible under these rules\n\nF R 36. The Central Government may issue general or special orders allowing acting promotions to be made in the place of Government servants who are treated as on duty under Rule 9 (6)(b)",
+      "slide_ids": [
+        "E11-S007",
+        "E11-S008",
+        "E11-S009"
+      ],
+      "status": "pending",
+      "character_count": 459
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E11-Q1",
+      "type": "short_answer",
+      "citation": "FR 31-A",
+      "question": "What does FR 31-A provide? Answer with the operative rule and any condition.",
+      "model_answer": "Notwithstanding the provisions contained in these rules, the pay of a Government servant whose promotion or appointment to a post is found to be or to have been erroneous, shall be regulated in accordance with any general or special orders issued by the President in this behalf",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E11-Q2",
+      "type": "short_answer",
+      "citation": "FR 33",
+      "question": "What does FR 33 provide? Answer with the operative rule and any condition.",
+      "model_answer": "When a Government servant officiates in a post the pay of which has been fixed at a rate personal to another Government servant, the Central Government may permit him to draw pay at any rate not exceeding the rate so fixed or, if the rate so fixed be a time-scale may grant him initial pay not",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E11-Q3",
+      "type": "short_answer",
+      "citation": "FR 33 — continuation 2",
+      "question": "What does FR 33 — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "exceeding the lowest stage of that time-scale and future increments not exceeding those of the sanctioned scale",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E11-Q4",
+      "type": "short_answer",
+      "citation": "FR 35",
+      "question": "What does FR 35 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The Central Government may fix the pay of an officiating Government servant at an amount less than that admissible under these rules",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E11-Q5",
+      "type": "short_answer",
+      "citation": "FR 36",
+      "question": "What does FR 36 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The Central Government may issue general or special orders allowing acting promotions to be made in the place of Government servants who are treated as on duty under Rule 9 (6)(b)",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.16",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 2,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

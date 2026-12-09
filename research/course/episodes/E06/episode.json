@@ -1,0 +1,590 @@
+{
+  "episode_id": "E06",
+  "title": "FR 14–17-A: lien termination, transfer and unauthorized absence",
+  "objectives": "Identify safeguards against leaving a servant without lien and the effect of unauthorized absence.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 21,
+  "audio_clip_count": 3,
+  "estimated_seconds": 264,
+  "narration_words": 579,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 21,
+  "inventory_segment_ids": [
+    "FR-14",
+    "FR-14-A-a",
+    "FR-14-A-a-cont-2",
+    "FR-14-A-b",
+    "FR-14-A-c",
+    "FR-14-A-d",
+    "FR-14-B-",
+    "FR-15-a",
+    "FR-15-a-proviso-1",
+    "FR-15-a-1",
+    "FR-15-a-2",
+    "FR-15-a-2-cont-2",
+    "FR-15-b",
+    "FR-16-",
+    "FR-17-1",
+    "FR-17-1-proviso-1",
+    "FR-17-2",
+    "FR-17-A-",
+    "FR-17-A-ii",
+    "FR-17-A-iii",
+    "FR-17-A-iii-cont-2"
+  ],
+  "slides": [
+    {
+      "citation": "FR 14",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 14, printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-14"
+      ],
+      "slide_id": "E06-S001",
+      "narration": "Source-status note. F R 14. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 14-A(a)",
+      "kind": "text",
+      "text": "Except as provided in Rule 13 and Clause (d) of this rule, a Government servant's lien on a post may in no circumstances be terminated, if",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-14-A-a"
+      ],
+      "slide_id": "E06-S002",
+      "narration": "F R 14-A(a). Except as provided in Rule 13 and Clause (d) of this rule, a Government servant's lien on a post may in no circumstances be terminated, if",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 14-A(a) — continuation 2",
+      "kind": "text",
+      "text": "the result will be to leave him without a lien upon, a regular post.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-14-A-a-cont-2"
+      ],
+      "slide_id": "E06-S003",
+      "narration": "F R 14-A(a), continuation 2. the result will be to leave him without a lien upon, a regular post.",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 14-A(b)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-14-A-b"
+      ],
+      "slide_id": "E06-S004",
+      "narration": "F R 14-A(b). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 14-A(c)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-14-A-c"
+      ],
+      "slide_id": "E06-S005",
+      "narration": "F R 14-A(c). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 14-A(d)",
+      "kind": "text",
+      "text": "A Government servant's lien on a post shall stand terminated on his acquiring a lien on another post (whether under the Central Government or State Government) outside the cadre on which he is borne",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-14-A-d"
+      ],
+      "slide_id": "E06-S006",
+      "narration": "F R 14-A(d). A Government servant's lien on a post shall stand terminated on his acquiring a lien on another post (whether under the Central Government or State Government) outside the cadre on which he is borne",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 14-B",
+      "kind": "text",
+      "text": "Subject to the provisions of Rule 15, the President may transfer to another post in the same cadre, the lien of a Government servant who is not performing the duties of the post to which the lien relates",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-14-B-"
+      ],
+      "slide_id": "E06-S007",
+      "narration": "F R 14-B. Subject to the provisions of Rule 15, the President may transfer to another post in the same cadre, the lien of a Government servant who is not performing the duties of the post to which the lien relates",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 15(a)",
+      "kind": "text",
+      "text": "The President may transfer Government servant from one post to another",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-15-a"
+      ],
+      "slide_id": "E06-S008",
+      "narration": "F R 15(a). The President may transfer Government servant from one post to another",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 15(a) — proviso 1",
+      "kind": "proviso",
+      "text": "provided that except",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-15-a-proviso-1"
+      ],
+      "slide_id": "E06-S009",
+      "narration": "F R 15(a), proviso 1. provided that except",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 15(a)(1)",
+      "kind": "text",
+      "text": "on account of inefficiency or misbehaviour, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-15-a-1"
+      ],
+      "slide_id": "E06-S010",
+      "narration": "F R 15(a)(1). on account of inefficiency or misbehaviour, or",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 15(a)(2)",
+      "kind": "text",
+      "text": "on his written request,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-15-a-2"
+      ],
+      "slide_id": "E06-S011",
+      "narration": "F R 15(a)(2). on his written request,",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 15(a)(2) — continuation 2",
+      "kind": "text",
+      "text": "a Government servant shall not be transferred to, or except in a case covered by Rule 49, appointed to officiate in a post carrying less pay than the pay of the post on which he holds a lien.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-15-a-2-cont-2"
+      ],
+      "slide_id": "E06-S012",
+      "narration": "F R 15(a)(2), continuation 2. a Government servant shall not be transferred to, or except in a case covered by Rule 49, appointed to officiate in a post carrying less pay than the pay of the post on which he holds a lien.",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 15(b)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-15-b"
+      ],
+      "slide_id": "E06-S013",
+      "narration": "F R 15(b). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 16",
+      "kind": "text",
+      "text": "A Government servant may be required to subscribe to a provident fund, a family pension fund or other similar fund in accordance with such rules as the President may by order prescribe",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-16-"
+      ],
+      "slide_id": "E06-S014",
+      "narration": "F R 16. A Government servant may be required to subscribe to a provident fund, a family pension fund or other similar fund in accordance with such rules as the President may by order prescribe",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 17(1)",
+      "kind": "text",
+      "text": "Subject to any exceptions specifically made in these rules and to the provision of sub-rule (2), an officer shall begin to draw the pay and allowances attached to his tenure of a post with effect from the date when he assumes the duties of that post, and shall cease to draw them as soon as he ceases to discharge those duties;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-17-1"
+      ],
+      "slide_id": "E06-S015",
+      "narration": "F R 17(1). Subject to any exceptions specifically made in these rules and to the provision of sub-rule (2), an officer shall begin to draw the pay and allowances attached to his tenure of a post with effect from the date when he assumes the duties of that post, and shall cease to draw them as soon as he ceases to discharge those duties;",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "FR 17(1) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that an officer who is absent from duty without any authority shall not be entitled to any pay and allowances during the period of such absence.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-17-1-proviso-1"
+      ],
+      "slide_id": "E06-S016",
+      "narration": "F R 17(1), proviso 1. Provided that an officer who is absent from duty without any authority shall not be entitled to any pay and allowances during the period of such absence.",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 17(2)",
+      "kind": "text",
+      "text": "The date from which a person recruited overseas shall commence to draw pay on first appointment shall be determined by the general or special orders of the authority by whom he is appointed",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-17-2"
+      ],
+      "slide_id": "E06-S017",
+      "narration": "F R 17(2). The date from which a person recruited overseas shall commence to draw pay on first appointment shall be determined by the general or special orders of the authority by whom he is appointed",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 17-A",
+      "kind": "text",
+      "text": "Without prejudice to the provisions of Rule 27 of the Central Civil Services (Pension) Rules, 1972, a period of an unauthorized absence(1) in the case of employees working in industrial establishments, during a strike which has been declared illegal under the provisions of the Industrial Disputes Act, 1947, or any other lawfor the time being in force;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-17-A-"
+      ],
+      "slide_id": "E06-S018",
+      "narration": "F R 17-A. Without prejudice to the provisions of Rule 27 of the Central Civil Services (Pension) Rules, 1972, a period of an unauthorized absence(1) in the case of employees working in industrial establishments, during a strike which has been declared illegal under the provisions of the Industrial Disputes Act, 1947, or any other lawfor the time being in force;",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "FR 17-A(ii)",
+      "kind": "text",
+      "text": "in the case of other employees as a result of action in combination or in concerted manner, such as during a strike, without any authority from, or valid reason to the satisfaction of the competent authority; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-17-A-ii"
+      ],
+      "slide_id": "E06-S019",
+      "narration": "F R 17-A(ii). in the case of other employees as a result of action in combination or in concerted manner, such as during a strike, without any authority from, or valid reason to the satisfaction of the competent authority; and",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 17-A(iii)",
+      "kind": "text",
+      "text": "in the case of an individual employee, remaining absent unauthorizedly or deserting the post,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-17-A-iii"
+      ],
+      "slide_id": "E06-S020",
+      "narration": "F R 17-A(iii). in the case of an individual employee, remaining absent unauthorizedly or deserting the post,",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 17-A(iii) — continuation 2",
+      "kind": "text",
+      "text": "shall be deemed to cause an interruption or break in the service of the employee, unless otherwise decided by the competent authority for the purpose of leave travel concession, quasi-permanency and eligibility for appearing in departmental examinations, for which a minimum period of continuous service is required",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-17-A-iii-cont-2"
+      ],
+      "slide_id": "E06-S021",
+      "narration": "F R 17-A(iii), continuation 2. shall be deemed to cause an interruption or break in the service of the employee, unless otherwise decided by the competent authority for the purpose of leave travel concession, quasi-permanency and eligibility for appearing in departmental examinations, for which a minimum period of continuous service is required",
+      "estimated_seconds": 23
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E06-A01",
+      "file": "audio/01.wav",
+      "text": "Source-status note. F R 14. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nF R 14-A(a). Except as provided in Rule 13 and Clause (d) of this rule, a Government servant's lien on a post may in no circumstances be terminated, if\n\nF R 14-A(a), continuation 2. the result will be to leave him without a lien upon, a regular post.\n\nF R 14-A(b). Deleted\n\nF R 14-A(c). Deleted\n\nF R 14-A(d). A Government servant's lien on a post shall stand terminated on his acquiring a lien on another post (whether under the Central Government or State Government) outside the cadre on which he is borne\n\nF R 14-B. Subject to the provisions of Rule 15, the President may transfer to another post in the same cadre, the lien of a Government servant who is not performing the duties of the post to which the lien relates\n\nF R 15(a). The President may transfer Government servant from one post to another\n\nF R 15(a), proviso 1. provided that except\n\nF R 15(a)(1). on account of inefficiency or misbehaviour, or\n\nF R 15(a)(2). on his written request,",
+      "slide_ids": [
+        "E06-S001",
+        "E06-S002",
+        "E06-S003",
+        "E06-S004",
+        "E06-S005",
+        "E06-S006",
+        "E06-S007",
+        "E06-S008",
+        "E06-S009",
+        "E06-S010",
+        "E06-S011"
+      ],
+      "status": "pending",
+      "character_count": 1080
+    },
+    {
+      "clip_id": "E06-A02",
+      "file": "audio/02.wav",
+      "text": "F R 15(a)(2), continuation 2. a Government servant shall not be transferred to, or except in a case covered by Rule 49, appointed to officiate in a post carrying less pay than the pay of the post on which he holds a lien.\n\nF R 15(b). Deleted\n\nF R 16. A Government servant may be required to subscribe to a provident fund, a family pension fund or other similar fund in accordance with such rules as the President may by order prescribe\n\nF R 17(1). Subject to any exceptions specifically made in these rules and to the provision of sub-rule (2), an officer shall begin to draw the pay and allowances attached to his tenure of a post with effect from the date when he assumes the duties of that post, and shall cease to draw them as soon as he ceases to discharge those duties;\n\nF R 17(1), proviso 1. Provided that an officer who is absent from duty without any authority shall not be entitled to any pay and allowances during the period of such absence.\n\nF R 17(2). The date from which a person recruited overseas shall commence to draw pay on first appointment shall be determined by the general or special orders of the authority by whom he is appointed",
+      "slide_ids": [
+        "E06-S012",
+        "E06-S013",
+        "E06-S014",
+        "E06-S015",
+        "E06-S016",
+        "E06-S017"
+      ],
+      "status": "pending",
+      "character_count": 1154
+    },
+    {
+      "clip_id": "E06-A03",
+      "file": "audio/03.wav",
+      "text": "F R 17-A. Without prejudice to the provisions of Rule 27 of the Central Civil Services (Pension) Rules, 1972, a period of an unauthorized absence(1) in the case of employees working in industrial establishments, during a strike which has been declared illegal under the provisions of the Industrial Disputes Act, 1947, or any other lawfor the time being in force;\n\nF R 17-A(ii). in the case of other employees as a result of action in combination or in concerted manner, such as during a strike, without any authority from, or valid reason to the satisfaction of the competent authority; and\n\nF R 17-A(iii). in the case of an individual employee, remaining absent unauthorizedly or deserting the post,\n\nF R 17-A(iii), continuation 2. shall be deemed to cause an interruption or break in the service of the employee, unless otherwise decided by the competent authority for the purpose of leave travel concession, quasi-permanency and eligibility for appearing in departmental examinations, for which a minimum period of continuous service is required",
+      "slide_ids": [
+        "E06-S018",
+        "E06-S019",
+        "E06-S020",
+        "E06-S021"
+      ],
+      "status": "pending",
+      "character_count": 1049
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E06-Q1",
+      "type": "short_answer",
+      "citation": "FR 14-A(a)",
+      "question": "What does FR 14-A(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Except as provided in Rule 13 and Clause (d) of this rule, a Government servant's lien on a post may in no circumstances be terminated, if",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E06-Q2",
+      "type": "short_answer",
+      "citation": "FR 14-A(d)",
+      "question": "What does FR 14-A(d) provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant's lien on a post shall stand terminated on his acquiring a lien on another post (whether under the Central Government or State Government) outside the cadre on which he is borne",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.6",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E06-Q3",
+      "type": "short_answer",
+      "citation": "FR 14-B",
+      "question": "What does FR 14-B provide? Answer with the operative rule and any condition.",
+      "model_answer": "Subject to the provisions of Rule 15, the President may transfer to another post in the same cadre, the lien of a Government servant who is not performing the duties of the post to which the lien relates",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E06-Q4",
+      "type": "short_answer",
+      "citation": "FR 15(a)",
+      "question": "What does FR 15(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "The President may transfer Government servant from one post to another",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E06-Q5",
+      "type": "short_answer",
+      "citation": "FR 15(a)(2) — continuation 2",
+      "question": "What does FR 15(a)(2) — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "a Government servant shall not be transferred to, or except in a case covered by Rule 49, appointed to officiate in a post carrying less pay than the pay of the post on which he holds a lien.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.7",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 3,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

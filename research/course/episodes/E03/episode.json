@@ -1,0 +1,1070 @@
+{
+  "episode_id": "E03",
+  "title": "FR 9(1)–(20): core definitions",
+  "objectives": "Define duty, fee, foreign service, honorarium, joining time, lien and related terms.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 42,
+  "audio_clip_count": 5,
+  "estimated_seconds": 448,
+  "narration_words": 962,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 42,
+  "inventory_segment_ids": [
+    "FR-9-",
+    "FR-9-1",
+    "FR-9-1-A",
+    "FR-9-1-A-cont-2",
+    "FR-9-1-B",
+    "FR-9-2",
+    "FR-9-3",
+    "FR-9-4",
+    "FR-9-5",
+    "FR-9-6",
+    "FR-9-6-a",
+    "FR-9-6-a-i",
+    "FR-9-6-a-ii",
+    "FR-9-6-b",
+    "FR-9-6-b-i",
+    "FR-9-6-b-ii",
+    "FR-9-6-A",
+    "FR-9-6-A-a",
+    "FR-9-6-A-b",
+    "FR-9-7",
+    "FR-9-7-cont-2",
+    "FR-9-8",
+    "FR-9-9",
+    "FR-9-10",
+    "FR-9-11",
+    "FR-9-12",
+    "FR-9-13",
+    "FR-9-13-proviso-1",
+    "FR-9-14",
+    "FR-9-14-a",
+    "FR-9-14-b",
+    "FR-9-15",
+    "FR-9-16-a",
+    "FR-9-16-a-i",
+    "FR-9-16-a-ii",
+    "FR-9-16-a-ii-cont-2",
+    "FR-9-16-b",
+    "FR-9-16-b-cont-2",
+    "FR-9-17",
+    "FR-9-18",
+    "FR-9-19",
+    "FR-9-20"
+  ],
+  "slides": [
+    {
+      "citation": "FR 9",
+      "kind": "text",
+      "text": "Unless there be something repugnant in the subject or context, the terms defined are used in the rules in the sense here explained:",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-"
+      ],
+      "slide_id": "E03-S001",
+      "narration": "F R 9. Unless there be something repugnant in the subject or context, the terms defined are used in the rules in the sense here explained:",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 9(1)",
+      "kind": "text",
+      "text": "Act: Government of India Act",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-1"
+      ],
+      "slide_id": "E03-S002",
+      "narration": "F R 9(1). Act: Government of India Act",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(1-A)",
+      "kind": "text",
+      "text": "Administrator : an Administrator of a Union Territory appointed by the President under Article 239 of the constitution and includes the Governor of",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-1-A"
+      ],
+      "slide_id": "E03-S003",
+      "narration": "F R 9(1-A). Administrator : an Administrator of a Union Territory appointed by the President under Article 239 of the constitution and includes the Governor of",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 9(1-A) — continuation 2",
+      "kind": "text",
+      "text": "Assam acting as Agent to the President in respect of the North-East Frontier Agency.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-1-A-cont-2"
+      ],
+      "slide_id": "E03-S004",
+      "narration": "F R 9(1-A), continuation 2. Assam acting as Agent to the President in respect of the North-East Frontier Agency.",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 9(1-B)",
+      "kind": "text",
+      "text": "Allotment : Grant of a license to a Government servant to occupy a house owned, leased or requisitioned by the Government or a portion thereof, for use by him as residence",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-1-B"
+      ],
+      "slide_id": "E03-S005",
+      "narration": "F R 9(1-B). Allotment : Grant of a license to a Government servant to occupy a house owned, leased or requisitioned by the Government or a portion thereof, for use by him as residence",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 9(2)",
+      "kind": "text",
+      "text": "Not printed",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-2"
+      ],
+      "slide_id": "E03-S006",
+      "narration": "F R 9(2). Not printed",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(3)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-3"
+      ],
+      "slide_id": "E03-S007",
+      "narration": "F R 9(3). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(4)",
+      "kind": "text",
+      "text": "Cadre : The strength of service or a part of service sanctioned as separate unit",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-4"
+      ],
+      "slide_id": "E03-S008",
+      "narration": "F R 9(4). Cadre : The strength of service or a part of service sanctioned as separate unit",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 9(5)",
+      "kind": "text",
+      "text": "Compensatory Allowance : Allowance granted to meet personal expenditure necessitated by special circumstances in which duty is performed. It includes Travelling Allowance, but does not include a sumptuary allowance nor the grant of free passage by sea to or from any place outside India",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-5"
+      ],
+      "slide_id": "E03-S009",
+      "narration": "F R 9(5). Compensatory Allowance : Allowance granted to meet personal expenditure necessitated by special circumstances in which duty is performed. It includes Travelling Allowance, but does not include a sumptuary allowance nor the grant of free passage by sea to or from any place outside India",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 9(6)",
+      "kind": "text",
+      "text": "Duty",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-6"
+      ],
+      "slide_id": "E03-S010",
+      "narration": "F R 9(6). Duty",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(6)(a)",
+      "kind": "text",
+      "text": "Duty includes",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-6-a"
+      ],
+      "slide_id": "E03-S011",
+      "narration": "F R 9(6)(a). Duty includes",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(6)(a)(i)",
+      "kind": "text",
+      "text": "Service as a Probationer or Apprentice, such service is followed by confirmation",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-6-a-i"
+      ],
+      "slide_id": "E03-S012",
+      "narration": "F R 9(6)(a)(i). Service as a Probationer or Apprentice, such service is followed by confirmation",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 9(6)(a)(ii)",
+      "kind": "text",
+      "text": "Joining Time",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-6-a-ii"
+      ],
+      "slide_id": "E03-S013",
+      "narration": "F R 9(6)(a)(ii). Joining Time",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(6)(b)",
+      "kind": "text",
+      "text": "A Government servant may be treated as on duty",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-6-b"
+      ],
+      "slide_id": "E03-S014",
+      "narration": "F R 9(6)(b). A Government servant may be treated as on duty",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 9(6)(b)(i)",
+      "kind": "text",
+      "text": "during a course of instruction or training in India",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-6-b-i"
+      ],
+      "slide_id": "E03-S015",
+      "narration": "F R 9(6)(b)(i). during a course of instruction or training in India",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 9(6)(b)(ii)",
+      "kind": "text",
+      "text": "in the case of a student, stipendiary or otherwise, who is entitled to be appointed to the service of Government on passing through a course of training at a university, College or School in India, during the interval between the satisfactory completion of the course and his assumption of duties",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-6-b-ii"
+      ],
+      "slide_id": "E03-S016",
+      "narration": "F R 9(6)(b)(ii). in the case of a student, stipendiary or otherwise, who is entitled to be appointed to the service of Government on passing through a course of training at a university, College or School in India, during the interval between the satisfactory completion of the course and his assumption of duties",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 9(6-A)",
+      "kind": "text",
+      "text": "Fee: a recurring or non-recurring payment to a Government servant from a source other than the Consolidated Fund of India, or 'the Consolidated Fund of a State or the Consolidated Fund of a Union Territory whether made directly to the Government servant or indirectly through the intermediary of Government, but does not include",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-6-A"
+      ],
+      "slide_id": "E03-S017",
+      "narration": "F R 9(6-A). Fee: a recurring or non-recurring payment to a Government servant from a source other than the Consolidated Fund of India, or 'the Consolidated Fund of a State or the Consolidated Fund of a Union Territory whether made directly to the Government servant or indirectly through the intermediary of Government, but does not include",
+      "estimated_seconds": 25
+    },
+    {
+      "citation": "FR 9(6-A)(a)",
+      "kind": "text",
+      "text": "unearned income such as income from property, dividends, and interests on securities; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-6-A-a"
+      ],
+      "slide_id": "E03-S018",
+      "narration": "F R 9(6-A)(a). unearned income such as income from property, dividends, and interests on securities; and",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 9(6-A)(b)",
+      "kind": "text",
+      "text": "income from literary, cultural, artistic, scientific or technological efforts and income from participation in sports activities as amateur",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-6-A-b"
+      ],
+      "slide_id": "E03-S019",
+      "narration": "F R 9(6-A)(b). income from literary, cultural, artistic, scientific or technological efforts and income from participation in sports activities as amateur",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 9(7)",
+      "kind": "text",
+      "text": "Foreign Service: service in which a Government servant receives his pay",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-7"
+      ],
+      "slide_id": "E03-S020",
+      "narration": "F R 9(7). Foreign Service: service in which a Government servant receives his pay",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 9(7) — continuation 2",
+      "kind": "text",
+      "text": "with the sanction of Government from any source other than the Consolidated Fund of India or the Consolidated Fund of a State or the Consolidated Fund of a Union territory.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-7-cont-2"
+      ],
+      "slide_id": "E03-S021",
+      "narration": "F R 9(7), continuation 2. with the sanction of Government from any source other than the Consolidated Fund of India or the Consolidated Fund of a State or the Consolidated Fund of a Union territory.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 9(8)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-8"
+      ],
+      "slide_id": "E03-S022",
+      "narration": "F R 9(8). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(9)",
+      "kind": "text",
+      "text": "Honorarium: a recurring or non-recurring payment granted to a Government servant from the Consolidated Fund of India or the Consolidated Fund of a State or the Consolidated Fund of a Union Territory as remuneration for special work of an occasional or intermittent character",
+      "warning": "OCR/working transcription; verify before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-9"
+      ],
+      "slide_id": "E03-S023",
+      "narration": "F R 9(9). Honorarium: a recurring or non-recurring payment granted to a Government servant from the Consolidated Fund of India or the Consolidated Fund of a State or the Consolidated Fund of a Union Territory as remuneration for special work of an occasional or intermittent character",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 9(10)",
+      "kind": "text",
+      "text": "Joining time: the time allowed to a Government servant in which to join a new post or to travel to or from a station to which he is posted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-10"
+      ],
+      "slide_id": "E03-S024",
+      "narration": "F R 9(10). Joining time: the time allowed to a Government servant in which to join a new post or to travel to or from a station to which he is posted",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 9(11)",
+      "kind": "text",
+      "text": "Not printed",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-11"
+      ],
+      "slide_id": "E03-S025",
+      "narration": "F R 9(11). Not printed",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(12)",
+      "kind": "text",
+      "text": "Leave salary: the monthly amount paid by Government to a Government servant on leave",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-12"
+      ],
+      "slide_id": "E03-S026",
+      "narration": "F R 9(12). Leave salary: the monthly amount paid by Government to a Government servant on leave",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 9(13)",
+      "kind": "text",
+      "text": "Lien: the title of a Government servant to hold on regular basis, either immediately or on the termination of a period or periods of absence, a post, including a tenure post, to which he has been appointed on regular basis and on which he is not on probation",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-13"
+      ],
+      "slide_id": "E03-S027",
+      "narration": "F R 9(13). Lien: the title of a Government servant to hold on regular basis, either immediately or on the termination of a period or periods of absence, a post, including a tenure post, to which he has been appointed on regular basis and on which he is not on probation",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "FR 9(13) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that the title to hold a regular post shall be subject to the condition that the junior most person in the grade will be liable to be reverted to the lower grade if the number of persons so entitled is more than the posts available in that grade.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-13-proviso-1"
+      ],
+      "slide_id": "E03-S028",
+      "narration": "F R 9(13), proviso 1. Provided that the title to hold a regular post shall be subject to the condition that the junior most person in the grade will be liable to be reverted to the lower grade if the number of persons so entitled is more than the posts available in that grade.",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 9(14)",
+      "kind": "text",
+      "text": "Local fund",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-14"
+      ],
+      "slide_id": "E03-S029",
+      "narration": "F R 9(14). Local fund",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(14)(a)",
+      "kind": "text",
+      "text": "revenues administered by bodies which by law or rule having the force of law come under the control of Government, whether in regard to proceedings generally or to specific matters, such as the sanctioning of their budgets, sanction to the creation or filling up of particular posts, or the enactment of leave, pension or similar rules; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-14-a"
+      ],
+      "slide_id": "E03-S030",
+      "narration": "F R 9(14)(a). revenues administered by bodies which by law or rule having the force of law come under the control of Government, whether in regard to proceedings generally or to specific matters, such as the sanctioning of their budgets, sanction to the creation or filling up of particular posts, or the enactment of leave, pension or similar rules; and",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "FR 9(14)(b)",
+      "kind": "text",
+      "text": "the revenues of anybody which may be specially notified by the President as such",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-14-b"
+      ],
+      "slide_id": "E03-S031",
+      "narration": "F R 9(14)(b). the revenues of anybody which may be specially notified by the President as such",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 9(15)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-15"
+      ],
+      "slide_id": "E03-S032",
+      "narration": "F R 9(15). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(16)(a)",
+      "kind": "text",
+      "text": "Military Commissioned Officer: a commissioned officer other than",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-16-a"
+      ],
+      "slide_id": "E03-S033",
+      "narration": "F R 9(16)(a). Military Commissioned Officer: a commissioned officer other than",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 9(16)(a)(i)",
+      "kind": "text",
+      "text": "a departmental commissioned officer;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-16-a-i"
+      ],
+      "slide_id": "E03-S034",
+      "narration": "F R 9(16)(a)(i). a departmental commissioned officer;",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(16)(a)(ii)",
+      "kind": "text",
+      "text": "a commissioned officer of the Indian Medical Department",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-16-a-ii"
+      ],
+      "slide_id": "E03-S035",
+      "narration": "F R 9(16)(a)(ii). a commissioned officer of the Indian Medical Department",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 9(16)(a)(ii) — continuation 2",
+      "kind": "text",
+      "text": "It does not include a warrant officer.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-16-a-ii-cont-2"
+      ],
+      "slide_id": "E03-S036",
+      "narration": "F R 9(16)(a)(ii), continuation 2. It does not include a warrant officer.",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 9(16)(b)",
+      "kind": "text",
+      "text": "Military Officer: any officer falling within the definition of Military",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-16-b"
+      ],
+      "slide_id": "E03-S037",
+      "narration": "F R 9(16)(b). Military Officer: any officer falling within the definition of Military",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 9(16)(b) — continuation 2",
+      "kind": "text",
+      "text": "Commissioned Officer, or included in sub-clause (i) or (ii) of Clause (a) above or any warrant officer.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-16-b-cont-2"
+      ],
+      "slide_id": "E03-S038",
+      "narration": "F R 9(16)(b), continuation 2. Commissioned Officer, or included in sub-clause (i) or (ii) of Clause (a) above or any warrant officer.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 9(17)",
+      "kind": "text",
+      "text": "Ministerial servant: a Government servant of a subordinate service whose duties are entirely clerical, and any other class of servant specially defined as such by general or special order of the Central Government",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-17"
+      ],
+      "slide_id": "E03-S039",
+      "narration": "F R 9(17). Ministerial servant: a Government servant of a subordinate service whose duties are entirely clerical, and any other class of servant specially defined as such by general or special order of the Central Government",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 9(18)",
+      "kind": "text",
+      "text": "Month: a calendar month. In calculating a period expressed in terms of months and days, complete calendar months, irrespective of the number of days in each, should first be calculated and the odd number of days calculated subsequently",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-18"
+      ],
+      "slide_id": "E03-S040",
+      "narration": "F R 9(18). Month: a calendar month. In calculating a period expressed in terms of months and days, complete calendar months, irrespective of the number of days in each, should first be calculated and the odd number of days calculated subsequently",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 9(19)",
+      "kind": "text",
+      "text": "Officiate: A Government servant officiates in a post when he performs the duties of a post on which another person holds a lien. The Central Government may, if it thinks fit, appoint him to officiate in a vacant post on which no other person holds a lien",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-19"
+      ],
+      "slide_id": "E03-S041",
+      "narration": "F R 9(19). Officiate: A Government servant officiates in a post when he performs the duties of a post on which another person holds a lien. The Central Government may, if it thinks fit, appoint him to officiate in a vacant post on which no other person holds a lien",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "FR 9(20)",
+      "kind": "text",
+      "text": "Overseas Pay: pay granted to a Government servant in consideration of the fact that he is serving in a country other than his country of domicile",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-20"
+      ],
+      "slide_id": "E03-S042",
+      "narration": "F R 9(20). Overseas Pay: pay granted to a Government servant in consideration of the fact that he is serving in a country other than his country of domicile",
+      "estimated_seconds": 13
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E03-A01",
+      "file": "audio/01.wav",
+      "text": "F R 9. Unless there be something repugnant in the subject or context, the terms defined are used in the rules in the sense here explained:\n\nF R 9(1). Act: Government of India Act\n\nF R 9(1-A). Administrator : an Administrator of a Union Territory appointed by the President under Article 239 of the constitution and includes the Governor of\n\nF R 9(1-A), continuation 2. Assam acting as Agent to the President in respect of the North-East Frontier Agency.\n\nF R 9(1-B). Allotment : Grant of a license to a Government servant to occupy a house owned, leased or requisitioned by the Government or a portion thereof, for use by him as residence\n\nF R 9(2). Not printed\n\nF R 9(3). Deleted\n\nF R 9(4). Cadre : The strength of service or a part of service sanctioned as separate unit\n\nF R 9(5). Compensatory Allowance : Allowance granted to meet personal expenditure necessitated by special circumstances in which duty is performed. It includes Travelling Allowance, but does not include a sumptuary allowance nor the grant of free passage by sea to or from any place outside India\n\nF R 9(6). Duty\n\nF R 9(6)(a). Duty includes",
+      "slide_ids": [
+        "E03-S001",
+        "E03-S002",
+        "E03-S003",
+        "E03-S004",
+        "E03-S005",
+        "E03-S006",
+        "E03-S007",
+        "E03-S008",
+        "E03-S009",
+        "E03-S010",
+        "E03-S011"
+      ],
+      "status": "pending",
+      "character_count": 1114
+    },
+    {
+      "clip_id": "E03-A02",
+      "file": "audio/02.wav",
+      "text": "F R 9(6)(a)(i). Service as a Probationer or Apprentice, such service is followed by confirmation\n\nF R 9(6)(a)(ii). Joining Time\n\nF R 9(6)(b). A Government servant may be treated as on duty\n\nF R 9(6)(b)(i). during a course of instruction or training in India\n\nF R 9(6)(b)(ii). in the case of a student, stipendiary or otherwise, who is entitled to be appointed to the service of Government on passing through a course of training at a university, College or School in India, during the interval between the satisfactory completion of the course and his assumption of duties\n\nF R 9(6-A). Fee: a recurring or non-recurring payment to a Government servant from a source other than the Consolidated Fund of India, or 'the Consolidated Fund of a State or the Consolidated Fund of a Union Territory whether made directly to the Government servant or indirectly through the intermediary of Government, but does not include\n\nF R 9(6-A)(a). unearned income such as income from property, dividends, and interests on securities; and\n\nF R 9(6-A)(b). income from literary, cultural, artistic, scientific or technological efforts and income from participation in sports activities as amateur",
+      "slide_ids": [
+        "E03-S012",
+        "E03-S013",
+        "E03-S014",
+        "E03-S015",
+        "E03-S016",
+        "E03-S017",
+        "E03-S018",
+        "E03-S019"
+      ],
+      "status": "pending",
+      "character_count": 1176
+    },
+    {
+      "clip_id": "E03-A03",
+      "file": "audio/03.wav",
+      "text": "F R 9(7). Foreign Service: service in which a Government servant receives his pay\n\nF R 9(7), continuation 2. with the sanction of Government from any source other than the Consolidated Fund of India or the Consolidated Fund of a State or the Consolidated Fund of a Union territory.\n\nF R 9(8). Deleted\n\nF R 9(9). Honorarium: a recurring or non-recurring payment granted to a Government servant from the Consolidated Fund of India or the Consolidated Fund of a State or the Consolidated Fund of a Union Territory as remuneration for special work of an occasional or intermittent character\n\nF R 9(10). Joining time: the time allowed to a Government servant in which to join a new post or to travel to or from a station to which he is posted\n\nF R 9(11). Not printed\n\nF R 9(12). Leave salary: the monthly amount paid by Government to a Government servant on leave\n\nF R 9(13). Lien: the title of a Government servant to hold on regular basis, either immediately or on the termination of a period or periods of absence, a post, including a tenure post, to which he has been appointed on regular basis and on which he is not on probation",
+      "slide_ids": [
+        "E03-S020",
+        "E03-S021",
+        "E03-S022",
+        "E03-S023",
+        "E03-S024",
+        "E03-S025",
+        "E03-S026",
+        "E03-S027"
+      ],
+      "status": "pending",
+      "character_count": 1129
+    },
+    {
+      "clip_id": "E03-A04",
+      "file": "audio/04.wav",
+      "text": "F R 9(13), proviso 1. Provided that the title to hold a regular post shall be subject to the condition that the junior most person in the grade will be liable to be reverted to the lower grade if the number of persons so entitled is more than the posts available in that grade.\n\nF R 9(14). Local fund\n\nF R 9(14)(a). revenues administered by bodies which by law or rule having the force of law come under the control of Government, whether in regard to proceedings generally or to specific matters, such as the sanctioning of their budgets, sanction to the creation or filling up of particular posts, or the enactment of leave, pension or similar rules; and\n\nF R 9(14)(b). the revenues of anybody which may be specially notified by the President as such\n\nF R 9(15). Deleted\n\nF R 9(16)(a). Military Commissioned Officer: a commissioned officer other than\n\nF R 9(16)(a)(i). a departmental commissioned officer;\n\nF R 9(16)(a)(ii). a commissioned officer of the Indian Medical Department\n\nF R 9(16)(a)(ii), continuation 2. It does not include a warrant officer.\n\nF R 9(16)(b). Military Officer: any officer falling within the definition of Military",
+      "slide_ids": [
+        "E03-S028",
+        "E03-S029",
+        "E03-S030",
+        "E03-S031",
+        "E03-S032",
+        "E03-S033",
+        "E03-S034",
+        "E03-S035",
+        "E03-S036",
+        "E03-S037"
+      ],
+      "status": "pending",
+      "character_count": 1143
+    },
+    {
+      "clip_id": "E03-A05",
+      "file": "audio/05.wav",
+      "text": "F R 9(16)(b), continuation 2. Commissioned Officer, or included in sub-clause (i) or (ii) of Clause (a) above or any warrant officer.\n\nF R 9(17). Ministerial servant: a Government servant of a subordinate service whose duties are entirely clerical, and any other class of servant specially defined as such by general or special order of the Central Government\n\nF R 9(18). Month: a calendar month. In calculating a period expressed in terms of months and days, complete calendar months, irrespective of the number of days in each, should first be calculated and the odd number of days calculated subsequently\n\nF R 9(19). Officiate: A Government servant officiates in a post when he performs the duties of a post on which another person holds a lien. The Central Government may, if it thinks fit, appoint him to officiate in a vacant post on which no other person holds a lien\n\nF R 9(20). Overseas Pay: pay granted to a Government servant in consideration of the fact that he is serving in a country other than his country of domicile",
+      "slide_ids": [
+        "E03-S038",
+        "E03-S039",
+        "E03-S040",
+        "E03-S041",
+        "E03-S042"
+      ],
+      "status": "pending",
+      "character_count": 1032
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E03-Q1",
+      "type": "short_answer",
+      "citation": "FR 9",
+      "question": "What does FR 9 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Unless there be something repugnant in the subject or context, the terms defined are used in the rules in the sense here explained:",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E03-Q2",
+      "type": "short_answer",
+      "citation": "FR 9(1-A)",
+      "question": "What does FR 9(1-A) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Administrator : an Administrator of a Union Territory appointed by the President under Article 239 of the constitution and includes the Governor of",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E03-Q3",
+      "type": "short_answer",
+      "citation": "FR 9(1-A) — continuation 2",
+      "question": "What does FR 9(1-A) — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Assam acting as Agent to the President in respect of the North-East Frontier Agency.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E03-Q4",
+      "type": "short_answer",
+      "citation": "FR 9(1-B)",
+      "question": "What does FR 9(1-B) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Allotment : Grant of a license to a Government servant to occupy a house owned, leased or requisitioned by the Government or a portion thereof, for use by him as residence",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E03-Q5",
+      "type": "short_answer",
+      "citation": "FR 9(4)",
+      "question": "What does FR 9(4) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Cadre : The strength of service or a part of service sanctioned as separate unit",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 5,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

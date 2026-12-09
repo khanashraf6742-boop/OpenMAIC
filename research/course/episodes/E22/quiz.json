@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E22-Q1",
+    "type": "short_answer",
+    "citation": "FR 56(d)",
+    "question": "What does FR 56(d) provide? Answer with the operative rule and any condition.",
+    "model_answer": "No Government servant shall be granted extension in service beyond the age of retirement of sixty years",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E22-Q2",
+    "type": "short_answer",
+    "citation": "FR 56(d) — proviso 1",
+    "question": "What does FR 56(d) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that a Government servant dealing with budget work or working as a full-time member of a Committee which is to be wound up within a short period of time may be granted extension of service for a period not exceeding three months in public interest;",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E22-Q3",
+    "type": "short_answer",
+    "citation": "FR 56(d) — proviso 2",
+    "question": "What does FR 56(d) — proviso 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided further that a specialist in medical or scientific fields may be granted extension of service up to the age of sixty-two years, if such extension is in public interest and the grounds for such extension are recorded in writing;",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E22-Q4",
+    "type": "short_answer",
+    "citation": "FR 56(d) — proviso 3",
+    "question": "What does FR 56(d) — proviso 3 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided also that an eminent scientist of international stature may be granted extension of service up to the age of 64 years, if such extension is in public interest and the grounds for such extension are recorded in writing.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E22-Q5",
+    "type": "short_answer",
+    "citation": "FR 56(d) — proviso 4",
+    "question": "What does FR 56(d) — proviso 4 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided also that notwithstanding anything contained in any rule, the Central Government may, if considered necessary in public interest so to do,",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

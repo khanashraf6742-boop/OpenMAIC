@@ -1,0 +1,47 @@
+[
+  {
+    "check_id": "E07-Q1",
+    "type": "short_answer",
+    "citation": "FR 18",
+    "question": "What does FR 18 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Unless the President, in view of the exceptional circumstances of the case otherwise determines, no Government servant shall be granted leave of any kind for a continuous period exceeding five years",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E07-Q2",
+    "type": "short_answer",
+    "citation": "FR 19",
+    "question": "What does FR 19 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Except in the case of personal pay granted in the circumstances defined in Rule 9 (23) (a), the pay of a Government servant shall not be so increased as to exceed the pay sanctioned for his post without the sanction of an authority competent to create a post in the same cadre on a rate of pay equal to his pay when increased",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E07-Q3",
+    "type": "short_answer",
+    "citation": "FR 20",
+    "question": "What does FR 20 provide? Answer with the operative rule and any condition.",
+    "model_answer": "In respect of any period treated as duty under Rule 9(6)(b), a Government servant may be granted such pay as Government may consider equitable but in no case exceeding the pay which the Government servant would have drawn had he been on duty other than duty under Rule 9(6)(b)",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

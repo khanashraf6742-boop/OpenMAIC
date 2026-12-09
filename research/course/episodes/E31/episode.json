@@ -1,0 +1,771 @@
+{
+  "episode_id": "E31",
+  "title": "SR 21–32-A: travelling allowance foundations",
+  "objectives": "Classify travelling allowances and determine shortest route, duty point and actual-class entitlement.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 28,
+  "audio_clip_count": 6,
+  "estimated_seconds": 448,
+  "narration_words": 985,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 28,
+  "inventory_segment_ids": [
+    "SR-21-",
+    "SR-21-a",
+    "SR-21-b",
+    "SR-21-c",
+    "SR-21-d",
+    "SR-21-e",
+    "SR-22-",
+    "SR-23-",
+    "SR-24-",
+    "SR-25-",
+    "SR-26-",
+    "SR-26--proviso-1",
+    "SR-27-",
+    "SR-28",
+    "SR-29-",
+    "SR-30-a",
+    "SR-30-a-proviso-1",
+    "SR-30-a-cont-2",
+    "SR-30-b",
+    "SR-30-c",
+    "SR-31-",
+    "SR-31--proviso-1",
+    "SR-32-",
+    "SR-32--explanation-1",
+    "SR-32-a",
+    "SR-32-b",
+    "SR-32-b-note-1",
+    "SR-32-A-"
+  ],
+  "slides": [
+    {
+      "citation": "SR 21",
+      "kind": "text",
+      "text": "The following are the different kinds of travelling allowances which may be drawn in different circumstances by Government Servant:-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-21-"
+      ],
+      "slide_id": "E31-S001",
+      "narration": "S R 21. The following are the different kinds of travelling allowances which may be drawn in different circumstances by Government Servant:-",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 21(a)",
+      "kind": "text",
+      "text": "Permanent travelling allowance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-21-a"
+      ],
+      "slide_id": "E31-S002",
+      "narration": "S R 21(a). Permanent travelling allowance",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 21(b)",
+      "kind": "text",
+      "text": "Conveyance or horse allowance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-21-b"
+      ],
+      "slide_id": "E31-S003",
+      "narration": "S R 21(b). Conveyance or horse allowance",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 21(c)",
+      "kind": "text",
+      "text": "Mileage allowance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-21-c"
+      ],
+      "slide_id": "E31-S004",
+      "narration": "S R 21(c). Mileage allowance",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 21(d)",
+      "kind": "text",
+      "text": "Daily Allowance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-21-d"
+      ],
+      "slide_id": "E31-S005",
+      "narration": "S R 21(d). Daily Allowance",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 21(e)",
+      "kind": "text",
+      "text": "The actual cost of travelling",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-21-e"
+      ],
+      "slide_id": "E31-S006",
+      "narration": "S R 21(e). The actual cost of travelling",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 22",
+      "kind": "text",
+      "text": "A permanent monthly travelling allowance may be granted by a competent authority to any Government servant whose duties require him to travel extensively. Such an allowance is granted in lieu of all other forms of travelling allowance for journeys within the Government servant's sphere of duty and is drawn all the year round, whether the Government servant is absent from his headquarters or not",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-22-"
+      ],
+      "slide_id": "E31-S007",
+      "narration": "S R 22. A permanent monthly travelling allowance may be granted by a competent authority to any Government servant whose duties require him to travel extensively. Such an allowance is granted in lieu of all other forms of travelling allowance for journeys within the Government servant's sphere of duty and is drawn all the year round, whether the Government servant is absent from his headquarters or not",
+      "estimated_seconds": 30
+    },
+    {
+      "citation": "SR 23",
+      "kind": "text",
+      "text": "A permanent travelling allowance may not be drawn during leave, temporary transfer, or joining time or, unless in any case it be otherwise expressly provided in these rules during any period for which travelling allowance of any other kind is drawn",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-23-"
+      ],
+      "slide_id": "E31-S008",
+      "narration": "S R 23. A permanent travelling allowance may not be drawn during leave, temporary transfer, or joining time or, unless in any case it be otherwise expressly provided in these rules during any period for which travelling allowance of any other kind is drawn",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 24",
+      "kind": "text",
+      "text": "When a Government servant holds, either substantively or in an officiating capacity, two or more posts to each of which a permanent travelling allowance is attached, he may be granted such permanent travelling allowance, not exceeding the total of all the allowances, as a competent authority may consider to be necessary in order to cover the travelling expenses which he has to incur",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-24-"
+      ],
+      "slide_id": "E31-S009",
+      "narration": "S R 24. When a Government servant holds, either substantively or in an officiating capacity, two or more posts to each of which a permanent travelling allowance is attached, he may be granted such permanent travelling allowance, not exceeding the total of all the allowances, as a competent authority may consider to be necessary in order to cover the travelling expenses which he has to incur",
+      "estimated_seconds": 29
+    },
+    {
+      "citation": "SR 25",
+      "kind": "text",
+      "text": "A competent authority may grant, on such conditions as it thinks fit to impose, a monthly conveyance or horse allowance to any Government servant who is required to travel extensively at or within a short distance from his headquarters under conditions which do not render him eligible for daily allowance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-25-"
+      ],
+      "slide_id": "E31-S010",
+      "narration": "S R 25. A competent authority may grant, on such conditions as it thinks fit to impose, a monthly conveyance or horse allowance to any Government servant who is required to travel extensively at or within a short distance from his headquarters under conditions which do not render him eligible for daily allowance",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 26",
+      "kind": "text",
+      "text": "Except as otherwise provided in these rules and unless the authority sanctioning it otherwise directs, a conveyance or horse allowance is drawn all the year round, is not forfeited during absence from headquarters and may be drawn in addition to any other travelling allowance admissible under these rules;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-26-"
+      ],
+      "slide_id": "E31-S011",
+      "narration": "S R 26. Except as otherwise provided in these rules and unless the authority sanctioning it otherwise directs, a conveyance or horse allowance is drawn all the year round, is not forfeited during absence from headquarters and may be drawn in addition to any other travelling allowance admissible under these rules;",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "SR 26 — proviso 1",
+      "kind": "proviso",
+      "text": "provided that the Government servant, who is in receipt of a conveyance allowance specifically granted for the upkeep of a motor car or motor cycle, shall not draw mileage or daily allowance for a journey by the motor car or motor cycle except on such conditions as the authority which sanctions the conveyance allowance may prescribe",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-26--proviso-1"
+      ],
+      "slide_id": "E31-S012",
+      "narration": "S R 26, proviso 1. provided that the Government servant, who is in receipt of a conveyance allowance specifically granted for the upkeep of a motor car or motor cycle, shall not draw mileage or daily allowance for a journey by the motor car or motor cycle except on such conditions as the authority which sanctions the conveyance allowance may prescribe",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "SR 27",
+      "kind": "text",
+      "text": "A conveyance or horse allowance may not be drawn during joining time or holidays suffixed to joining time. Its drawal during leave or temporary transfer is governed by Rules 7 and 7-A",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-27-"
+      ],
+      "slide_id": "E31-S013",
+      "narration": "S R 27. A conveyance or horse allowance may not be drawn during joining time or holidays suffixed to joining time. Its drawal during leave or temporary transfer is governed by Rules 7 and 7-A",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 28",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 28, printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-28"
+      ],
+      "slide_id": "E31-S014",
+      "narration": "Source-status note. S R 28. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 29",
+      "kind": "text",
+      "text": "A mileage allowance is an allowance calculated on the distance traveled which is given to meet the cost of a particular journey",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-29-"
+      ],
+      "slide_id": "E31-S015",
+      "narration": "S R 29. A mileage allowance is an allowance calculated on the distance traveled which is given to meet the cost of a particular journey",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 30(a)",
+      "kind": "text",
+      "text": "For the purpose of calculating mileage allowance, a journey between two places is held to have been performed by the shortest of two or more practicable routes or by the cheapest of such routes as may be equally short;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-30-a"
+      ],
+      "slide_id": "E31-S016",
+      "narration": "S R 30(a). For the purpose of calculating mileage allowance, a journey between two places is held to have been performed by the shortest of two or more practicable routes or by the cheapest of such routes as may be equally short;",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "SR 30(a) — proviso 1",
+      "kind": "proviso",
+      "text": "provided that, when there are alternative Railway routes and the difference between them in point of time and cost is not",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-30-a-proviso-1"
+      ],
+      "slide_id": "E31-S017",
+      "narration": "S R 30(a), proviso 1. provided that, when there are alternative Railway routes and the difference between them in point of time and cost is not",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 30(a) — continuation 2",
+      "kind": "text",
+      "text": "great, mileage allowance should be calculated on the route actually used.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-30-a-cont-2"
+      ],
+      "slide_id": "E31-S018",
+      "narration": "S R 30(a), continuation 2. great, mileage allowance should be calculated on the route actually used.",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 30(b)",
+      "kind": "text",
+      "text": "The shortest route is that by which the traveler can most speedily reach his destination by the ordinary modes of travelling. In case of doubt, a competent authority may decide which shall be regarded as the shortest of two or more routes",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-30-b"
+      ],
+      "slide_id": "E31-S019",
+      "narration": "S R 30(b). The shortest route is that by which the traveler can most speedily reach his destination by the ordinary modes of travelling. In case of doubt, a competent authority may decide which shall be regarded as the shortest of two or more routes",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 30(c)",
+      "kind": "text",
+      "text": "If a Government servant travels by a route which is not the shortest but is cheaper than the shortest, his mileage allowance should be calculated on the route actually used",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-30-c"
+      ],
+      "slide_id": "E31-S020",
+      "narration": "S R 30(c). If a Government servant travels by a route which is not the shortest but is cheaper than the shortest, his mileage allowance should be calculated on the route actually used",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 31",
+      "kind": "text",
+      "text": "A competent authority may, for special reasons which should be recorded, permit mileage allowance to be calculated on a route other than the shortest or cheapest,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.10",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-31-"
+      ],
+      "slide_id": "E31-S021",
+      "narration": "S R 31. A competent authority may, for special reasons which should be recorded, permit mileage allowance to be calculated on a route other than the shortest or cheapest,",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 31 — proviso 1",
+      "kind": "proviso",
+      "text": "provided that the journey is actually performed by such route",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.10",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-31--proviso-1"
+      ],
+      "slide_id": "E31-S022",
+      "narration": "S R 31, proviso 1. provided that the journey is actually performed by such route",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 32",
+      "kind": "text",
+      "text": "A journey on transfer is held to begin or end at the actual residence of the Government servant concerned. Any other journey (excluding a journey of the type referred to in the 'Note' below) is held to begin or end in any station at the duty point in that station.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.10",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-32-"
+      ],
+      "slide_id": "E31-S023",
+      "narration": "S R 32. A journey on transfer is held to begin or end at the actual residence of the Government servant concerned. Any other journey (excluding a journey of the type referred to in the 'Note' below) is held to begin or end in any station at the duty point in that station.",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 32 — explanation 1",
+      "kind": "explanation",
+      "text": "Explanation: For the purposes of this rule 'duty point' at the headquarters means the place or office where a Government servant remains on duty, i.e. the place/office of employment at the headquarters. As for outstations, the 'duty point' shall be taken to the place/office visited by the Government servant on duty. Where there are two or more such points at an outstation, the following shall be taken as the 'duty point':-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.10",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-32--explanation-1"
+      ],
+      "slide_id": "E31-S024",
+      "narration": "S R 32, explanation 1. Explanation: For the purposes of this rule 'duty point' at the headquarters means the place or office where a Government servant remains on duty, i.e. the place/office of employment at the headquarters. As for outstations, the 'duty point' shall be taken to the place/office visited by the Government servant on duty. Where there are two or more such points at an outstation, the following shall be taken as the 'duty point':-",
+      "estimated_seconds": 34
+    },
+    {
+      "citation": "SR 32(a)",
+      "kind": "text",
+      "text": "If the Government servant reaches that station by rail, steamer or air, the point which is farthest from the Railway station, harbour (or jetty) or the airport, as the case may be; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.10",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-32-a"
+      ],
+      "slide_id": "E31-S025",
+      "narration": "S R 32(a). If the Government servant reaches that station by rail, steamer or air, the point which is farthest from the Railway station, harbour (or jetty) or the airport, as the case may be; and",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 32(b)",
+      "kind": "text",
+      "text": "If he reaches that station by road, the point which is farthest from the point where the journey to that station commenced",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.10",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-32-b"
+      ],
+      "slide_id": "E31-S026",
+      "narration": "S R 32(b). If he reaches that station by road, the point which is farthest from the point where the journey to that station commenced",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 32(b) — note 1",
+      "kind": "note",
+      "text": "Note: Where journey commences/ends at a station which is neither the Government servant's headquarters, nor his place of duty it may be treated to have commenced/ended at his residence",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.10",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-32-b-note-1"
+      ],
+      "slide_id": "E31-S027",
+      "narration": "S R 32(b), note 1. Note: Where journey commences/ends at a station which is neither the Government servant's headquarters, nor his place of duty it may be treated to have commenced/ended at his residence",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 32-A",
+      "kind": "text",
+      "text": "A Government servant is required to travel by the class of accommodation for which travelling allowance is admissible to him. The provisions of all rules regulating mileage allowance contained in Division VI of these rules are subject to the condition that if a Government servant travels in a lower class of accommodation, he shall be entitled to the fare of the class of accommodation actually used plus the usual allowance for incidental expenses",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.10",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-32-A-"
+      ],
+      "slide_id": "E31-S028",
+      "narration": "S R 32-A. A Government servant is required to travel by the class of accommodation for which travelling allowance is admissible to him. The provisions of all rules regulating mileage allowance contained in Division VI of these rules are subject to the condition that if a Government servant travels in a lower class of accommodation, he shall be entitled to the fare of the class of accommodation actually used plus the usual allowance for incidental expenses",
+      "estimated_seconds": 34
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E31-A01",
+      "file": "audio/01.wav",
+      "text": "S R 21. The following are the different kinds of travelling allowances which may be drawn in different circumstances by Government Servant:-\n\nS R 21(a). Permanent travelling allowance\n\nS R 21(b). Conveyance or horse allowance\n\nS R 21(c). Mileage allowance\n\nS R 21(d). Daily Allowance\n\nS R 21(e). The actual cost of travelling\n\nS R 22. A permanent monthly travelling allowance may be granted by a competent authority to any Government servant whose duties require him to travel extensively. Such an allowance is granted in lieu of all other forms of travelling allowance for journeys within the Government servant's sphere of duty and is drawn all the year round, whether the Government servant is absent from his headquarters or not\n\nS R 23. A permanent travelling allowance may not be drawn during leave, temporary transfer, or joining time or, unless in any case it be otherwise expressly provided in these rules during any period for which travelling allowance of any other kind is drawn",
+      "slide_ids": [
+        "E31-S001",
+        "E31-S002",
+        "E31-S003",
+        "E31-S004",
+        "E31-S005",
+        "E31-S006",
+        "E31-S007",
+        "E31-S008"
+      ],
+      "status": "pending",
+      "character_count": 990
+    },
+    {
+      "clip_id": "E31-A02",
+      "file": "audio/02.wav",
+      "text": "S R 24. When a Government servant holds, either substantively or in an officiating capacity, two or more posts to each of which a permanent travelling allowance is attached, he may be granted such permanent travelling allowance, not exceeding the total of all the allowances, as a competent authority may consider to be necessary in order to cover the travelling expenses which he has to incur\n\nS R 25. A competent authority may grant, on such conditions as it thinks fit to impose, a monthly conveyance or horse allowance to any Government servant who is required to travel extensively at or within a short distance from his headquarters under conditions which do not render him eligible for daily allowance\n\nS R 26. Except as otherwise provided in these rules and unless the authority sanctioning it otherwise directs, a conveyance or horse allowance is drawn all the year round, is not forfeited during absence from headquarters and may be drawn in addition to any other travelling allowance admissible under these rules;",
+      "slide_ids": [
+        "E31-S009",
+        "E31-S010",
+        "E31-S011"
+      ],
+      "status": "pending",
+      "character_count": 1024
+    },
+    {
+      "clip_id": "E31-A03",
+      "file": "audio/03.wav",
+      "text": "S R 26, proviso 1. provided that the Government servant, who is in receipt of a conveyance allowance specifically granted for the upkeep of a motor car or motor cycle, shall not draw mileage or daily allowance for a journey by the motor car or motor cycle except on such conditions as the authority which sanctions the conveyance allowance may prescribe\n\nS R 27. A conveyance or horse allowance may not be drawn during joining time or holidays suffixed to joining time. Its drawal during leave or temporary transfer is governed by Rules 7 and 7-A\n\nSource-status note. S R 28. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 29. A mileage allowance is an allowance calculated on the distance traveled which is given to meet the cost of a particular journey\n\nS R 30(a). For the purpose of calculating mileage allowance, a journey between two places is held to have been performed by the shortest of two or more practicable routes or by the cheapest of such routes as may be equally short;\n\nS R 30(a), proviso 1. provided that, when there are alternative Railway routes and the difference between them in point of time and cost is not",
+      "slide_ids": [
+        "E31-S012",
+        "E31-S013",
+        "E31-S014",
+        "E31-S015",
+        "E31-S016",
+        "E31-S017"
+      ],
+      "status": "pending",
+      "character_count": 1193
+    },
+    {
+      "clip_id": "E31-A04",
+      "file": "audio/04.wav",
+      "text": "S R 30(a), continuation 2. great, mileage allowance should be calculated on the route actually used.\n\nS R 30(b). The shortest route is that by which the traveler can most speedily reach his destination by the ordinary modes of travelling. In case of doubt, a competent authority may decide which shall be regarded as the shortest of two or more routes\n\nS R 30(c). If a Government servant travels by a route which is not the shortest but is cheaper than the shortest, his mileage allowance should be calculated on the route actually used\n\nS R 31. A competent authority may, for special reasons which should be recorded, permit mileage allowance to be calculated on a route other than the shortest or cheapest,\n\nS R 31, proviso 1. provided that the journey is actually performed by such route\n\nS R 32. A journey on transfer is held to begin or end at the actual residence of the Government servant concerned. Any other journey (excluding a journey of the type referred to in the 'Note' below) is held to begin or end in any station at the duty point in that station.",
+      "slide_ids": [
+        "E31-S018",
+        "E31-S019",
+        "E31-S020",
+        "E31-S021",
+        "E31-S022",
+        "E31-S023"
+      ],
+      "status": "pending",
+      "character_count": 1064
+    },
+    {
+      "clip_id": "E31-A05",
+      "file": "audio/05.wav",
+      "text": "S R 32, explanation 1. Explanation: For the purposes of this rule 'duty point' at the headquarters means the place or office where a Government servant remains on duty, i.e. the place/office of employment at the headquarters. As for outstations, the 'duty point' shall be taken to the place/office visited by the Government servant on duty. Where there are two or more such points at an outstation, the following shall be taken as the 'duty point':-\n\nS R 32(a). If the Government servant reaches that station by rail, steamer or air, the point which is farthest from the Railway station, harbour (or jetty) or the airport, as the case may be; and\n\nS R 32(b). If he reaches that station by road, the point which is farthest from the point where the journey to that station commenced\n\nS R 32(b), note 1. Note: Where journey commences/ends at a station which is neither the Government servant's headquarters, nor his place of duty it may be treated to have commenced/ended at his residence",
+      "slide_ids": [
+        "E31-S024",
+        "E31-S025",
+        "E31-S026",
+        "E31-S027"
+      ],
+      "status": "pending",
+      "character_count": 986
+    },
+    {
+      "clip_id": "E31-A06",
+      "file": "audio/06.wav",
+      "text": "S R 32-A. A Government servant is required to travel by the class of accommodation for which travelling allowance is admissible to him. The provisions of all rules regulating mileage allowance contained in Division VI of these rules are subject to the condition that if a Government servant travels in a lower class of accommodation, he shall be entitled to the fare of the class of accommodation actually used plus the usual allowance for incidental expenses",
+      "slide_ids": [
+        "E31-S028"
+      ],
+      "status": "pending",
+      "character_count": 459
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E31-Q1",
+      "type": "short_answer",
+      "citation": "SR 21",
+      "question": "What does SR 21 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The following are the different kinds of travelling allowances which may be drawn in different circumstances by Government Servant:-",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E31-Q2",
+      "type": "short_answer",
+      "citation": "SR 22",
+      "question": "What does SR 22 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A permanent monthly travelling allowance may be granted by a competent authority to any Government servant whose duties require him to travel extensively. Such an allowance is granted in lieu of all other forms of travelling allowance for journeys within the Government servant's sphere of duty and is drawn all the year round, whether the Government servant is absent from his headquarters or not",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E31-Q3",
+      "type": "short_answer",
+      "citation": "SR 23",
+      "question": "What does SR 23 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A permanent travelling allowance may not be drawn during leave, temporary transfer, or joining time or, unless in any case it be otherwise expressly provided in these rules during any period for which travelling allowance of any other kind is drawn",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E31-Q4",
+      "type": "short_answer",
+      "citation": "SR 24",
+      "question": "What does SR 24 provide? Answer with the operative rule and any condition.",
+      "model_answer": "When a Government servant holds, either substantively or in an officiating capacity, two or more posts to each of which a permanent travelling allowance is attached, he may be granted such permanent travelling allowance, not exceeding the total of all the allowances, as a competent authority may consider to be necessary in order to cover the travelling expenses which he has to incur",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E31-Q5",
+      "type": "short_answer",
+      "citation": "SR 25",
+      "question": "What does SR 25 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A competent authority may grant, on such conditions as it thinks fit to impose, a monthly conveyance or horse allowance to any Government servant who is required to travel extensively at or within a short distance from his headquarters under conditions which do not render him eligible for daily allowance",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.9",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 6,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

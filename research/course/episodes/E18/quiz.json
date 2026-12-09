@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E18-Q1",
+    "type": "short_answer",
+    "citation": "FR 53(1)",
+    "question": "What does FR 53(1) provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant under suspension or deemed to have been placed under suspension by an order of the appointing authority shall be entitled to the following payments, namely",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.30",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E18-Q2",
+    "type": "short_answer",
+    "citation": "FR 53(1)(i)",
+    "question": "What does FR 53(1)(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "in the case of a Commissioned Officer of the Indian Medical Department or a Warrant Officer in Civil employ who is liable to revert to Military duty, the pay and allowances to which he would have been entitled had he been suspended while in military employment;",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.30",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E18-Q3",
+    "type": "short_answer",
+    "citation": "FR 53(1)(ii)(a)",
+    "question": "What does FR 53(1)(ii)(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "a subsistence allowance at an amount equal to the leave salary which the Government servant would have drawn, if he had been on leave on half average payor on half-pay and in addition, dearness allowance, if admissible on the basis of such leave salary",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.30",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E18-Q4",
+    "type": "short_answer",
+    "citation": "FR 53(1)(ii)(a) — proviso 1",
+    "question": "What does FR 53(1)(ii)(a) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that where the period of suspension exceeds three months, the authority which made or is deemed to have made the order of suspension shall be competent to vary the amount of subsistence allowance for any period subsequent to the period of the tirst three months asfollows:",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.30",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E18-Q5",
+    "type": "short_answer",
+    "citation": "FR 53(1)(ii)(a)(i)",
+    "question": "What does FR 53(1)(ii)(a)(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "the amount of subsistence allowance may be increased by a suitable amount, not exceeding 50 per cent of the subsistence allowance admissible during the period of the first three months, if, in the opinion of the said authority, the period of suspension has been prolonged for reasons to be recorded in writing, not directly attributable to the Government servant;",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.30",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

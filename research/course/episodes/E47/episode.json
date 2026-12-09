@@ -1,0 +1,762 @@
+{
+  "episode_id": "E47",
+  "title": "SR 311–317: Government residence allotment",
+  "objectives": "Apply allotment, occupation, suspension, exchange, storage and cancellation rules.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 28,
+  "audio_clip_count": 5,
+  "estimated_seconds": 405,
+  "narration_words": 902,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 28,
+  "inventory_segment_ids": [
+    "SR-311-",
+    "SR-311--cont-2",
+    "SR-312-1",
+    "SR-312-2",
+    "SR-312-3",
+    "SR-312-4",
+    "SR-313-1",
+    "SR-313-1-a",
+    "SR-313-1-b",
+    "SR-313-1-c",
+    "SR-313-1-d",
+    "SR-313-1-e",
+    "SR-313-1-f",
+    "SR-313-2",
+    "SR-313-3",
+    "SR-313-4",
+    "SR-313-4-proviso-1",
+    "SR-314",
+    "SR-315-",
+    "SR-316-",
+    "SR-316-a",
+    "SR-316-b",
+    "SR-316-b-proviso-1",
+    "SR-316-b-cont-2",
+    "SR-316-b-proviso-2",
+    "SR-316-A-",
+    "SR-317-1",
+    "SR-317-2"
+  ],
+  "slides": [
+    {
+      "citation": "SR 311",
+      "kind": "text",
+      "text": "When a building owned or leased by Government or a portion thereof has been made available by the Government for use as a residence by an officer under its administrative control, the competent authority may allot such building or part of a building to a post specified in the order of allotment for use as a residence by the incumbent of the post.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-311-"
+      ],
+      "slide_id": "E47-S001",
+      "narration": "S R 311. When a building owned or leased by Government or a portion thereof has been made available by the Government for use as a residence by an officer under its administrative control, the competent authority may allot such building or part of a building to a post specified in the order of allotment for use as a residence by the incumbent of the post.",
+      "estimated_seconds": 29
+    },
+    {
+      "citation": "SR 311 — continuation 2",
+      "kind": "text",
+      "text": "[Rules made under Fundamental Rule 45]",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-311--cont-2"
+      ],
+      "slide_id": "E47-S002",
+      "narration": "S R 311, continuation 2. [Rules made under Fundamental Rule 45]",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 312(1)",
+      "kind": "text",
+      "text": "The incumbent of a post to which a residence has been allotted under Rule 311 shall be considered to be in occupation of the residence during the period of his incumbency unless the allotment is changed or suspended under these rules",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-312-1"
+      ],
+      "slide_id": "E47-S003",
+      "narration": "S R 312(1). The incumbent of a post to which a residence has been allotted under Rule 311 shall be considered to be in occupation of the residence during the period of his incumbency unless the allotment is changed or suspended under these rules",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 312(2)",
+      "kind": "text",
+      "text": "An officer shall not be considered to be in occupation of a residence only by reason of the fact that he shares it with an officer who is in occupation thereof",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-312-2"
+      ],
+      "slide_id": "E47-S004",
+      "narration": "S R 312(2). An officer shall not be considered to be in occupation of a residence only by reason of the fact that he shares it with an officer who is in occupation thereof",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 312(3)",
+      "kind": "text",
+      "text": "An officer shall be considered to be in occupation of his residence when absent on tour or at hill station where he is permitted, but not required by Government to reside",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-312-3"
+      ],
+      "slide_id": "E47-S005",
+      "narration": "S R 312(3). An officer shall be considered to be in occupation of his residence when absent on tour or at hill station where he is permitted, but not required by Government to reside",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 312(4)",
+      "kind": "text",
+      "text": "An officer shall not be considered to be in occupation of a residence when he proceeds on leave, unless the competent authority otherwise directs",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-312-4"
+      ],
+      "slide_id": "E47-S006",
+      "narration": "S R 312(4). An officer shall not be considered to be in occupation of a residence when he proceeds on leave, unless the competent authority otherwise directs",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 313(1)",
+      "kind": "text",
+      "text": "The competent authority may suspend the allotment of a residence to a post",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-1"
+      ],
+      "slide_id": "E47-S007",
+      "narration": "S R 313(1). The competent authority may suspend the allotment of a residence to a post",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 313(1)(a)",
+      "kind": "text",
+      "text": "which is temporarily held by an officer under Fundamental Rule 49 in addition to another post, if the officer does not actually occupy the residence;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-1-a"
+      ],
+      "slide_id": "E47-S008",
+      "narration": "S R 313(1)(a). which is temporarily held by an officer under Fundamental Rule 49 in addition to another post, if the officer does not actually occupy the residence;",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 313(1)(b)",
+      "kind": "text",
+      "text": "the incumbent of which discharges the duties of another post, if such duties prevent him from occupying the residence;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-1-b"
+      ],
+      "slide_id": "E47-S009",
+      "narration": "S R 313(1)(b). the incumbent of which discharges the duties of another post, if such duties prevent him from occupying the residence;",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 313(1)(c)",
+      "kind": "text",
+      "text": "to which an officer has been transferred from another post in the same station, if the officer is in occupation of a residence allotted to such other post and the competent authority does not consider it necessary that he should change his residence; or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-1-c"
+      ],
+      "slide_id": "E47-S010",
+      "narration": "S R 313(1)(c). to which an officer has been transferred from another post in the same station, if the officer is in occupation of a residence allotted to such other post and the competent authority does not consider it necessary that he should change his residence; or",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 313(1)(d)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-1-d"
+      ],
+      "slide_id": "E47-S011",
+      "narration": "S R 313(1)(d). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 313(1)(e)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-1-e"
+      ],
+      "slide_id": "E47-S012",
+      "narration": "S R 313(1)(e). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 313(1)(f)",
+      "kind": "text",
+      "text": "in which an officer is officiating for a period not exceeding two months, if the officer is prevented from actually occupying the residence by circumstances which, in the opinion of the competent authority, justify the suspension of the allotment",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-1-f"
+      ],
+      "slide_id": "E47-S013",
+      "narration": "S R 313(1)(f). in which an officer is officiating for a period not exceeding two months, if the officer is prevented from actually occupying the residence by circumstances which, in the opinion of the competent authority, justify the suspension of the allotment",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "SR 313(2)",
+      "kind": "text",
+      "text": "No allotment shall be suspended otherwise than in accordance with sub-rule (1) save by order of the President",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-2"
+      ],
+      "slide_id": "E47-S014",
+      "narration": "S R 313(2). No allotment shall be suspended otherwise than in accordance with sub-rule (1) save by order of the President",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "SR 313(3)",
+      "kind": "text",
+      "text": "An order of suspension under this rule shall terminate on the next change of incumbents or when the circumstances justifying the suspension cease to exist, whichever is earlier",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-3"
+      ],
+      "slide_id": "E47-S015",
+      "narration": "S R 313(3). An order of suspension under this rule shall terminate on the next change of incumbents or when the circumstances justifying the suspension cease to exist, whichever is earlier",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 313(4)",
+      "kind": "text",
+      "text": "When the allotment of a residence to a post has been suspended under this rule, the competent authority may allot the residence to any officer of Government or, if it is not required by any such officer, to any suitable person",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-4"
+      ],
+      "slide_id": "E47-S016",
+      "narration": "S R 313(4). When the allotment of a residence to a post has been suspended under this rule, the competent authority may allot the residence to any officer of Government or, if it is not required by any such officer, to any suitable person",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 313(4) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that the allotment to such officer or person shall terminate not later than the date upon which the period of suspension terminates",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-313-4-proviso-1"
+      ],
+      "slide_id": "E47-S017",
+      "narration": "S R 313(4), proviso 1. Provided that the allotment to such officer or person shall terminate not later than the date upon which the period of suspension terminates",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 314",
+      "kind": "status",
+      "text": "[Omitted w.e.f. 26-08-1995]",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 314, printed p.46",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-314"
+      ],
+      "slide_id": "E47-S018",
+      "narration": "Source-status note. S R 314. [Omitted w.e.f. 26-08-1995] This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 315",
+      "kind": "text",
+      "text": "Officers holding posts to which residences have been allotted may exchange residences with the permission of the -authority which made the allotment. Such exchange shall not be recognized by Government. Each officer shall remain responsible for the licence fee of the residence allotted to the post held by him",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.46",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-315-"
+      ],
+      "slide_id": "E47-S019",
+      "narration": "S R 315. Officers holding posts to which residences have been allotted may exchange residences with the permission of the -authority which made the allotment. Such exchange shall not be recognized by Government. Each officer shall remain responsible for the licence fee of the residence allotted to the post held by him",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "SR 316",
+      "kind": "text",
+      "text": "The competent authority may permit an officer during temporary absence from his station to store his furniture and other property at his own risk, free of licence fee in the residence occupied by him prior to such absence, unless-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.46",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-316-"
+      ],
+      "slide_id": "E47-S020",
+      "narration": "S R 316. The competent authority may permit an officer during temporary absence from his station to store his furniture and other property at his own risk, free of licence fee in the residence occupied by him prior to such absence, unless-",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "SR 316(a)",
+      "kind": "text",
+      "text": "the officer, if any, who discharges the duties of the absent officer, is responsible for payment of the licence fee of the residence, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.46",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-316-a"
+      ],
+      "slide_id": "E47-S021",
+      "narration": "S R 316(a). the officer, if any, who discharges the duties of the absent officer, is responsible for payment of the licence fee of the residence, or",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 316(b)",
+      "kind": "text",
+      "text": "arrangements are made to let the residence during such temporary absence",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.46",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-316-b"
+      ],
+      "slide_id": "E47-S022",
+      "narration": "S R 316(b). arrangements are made to let the residence during such temporary absence",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 316(b) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that, if a claim for vacancy remission of property tax or taxes for specific services such as water, electricity, scavenging, etc., becomes admissible, consequent on the storage of furniture, etc., an amount equal to",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.46",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-316-b-proviso-1"
+      ],
+      "slide_id": "E47-S023",
+      "narration": "S R 316(b), proviso 1. Provided that, if a claim for vacancy remission of property tax or taxes for specific services such as water, electricity, scavenging, etc., becomes admissible, consequent on the storage of furniture, etc., an amount equal to",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 316(b) — continuation 2",
+      "kind": "text",
+      "text": "the vacancy remains of tax(es) that would otherwise have accrued shall be recovered from the Government servant who enjoyed the concession:",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.46",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-316-b-cont-2"
+      ],
+      "slide_id": "E47-S024",
+      "narration": "S R 316(b), continuation 2. the vacancy remains of tax(es) that would otherwise have accrued shall be recovered from the Government servant who enjoyed the concession:",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 316(b) — proviso 2",
+      "kind": "proviso",
+      "text": "Provided further that the permission for storage of furniture, etc., free of licence fee shall be given for a limited period not exceeding eight months",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.46",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-316-b-proviso-2"
+      ],
+      "slide_id": "E47-S025",
+      "narration": "S R 316(b), proviso 2. Provided further that the permission for storage of furniture, etc., free of licence fee shall be given for a limited period not exceeding eight months",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 316-A",
+      "kind": "text",
+      "text": "If the officer to whom a residence is allotted dies, is dismissed from the service or retires from the service, the allotment to him of the residence shall be cancelled, with effect from one month after the date of his death, dismissal or retirement, as the case may be, or with effect from any date after such death, dismissal or retirement on which the residence is actually vacated, whichever is earlier",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.47",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-316-A-"
+      ],
+      "slide_id": "E47-S026",
+      "narration": "S R 316-A. If the officer to whom a residence is allotted dies, is dismissed from the service or retires from the service, the allotment to him of the residence shall be cancelled, with effect from one month after the date of his death, dismissal or retirement, as the case may be, or with effect from any date after such death, dismissal or retirement on which the residence is actually vacated, whichever is earlier",
+      "estimated_seconds": 33
+    },
+    {
+      "citation": "SR 317(1)",
+      "kind": "text",
+      "text": "Rules 311 to 316, both inclusive, shall be deemed to have come into force on the 1st April, 1924 and Rule 316-A on the 31st January, 1940",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.47",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-1"
+      ],
+      "slide_id": "E47-S027",
+      "narration": "S R 317(1). Rules 311 to 316, both inclusive, shall be deemed to have come into force on the 1st April, 1924 and Rule 316-A on the 31st January, 1940",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 317(2)",
+      "kind": "text",
+      "text": "Rules 311 to 316-A, both inclusive, shall not apply to any class of residence in respect of which rules, other than Rules 311 to 316-A, made by the President under Fundamental Rule 45, are in force",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.47",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-2"
+      ],
+      "slide_id": "E47-S028",
+      "narration": "S R 317(2). Rules 311 to 316-A, both inclusive, shall not apply to any class of residence in respect of which rules, other than Rules 311 to 316-A, made by the President under Fundamental Rule 45, are in force",
+      "estimated_seconds": 17
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E47-A01",
+      "file": "audio/01.wav",
+      "text": "S R 311. When a building owned or leased by Government or a portion thereof has been made available by the Government for use as a residence by an officer under its administrative control, the competent authority may allot such building or part of a building to a post specified in the order of allotment for use as a residence by the incumbent of the post.\n\nS R 311, continuation 2. [Rules made under Fundamental Rule 45]\n\nS R 312(1). The incumbent of a post to which a residence has been allotted under Rule 311 shall be considered to be in occupation of the residence during the period of his incumbency unless the allotment is changed or suspended under these rules\n\nS R 312(2). An officer shall not be considered to be in occupation of a residence only by reason of the fact that he shares it with an officer who is in occupation thereof\n\nS R 312(3). An officer shall be considered to be in occupation of his residence when absent on tour or at hill station where he is permitted, but not required by Government to reside\n\nS R 312(4). An officer shall not be considered to be in occupation of a residence when he proceeds on leave, unless the competent authority otherwise directs",
+      "slide_ids": [
+        "E47-S001",
+        "E47-S002",
+        "E47-S003",
+        "E47-S004",
+        "E47-S005",
+        "E47-S006"
+      ],
+      "status": "pending",
+      "character_count": 1185
+    },
+    {
+      "clip_id": "E47-A02",
+      "file": "audio/02.wav",
+      "text": "S R 313(1). The competent authority may suspend the allotment of a residence to a post\n\nS R 313(1)(a). which is temporarily held by an officer under Fundamental Rule 49 in addition to another post, if the officer does not actually occupy the residence;\n\nS R 313(1)(b). the incumbent of which discharges the duties of another post, if such duties prevent him from occupying the residence;\n\nS R 313(1)(c). to which an officer has been transferred from another post in the same station, if the officer is in occupation of a residence allotted to such other post and the competent authority does not consider it necessary that he should change his residence; or\n\nS R 313(1)(d). Deleted\n\nS R 313(1)(e). Deleted\n\nS R 313(1)(f). in which an officer is officiating for a period not exceeding two months, if the officer is prevented from actually occupying the residence by circumstances which, in the opinion of the competent authority, justify the suspension of the allotment\n\nS R 313(2). No allotment shall be suspended otherwise than in accordance with sub-rule (1) save by order of the President",
+      "slide_ids": [
+        "E47-S007",
+        "E47-S008",
+        "E47-S009",
+        "E47-S010",
+        "E47-S011",
+        "E47-S012",
+        "E47-S013",
+        "E47-S014"
+      ],
+      "status": "pending",
+      "character_count": 1091
+    },
+    {
+      "clip_id": "E47-A03",
+      "file": "audio/03.wav",
+      "text": "S R 313(3). An order of suspension under this rule shall terminate on the next change of incumbents or when the circumstances justifying the suspension cease to exist, whichever is earlier\n\nS R 313(4). When the allotment of a residence to a post has been suspended under this rule, the competent authority may allot the residence to any officer of Government or, if it is not required by any such officer, to any suitable person\n\nS R 313(4), proviso 1. Provided that the allotment to such officer or person shall terminate not later than the date upon which the period of suspension terminates\n\nSource-status note. S R 314. [Omitted w.e.f. 26-08-1995] This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 315. Officers holding posts to which residences have been allotted may exchange residences with the permission of the -authority which made the allotment. Such exchange shall not be recognized by Government. Each officer shall remain responsible for the licence fee of the residence allotted to the post held by him",
+      "slide_ids": [
+        "E47-S015",
+        "E47-S016",
+        "E47-S017",
+        "E47-S018",
+        "E47-S019"
+      ],
+      "status": "pending",
+      "character_count": 1065
+    },
+    {
+      "clip_id": "E47-A04",
+      "file": "audio/04.wav",
+      "text": "S R 316. The competent authority may permit an officer during temporary absence from his station to store his furniture and other property at his own risk, free of licence fee in the residence occupied by him prior to such absence, unless-\n\nS R 316(a). the officer, if any, who discharges the duties of the absent officer, is responsible for payment of the licence fee of the residence, or\n\nS R 316(b). arrangements are made to let the residence during such temporary absence\n\nS R 316(b), proviso 1. Provided that, if a claim for vacancy remission of property tax or taxes for specific services such as water, electricity, scavenging, etc., becomes admissible, consequent on the storage of furniture, etc., an amount equal to\n\nS R 316(b), continuation 2. the vacancy remains of tax(es) that would otherwise have accrued shall be recovered from the Government servant who enjoyed the concession:\n\nS R 316(b), proviso 2. Provided further that the permission for storage of furniture, etc., free of licence fee shall be given for a limited period not exceeding eight months",
+      "slide_ids": [
+        "E47-S020",
+        "E47-S021",
+        "E47-S022",
+        "E47-S023",
+        "E47-S024",
+        "E47-S025"
+      ],
+      "status": "pending",
+      "character_count": 1070
+    },
+    {
+      "clip_id": "E47-A05",
+      "file": "audio/05.wav",
+      "text": "S R 316-A. If the officer to whom a residence is allotted dies, is dismissed from the service or retires from the service, the allotment to him of the residence shall be cancelled, with effect from one month after the date of his death, dismissal or retirement, as the case may be, or with effect from any date after such death, dismissal or retirement on which the residence is actually vacated, whichever is earlier\n\nS R 317(1). Rules 311 to 316, both inclusive, shall be deemed to have come into force on the 1st April, 1924 and Rule 316-A on the 31st January, 1940\n\nS R 317(2). Rules 311 to 316-A, both inclusive, shall not apply to any class of residence in respect of which rules, other than Rules 311 to 316-A, made by the President under Fundamental Rule 45, are in force",
+      "slide_ids": [
+        "E47-S026",
+        "E47-S027",
+        "E47-S028"
+      ],
+      "status": "pending",
+      "character_count": 779
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E47-Q1",
+      "type": "short_answer",
+      "citation": "SR 311",
+      "question": "What does SR 311 provide? Answer with the operative rule and any condition.",
+      "model_answer": "When a building owned or leased by Government or a portion thereof has been made available by the Government for use as a residence by an officer under its administrative control, the competent authority may allot such building or part of a building to a post specified in the order of allotment for use as a residence by the incumbent of the post.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E47-Q2",
+      "type": "short_answer",
+      "citation": "SR 312(1)",
+      "question": "What does SR 312(1) provide? Answer with the operative rule and any condition.",
+      "model_answer": "The incumbent of a post to which a residence has been allotted under Rule 311 shall be considered to be in occupation of the residence during the period of his incumbency unless the allotment is changed or suspended under these rules",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E47-Q3",
+      "type": "short_answer",
+      "citation": "SR 312(2)",
+      "question": "What does SR 312(2) provide? Answer with the operative rule and any condition.",
+      "model_answer": "An officer shall not be considered to be in occupation of a residence only by reason of the fact that he shares it with an officer who is in occupation thereof",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E47-Q4",
+      "type": "short_answer",
+      "citation": "SR 312(3)",
+      "question": "What does SR 312(3) provide? Answer with the operative rule and any condition.",
+      "model_answer": "An officer shall be considered to be in occupation of his residence when absent on tour or at hill station where he is permitted, but not required by Government to reside",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E47-Q5",
+      "type": "short_answer",
+      "citation": "SR 312(4)",
+      "question": "What does SR 312(4) provide? Answer with the operative rule and any condition.",
+      "model_answer": "An officer shall not be considered to be in occupation of a residence when he proceeds on leave, unless the competent authority otherwise directs",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 5,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

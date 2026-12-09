@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E35-Q1",
+    "type": "short_answer",
+    "citation": "SR 85",
+    "question": "What does SR 85 provide? Answer with the operative rule and any condition.",
+    "model_answer": "The following provisions apply to Deputy/Assistant Superintendents and Inspectors of the Railway Mail Service, when they",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.18",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E35-Q2",
+    "type": "short_answer",
+    "citation": "SR 85(a)",
+    "question": "What does SR 85(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "For a journey by Railway, they are entitled to free conveyance and may draw in addition a single fare of the lowest class for one servant on their certifying that the fare was actually paid",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.18",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E35-Q3",
+    "type": "short_answer",
+    "citation": "SR 85(c)",
+    "question": "What does SR 85(c) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Fora journey by road combined with a journey by Railway they may draw mileage allowance irrespective of the distance travelled",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.18",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E35-Q4",
+    "type": "short_answer",
+    "citation": "SR 86",
+    "question": "What does SR 86 provide? Answer with the operative rule and any condition.",
+    "model_answer": "An Inspector of Post Offices may not exchange daily allowance for mileage allowance on journeys by road. When travelling by Railway, by sea or by river steamer, he may draw, in addition to his daily allowance, a single fare of the class to which his grade entitles him and a single fare of the lowest class for one servant, if actually paid. Daily allowance is, however, not admissible when an Inspector avails himself of board provided on a steamer, the cost of which is included in the cost of the fare",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.19",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E35-Q5",
+    "type": "short_answer",
+    "citation": "SR 86-A",
+    "question": "What does SR 86-A provide? Answer with the operative rule and any condition.",
+    "model_answer": "As a partial exception to Rule 86, an Inspector of Post Offices may, in cases where two stations are connected by Railway, as well as by public motor service, claim, in addition to his daily allowance, the actual fare paid to the motor company for himself and his servant subject to the condition that in no case should the motor fare exceed the Railway fare claimable under the preceding rule",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.19",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

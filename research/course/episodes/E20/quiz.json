@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E20-Q1",
+    "type": "short_answer",
+    "citation": "FR 56(a)",
+    "question": "What does FR 56(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Except as otherwise provided in this rule, every Government servant shall retire from service on the afternoon of the last day of the month in which he attains the age of sixty years",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E20-Q2",
+    "type": "short_answer",
+    "citation": "FR 56(a) — proviso 1",
+    "question": "What does FR 56(a) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that a Government servant whose date of birth is the first of a month shall retire from service on the afternoon of the last day of the preceding month on attaining the age of sixty years.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E20-Q3",
+    "type": "short_answer",
+    "citation": "FR 56(a) — proviso 2",
+    "question": "What does FR 56(a) — proviso 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided further that a Government servant who has attained the age of fifty-eight years on or before the first day of May, 1998 and is on extension in service, shall retire from the service on expiry of his extended period of service.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E20-Q4",
+    "type": "short_answer",
+    "citation": "FR 56(a) — continuation 2",
+    "question": "What does FR 56(a) — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "or on the expiry of any further extension in service granted by the Central Government in public interest,",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E20-Q5",
+    "type": "short_answer",
+    "citation": "FR 56(a) — proviso 3",
+    "question": "What does FR 56(a) — proviso 3 provide? Answer with the operative rule and any condition.",
+    "model_answer": "provided that no such extension in service shall be granted beyond the age of 60 years.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.36",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

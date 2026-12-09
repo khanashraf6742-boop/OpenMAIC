@@ -1,0 +1,890 @@
+{
+  "episode_id": "E40",
+  "title": "SR 141–153-A: recall, death, retirement and suspension journeys",
+  "objectives": "Apply recall curtailment thresholds, family journeys, retirement/dismissal TA and enquiry attendance.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 33,
+  "audio_clip_count": 7,
+  "estimated_seconds": 520,
+  "narration_words": 1170,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 33,
+  "inventory_segment_ids": [
+    "SR-141",
+    "SR-141-A",
+    "SR-142-a",
+    "SR-142-a-cont-2",
+    "SR-142-b",
+    "SR-143-",
+    "SR-143--proviso-1",
+    "SR-144-",
+    "SR-145",
+    "SR-145-A",
+    "SR-146-",
+    "SR-147-",
+    "SR-148-",
+    "SR-148-A",
+    "SR-149-",
+    "SR-149--cont-2",
+    "SR-149-A-",
+    "SR-150-1",
+    "SR-150-2",
+    "SR-150-2-note-1",
+    "SR-150-2-a",
+    "SR-150-2-b",
+    "SR-150-2-c",
+    "SR-150-2-d",
+    "SR-150-2-e",
+    "SR-151",
+    "SR-151-A-",
+    "SR-151-A--proviso-1",
+    "SR-151-A--cont-2",
+    "SR-152",
+    "SR-153-",
+    "SR-153-A-",
+    "SR-153-A--note-1"
+  ],
+  "slides": [
+    {
+      "citation": "SR 141",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 141, printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-141"
+      ],
+      "slide_id": "E40-S001",
+      "narration": "Source-status note. S R 141. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 141-A",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 141-A, printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-141-A"
+      ],
+      "slide_id": "E40-S002",
+      "narration": "Source-status note. S R 141-A. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 142(a)",
+      "kind": "text",
+      "text": "When a Government servant is compulsorily recalled to duty before the expiry of his leave and the leave is thereby curtailed by",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-142-a"
+      ],
+      "slide_id": "E40-S003",
+      "narration": "S R 142(a). When a Government servant is compulsorily recalled to duty before the expiry of his leave and the leave is thereby curtailed by",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 142(a) — continuation 2",
+      "kind": "text",
+      "text": "not less than one month, he is entitled to draw mileage allowance for the journey from the place at which the order of recall reaches him, or, if the journey involves travelling by sea, from the port at which he lands in India to the Station to which he is recalled. If the period by which the leave is curtailed is less than a month, mileage allowance may be allowed at the discretion of the authority recalling the Government servant.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-142-a-cont-2"
+      ],
+      "slide_id": "E40-S004",
+      "narration": "S R 142(a), continuation 2. not less than one month, he is entitled to draw mileage allowance for the journey from the place at which the order of recall reaches him, or, if the journey involves travelling by sea, from the port at which he lands in India to the Station to which he is recalled. If the period by which the leave is curtailed is less than a month, mileage allowance may be allowed at the discretion of the authority recalling the Government servant.",
+      "estimated_seconds": 38
+    },
+    {
+      "citation": "SR 142(b)",
+      "kind": "text",
+      "text": "If the Government servant recalled to duty is entitled to travelling allowance under rule 124, he may not draw mileage allowance under Clause (a) unless he abandons his claims to the mileage allowance specified in Rules 115 and 116 (a) I (i) and II (i)",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-142-b"
+      ],
+      "slide_id": "E40-S005",
+      "narration": "S R 142(b). If the Government servant recalled to duty is entitled to travelling allowance under rule 124, he may not draw mileage allowance under Clause (a) unless he abandons his claims to the mileage allowance specified in Rules 115 and 116 (a) I (i) and II (i)",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 143",
+      "kind": "text",
+      "text": "If a non-Gazetted Government servant, on compulsory recall from leave exceeding four months is posted to a station other than that from which he went on leave, he may, if his pay after transfer does not exceed Rs. 400(as per second pay commission) and if his new station is distant more than 350 kilometres from his old station, draw, in addition to the allowance admissible under Rule 126, travelling allowance for his family under Rule 116 for the journey from the place at which the order of recall reaches him to the new station;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-143-"
+      ],
+      "slide_id": "E40-S006",
+      "narration": "S R 143. If a non-Gazetted Government servant, on compulsory recall from leave exceeding four months is posted to a station other than that from which he went on leave, he may, if his pay after transfer does not exceed Rs. 400(as per second pay commission) and if his new station is distant more than 350 kilometres from his old station, draw, in addition to the allowance admissible under Rule 126, travelling allowance for his family under Rule 116 for the journey from the place at which the order of recall reaches him to the new station;",
+      "estimated_seconds": 43
+    },
+    {
+      "citation": "SR 143 — proviso 1",
+      "kind": "proviso",
+      "text": "provided that the amount so drawn, shall not exceed the amount admissible under Rule 116 for the journey from the old to the new station",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-143--proviso-1"
+      ],
+      "slide_id": "E40-S007",
+      "narration": "S R 143, proviso 1. provided that the amount so drawn, shall not exceed the amount admissible under Rule 116 for the journey from the old to the new station",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 144",
+      "kind": "text",
+      "text": "A competent authority may grant, by general or special orders on such conditions as it thinks fit to impose, travelling allowance to a Government servant on joining time under CCS Joining Times Rules, 1979",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-144-"
+      ],
+      "slide_id": "E40-S008",
+      "narration": "S R 144. A competent authority may grant, by general or special orders on such conditions as it thinks fit to impose, travelling allowance to a Government servant on joining time under CCS Joining Times Rules, 1979",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 145",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 145, printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-145"
+      ],
+      "slide_id": "E40-S009",
+      "narration": "Source-status note. S R 145. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 145-A",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 145-A, printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-145-A"
+      ],
+      "slide_id": "E40-S010",
+      "narration": "Source-status note. S R 145-A. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 146",
+      "kind": "text",
+      "text": "Unless in any case it be otherwise expressly provided in this section no person is entitled to any travelling allowance for a journey made after retirement or dismissal from Government service or after the termination of such service",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-146-"
+      ],
+      "slide_id": "E40-S011",
+      "narration": "S R 146. Unless in any case it be otherwise expressly provided in this section no person is entitled to any travelling allowance for a journey made after retirement or dismissal from Government service or after the termination of such service",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 147",
+      "kind": "text",
+      "text": "A Competent Authority may, for special reasons which should be recorded, permit any Government servant to draw travelling allowance for a journey of the kind mentioned in Rule 146",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-147-"
+      ],
+      "slide_id": "E40-S012",
+      "narration": "S R 147. A Competent Authority may, for special reasons which should be recorded, permit any Government servant to draw travelling allowance for a journey of the kind mentioned in Rule 146",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 148",
+      "kind": "text",
+      "text": "A competent Authority may grant to the family of a Government servant who dies while in service such travelling allowance as it deems fit",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-148-"
+      ],
+      "slide_id": "E40-S013",
+      "narration": "S R 148. A competent Authority may grant to the family of a Government servant who dies while in service such travelling allowance as it deems fit",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 148-A",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 148-A, printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-148-A"
+      ],
+      "slide_id": "E40-S014",
+      "narration": "Source-status note. S R 148-A. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 149",
+      "kind": "text",
+      "text": "The Surveyor General or an Administrative Superintendent of Concessions to Survey",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-149-"
+      ],
+      "slide_id": "E40-S015",
+      "narration": "S R 149. The Surveyor General or an Administrative Superintendent of Concessions to Survey",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 149 — continuation 2",
+      "kind": "text",
+      "text": "the Survey of India Department may grant such rail and steamer fares as he considers necessary to a discharged Khalasi or other menial for the journey to the place at which the menial was enlisted",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-149--cont-2"
+      ],
+      "slide_id": "E40-S016",
+      "narration": "S R 149, continuation 2. the Survey of India Department may grant such rail and steamer fares as he considers necessary to a discharged Khalasi or other menial for the journey to the place at which the menial was enlisted",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 149-A",
+      "kind": "text",
+      "text": "Discharged Gurkha Riflemen of the Assam Rifles recruited through the Army Recruiting Officers may be allowed free conveyance and provided with rail warrants to Kunraghat or Ghum if they are sent to these places for final settlement. Concessions to subordinates serving in the Andaman and Nicobar Islands",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-149-A-"
+      ],
+      "slide_id": "E40-S017",
+      "narration": "S R 149-A. Discharged Gurkha Riflemen of the Assam Rifles recruited through the Army Recruiting Officers may be allowed free conveyance and provided with rail warrants to Kunraghat or Ghum if they are sent to these places for final settlement. Concessions to subordinates serving in the Andaman and Nicobar Islands",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "SR 150(1)",
+      "kind": "text",
+      "text": "The Chief Commissioner of the Andaman and Nicobar Islands may grant to any subordinate Government servant employed in the Islands other than a member of the Andaman and Nicobar Police Force a free passage to India for himself and his family on dismissal or retirement. If a subordinate dies while so employed, the Chief Commissioner may similarly grant a free passage to his family",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-150-1"
+      ],
+      "slide_id": "E40-S018",
+      "narration": "S R 150(1). The Chief Commissioner of the Andaman and Nicobar Islands may grant to any subordinate Government servant employed in the Islands other than a member of the Andaman and Nicobar Police Force a free passage to India for himself and his family on dismissal or retirement. If a subordinate dies while so employed, the Chief Commissioner may similarly grant a free passage to his family",
+      "estimated_seconds": 30
+    },
+    {
+      "citation": "SR 150(2)",
+      "kind": "text",
+      "text": "The Chief Commissioner may grant to a member of the Andaman and Nicobar Police Force a free passage to India for himself and his family on discharge, dismissal, resignation or retirement and a similar passage to his family if he dies while in service. He may also grant to such a member, if he honourable quits the service or is discharged as a rejected recruit Railway fares for himself and his family from the port of disembarkation in India to the Railway station nearest his home",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-150-2"
+      ],
+      "slide_id": "E40-S019",
+      "narration": "S R 150(2). The Chief Commissioner may grant to a member of the Andaman and Nicobar Police Force a free passage to India for himself and his family on discharge, dismissal, resignation or retirement and a similar passage to his family if he dies while in service. He may also grant to such a member, if he honourable quits the service or is discharged as a rejected recruit Railway fares for himself and his family from the port of disembarkation in India to the Railway station nearest his home",
+      "estimated_seconds": 40
+    },
+    {
+      "citation": "SR 150(2) — note 1",
+      "kind": "note",
+      "text": "Note: For the purposes of sub-rule (2), a member of the Andaman and Nicobar Police Force shall not be deemed to quit the service honourabley who-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-150-2-note-1"
+      ],
+      "slide_id": "E40-S020",
+      "narration": "S R 150(2), note 1. Note: For the purposes of sub-rule (2), a member of the Andaman and Nicobar Police Force shall not be deemed to quit the service honourabley who-",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 150(2)(a)",
+      "kind": "text",
+      "text": "resigns",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-150-2-a"
+      ],
+      "slide_id": "E40-S021",
+      "narration": "S R 150(2)(a). resigns",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 150(2)(b)",
+      "kind": "text",
+      "text": "is discharged as inefficient within his probationary period,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-150-2-b"
+      ],
+      "slide_id": "E40-S022",
+      "narration": "S R 150(2)(b). is discharged as inefficient within his probationary period,",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 150(2)(c)",
+      "kind": "text",
+      "text": "is dismissed,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-150-2-c"
+      ],
+      "slide_id": "E40-S023",
+      "narration": "S R 150(2)(c). is dismissed,",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 150(2)(d)",
+      "kind": "text",
+      "text": "is compulsorily retired due to unsatisfactory service",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-150-2-d"
+      ],
+      "slide_id": "E40-S024",
+      "narration": "S R 150(2)(d). is compulsorily retired due to unsatisfactory service",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 150(2)(e)",
+      "kind": "text",
+      "text": "is invalided when invalidment is due to intemperance or neglect, direct or contributory",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-150-2-e"
+      ],
+      "slide_id": "E40-S025",
+      "narration": "S R 150(2)(e). is invalided when invalidment is due to intemperance or neglect, direct or contributory",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 151",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 151, printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-151"
+      ],
+      "slide_id": "E40-S026",
+      "narration": "Source-status note. S R 151. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 151-A",
+      "kind": "text",
+      "text": "A person temporarily employed in Government service in Gilgit or outside India, who has received travelling allowance for the journey to join his post, may, on the termination of his employment, be allowed to draw travelling allowance for the journey to any place;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-151-A-"
+      ],
+      "slide_id": "E40-S027",
+      "narration": "S R 151-A. A person temporarily employed in Government service in Gilgit or outside India, who has received travelling allowance for the journey to join his post, may, on the termination of his employment, be allowed to draw travelling allowance for the journey to any place;",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 151-A — proviso 1",
+      "kind": "proviso",
+      "text": "provided that such allowance does not exceed the travelling allowance calculated for the journey to the place at which he was engaged, that the claim to draw travelling allowance is preferred within three months of the termination of his employment and that the officer under whom he",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-151-A--proviso-1"
+      ],
+      "slide_id": "E40-S028",
+      "narration": "S R 151-A, proviso 1. provided that such allowance does not exceed the travelling allowance calculated for the journey to the place at which he was engaged, that the claim to draw travelling allowance is preferred within three months of the termination of his employment and that the officer under whom he",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "SR 151-A — continuation 2",
+      "kind": "text",
+      "text": "is employed is satisfied that he intends to make the journey",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.33",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-151-A--cont-2"
+      ],
+      "slide_id": "E40-S029",
+      "narration": "S R 151-A, continuation 2. is employed is satisfied that he intends to make the journey",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 152",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 152, printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-152"
+      ],
+      "slide_id": "E40-S030",
+      "narration": "Source-status note. S R 152. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 153",
+      "kind": "text",
+      "text": "Travelling allowance under Rules 147 and 151-A should be calculated as for a journey on tour, but no allowance may be drawn for halts on the journeys",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-153-"
+      ],
+      "slide_id": "E40-S031",
+      "narration": "S R 153. Travelling allowance under Rules 147 and 151-A should be calculated as for a journey on tour, but no allowance may be drawn for halts on the journeys",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 153-A",
+      "kind": "text",
+      "text": "A Government servant under suspension who is required to perform journey to attend the departmental enquiry may be allowed travelling allowance as for a journey on tour from his headquarters to the place where the departmental enquiry is held or from the place at which he has been permitted to reside during suspension to the place of enquiry, whichever is less. No travelling allowance will, however, be admissible if the enquiry is held at the outstation at his own request.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-153-A-"
+      ],
+      "slide_id": "E40-S032",
+      "narration": "S R 153-A. A Government servant under suspension who is required to perform journey to attend the departmental enquiry may be allowed travelling allowance as for a journey on tour from his headquarters to the place where the departmental enquiry is held or from the place at which he has been permitted to reside during suspension to the place of enquiry, whichever is less. No travelling allowance will, however, be admissible if the enquiry is held at the outstation at his own request.",
+      "estimated_seconds": 37
+    },
+    {
+      "citation": "SR 153-A — note 1",
+      "kind": "note",
+      "text": "Note: His travelling allowance will be regulated by the grade to which he belonged prior to his suspension",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.34",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-153-A--note-1"
+      ],
+      "slide_id": "E40-S033",
+      "narration": "S R 153-A, note 1. Note: His travelling allowance will be regulated by the grade to which he belonged prior to his suspension",
+      "estimated_seconds": 10
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E40-A01",
+      "file": "audio/01.wav",
+      "text": "Source-status note. S R 141. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 141-A. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 142(a). When a Government servant is compulsorily recalled to duty before the expiry of his leave and the leave is thereby curtailed by\n\nS R 142(a), continuation 2. not less than one month, he is entitled to draw mileage allowance for the journey from the place at which the order of recall reaches him, or, if the journey involves travelling by sea, from the port at which he lands in India to the Station to which he is recalled. If the period by which the leave is curtailed is less than a month, mileage allowance may be allowed at the discretion of the authority recalling the Government servant.\n\nS R 142(b). If the Government servant recalled to duty is entitled to travelling allowance under rule 124, he may not draw mileage allowance under Clause (a) unless he abandons his claims to the mileage allowance specified in Rules 115 and 116 (a) I (i) and II (i)",
+      "slide_ids": [
+        "E40-S001",
+        "E40-S002",
+        "E40-S003",
+        "E40-S004",
+        "E40-S005"
+      ],
+      "status": "pending",
+      "character_count": 1135
+    },
+    {
+      "clip_id": "E40-A02",
+      "file": "audio/02.wav",
+      "text": "S R 143. If a non-Gazetted Government servant, on compulsory recall from leave exceeding four months is posted to a station other than that from which he went on leave, he may, if his pay after transfer does not exceed Rs. 400(as per second pay commission) and if his new station is distant more than 350 kilometres from his old station, draw, in addition to the allowance admissible under Rule 126, travelling allowance for his family under Rule 116 for the journey from the place at which the order of recall reaches him to the new station;\n\nS R 143, proviso 1. provided that the amount so drawn, shall not exceed the amount admissible under Rule 116 for the journey from the old to the new station\n\nS R 144. A competent authority may grant, by general or special orders on such conditions as it thinks fit to impose, travelling allowance to a Government servant on joining time under CCS Joining Times Rules, 1979\n\nSource-status note. S R 145. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 145-A. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E40-S006",
+        "E40-S007",
+        "E40-S008",
+        "E40-S009",
+        "E40-S010"
+      ],
+      "status": "pending",
+      "character_count": 1180
+    },
+    {
+      "clip_id": "E40-A03",
+      "file": "audio/03.wav",
+      "text": "S R 146. Unless in any case it be otherwise expressly provided in this section no person is entitled to any travelling allowance for a journey made after retirement or dismissal from Government service or after the termination of such service\n\nS R 147. A Competent Authority may, for special reasons which should be recorded, permit any Government servant to draw travelling allowance for a journey of the kind mentioned in Rule 146\n\nS R 148. A competent Authority may grant to the family of a Government servant who dies while in service such travelling allowance as it deems fit\n\nSource-status note. S R 148-A. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 149. The Surveyor General or an Administrative Superintendent of Concessions to Survey\n\nS R 149, continuation 2. the Survey of India Department may grant such rail and steamer fares as he considers necessary to a discharged Khalasi or other menial for the journey to the place at which the menial was enlisted",
+      "slide_ids": [
+        "E40-S011",
+        "E40-S012",
+        "E40-S013",
+        "E40-S014",
+        "E40-S015",
+        "E40-S016"
+      ],
+      "status": "pending",
+      "character_count": 1028
+    },
+    {
+      "clip_id": "E40-A04",
+      "file": "audio/04.wav",
+      "text": "S R 149-A. Discharged Gurkha Riflemen of the Assam Rifles recruited through the Army Recruiting Officers may be allowed free conveyance and provided with rail warrants to Kunraghat or Ghum if they are sent to these places for final settlement. Concessions to subordinates serving in the Andaman and Nicobar Islands\n\nS R 150(1). The Chief Commissioner of the Andaman and Nicobar Islands may grant to any subordinate Government servant employed in the Islands other than a member of the Andaman and Nicobar Police Force a free passage to India for himself and his family on dismissal or retirement. If a subordinate dies while so employed, the Chief Commissioner may similarly grant a free passage to his family",
+      "slide_ids": [
+        "E40-S017",
+        "E40-S018"
+      ],
+      "status": "pending",
+      "character_count": 709
+    },
+    {
+      "clip_id": "E40-A05",
+      "file": "audio/05.wav",
+      "text": "S R 150(2). The Chief Commissioner may grant to a member of the Andaman and Nicobar Police Force a free passage to India for himself and his family on discharge, dismissal, resignation or retirement and a similar passage to his family if he dies while in service. He may also grant to such a member, if he honourable quits the service or is discharged as a rejected recruit Railway fares for himself and his family from the port of disembarkation in India to the Railway station nearest his home\n\nS R 150(2), note 1. Note: For the purposes of sub-rule (2), a member of the Andaman and Nicobar Police Force shall not be deemed to quit the service honourabley who-\n\nS R 150(2)(a). resigns\n\nS R 150(2)(b). is discharged as inefficient within his probationary period,\n\nS R 150(2)(c). is dismissed,\n\nS R 150(2)(d). is compulsorily retired due to unsatisfactory service\n\nS R 150(2)(e). is invalided when invalidment is due to intemperance or neglect, direct or contributory\n\nSource-status note. S R 151. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E40-S019",
+        "E40-S020",
+        "E40-S021",
+        "E40-S022",
+        "E40-S023",
+        "E40-S024",
+        "E40-S025",
+        "E40-S026"
+      ],
+      "status": "pending",
+      "character_count": 1098
+    },
+    {
+      "clip_id": "E40-A06",
+      "file": "audio/06.wav",
+      "text": "S R 151-A. A person temporarily employed in Government service in Gilgit or outside India, who has received travelling allowance for the journey to join his post, may, on the termination of his employment, be allowed to draw travelling allowance for the journey to any place;\n\nS R 151-A, proviso 1. provided that such allowance does not exceed the travelling allowance calculated for the journey to the place at which he was engaged, that the claim to draw travelling allowance is preferred within three months of the termination of his employment and that the officer under whom he\n\nS R 151-A, continuation 2. is employed is satisfied that he intends to make the journey\n\nSource-status note. S R 152. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 153. Travelling allowance under Rules 147 and 151-A should be calculated as for a journey on tour, but no allowance may be drawn for halts on the journeys",
+      "slide_ids": [
+        "E40-S027",
+        "E40-S028",
+        "E40-S029",
+        "E40-S030",
+        "E40-S031"
+      ],
+      "status": "pending",
+      "character_count": 962
+    },
+    {
+      "clip_id": "E40-A07",
+      "file": "audio/07.wav",
+      "text": "S R 153-A. A Government servant under suspension who is required to perform journey to attend the departmental enquiry may be allowed travelling allowance as for a journey on tour from his headquarters to the place where the departmental enquiry is held or from the place at which he has been permitted to reside during suspension to the place of enquiry, whichever is less. No travelling allowance will, however, be admissible if the enquiry is held at the outstation at his own request.\n\nS R 153-A, note 1. Note: His travelling allowance will be regulated by the grade to which he belonged prior to his suspension",
+      "slide_ids": [
+        "E40-S032",
+        "E40-S033"
+      ],
+      "status": "pending",
+      "character_count": 615
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E40-Q1",
+      "type": "short_answer",
+      "citation": "SR 142(a)",
+      "question": "What does SR 142(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "When a Government servant is compulsorily recalled to duty before the expiry of his leave and the leave is thereby curtailed by",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E40-Q2",
+      "type": "short_answer",
+      "citation": "SR 142(a) — continuation 2",
+      "question": "What does SR 142(a) — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "not less than one month, he is entitled to draw mileage allowance for the journey from the place at which the order of recall reaches him, or, if the journey involves travelling by sea, from the port at which he lands in India to the Station to which he is recalled. If the period by which the leave is curtailed is less than a month, mileage allowance may be allowed at the discretion of the authority recalling the Government servant.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E40-Q3",
+      "type": "short_answer",
+      "citation": "SR 142(b)",
+      "question": "What does SR 142(b) provide? Answer with the operative rule and any condition.",
+      "model_answer": "If the Government servant recalled to duty is entitled to travelling allowance under rule 124, he may not draw mileage allowance under Clause (a) unless he abandons his claims to the mileage allowance specified in Rules 115 and 116 (a) I (i) and II (i)",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.31",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E40-Q4",
+      "type": "short_answer",
+      "citation": "SR 143",
+      "question": "What does SR 143 provide? Answer with the operative rule and any condition.",
+      "model_answer": "If a non-Gazetted Government servant, on compulsory recall from leave exceeding four months is posted to a station other than that from which he went on leave, he may, if his pay after transfer does not exceed Rs. 400(as per second pay commission) and if his new station is distant more than 350 kilometres from his old station, draw, in addition to the allowance admissible under Rule 126, travelling allowance for his family under Rule 116 for the journey from the place at which the order of recall reaches him to the new station;",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E40-Q5",
+      "type": "short_answer",
+      "citation": "SR 143 — proviso 1",
+      "question": "What does SR 143 — proviso 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "provided that the amount so drawn, shall not exceed the amount admissible under Rule 116 for the journey from the old to the new station",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.32",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 7,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

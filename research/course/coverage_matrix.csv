@@ -1,0 +1,559 @@
+rule_id,family,status,segment_count,overlay_count,source_ids,coverage,warning,episodes
+FR 1,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E02
+FR 2,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E02
+FR 3,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E02
+FR 4,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E02
+FR 5,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E02
+FR 5-A,FR,active,2,0,CGS-FR-2023,covered,printed in CGS working source,E02
+FR 6,FR,active,3,0,CGS-FR-2023,covered,printed in CGS working source,E02
+FR 7,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E02
+FR 8,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E02
+FR 9,FR,active,65,0,CGS-FR-2023,covered,printed in CGS working source,E03;E04
+FR 10,FR,active,2,0,CGS-FR-2023,covered,printed in CGS working source,E05
+FR 11,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E05
+FR 12,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E05
+FR 12-A,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E05
+FR 13,FR,active,9,0,CGS-FR-2023,covered,printed in CGS working source,E05
+FR 14,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E06
+FR 14-A,FR,active,5,0,CGS-FR-2023,covered,printed in CGS working source,E06
+FR 14-B,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E06
+FR 15,FR,active,6,0,CGS-FR-2023,covered,printed in CGS working source,E06
+FR 16,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E06
+FR 17,FR,active,3,0,CGS-FR-2023,covered,printed in CGS working source,E06
+FR 17-A,FR,active,4,0,CGS-FR-2023,covered,printed in CGS working source,E06
+FR 18,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E07
+FR 19,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E07
+FR 20,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E07
+FR 21,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E07
+FR 22,FR,active,25,0,CGS-FR-2023,covered,printed in CGS working source,E08
+FR 22-A,FR,not_printed,1,0,CGS-FR-2023,covered,printed in CGS working source,E09
+FR 22-B,FR,active,12,0,CGS-FR-2023,covered,printed in CGS working source,E09
+FR 22-C,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E09
+FR 23,FR,active,2,0,CGS-FR-2023,covered,printed in CGS working source,E09
+FR 24,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E09
+FR 25,FR,not_printed,1,0,CGS-FR-2023,covered,printed in CGS working source,E10
+FR 26,FR,active,16,0,CGS-FR-2023,covered,printed in CGS working source,E10
+FR 27,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E10
+FR 28,FR,active,3,0,CGS-FR-2023,covered,printed in CGS working source,E10
+FR 29,FR,active,6,0,CGS-FR-2023,covered,printed in CGS working source,E10
+FR 29-A,FR,active,7,0,CGS-FR-2023,covered,printed in CGS working source,E10
+FR 30,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E11
+FR 31,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E11
+FR 31-A,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E11
+FR 32,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E11
+FR 33,FR,active,2,0,CGS-FR-2023,covered,printed in CGS working source,E11
+FR 34,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E11
+FR 35,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E11
+FR 36,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E11
+FR 37,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E12
+FR 38,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E12
+FR 39,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E12
+FR 40,FR,active,5,0,CGS-FR-2023,covered,printed in CGS working source,E12
+FR 41,FR,not_printed,1,0,CGS-FR-2023,covered,printed in CGS working source,E13
+FR 42,FR,cancelled,1,0,CGS-FR-2023,covered,printed in CGS working source,E13
+FR 43,FR,not_printed,1,0,CGS-FR-2023,covered,printed in CGS working source,E13
+FR 44,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E13
+FR 45,FR,active,2,0,CGS-FR-2023,covered,printed in CGS working source,E13
+FR 45-A,FR,active,69,0,CGS-FR-2023,covered,printed in CGS working source,E14
+FR 45-B,FR,active,55,0,CGS-FR-2023,covered,printed in CGS working source,E14
+FR 45-C,FR,active,13,0,CGS-FR-2023,covered,printed in CGS working source,E14
+FR 46,FR,active,4,0,CGS-FR-2023,covered,printed in CGS working source,E15
+FR 46-A,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E15
+FR 47,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E15
+FR 48,FR,active,6,0,CGS-FR-2023,covered,printed in CGS working source,E15
+FR 48-A,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E15
+FR 48-B,FR,active,2,0,CGS-FR-2023,covered,printed in CGS working source,E15
+FR 49,FR,active,26,14,CGS-FR-2023;DOPT-FR49-2022,covered,printed in CGS working source,E16
+FR 50,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E17
+FR 51,FR,active,5,0,CGS-FR-2023,covered,printed in CGS working source,E17
+FR 51-A,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E17
+FR 52,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E17
+FR 53,FR,active,12,0,CGS-FR-2023,covered,printed in CGS working source,E18
+FR 54,FR,active,16,0,CGS-FR-2023,covered,printed in CGS working source,E19
+FR 54-A,FR,active,8,0,CGS-FR-2023,covered,printed in CGS working source,E19
+FR 54-B,FR,active,19,0,CGS-FR-2023,covered,printed in CGS working source,E19
+FR 55,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E19
+FR 56,FR,active,77,2,CGS-FR-2023;DOPT-RET-2022,covered,printed in CGS working source,E20;E21;E22;E23
+FR 57,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E24
+FR 58,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 59,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 60,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 61,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 62,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 63,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 64,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 65,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 66,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 67,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 68,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 69,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 70,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 71,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 72,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 73,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 74,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 75,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 76,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 77,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 78,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 79,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 80,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 81,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 82,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 83,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 84,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 85,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 86,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 87,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 88,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 89,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 90,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 91,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 92,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 93,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 94,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 95,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 96,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 97,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 98,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 99,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 100,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 101,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 102,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 103,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 104,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 105,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 106,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 107,FR,not_printed,1,0,CGS-FR-2023,covered,range heading in CGS working source,E24
+FR 108,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E24
+FR 108-A,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E25
+FR 109,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E25
+FR 110,FR,active,3,0,CGS-FR-2023,covered,printed in CGS working source,E25
+FR 111,FR,active,3,0,CGS-FR-2023,covered,printed in CGS working source,E25
+FR 112,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E25
+FR 113,FR,active,3,0,CGS-FR-2023,covered,printed in CGS working source,E25
+FR 114,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E25
+FR 115,FR,active,6,0,CGS-FR-2023,covered,printed in CGS working source,E26
+FR 116,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E26
+FR 117,FR,active,3,0,CGS-FR-2023,covered,printed in CGS working source,E26
+FR 118,FR,deleted,1,0,CGS-FR-2023,covered,printed in CGS working source,E26
+FR 119,FR,active,2,0,CGS-FR-2023,covered,printed in CGS working source,E26
+FR 120,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E26
+FR 121,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E27
+FR 122,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E27
+FR 123,FR,active,3,0,CGS-FR-2023,covered,printed in CGS working source,E27
+FR 124,FR,active,2,0,CGS-FR-2023,covered,printed in CGS working source,E27
+FR 125,FR,active,2,0,CGS-FR-2023,covered,printed in CGS working source,E27
+FR 126,FR,active,1,0,CGS-FR-2023,covered,printed in CGS working source,E27
+FR 127,FR,active,4,0,CGS-FR-2023,covered,printed in CGS working source,E27
+SR 1,SR,active,7,0,CGS-SR-2023,covered,printed in CGS working source,E28
+SR 2,SR,active,28,0,CGS-SR-2023,covered,printed in CGS working source,E28
+SR 3,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E28
+SR 4,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E28
+SR 4-A,SR,active,14,0,CGS-SR-2023,covered,printed in CGS working source,E28
+SR 5,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 6,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 6-A,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 6-B,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 6-C,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 6-D,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 7,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 7-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 7-B,SR,active,6,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 7-C,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 8,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 9,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 10,SR,active,7,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 11,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 12,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E29
+SR 13,SR,cancelled,1,0,CGS-SR-2023,covered,range heading in CGS working source,E30
+SR 14,SR,cancelled,1,0,CGS-SR-2023,covered,range heading in CGS working source,E30
+SR 15,SR,cancelled,1,0,CGS-SR-2023,covered,range heading in CGS working source,E30
+SR 16,SR,cancelled,1,0,CGS-SR-2023,covered,range heading in CGS working source,E30
+SR 17,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E30
+SR 18,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E30
+SR 19,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E30
+SR 20,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E30
+SR 21,SR,active,6,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 22,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 23,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 24,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 25,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 26,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 27,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 28,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 29,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 30,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 31,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 32,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 32-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E31
+SR 33,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 34,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 35,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 36,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 37,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 38,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 39,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 40,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 41,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 42,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 43,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 44,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 45,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 46,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 47,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 48,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 48-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 48-B,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 48-C,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 48-D,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 48-E,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E32
+SR 49,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 50,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 51,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 52,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 53,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 53-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 54,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 55,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 56,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 57,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 58,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 59,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 60,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 61,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 62,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 63,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 64,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 64-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 65,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E33
+SR 66,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 67,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 68,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 69,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 70,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 71,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 72,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 73,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 74,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 75,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 76,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 76-A,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 77,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 78,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 79,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 80,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 81,SR,active,7,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 82,SR,active,9,0,CGS-SR-2023,covered,printed in CGS working source,E34
+SR 83,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 84,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 85,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 86,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 86-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 87,SR,active,9,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 88,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 88-A,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 88-B,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 89,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 90,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 91,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 92,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E35
+SR 93,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 94,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 95,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 96,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 97,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 98,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 99,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 100,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 101,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 102,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 103,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 104,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E36
+SR 105,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E36
+SR 105-A,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E36
+SR 105-B,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E36
+SR 106,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E36
+SR 107,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E36
+SR 108,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E36
+SR 109,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E36
+SR 109-A,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 110,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 111,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E36
+SR 112,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E36
+SR 113,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E36
+SR 114,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E37
+SR 115,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E37
+SR 116,SR,active,68,0,CGS-SR-2023,covered,printed in CGS working source,E37
+SR 116-A,SR,active,9,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 116-B,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 116-C,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 117,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 118,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 119,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 119-A,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 120,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 121,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 122,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 123,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 124,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 125,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 126,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 126-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E38
+SR 127,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E39
+SR 128,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E39
+SR 129,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E39
+SR 130,SR,active,9,0,CGS-SR-2023,covered,printed in CGS working source,E39
+SR 131,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E39
+SR 132,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E39
+SR 133,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E39
+SR 134,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E39
+SR 135,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E39
+SR 136,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E39
+SR 137,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E39
+SR 138,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E39
+SR 139,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E39
+SR 140,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E39
+SR 141,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 141-A,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 142,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 143,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 144,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 145,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 145-A,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 146,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 147,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 148,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 148-A,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 149,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 149-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 150,SR,active,8,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 151,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 151-A,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 152,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 153,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 153-A,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E40
+SR 154,SR,active,6,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 155,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 155-A,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 155-B,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 156,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 156-A,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 157,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 157-A,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 158,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 158-A,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 159,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 160,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 161,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 162,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 163,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 164,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 164-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 165,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E41
+SR 166,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 167,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E42
+SR 168,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E42
+SR 169,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E42
+SR 170,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 171,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 172,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 173,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 174,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 175,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 176,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 176-A,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 177,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 178,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 179,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 180,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 181,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 181-A,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 181-B,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 182,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 183,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 184,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E42
+SR 185,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 186,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 186-A,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 187,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 188,SR,not_printed,1,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 189,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 190,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 191,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 192,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 193,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 194,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 194-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 195,SR,active,9,0,CGS-SR-2023,covered,printed in CGS working source,E43
+SR 196,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E44
+SR 197,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E44
+SR 198,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E44
+SR 199,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E44
+SR 200,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E44
+SR 201,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E44
+SR 202,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E44
+SR 203,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E44
+SR 204,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E44
+SR 205,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E44
+SR 206,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 207,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 208,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 209,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 210,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 211,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 212,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 213,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 214,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 215,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 216,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 217,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 218,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 219,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 220,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 221,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 222,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 223,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 224,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 225,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 226,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 227,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 228,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 229,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 230,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 231,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 232,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 233,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 234,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 235,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 236,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 237,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 238,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 239,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 240,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 241,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 242,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 243,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 244,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 245,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 246,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 247,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 248,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 249,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 250,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 251,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 252,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 253,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 254,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 255,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 256,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 257,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 258,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 259,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 260,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 261,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 262,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 263,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 264,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 265,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 266,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 267,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 268,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 269,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 270,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 271,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 272,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 273,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 274,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 275,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 276,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 277,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 278,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 279,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 280,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 281,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 282,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 283,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 284,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 285,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 286,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 287,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 288,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 289,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 290,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 291,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 292,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 293,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 294,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 295,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 296,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 297,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 298,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 299,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 300,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 301,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 302,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 302-A,SR,not_printed,1,0,CGS-SR-2023,covered,range heading in CGS working source,E45
+SR 303,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E46
+SR 304,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E46
+SR 305,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E46
+SR 306,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E46
+SR 306-A,SR,deleted,1,0,CGS-SR-2023,covered,range heading in CGS working source,E46
+SR 307,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E46
+SR 307-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E46
+SR 308,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E46
+SR 309,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E46
+SR 310,SR,active,8,0,CGS-SR-2023,covered,printed in CGS working source,E46
+SR 311,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E47
+SR 312,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E47
+SR 313,SR,active,11,0,CGS-SR-2023,covered,printed in CGS working source,E47
+SR 314,SR,omitted,1,0,CGS-SR-2023,covered,printed in CGS working source,E47
+SR 315,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E47
+SR 316,SR,active,6,0,CGS-SR-2023,covered,printed in CGS working source,E47
+SR 316-A,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E47
+SR 317,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E47
+SR 317-B-1,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E48
+SR 317-B-2,SR,active,21,0,CGS-SR-2023,covered,printed in CGS working source,E48
+SR 317-B-3,SR,active,9,0,CGS-SR-2023,covered,printed in CGS working source,E48
+SR 317-B-4,SR,active,14,0,CGS-SR-2023,covered,printed in CGS working source,E48
+SR 317-B-5,SR,active,58,1,CGS-SR-2023,covered,printed in CGS working source,E48
+SR 317-B-6,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E48
+SR 317-B-7,SR,active,8,0,CGS-SR-2023,covered,printed in CGS working source,E48
+SR 317-B-8,SR,active,14,0,CGS-SR-2023,covered,printed in CGS working source,E49
+SR 317-B-8A,SR,active,8,0,CGS-SR-2023,covered,printed in CGS working source,E49
+SR 317-B-9,SR,deleted,1,0,CGS-SR-2023,covered,printed in CGS working source,E49
+SR 317-B-10,SR,active,6,0,CGS-SR-2023,covered,printed in CGS working source,E49
+SR 317-B-11,SR,active,35,0,CGS-SR-2023,covered,printed in CGS working source,E49
+SR 317-B-12,SR,active,6,0,CGS-SR-2023,covered,printed in CGS working source,E49
+SR 317-B-13,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E49
+SR 317-B-14,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E49
+SR 317-B-15,SR,active,7,0,CGS-SR-2023,covered,printed in CGS working source,E49
+SR 317-B-16,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 317-B-17,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 317-B-18,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 317-B-19,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 317-B-20,SR,active,8,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 317-B-21,SR,active,13,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 317-B-22,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 317-B-23,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 317-B-24,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 317-B-25,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 317-B-26,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E50
+SR 318,SR,active,6,0,CGS-SR-2023,covered,printed in CGS working source,E51
+SR 319,SR,active,7,0,CGS-SR-2023,covered,printed in CGS working source,E51
+SR 320,SR,active,11,0,CGS-SR-2023,covered,printed in CGS working source,E51
+SR 321,SR,active,8,0,CGS-SR-2023,covered,printed in CGS working source,E51
+SR 322,SR,active,9,0,CGS-SR-2023,covered,printed in CGS working source,E51
+SR 323,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E51
+SR 324,SR,active,4,0,CGS-SR-2023,covered,printed in CGS working source,E51
+SR 325,SR,active,16,0,CGS-SR-2023,covered,printed in CGS working source,E51
+SR 326,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E51
+SR 327,SR,active,7,0,CGS-SR-2023,covered,printed in CGS working source,E52
+SR 328,SR,active,6,0,CGS-SR-2023,covered,printed in CGS working source,E52
+SR 329,SR,active,11,0,CGS-SR-2023,covered,printed in CGS working source,E52
+SR 330,SR,active,5,0,CGS-SR-2023,covered,printed in CGS working source,E52
+SR 331,SR,active,11,0,CGS-SR-2023,covered,printed in CGS working source,E52
+SR 332,SR,active,3,0,CGS-SR-2023,covered,printed in CGS working source,E52
+SR 333,SR,active,2,0,CGS-SR-2023,covered,printed in CGS working source,E52
+SR 334,SR,active,18,0,CGS-SR-2023,covered,printed in CGS working source,E52
+SR 335,SR,active,1,0,CGS-SR-2023,covered,printed in CGS working source,E52

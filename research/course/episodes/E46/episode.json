@@ -1,0 +1,621 @@
+{
+  "episode_id": "E46",
+  "title": "SR 303–310: joining-time deletions and foreign-service delegations",
+  "objectives": "Apply contribution deadlines/interest, TA responsibility and delegation conditions.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 22,
+  "audio_clip_count": 4,
+  "estimated_seconds": 311,
+  "narration_words": 693,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 22,
+  "inventory_segment_ids": [
+    "SR-303",
+    "SR-304",
+    "SR-305",
+    "SR-306",
+    "SR-306-A",
+    "SR-307-1",
+    "SR-307-2",
+    "SR-307-2-cont-2",
+    "SR-307-A-",
+    "SR-308-a",
+    "SR-308-b",
+    "SR-308-c",
+    "SR-308-c-cont-2",
+    "SR-309-",
+    "SR-310-",
+    "SR-310-a",
+    "SR-310-a-cont-2",
+    "SR-310-b",
+    "SR-310-c",
+    "SR-310-d",
+    "SR-310-e",
+    "SR-310-f"
+  ],
+  "slides": [
+    {
+      "citation": "SR 303",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 303, printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-303"
+      ],
+      "slide_id": "E46-S001",
+      "narration": "Source-status note. S R 303. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 304",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 304, printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-304"
+      ],
+      "slide_id": "E46-S002",
+      "narration": "Source-status note. S R 304. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 305",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 305, printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-305"
+      ],
+      "slide_id": "E46-S003",
+      "narration": "Source-status note. S R 305. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 306",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 306, printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-306"
+      ],
+      "slide_id": "E46-S004",
+      "narration": "Source-status note. S R 306. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 306-A",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 306-A, printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-306-A"
+      ],
+      "slide_id": "E46-S005",
+      "narration": "Source-status note. S R 306-A. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 307(1)",
+      "kind": "text",
+      "text": "Contribution for leave salary or pension due in respect of a Government servant on foreign service, 'may be paid annually within fifteen days from 'the end of each financial year or at the end of the foreign service, if the deputation on foreign service expires before the end of a financial year, and if the payment is not made within the said period, interest must be paid to Government on the unpaid contribution, unless it is specifically remitted by the President, at the rate of two paise per day per Rs. 100 from the date of expiry of the period aforesaid up to the date on which the contribution is finally paid. The interest shall be paid by the Government servant or the foreign employer according as the contribution is paid by the former or the latter",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-307-1"
+      ],
+      "slide_id": "E46-S006",
+      "narration": "S R 307(1). Contribution for leave salary or pension due in respect of a Government servant on foreign service, 'may be paid annually within fifteen days from 'the end of each financial year or at the end of the foreign service, if the deputation on foreign service expires before the end of a financial year, and if the payment is not made within the said period, interest must be paid to Government on the unpaid contribution, unless it is specifically remitted by the President, at the rate of two paise per day per Rs. 100 from the date of expiry of the period aforesaid up to the date on which the contribution is finally paid. The interest shall be paid by the Government servant or the foreign employer according as the contribution is paid by the former or the latter",
+      "estimated_seconds": 62
+    },
+    {
+      "citation": "SR 307(2)",
+      "kind": "text",
+      "text": "The leave salary and pension contributions should be paid separately as they are creditable to different Heads of Accounts and no dues recoverable from Government, on any account, should be set off against these contributions",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-307-2"
+      ],
+      "slide_id": "E46-S007",
+      "narration": "S R 307(2). The leave salary and pension contributions should be paid separately as they are creditable to different Heads of Accounts and no dues recoverable from Government, on any account, should be set off against these contributions",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 307(2) — continuation 2",
+      "kind": "text",
+      "text": "[Rules made under FR 119 (b)]",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-307-2-cont-2"
+      ],
+      "slide_id": "E46-S008",
+      "narration": "S R 307(2), continuation 2. [Rules made under FR 119 (b)]",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 307-A",
+      "kind": "text",
+      "text": "The Travelling allowance of a Government servant both in respect of the journey on transfer to foreign service and the journey on reversion therefrom to Government service will be borne by the foreign employer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-307-A-"
+      ],
+      "slide_id": "E46-S009",
+      "narration": "S R 307-A. The Travelling allowance of a Government servant both in respect of the journey on transfer to foreign service and the journey on reversion therefrom to Government service will be borne by the foreign employer",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 308(a)",
+      "kind": "text",
+      "text": "The delegations of powers made by the President under Fundamental Rules 4 and 6",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-308-a"
+      ],
+      "slide_id": "E46-S010",
+      "narration": "S R 308(a). The delegations of powers made by the President under Fundamental Rules 4 and 6",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 308(b)",
+      "kind": "text",
+      "text": "The authorities subordinate to the President which exercise the powers of a competent authority under the various Supplementary Rules made under the Fundamental Rules by the President",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-308-b"
+      ],
+      "slide_id": "E46-S011",
+      "narration": "S R 308(b). The authorities subordinate to the President which exercise the powers of a competent authority under the various Supplementary Rules made under the Fundamental Rules by the President",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 308(c)",
+      "kind": "text",
+      "text": "For convenience of reference, cases in which the Ministry of Finance has declared, under Fundamental Rule 7, that its consent may be presumed to have been given to the exercise by a Ministry or Department of the Government of India of powers conferred by the Fundamental Rules upon the Central Government have been included as delegations in both Appendices",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-308-c"
+      ],
+      "slide_id": "E46-S012",
+      "narration": "S R 308(c). For convenience of reference, cases in which the Ministry of Finance has declared, under Fundamental Rule 7, that its consent may be presumed to have been given to the exercise by a Ministry or Department of the Government of India of powers conferred by the Fundamental Rules upon the Central Government have been included as delegations in both Appendices",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 308(c) — continuation 2",
+      "kind": "text",
+      "text": "[Rules made under Fundamental Rules 4, 6 and 7]",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-308-c-cont-2"
+      ],
+      "slide_id": "E46-S013",
+      "narration": "S R 308(c), continuation 2. [Rules made under Fundamental Rules 4, 6 and 7]",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 309",
+      "kind": "text",
+      "text": "The Ministry of Finance has declared, under Fundamental Rule 7, that its consent may be presumed to have been given to the exercise by the authorities to whom they are delegated of the powers",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-309-"
+      ],
+      "slide_id": "E46-S014",
+      "narration": "S R 309. The Ministry of Finance has declared, under Fundamental Rule 7, that its consent may be presumed to have been given to the exercise by the authorities to whom they are delegated of the powers",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 310",
+      "kind": "text",
+      "text": "The delegations made to various authorities are subject to the following conditions:-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-310-"
+      ],
+      "slide_id": "E46-S015",
+      "narration": "S R 310. The delegations made to various authorities are subject to the following conditions:-",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 310(a)",
+      "kind": "text",
+      "text": "Except where President by general or special orders directs otherwise, a power may be exercised by an authority to which it is delegated in respect",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-310-a"
+      ],
+      "slide_id": "E46-S016",
+      "narration": "S R 310(a). Except where President by general or special orders directs otherwise, a power may be exercised by an authority to which it is delegated in respect",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 310(a) — continuation 2",
+      "kind": "text",
+      "text": "of those Government servants only who are under the administrative control of that authority.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-310-a-cont-2"
+      ],
+      "slide_id": "E46-S017",
+      "narration": "S R 310(a), continuation 2. of those Government servants only who are under the administrative control of that authority.",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 310(b)",
+      "kind": "text",
+      "text": "The nature of each power delegated is shown in Column 3 of the Appendices. The delegation extends to the power so specified only, and not to any other power conferred by the rule quoted in Column 2",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-310-b"
+      ],
+      "slide_id": "E46-S018",
+      "narration": "S R 310(b). The nature of each power delegated is shown in Column 3 of the Appendices. The delegation extends to the power so specified only, and not to any other power conferred by the rule quoted in Column 2",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 310(c)",
+      "kind": "text",
+      "text": "If any power conferred upon a competent authority by the Fundamental or the Supplementary Rules, as the case may be, is not shown in the Appendices, it is to be understood that such power is not delegated to any authority subordinate to the President",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-310-c"
+      ],
+      "slide_id": "E46-S019",
+      "narration": "S R 310(c). If any power conferred upon a competent authority by the Fundamental or the Supplementary Rules, as the case may be, is not shown in the Appendices, it is to be understood that such power is not delegated to any authority subordinate to the President",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 310(d)",
+      "kind": "text",
+      "text": "Any power delegated by either Appendix to a Head of Department may be exercised by a Ministry or a Department of the Government of India or an Administrator of a Union Territory",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-310-d"
+      ],
+      "slide_id": "E46-S020",
+      "narration": "S R 310(d). Any power delegated by either Appendix to a Head of Department may be exercised by a Ministry or a Department of the Government of India or an Administrator of a Union Territory",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 310(e)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-310-e"
+      ],
+      "slide_id": "E46-S021",
+      "narration": "S R 310(e). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 310(f)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-310-f"
+      ],
+      "slide_id": "E46-S022",
+      "narration": "S R 310(f). Deleted",
+      "estimated_seconds": 4
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E46-A01",
+      "file": "audio/01.wav",
+      "text": "Source-status note. S R 303. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 304. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 305. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 306. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 306-A. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E46-S001",
+        "E46-S002",
+        "E46-S003",
+        "E46-S004",
+        "E46-S005"
+      ],
+      "status": "pending",
+      "character_count": 660
+    },
+    {
+      "clip_id": "E46-A02",
+      "file": "audio/02.wav",
+      "text": "S R 307(1). Contribution for leave salary or pension due in respect of a Government servant on foreign service, 'may be paid annually within fifteen days from 'the end of each financial year or at the end of the foreign service, if the deputation on foreign service expires before the end of a financial year, and if the payment is not made within the said period, interest must be paid to Government on the unpaid contribution, unless it is specifically remitted by the President, at the rate of two paise per day per Rs. 100 from the date of expiry of the period aforesaid up to the date on which the contribution is finally paid. The interest shall be paid by the Government servant or the foreign employer according as the contribution is paid by the former or the latter\n\nS R 307(2). The leave salary and pension contributions should be paid separately as they are creditable to different Heads of Accounts and no dues recoverable from Government, on any account, should be set off against these contributions\n\nS R 307(2), continuation 2. [Rules made under FR 119 (b)]",
+      "slide_ids": [
+        "E46-S006",
+        "E46-S007",
+        "E46-S008"
+      ],
+      "status": "pending",
+      "character_count": 1073
+    },
+    {
+      "clip_id": "E46-A03",
+      "file": "audio/03.wav",
+      "text": "S R 307-A. The Travelling allowance of a Government servant both in respect of the journey on transfer to foreign service and the journey on reversion therefrom to Government service will be borne by the foreign employer\n\nS R 308(a). The delegations of powers made by the President under Fundamental Rules 4 and 6\n\nS R 308(b). The authorities subordinate to the President which exercise the powers of a competent authority under the various Supplementary Rules made under the Fundamental Rules by the President\n\nS R 308(c). For convenience of reference, cases in which the Ministry of Finance has declared, under Fundamental Rule 7, that its consent may be presumed to have been given to the exercise by a Ministry or Department of the Government of India of powers conferred by the Fundamental Rules upon the Central Government have been included as delegations in both Appendices\n\nS R 308(c), continuation 2. [Rules made under Fundamental Rules 4, 6 and 7]\n\nS R 309. The Ministry of Finance has declared, under Fundamental Rule 7, that its consent may be presumed to have been given to the exercise by the authorities to whom they are delegated of the powers",
+      "slide_ids": [
+        "E46-S009",
+        "E46-S010",
+        "E46-S011",
+        "E46-S012",
+        "E46-S013",
+        "E46-S014"
+      ],
+      "status": "pending",
+      "character_count": 1160
+    },
+    {
+      "clip_id": "E46-A04",
+      "file": "audio/04.wav",
+      "text": "S R 310. The delegations made to various authorities are subject to the following conditions:-\n\nS R 310(a). Except where President by general or special orders directs otherwise, a power may be exercised by an authority to which it is delegated in respect\n\nS R 310(a), continuation 2. of those Government servants only who are under the administrative control of that authority.\n\nS R 310(b). The nature of each power delegated is shown in Column 3 of the Appendices. The delegation extends to the power so specified only, and not to any other power conferred by the rule quoted in Column 2\n\nS R 310(c). If any power conferred upon a competent authority by the Fundamental or the Supplementary Rules, as the case may be, is not shown in the Appendices, it is to be understood that such power is not delegated to any authority subordinate to the President\n\nS R 310(d). Any power delegated by either Appendix to a Head of Department may be exercised by a Ministry or a Department of the Government of India or an Administrator of a Union Territory\n\nS R 310(e). Deleted\n\nS R 310(f). Deleted",
+      "slide_ids": [
+        "E46-S015",
+        "E46-S016",
+        "E46-S017",
+        "E46-S018",
+        "E46-S019",
+        "E46-S020",
+        "E46-S021",
+        "E46-S022"
+      ],
+      "status": "pending",
+      "character_count": 1086
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E46-Q1",
+      "type": "short_answer",
+      "citation": "SR 307(2)",
+      "question": "What does SR 307(2) provide? Answer with the operative rule and any condition.",
+      "model_answer": "The leave salary and pension contributions should be paid separately as they are creditable to different Heads of Accounts and no dues recoverable from Government, on any account, should be set off against these contributions",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E46-Q2",
+      "type": "short_answer",
+      "citation": "SR 307-A",
+      "question": "What does SR 307-A provide? Answer with the operative rule and any condition.",
+      "model_answer": "The Travelling allowance of a Government servant both in respect of the journey on transfer to foreign service and the journey on reversion therefrom to Government service will be borne by the foreign employer",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E46-Q3",
+      "type": "short_answer",
+      "citation": "SR 308(a)",
+      "question": "What does SR 308(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "The delegations of powers made by the President under Fundamental Rules 4 and 6",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E46-Q4",
+      "type": "short_answer",
+      "citation": "SR 308(b)",
+      "question": "What does SR 308(b) provide? Answer with the operative rule and any condition.",
+      "model_answer": "The authorities subordinate to the President which exercise the powers of a competent authority under the various Supplementary Rules made under the Fundamental Rules by the President",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E46-Q5",
+      "type": "short_answer",
+      "citation": "SR 308(c)",
+      "question": "What does SR 308(c) provide? Answer with the operative rule and any condition.",
+      "model_answer": "For convenience of reference, cases in which the Ministry of Finance has declared, under Fundamental Rule 7, that its consent may be presumed to have been given to the exercise by a Ministry or Department of the Government of India of powers conferred by the Fundamental Rules upon the Central Government have been included as delegations in both Appendices",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 4,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

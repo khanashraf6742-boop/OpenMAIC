@@ -1,0 +1,793 @@
+{
+  "episode_id": "E38",
+  "title": "SR 116-A–126-A: handover, changed HQ and leave in transit",
+  "objectives": "Apply tour/transfer differences, changed headquarters and short/long leave in transit.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 29,
+  "audio_clip_count": 6,
+  "estimated_seconds": 433,
+  "narration_words": 980,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 29,
+  "inventory_segment_ids": [
+    "SR-116-A-",
+    "SR-116-A-a",
+    "SR-116-A-a-i",
+    "SR-116-A-a-ii",
+    "SR-116-A-a-iii",
+    "SR-116-A-b",
+    "SR-116-A-b-i",
+    "SR-116-A-b-ii",
+    "SR-116-A-c",
+    "SR-116-B-",
+    "SR-116-C-",
+    "SR-116-C--cont-2",
+    "SR-117",
+    "SR-118",
+    "SR-119",
+    "SR-119-A",
+    "SR-120-",
+    "SR-121",
+    "SR-122",
+    "SR-123-",
+    "SR-124-",
+    "SR-124--note-1",
+    "SR-124--note-2",
+    "SR-125-",
+    "SR-126-",
+    "SR-126--cont-2",
+    "SR-126--note-1",
+    "SR-126--note-2",
+    "SR-126-A-"
+  ],
+  "slides": [
+    {
+      "citation": "SR 116-A",
+      "kind": "text",
+      "text": "A Government servant transferred from one post to another, under the orders' of Competent Authority, if permitted to hand over charge of his old post or to take over charge of the new post at a place other than the headquarters, is entitled to the following concessions:-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-A-"
+      ],
+      "slide_id": "E38-S001",
+      "narration": "S R 116-A. A Government servant transferred from one post to another, under the orders' of Competent Authority, if permitted to hand over charge of his old post or to take over charge of the new post at a place other than the headquarters, is entitled to the following concessions:-",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "SR 116-A(a)",
+      "kind": "text",
+      "text": "Travelling Allowance at tour rates for the Government servant's actual journeys",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-A-a"
+      ],
+      "slide_id": "E38-S002",
+      "narration": "S R 116-A(a). Travelling Allowance at tour rates for the Government servant's actual journeys",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 116-A(a)(i)",
+      "kind": "text",
+      "text": "From the old headquarters to the place of handing/taking over charge;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-A-a-i"
+      ],
+      "slide_id": "E38-S003",
+      "narration": "S R 116-A(a)(i). From the old headquarters to the place of handing/taking over charge;",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 116-A(a)(ii)",
+      "kind": "text",
+      "text": "From the place of handing over charge to the place of taking over, and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-A-a-ii"
+      ],
+      "slide_id": "E38-S004",
+      "narration": "S R 116-A(a)(ii). From the place of handing over charge to the place of taking over, and",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 116-A(a)(iii)",
+      "kind": "text",
+      "text": "From the place of handling/taking over charge to the new headquarters",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-A-a-iii"
+      ],
+      "slide_id": "E38-S005",
+      "narration": "S R 116-A(a)(iii). From the place of handling/taking over charge to the new headquarters",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 116-A(b)",
+      "kind": "text",
+      "text": "Difference of travelling allowance between transfer and tour scales for the actual distance by the shortest route from the old headquarters, to new headquarters, viz.,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-A-b"
+      ],
+      "slide_id": "E38-S006",
+      "narration": "S R 116-A(b). Difference of travelling allowance between transfer and tour scales for the actual distance by the shortest route from the old headquarters, to new headquarters, viz.,",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 116-A(b)(i)",
+      "kind": "text",
+      "text": "Not printed in the working source (source marker: ***).",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-A-b-i"
+      ],
+      "slide_id": "E38-S007",
+      "narration": "S R 116-A(b)(i). Not printed in the working source (source marker: ***).",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 116-A(b)(ii)",
+      "kind": "text",
+      "text": "Not printed in the working source (source marker: ***).",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-A-b-ii"
+      ],
+      "slide_id": "E38-S008",
+      "narration": "S R 116-A(b)(ii). Not printed in the working source (source marker: ***).",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 116-A(c)",
+      "kind": "text",
+      "text": "In addition travelling allowance for the conveyance of family and personal conveyance of family and personal effects will be admissible from the old headquarters to the new headquarters at the prescribed rates and conditions",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-A-c"
+      ],
+      "slide_id": "E38-S009",
+      "narration": "S R 116-A(c). In addition travelling allowance for the conveyance of family and personal conveyance of family and personal effects will be admissible from the old headquarters to the new headquarters at the prescribed rates and conditions",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 116-B",
+      "kind": "text",
+      "text": "A Government servant whose headquarters are changed while he is on tour and who proceeds to his new headquarters without returning to his old headquarters is entitled to travelling allowance at tour rates from the old headquarters to the tour outstation and from the tour outstation to the new headquarters, plus the concessions referred to in Clauses (b) and (c) of SR 116-A",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-B-"
+      ],
+      "slide_id": "E38-S010",
+      "narration": "S R 116-B. A Government servant whose headquarters are changed while he is on tour and who proceeds to his new headquarters without returning to his old headquarters is entitled to travelling allowance at tour rates from the old headquarters to the tour outstation and from the tour outstation to the new headquarters, plus the concessions referred to in Clauses (b) and (c) of SR 116-A",
+      "estimated_seconds": 29
+    },
+    {
+      "citation": "SR 116-C",
+      "kind": "text",
+      "text": "If the family of a Government servant, in consequence of his transfer, travels to a station other than the new headquarters, travelling allowance for the journey of the family may be draw subject to the",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-C-"
+      ],
+      "slide_id": "E38-S011",
+      "narration": "S R 116-C. If the family of a Government servant, in consequence of his transfer, travels to a station other than the new headquarters, travelling allowance for the journey of the family may be draw subject to the",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 116-C — continuation 2",
+      "kind": "text",
+      "text": "condition that it does not exceed the travelling allowance that would have been admissible if the family had proceeded to the new headquarters station",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-116-C--cont-2"
+      ],
+      "slide_id": "E38-S012",
+      "narration": "S R 116-C, continuation 2. condition that it does not exceed the travelling allowance that would have been admissible if the family had proceeded to the new headquarters station",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 117",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 117, printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-117"
+      ],
+      "slide_id": "E38-S013",
+      "narration": "Source-status note. S R 117. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 118",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 118, printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-118"
+      ],
+      "slide_id": "E38-S014",
+      "narration": "Source-status note. S R 118. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 119",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 119, printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-119"
+      ],
+      "slide_id": "E38-S015",
+      "narration": "Source-status note. S R 119. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 119-A",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 119-A, printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-119-A"
+      ],
+      "slide_id": "E38-S016",
+      "narration": "Source-status note. S R 119-A. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 120",
+      "kind": "text",
+      "text": "A Government servant of the Survey of India Department may draw, at his option, for a journey on transfer either the travelling allowance prescribed in Rules 114 to 116 or, if the conditions of Rule 87 (b) (ii) are fulfilled, the allowance prescribed thereby",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-120-"
+      ],
+      "slide_id": "E38-S017",
+      "narration": "S R 120. A Government servant of the Survey of India Department may draw, at his option, for a journey on transfer either the travelling allowance prescribed in Rules 114 to 116 or, if the conditions of Rule 87 (b) (ii) are fulfilled, the allowance prescribed thereby",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 121",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 121, printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-121"
+      ],
+      "slide_id": "E38-S018",
+      "narration": "Source-status note. S R 121. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 122",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 122, printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-122"
+      ],
+      "slide_id": "E38-S019",
+      "narration": "Source-status note. S R 122. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 123",
+      "kind": "text",
+      "text": "A Government servant appointed to a new post while in transit from one post to another is entitled to draw travelling allowance under this section for so much of the journey on transfer as he has accomplished when he receives the fresh orders and for the journey from the place at which he receives such orders to his new station",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-123-"
+      ],
+      "slide_id": "E38-S020",
+      "narration": "S R 123. A Government servant appointed to a new post while in transit from one post to another is entitled to draw travelling allowance under this section for so much of the journey on transfer as he has accomplished when he receives the fresh orders and for the journey from the place at which he receives such orders to his new station",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 124",
+      "kind": "text",
+      "text": "A Government servant who goes on leave not exceeding six months, after he has given over charge of his old post and before he has taken charge of his new post is entitled, whether the order of transfer is received before or after the commencement of his leave, to travelling allowance under this section as for a journey from his old to his new post.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-124-"
+      ],
+      "slide_id": "E38-S021",
+      "narration": "S R 124. A Government servant who goes on leave not exceeding six months, after he has given over charge of his old post and before he has taken charge of his new post is entitled, whether the order of transfer is received before or after the commencement of his leave, to travelling allowance under this section as for a journey from his old to his new post.",
+      "estimated_seconds": 30
+    },
+    {
+      "citation": "SR 124 — note 1",
+      "kind": "note",
+      "text": "Note-1: The provisions of Note 4 to Clause (a) I (iii) and of Note 7 to Clause (a) I (iv) of Rule 116 apply here also.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-124--note-1"
+      ],
+      "slide_id": "E38-S022",
+      "narration": "S R 124, note 1. Note-1: The provisions of Note 4 to Clause (a) I (iii) and of Note 7 to Clause (a) I (iv) of Rule 116 apply here also.",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 124 — note 2",
+      "kind": "note",
+      "text": "Note-2: This rule is not applicable to a Government servant of the Survey of India Department who is granted departmental leave before joining a new post",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-124--note-2"
+      ],
+      "slide_id": "E38-S023",
+      "narration": "S R 124, note 2. Note-2: This rule is not applicable to a Government servant of the Survey of India Department who is granted departmental leave before joining a new post",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 125",
+      "kind": "text",
+      "text": "A Government servant who takes leave exceeding six months while in transit from one post to another may draw travelling allowance under Rule 115 and Rule 116 (a) I (i) and (ii) and II (i) and (ii) for so much of the journey to join the new post as he has accomplished before the order granting his leave is received in addition to any allowance admissible under Rule 126",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-125-"
+      ],
+      "slide_id": "E38-S024",
+      "narration": "S R 125. A Government servant who takes leave exceeding six months while in transit from one post to another may draw travelling allowance under Rule 115 and Rule 116 (a) I (i) and (ii) and II (i) and (ii) for so much of the journey to join the new post as he has accomplished before the order granting his leave is received in addition to any allowance admissible under Rule 126",
+      "estimated_seconds": 32
+    },
+    {
+      "citation": "SR 126",
+      "kind": "text",
+      "text": "When on return from leave exceeding six months, a Government servant is stationed at a headquarter other than that at",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-126-"
+      ],
+      "slide_id": "E38-S025",
+      "narration": "S R 126. When on return from leave exceeding six months, a Government servant is stationed at a headquarter other than that at",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 126 — continuation 2",
+      "kind": "text",
+      "text": "which he was stationed when he went on leave, the controlling officer may permit him to recover travelling allowance under sub-clauses I (iii) and (iv) and II (iii) of Rule 116 (a) as for a journey from his old to his new station.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-126--cont-2"
+      ],
+      "slide_id": "E38-S026",
+      "narration": "S R 126, continuation 2. which he was stationed when he went on leave, the controlling officer may permit him to recover travelling allowance under sub-clauses I (iii) and (iv) and II (iii) of Rule 116 (a) as for a journey from his old to his new station.",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 126 — note 1",
+      "kind": "note",
+      "text": "Note-1: The provisions of Note 3 to Clause (a) I (iii) and of Note 7 to Clause (a) I (iv) of Rule 116 apply here also.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-126--note-1"
+      ],
+      "slide_id": "E38-S027",
+      "narration": "S R 126, note 1. Note-1: The provisions of Note 3 to Clause (a) I (iii) and of Note 7 to Clause (a) I (iv) of Rule 116 apply here also.",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 126 — note 2",
+      "kind": "note",
+      "text": "Note-2: This rule is not applicable to Government servant of the Survey of India Department, posted to a new Station on returning from departmental leave",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.29",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-126--note-2"
+      ],
+      "slide_id": "E38-S028",
+      "narration": "S R 126, note 2. Note-2: This rule is not applicable to Government servant of the Survey of India Department, posted to a new Station on returning from departmental leave",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 126-A",
+      "kind": "text",
+      "text": "When a Government servant under the administrative control of the President is transferred to the control of a Government which has made rules prescribing amounts and conditions of travelling allowance, his travelling allowance for the journey to join his post under that Government and for the return journey will be governed by the rules of that Government regulating travelling allowance on transfer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-126-A-"
+      ],
+      "slide_id": "E38-S029",
+      "narration": "S R 126-A. When a Government servant under the administrative control of the President is transferred to the control of a Government which has made rules prescribing amounts and conditions of travelling allowance, his travelling allowance for the journey to join his post under that Government and for the return journey will be governed by the rules of that Government regulating travelling allowance on transfer",
+      "estimated_seconds": 29
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E38-A01",
+      "file": "audio/01.wav",
+      "text": "S R 116-A. A Government servant transferred from one post to another, under the orders' of Competent Authority, if permitted to hand over charge of his old post or to take over charge of the new post at a place other than the headquarters, is entitled to the following concessions:-\n\nS R 116-A(a). Travelling Allowance at tour rates for the Government servant's actual journeys\n\nS R 116-A(a)(i). From the old headquarters to the place of handing/taking over charge;\n\nS R 116-A(a)(ii). From the place of handing over charge to the place of taking over, and\n\nS R 116-A(a)(iii). From the place of handling/taking over charge to the new headquarters\n\nS R 116-A(b). Difference of travelling allowance between transfer and tour scales for the actual distance by the shortest route from the old headquarters, to new headquarters, viz.,\n\nS R 116-A(b)(i). Not printed in the working source (source marker: ***).\n\nS R 116-A(b)(ii). Not printed in the working source (source marker: ***).",
+      "slide_ids": [
+        "E38-S001",
+        "E38-S002",
+        "E38-S003",
+        "E38-S004",
+        "E38-S005",
+        "E38-S006",
+        "E38-S007",
+        "E38-S008"
+      ],
+      "status": "pending",
+      "character_count": 977
+    },
+    {
+      "clip_id": "E38-A02",
+      "file": "audio/02.wav",
+      "text": "S R 116-A(c). In addition travelling allowance for the conveyance of family and personal conveyance of family and personal effects will be admissible from the old headquarters to the new headquarters at the prescribed rates and conditions\n\nS R 116-B. A Government servant whose headquarters are changed while he is on tour and who proceeds to his new headquarters without returning to his old headquarters is entitled to travelling allowance at tour rates from the old headquarters to the tour outstation and from the tour outstation to the new headquarters, plus the concessions referred to in Clauses (b) and (c) of SR 116-A\n\nS R 116-C. If the family of a Government servant, in consequence of his transfer, travels to a station other than the new headquarters, travelling allowance for the journey of the family may be draw subject to the\n\nS R 116-C, continuation 2. condition that it does not exceed the travelling allowance that would have been admissible if the family had proceeded to the new headquarters station\n\nSource-status note. S R 117. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E38-S009",
+        "E38-S010",
+        "E38-S011",
+        "E38-S012",
+        "E38-S013"
+      ],
+      "status": "pending",
+      "character_count": 1151
+    },
+    {
+      "clip_id": "E38-A03",
+      "file": "audio/03.wav",
+      "text": "Source-status note. S R 118. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 119. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 119-A. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 120. A Government servant of the Survey of India Department may draw, at his option, for a journey on transfer either the travelling allowance prescribed in Rules 114 to 116 or, if the conditions of Rule 87 (b) (ii) are fulfilled, the allowance prescribed thereby\n\nSource-status note. S R 121. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 122. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E38-S014",
+        "E38-S015",
+        "E38-S016",
+        "E38-S017",
+        "E38-S018",
+        "E38-S019"
+      ],
+      "status": "pending",
+      "character_count": 932
+    },
+    {
+      "clip_id": "E38-A04",
+      "file": "audio/04.wav",
+      "text": "S R 123. A Government servant appointed to a new post while in transit from one post to another is entitled to draw travelling allowance under this section for so much of the journey on transfer as he has accomplished when he receives the fresh orders and for the journey from the place at which he receives such orders to his new station\n\nS R 124. A Government servant who goes on leave not exceeding six months, after he has given over charge of his old post and before he has taken charge of his new post is entitled, whether the order of transfer is received before or after the commencement of his leave, to travelling allowance under this section as for a journey from his old to his new post.\n\nS R 124, note 1. Note-1: The provisions of Note 4 to Clause (a) I (iii) and of Note 7 to Clause (a) I (iv) of Rule 116 apply here also.\n\nS R 124, note 2. Note-2: This rule is not applicable to a Government servant of the Survey of India Department who is granted departmental leave before joining a new post",
+      "slide_ids": [
+        "E38-S020",
+        "E38-S021",
+        "E38-S022",
+        "E38-S023"
+      ],
+      "status": "pending",
+      "character_count": 1008
+    },
+    {
+      "clip_id": "E38-A05",
+      "file": "audio/05.wav",
+      "text": "S R 125. A Government servant who takes leave exceeding six months while in transit from one post to another may draw travelling allowance under Rule 115 and Rule 116 (a) I (i) and (ii) and II (i) and (ii) for so much of the journey to join the new post as he has accomplished before the order granting his leave is received in addition to any allowance admissible under Rule 126\n\nS R 126. When on return from leave exceeding six months, a Government servant is stationed at a headquarter other than that at\n\nS R 126, continuation 2. which he was stationed when he went on leave, the controlling officer may permit him to recover travelling allowance under sub-clauses I (iii) and (iv) and II (iii) of Rule 116 (a) as for a journey from his old to his new station.\n\nS R 126, note 1. Note-1: The provisions of Note 3 to Clause (a) I (iii) and of Note 7 to Clause (a) I (iv) of Rule 116 apply here also.\n\nS R 126, note 2. Note-2: This rule is not applicable to Government servant of the Survey of India Department, posted to a new Station on returning from departmental leave",
+      "slide_ids": [
+        "E38-S024",
+        "E38-S025",
+        "E38-S026",
+        "E38-S027",
+        "E38-S028"
+      ],
+      "status": "pending",
+      "character_count": 1073
+    },
+    {
+      "clip_id": "E38-A06",
+      "file": "audio/06.wav",
+      "text": "S R 126-A. When a Government servant under the administrative control of the President is transferred to the control of a Government which has made rules prescribing amounts and conditions of travelling allowance, his travelling allowance for the journey to join his post under that Government and for the return journey will be governed by the rules of that Government regulating travelling allowance on transfer",
+      "slide_ids": [
+        "E38-S029"
+      ],
+      "status": "pending",
+      "character_count": 413
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E38-Q1",
+      "type": "short_answer",
+      "citation": "SR 116-A",
+      "question": "What does SR 116-A provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant transferred from one post to another, under the orders' of Competent Authority, if permitted to hand over charge of his old post or to take over charge of the new post at a place other than the headquarters, is entitled to the following concessions:-",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E38-Q2",
+      "type": "short_answer",
+      "citation": "SR 116-A(a)",
+      "question": "What does SR 116-A(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Travelling Allowance at tour rates for the Government servant's actual journeys",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E38-Q3",
+      "type": "short_answer",
+      "citation": "SR 116-A(a)(ii)",
+      "question": "What does SR 116-A(a)(ii) provide? Answer with the operative rule and any condition.",
+      "model_answer": "From the place of handing over charge to the place of taking over, and",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E38-Q4",
+      "type": "short_answer",
+      "citation": "SR 116-A(b)",
+      "question": "What does SR 116-A(b) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Difference of travelling allowance between transfer and tour scales for the actual distance by the shortest route from the old headquarters, to new headquarters, viz.,",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E38-Q5",
+      "type": "short_answer",
+      "citation": "SR 116-A(c)",
+      "question": "What does SR 116-A(c) provide? Answer with the operative rule and any condition.",
+      "model_answer": "In addition travelling allowance for the conveyance of family and personal conveyance of family and personal effects will be admissible from the old headquarters to the new headquarters at the prescribed rates and conditions",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 6,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

@@ -1,0 +1,665 @@
+{
+  "episode_id": "E36",
+  "title": "SR 93–113: luggage, first appointment and transfer eligibility",
+  "objectives": "Identify deleted/not-printed rules and apply the public-convenience condition for transfer TA.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 24,
+  "audio_clip_count": 4,
+  "estimated_seconds": 312,
+  "narration_words": 708,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 24,
+  "inventory_segment_ids": [
+    "SR-93",
+    "SR-94",
+    "SR-95",
+    "SR-96",
+    "SR-97",
+    "SR-98",
+    "SR-99",
+    "SR-100",
+    "SR-101",
+    "SR-102",
+    "SR-103",
+    "SR-104-",
+    "SR-105-",
+    "SR-105-A",
+    "SR-105-B-",
+    "SR-106",
+    "SR-107-",
+    "SR-108-",
+    "SR-109-",
+    "SR-109-A",
+    "SR-110",
+    "SR-111",
+    "SR-112-",
+    "SR-113-"
+  ],
+  "slides": [
+    {
+      "citation": "SR 93",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 93, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-93"
+      ],
+      "slide_id": "E36-S001",
+      "narration": "Source-status note. S R 93. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 94",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 94, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-94"
+      ],
+      "slide_id": "E36-S002",
+      "narration": "Source-status note. S R 94. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 95",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 95, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-95"
+      ],
+      "slide_id": "E36-S003",
+      "narration": "Source-status note. S R 95. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 96",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 96, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-96"
+      ],
+      "slide_id": "E36-S004",
+      "narration": "Source-status note. S R 96. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 97",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 97, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-97"
+      ],
+      "slide_id": "E36-S005",
+      "narration": "Source-status note. S R 97. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 98",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 98, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-98"
+      ],
+      "slide_id": "E36-S006",
+      "narration": "Source-status note. S R 98. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 99",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 99, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-99"
+      ],
+      "slide_id": "E36-S007",
+      "narration": "Source-status note. S R 99. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 100",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 100, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-100"
+      ],
+      "slide_id": "E36-S008",
+      "narration": "Source-status note. S R 100. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 101",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 101, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-101"
+      ],
+      "slide_id": "E36-S009",
+      "narration": "Source-status note. S R 101. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 102",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 102, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-102"
+      ],
+      "slide_id": "E36-S010",
+      "narration": "Source-status note. S R 102. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 103",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 103, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-103"
+      ],
+      "slide_id": "E36-S011",
+      "narration": "Source-status note. S R 103. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 104",
+      "kind": "text",
+      "text": "Except where otherwise expressly provided in these rules the amount of luggage which may be transported, free of cost by a Government servant travelling in reserved accommodation, is the amount covered by the number of tickets which a member of the public would have topurchase in order to reserve such accommodation",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-104-"
+      ],
+      "slide_id": "E36-S012",
+      "narration": "S R 104. Except where otherwise expressly provided in these rules the amount of luggage which may be transported, free of cost by a Government servant travelling in reserved accommodation, is the amount covered by the number of tickets which a member of the public would have topurchase in order to reserve such accommodation",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 105",
+      "kind": "text",
+      "text": "Except as otherwise provided in this section, travelling allowance is not admissible to any person for the journey to join his first post in Government service",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-105-"
+      ],
+      "slide_id": "E36-S013",
+      "narration": "S R 105. Except as otherwise provided in this section, travelling allowance is not admissible to any person for the journey to join his first post in Government service",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 105-A",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 105-A, printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-105-A"
+      ],
+      "slide_id": "E36-S014",
+      "narration": "Source-status note. S R 105-A. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 105-B",
+      "kind": "text",
+      "text": "The Surveyor General of India or a Director of the Survey of India may grant such rail and steamer fares as he considers necessary to a Khalasi or other class IV servant on enlistment for his journey to the Field Headquarters",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-105-B-"
+      ],
+      "slide_id": "E36-S015",
+      "narration": "S R 105-B. The Surveyor General of India or a Director of the Survey of India may grant such rail and steamer fares as he considers necessary to a Khalasi or other class IV servant on enlistment for his journey to the Field Headquarters",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 106",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 106, printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-106"
+      ],
+      "slide_id": "E36-S016",
+      "narration": "Source-status note. S R 106. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 107",
+      "kind": "text",
+      "text": "When a pensioner, or a Government servant who has been thrown out of employment owing to a reduction of establishment or the abolition of his post, is reappointed to Government service, the authority which sanctions his re-appointment may in cases other than those covered by Rule 105–A permit him to draw travelling allowance for so much of his journey to join his new post as falls within India",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-107-"
+      ],
+      "slide_id": "E36-S017",
+      "narration": "S R 107. When a pensioner, or a Government servant who has been thrown out of employment owing to a reduction of establishment or the abolition of his post, is reappointed to Government service, the authority which sanctions his re-appointment may in cases other than those covered by Rule 105–A permit him to draw travelling allowance for so much of his journey to join his new post as falls within India",
+      "estimated_seconds": 32
+    },
+    {
+      "citation": "SR 108",
+      "kind": "text",
+      "text": "When a person is appointed to a post in Government service which he cannot join except by sea, a competent authority may grant him a free passage by sea from one part of India to another such part",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-108-"
+      ],
+      "slide_id": "E36-S018",
+      "narration": "S R 108. When a person is appointed to a post in Government service which he cannot join except by sea, a competent authority may grant him a free passage by sea from one part of India to another such part",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 109",
+      "kind": "text",
+      "text": "When a person is appointed in India to subordinate Government service in the Andaman or Nicobar Islands, the authority making the appointment may grant him a free passage by sea for himself and his family",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-109-"
+      ],
+      "slide_id": "E36-S019",
+      "narration": "S R 109. When a person is appointed in India to subordinate Government service in the Andaman or Nicobar Islands, the authority making the appointment may grant him a free passage by sea for himself and his family",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 109-A",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 109-A, printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-109-A"
+      ],
+      "slide_id": "E36-S020",
+      "narration": "Source-status note. S R 109-A. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 110",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 110, printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-110"
+      ],
+      "slide_id": "E36-S021",
+      "narration": "Source-status note. S R 110. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 111",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 111, printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-111"
+      ],
+      "slide_id": "E36-S022",
+      "narration": "Source-status note. S R 111. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 112",
+      "kind": "text",
+      "text": "Travelling allowance under rules 105-A and 107 should be calculated as for a journey on tour, but no allowance may be drawn for halts on the journeys",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-112-"
+      ],
+      "slide_id": "E36-S023",
+      "narration": "S R 112. Travelling allowance under rules 105-A and 107 should be calculated as for a journey on tour, but no allowance may be drawn for halts on the journeys",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 113",
+      "kind": "text",
+      "text": "When mileage allowance is drawn under Rules 105-A and 107, the rate admissible is that of the grade to which the Government servant will belong after joining his post",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-113-"
+      ],
+      "slide_id": "E36-S024",
+      "narration": "S R 113. When mileage allowance is drawn under Rules 105-A and 107, the rate admissible is that of the grade to which the Government servant will belong after joining his post",
+      "estimated_seconds": 14
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E36-A01",
+      "file": "audio/01.wav",
+      "text": "Source-status note. S R 93. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 94. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 95. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 96. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 97. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 98. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 99. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 100. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 101. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E36-S001",
+        "E36-S002",
+        "E36-S003",
+        "E36-S004",
+        "E36-S005",
+        "E36-S006",
+        "E36-S007",
+        "E36-S008",
+        "E36-S009"
+      ],
+      "status": "pending",
+      "character_count": 1179
+    },
+    {
+      "clip_id": "E36-A02",
+      "file": "audio/02.wav",
+      "text": "Source-status note. S R 102. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 103. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 104. Except where otherwise expressly provided in these rules the amount of luggage which may be transported, free of cost by a Government servant travelling in reserved accommodation, is the amount covered by the number of tickets which a member of the public would have topurchase in order to reserve such accommodation\n\nS R 105. Except as otherwise provided in this section, travelling allowance is not admissible to any person for the journey to join his first post in Government service\n\nSource-status note. S R 105-A. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 105-B. The Surveyor General of India or a Director of the Survey of India may grant such rail and steamer fares as he considers necessary to a Khalasi or other class IV servant on enlistment for his journey to the Field Headquarters",
+      "slide_ids": [
+        "E36-S010",
+        "E36-S011",
+        "E36-S012",
+        "E36-S013",
+        "E36-S014",
+        "E36-S015"
+      ],
+      "status": "pending",
+      "character_count": 1134
+    },
+    {
+      "clip_id": "E36-A03",
+      "file": "audio/03.wav",
+      "text": "Source-status note. S R 106. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 107. When a pensioner, or a Government servant who has been thrown out of employment owing to a reduction of establishment or the abolition of his post, is reappointed to Government service, the authority which sanctions his re-appointment may in cases other than those covered by Rule 105–A permit him to draw travelling allowance for so much of his journey to join his new post as falls within India\n\nS R 108. When a person is appointed to a post in Government service which he cannot join except by sea, a competent authority may grant him a free passage by sea from one part of India to another such part\n\nS R 109. When a person is appointed in India to subordinate Government service in the Andaman or Nicobar Islands, the authority making the appointment may grant him a free passage by sea for himself and his family\n\nSource-status note. S R 109-A. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E36-S016",
+        "E36-S017",
+        "E36-S018",
+        "E36-S019",
+        "E36-S020"
+      ],
+      "status": "pending",
+      "character_count": 1092
+    },
+    {
+      "clip_id": "E36-A04",
+      "file": "audio/04.wav",
+      "text": "Source-status note. S R 110. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 111. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 112. Travelling allowance under rules 105-A and 107 should be calculated as for a journey on tour, but no allowance may be drawn for halts on the journeys\n\nS R 113. When mileage allowance is drawn under Rules 105-A and 107, the rate admissible is that of the grade to which the Government servant will belong after joining his post",
+      "slide_ids": [
+        "E36-S021",
+        "E36-S022",
+        "E36-S023",
+        "E36-S024"
+      ],
+      "status": "pending",
+      "character_count": 599
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E36-Q1",
+      "type": "short_answer",
+      "citation": "SR 104",
+      "question": "What does SR 104 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Except where otherwise expressly provided in these rules the amount of luggage which may be transported, free of cost by a Government servant travelling in reserved accommodation, is the amount covered by the number of tickets which a member of the public would have topurchase in order to reserve such accommodation",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E36-Q2",
+      "type": "short_answer",
+      "citation": "SR 105",
+      "question": "What does SR 105 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Except as otherwise provided in this section, travelling allowance is not admissible to any person for the journey to join his first post in Government service",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E36-Q3",
+      "type": "short_answer",
+      "citation": "SR 105-B",
+      "question": "What does SR 105-B provide? Answer with the operative rule and any condition.",
+      "model_answer": "The Surveyor General of India or a Director of the Survey of India may grant such rail and steamer fares as he considers necessary to a Khalasi or other class IV servant on enlistment for his journey to the Field Headquarters",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E36-Q4",
+      "type": "short_answer",
+      "citation": "SR 107",
+      "question": "What does SR 107 provide? Answer with the operative rule and any condition.",
+      "model_answer": "When a pensioner, or a Government servant who has been thrown out of employment owing to a reduction of establishment or the abolition of his post, is reappointed to Government service, the authority which sanctions his re-appointment may in cases other than those covered by Rule 105–A permit him to draw travelling allowance for so much of his journey to join his new post as falls within India",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E36-Q5",
+      "type": "short_answer",
+      "citation": "SR 108",
+      "question": "What does SR 108 provide? Answer with the operative rule and any condition.",
+      "model_answer": "When a person is appointed to a post in Government service which he cannot join except by sea, a competent authority may grant him a free passage by sea from one part of India to another such part",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.22",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 4,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

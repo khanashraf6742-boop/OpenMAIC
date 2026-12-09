@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E41-Q1",
+    "type": "short_answer",
+    "citation": "SR 154",
+    "question": "What does SR 154 provide? Answer with the operative rule and any condition.",
+    "model_answer": "The following provisions apply to a Government servant who is summoned to give evidence in a criminal case, a case before a court martial, a civil case to which Government is a party or a departmental inquiry held by a properly constituted authority.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.34",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E41-Q2",
+    "type": "short_answer",
+    "citation": "SR 154 — proviso 1",
+    "question": "What does SR 154 — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that the facts as to which he is to give evidence have come to his knowledge in the discharge of his public duties –",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.34",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E41-Q3",
+    "type": "short_answer",
+    "citation": "SR 154(i)",
+    "question": "What does SR 154(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "He may draw travelling allowance as for a journey on tour attaching to his bill a certificate of attending given by the court or other authority which summoned him",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.34",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E41-Q4",
+    "type": "short_answer",
+    "citation": "SR 154(ii)",
+    "question": "What does SR 154(ii) provide? Answer with the operative rule and any condition.",
+    "model_answer": "When he draws such travelling allowance, he may not accept any payment of his expenses from the court or authority. Any fees which may be deposited in the court for the travelling and subsistence allowance of the witness must be credited to Government",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.34",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E41-Q5",
+    "type": "short_answer",
+    "citation": "SR 154(iii)",
+    "question": "What does SR 154(iii) provide? Answer with the operative rule and any condition.",
+    "model_answer": "If the court in which he gives evidence is situated within eight kilometers of his headquarters and no travelling allowance is, therefore, admissible for the journey, he may, if he be not in receipt of permanent travelling allowance, accept, such payment of actual travellingexpenses as the court may make",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.34",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

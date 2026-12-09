@@ -1,0 +1,69 @@
+{
+  "episode_id": "E01",
+  "title": "How to use this course: authority, scope and verification",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E01-S001",
+      "citation": "Course orientation — Course scope",
+      "text": "This course covers the printed FR 1–127 and SR 1–335 working corpus, including suffixes, sub-rules, provisos, notes, explanations and source-status entries. It is an educational working course, not a certified current consolidation.",
+      "source_ids": [
+        "DOPT-ARCHIVE-2021"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E01-S002",
+      "citation": "Course orientation — Authority hierarchy",
+      "text": "Official Gazette notifications and DoPT OMs outrank secondary transcriptions. The CGS FR/SR files are useful working sources but are not authoritative. Mirrors of official documents are labelled as mirrors.",
+      "source_ids": [
+        "DOPT-ARCHIVE-2021"
+      ],
+      "duration_seconds": 15,
+      "warning": null
+    },
+    {
+      "slide_id": "E01-S003",
+      "citation": "Course orientation — Citation method",
+      "text": "Every slide carries a clause citation and source ID. Use the coverage matrix and clause ledger to trace a slide back to its source and episode.",
+      "source_ids": [
+        "DOPT-ARCHIVE-2021"
+      ],
+      "duration_seconds": 13,
+      "warning": null
+    },
+    {
+      "slide_id": "E01-S004",
+      "citation": "Course orientation — Currentness limits",
+      "text": "The official archive extraction stops at FR 9(25). No search proves that no later amendment exists. Verify live official orders before administrative reliance.",
+      "source_ids": [
+        "DOPT-ARCHIVE-2021"
+      ],
+      "duration_seconds": 12,
+      "warning": null
+    },
+    {
+      "slide_id": "E01-S005",
+      "citation": "Course orientation — Known gaps",
+      "text": "The Delhi General Pool entitlement table is obsolete/malformed in the working source; current travel rates, complete appendices and current leave/joining-time rules require separate official verification.",
+      "source_ids": [
+        "DOPT-ARCHIVE-2021"
+      ],
+      "duration_seconds": 13,
+      "warning": null
+    },
+    {
+      "slide_id": "E01-S006",
+      "citation": "Course orientation — Learning workflow",
+      "text": "Read the slide, listen to the matching audio clip when available, check the cited source, then answer the episode knowledge check. Do not treat a source-status slide as a repeal finding.",
+      "source_ids": [
+        "DOPT-ARCHIVE-2021"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    }
+  ]
+}

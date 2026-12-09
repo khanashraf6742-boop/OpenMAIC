@@ -1,0 +1,49 @@
+{
+  "episode_id": "E07",
+  "title": "FR 18–21: leave limit, pay ceiling and deleted rules",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E07-S001",
+      "citation": "FR 18",
+      "text": "Unless the President, in view of the exceptional circumstances of the case otherwise determines, no Government servant shall be granted leave of any kind for a continuous period exceeding five years",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 15,
+      "warning": null
+    },
+    {
+      "slide_id": "E07-S002",
+      "citation": "FR 19",
+      "text": "Except in the case of personal pay granted in the circumstances defined in Rule 9 (23) (a), the pay of a Government servant shall not be so increased as to exceed the pay sanctioned for his post without the sanction of an authority competent to create a post in the same cadre on a rate of pay equal to his pay when increased",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 29,
+      "warning": null
+    },
+    {
+      "slide_id": "E07-S003",
+      "citation": "FR 20",
+      "text": "In respect of any period treated as duty under Rule 9(6)(b), a Government servant may be granted such pay as Government may consider equitable but in no case exceeding the pay which the Government servant would have drawn had he been on duty other than duty under Rule 9(6)(b)",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 23,
+      "warning": "OCR/working transcription; verify before reliance."
+    },
+    {
+      "slide_id": "E07-S004",
+      "citation": "FR 21",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    }
+  ]
+}

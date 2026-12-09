@@ -1,0 +1,942 @@
+{
+  "episode_id": "E10",
+  "title": "FR 25–29-A: increment service and penalties",
+  "objectives": "Determine counting service and distinguish reduction to lower stage/time-scale from other penalties.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 35,
+  "audio_clip_count": 8,
+  "estimated_seconds": 650,
+  "narration_words": 1453,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 34,
+  "inventory_segment_ids": [
+    "FR-25",
+    "FR-26-",
+    "FR-26-a",
+    "FR-26-a-proviso-1",
+    "FR-26-a-cont-2",
+    "FR-26-b-i",
+    "FR-26-b-ii",
+    "FR-26-b-ii-proviso-1",
+    "FR-26-i",
+    "FR-26-ii",
+    "FR-26-ii-d",
+    "FR-26-i-cont-2",
+    "FR-26-ii-cont-2",
+    "FR-26-ii-e",
+    "FR-26-i-cont-3",
+    "FR-26-ii-cont-3",
+    "FR-26-ii-explanation-1",
+    "FR-27-",
+    "FR-28-",
+    "FR-28--cont-2",
+    "FR-28--proviso-1",
+    "FR-29-1",
+    "FR-29-1-cont-2",
+    "FR-29-2",
+    "FR-29-2-a",
+    "FR-29-2-b",
+    "FR-29-3",
+    "FR-29-A-",
+    "FR-29-A--cont-2",
+    "FR-29-A--cont-3",
+    "FR-29-A--cont-4",
+    "FR-29-A-a",
+    "FR-29-A-b",
+    "FR-29-A-b-explanation-1"
+  ],
+  "slides": [
+    {
+      "citation": "FR 25",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 25, printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-25"
+      ],
+      "slide_id": "E10-S001",
+      "narration": "Source-status note. F R 25. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 26",
+      "kind": "text",
+      "text": "The following provisions prescribe the conditions on which service counts for increments in a time-scale:",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-"
+      ],
+      "slide_id": "E10-S002",
+      "narration": "F R 26. The following provisions prescribe the conditions on which service counts for increments in a time-scale:",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 26(a)",
+      "kind": "text",
+      "text": "All duty in a post on a time-scale counts for increments in that time-scale",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-a"
+      ],
+      "slide_id": "E10-S003",
+      "narration": "F R 26(a). All duty in a post on a time-scale counts for increments in that time-scale",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 26(a) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that, for the purpose of arriving at the date of the next increment in that time-scale, the total of all such periods as do not count for increment in that time-scale, shall be added to the normal date of",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-a-proviso-1"
+      ],
+      "slide_id": "E10-S004",
+      "narration": "F R 26(a), proviso 1. Provided that, for the purpose of arriving at the date of the next increment in that time-scale, the total of all such periods as do not count for increment in that time-scale, shall be added to the normal date of",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 26(a) — continuation 2",
+      "kind": "text",
+      "text": "increment.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-a-cont-2"
+      ],
+      "slide_id": "E10-S005",
+      "narration": "F R 26(a), continuation 2. increment.",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 26(b)(i)",
+      "kind": "text",
+      "text": "Service in another post, other than a post carrying less pay referred to in 'Clause (a)'of Rule 15, whether in a substantive or officiating capacity, service on deputation out of India and leave except extraordinary leave taken otherwise than on medical certificate shall count for increments in the time-scale applicable to the post on which the Government servant holds a lien, as well as in the time-scale applicable to the post or posts, if any, on which he would hold a lien had his lien not been suspended",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-b-i"
+      ],
+      "slide_id": "E10-S006",
+      "narration": "F R 26(b)(i). Service in another post, other than a post carrying less pay referred to in 'Clause (a)'of Rule 15, whether in a substantive or officiating capacity, service on deputation out of India and leave except extraordinary leave taken otherwise than on medical certificate shall count for increments in the time-scale applicable to the post on which the Government servant holds a lien, as well as in the time-scale applicable to the post or posts, if any, on which he would hold a lien had his lien not been suspended",
+      "estimated_seconds": 40
+    },
+    {
+      "citation": "FR 26(b)(ii)",
+      "kind": "text",
+      "text": "All leave except extraordinary leave taken otherwise than on medical certificate and the period of deputation out of India shall count for increment in the time-scale applicable to a post in which a Government servant was officiating at the time he proceeded on leave or deputation out of India and would have continued to officiate but forms proceeding on leave or deputation out of India",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-b-ii"
+      ],
+      "slide_id": "E10-S007",
+      "narration": "F R 26(b)(ii). All leave except extraordinary leave taken otherwise than on medical certificate and the period of deputation out of India shall count for increment in the time-scale applicable to a post in which a Government servant was officiating at the time he proceeded on leave or deputation out of India and would have continued to officiate but forms proceeding on leave or deputation out of India",
+      "estimated_seconds": 30
+    },
+    {
+      "citation": "FR 26(b)(ii) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that the President may, in any case, in which he is satisfied that the extraordinary leave was taken for any cause beyond the Government servant's control or for prosecuting higher scientific and technical studies, direct that extraordinary leave shall be counted for increments under Clause (i) or (ii).",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-b-ii-proviso-1"
+      ],
+      "slide_id": "E10-S008",
+      "narration": "F R 26(b)(ii), proviso 1. Provided that the President may, in any case, in which he is satisfied that the extraordinary leave was taken for any cause beyond the Government servant's control or for prosecuting higher scientific and technical studies, direct that extraordinary leave shall be counted for increments under Clause (i) or (ii).",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 26(i) — part 1/2",
+      "kind": "text",
+      "text": "If a Government servant, while officiating in a post of holding a temporary post on a time-scale of pay, is appointed to officiate in a higher post or to hold a higher temporary post, his officiating or temporary service in the higher post shall, if he is reappointed to the lower post, or is appointed or reappointed to a post on the same time-scale of pay, count for increments in the time-scale applicable to such lower post. The period of officiating service in the higher post which counts for increment in the lower post is, however, restricted to the period during which the Government servant would have officiated in the lower post but for his appointment to the higher post.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-i"
+      ],
+      "slide_id": "E10-S009",
+      "narration": "F R 26(i), part 1/2. If a Government servant, while officiating in a post of holding a temporary post on a time-scale of pay, is appointed to officiate in a higher post or to hold a higher temporary post, his officiating or temporary service in the higher post shall, if he is reappointed to the lower post, or is appointed or reappointed to a post on the same time-scale of pay, count for increments in the time-scale applicable to such lower post. The period of officiating service in the higher post which counts for increment in the lower post is, however, restricted to the period during which the Government servant would have officiated in the lower post but for his appointment to the higher post.",
+      "estimated_seconds": 56
+    },
+    {
+      "citation": "FR 26(i) — part 2/2",
+      "kind": "text",
+      "text": "This clause applies also to a Government servant who is not actually officiating in the lower post at the time of his appointment to the higher post, but who would have so officiated in suchlower post or in a post on the same time-scale of pay had he not been appointed to the higher post",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-i"
+      ],
+      "slide_id": "E10-S010",
+      "narration": "F R 26(i), part 2/2. This clause applies also to a Government servant who is not actually officiating in the lower post at the time of his appointment to the higher post, but who would have so officiated in suchlower post or in a post on the same time-scale of pay had he not been appointed to the higher post",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "FR 26(ii)",
+      "kind": "text",
+      "text": "If a Government servant on reversion from an ex cadre post to the parent cadre is appointed to a post on a scale lower than that of the ex-cadre post but not on the same time-scale as the post held at the time of his transfer to the ex-cadre post, the service rendered on the higher scale in the ex-cadre post shall count for increments in the timescale applicable to the cadre post, subject to the same conditions as are laid down for cases falling under proviso (I) (iii) to Rule 22",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-ii"
+      ],
+      "slide_id": "E10-S011",
+      "narration": "F R 26(ii). If a Government servant on reversion from an ex cadre post to the parent cadre is appointed to a post on a scale lower than that of the ex-cadre post but not on the same time-scale as the post held at the time of his transfer to the ex-cadre post, the service rendered on the higher scale in the ex-cadre post shall count for increments in the timescale applicable to the cadre post, subject to the same conditions as are laid down for cases falling under proviso (I) (iii) to Rule 22",
+      "estimated_seconds": 42
+    },
+    {
+      "citation": "FR 26(ii)(d)",
+      "kind": "text",
+      "text": "Foreign service counts for increments in the time-scale applicable to",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-ii-d"
+      ],
+      "slide_id": "E10-S012",
+      "narration": "F R 26(ii)(d). Foreign service counts for increments in the time-scale applicable to",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 26(i) — continuation 2",
+      "kind": "text",
+      "text": "the post in Government service on which the Government servant concerned holds a lien as well as the post or posts, if any, on which he would hold a lien had his lien not been suspended ,",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-i-cont-2"
+      ],
+      "slide_id": "E10-S013",
+      "narration": "F R 26(i), continuation 2. the post in Government service on which the Government servant concerned holds a lien as well as the post or posts, if any, on which he would hold a lien had his lien not been suspended ,",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 26(ii) — continuation 2",
+      "kind": "text",
+      "text": "the post in Government service in which the Government servant was officiating immediately before his transfer to foreign service, for so long as he would have continued to officiate in that post or a post on the same time-scale but for his going of foreign service, and any post in the parent cadre in a lower scale of pay to which the Government servant is appointed on reversion from the ex-cadre post, subject to the fulfilment of the conditions mentioned in proviso (1) (iii) to Rule 22",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-ii-cont-2"
+      ],
+      "slide_id": "E10-S014",
+      "narration": "F R 26(ii), continuation 2. the post in Government service in which the Government servant was officiating immediately before his transfer to foreign service, for so long as he would have continued to officiate in that post or a post on the same time-scale but for his going of foreign service, and any post in the parent cadre in a lower scale of pay to which the Government servant is appointed on reversion from the ex-cadre post, subject to the fulfilment of the conditions mentioned in proviso (1) (iii) to Rule 22",
+      "estimated_seconds": 41
+    },
+    {
+      "citation": "FR 26(ii)(e)",
+      "kind": "text",
+      "text": "Joining time counts for increment",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-ii-e"
+      ],
+      "slide_id": "E10-S015",
+      "narration": "F R 26(ii)(e). Joining time counts for increment",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 26(i) — continuation 3",
+      "kind": "text",
+      "text": "If it is under Clause (a) or Clause (c) of Rule 105, in the time-scale applicable to the post on which a Government servant holds a lien or would hold a lien had his lien not been suspended as well as in the time-scale applicable to the post, the pay of which is received by a Government servant during the period; and",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-i-cont-3"
+      ],
+      "slide_id": "E10-S016",
+      "narration": "F R 26(i), continuation 3. If it is under Clause (a) or Clause (c) of Rule 105, in the time-scale applicable to the post on which a Government servant holds a lien or would hold a lien had his lien not been suspended as well as in the time-scale applicable to the post, the pay of which is received by a Government servant during the period; and",
+      "estimated_seconds": 30
+    },
+    {
+      "citation": "FR 26(ii) — continuation 3",
+      "kind": "text",
+      "text": "If it is under Clause (b) of Rule 105, in the time-scale applicable to the post / posts on which the last day of leave before commencement of the joining time counts for increments",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-ii-cont-3"
+      ],
+      "slide_id": "E10-S017",
+      "narration": "F R 26(ii), continuation 3. If it is under Clause (b) of Rule 105, in the time-scale applicable to the post / posts on which the last day of leave before commencement of the joining time counts for increments",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "FR 26(ii) — explanation 1",
+      "kind": "explanation",
+      "text": "Explanation: For the purposes of this rule, the period treated as duty under sub-clause (b) of Clause (6) of Rule 9 shall be deemed to be duty in a post, if the Government servant draws pay of that post during such period",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-26-ii-explanation-1"
+      ],
+      "slide_id": "E10-S018",
+      "narration": "F R 26(ii), explanation 1. Explanation: For the purposes of this rule, the period treated as duty under sub-clause (b) of Clause (6) of Rule 9 shall be deemed to be duty in a post, if the Government servant draws pay of that post during such period",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 27",
+      "kind": "text",
+      "text": "Subject to any general or special orders that may be made by the President in this behalf, an authority may grant a premature increment to a Government servant on a time-scale of pay, if it has power to create a post in the same cadre on the same scale of pay",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.14",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-27-"
+      ],
+      "slide_id": "E10-S019",
+      "narration": "F R 27. Subject to any general or special orders that may be made by the President in this behalf, an authority may grant a premature increment to a Government servant on a time-scale of pay, if it has power to create a post in the same cadre on the same scale of pay",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 28",
+      "kind": "text",
+      "text": "The authority which orders the transfer of a Government servant as a penalty from a higher to a lower grade or post may allow him to draw any pay",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.14",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-28-"
+      ],
+      "slide_id": "E10-S020",
+      "narration": "F R 28. The authority which orders the transfer of a Government servant as a penalty from a higher to a lower grade or post may allow him to draw any pay",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 28 — continuation 2",
+      "kind": "text",
+      "text": "not exceeding the maximum of the lower grade or post, which it may think proper:",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.14",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-28--cont-2"
+      ],
+      "slide_id": "E10-S021",
+      "narration": "F R 28, continuation 2. not exceeding the maximum of the lower grade or post, which it may think proper:",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 28 — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that the pay allowed to be drawn by a Government servant under this rule shall not exceed the pay which he would have drawn by the operation of Rule 22 read with Clause (b)or Clause (c ), as the case may be, of Rule 26",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.14",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-28--proviso-1"
+      ],
+      "slide_id": "E10-S022",
+      "narration": "F R 28, proviso 1. Provided that the pay allowed to be drawn by a Government servant under this rule shall not exceed the pay which he would have drawn by the operation of Rule 22 read with Clause (b)or Clause (c ), as the case may be, of Rule 26",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "FR 29(1)",
+      "kind": "text",
+      "text": "If a Government servant is reduced as a measure of penalty to a lower stage in his time-scale, the authority ordering such reduction shall state the period for which it shall be effective and whether, on restoration, the period of reduction shall operate to postpone future increments and, if so, to",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.14",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-1"
+      ],
+      "slide_id": "E10-S023",
+      "narration": "F R 29(1). If a Government servant is reduced as a measure of penalty to a lower stage in his time-scale, the authority ordering such reduction shall state the period for which it shall be effective and whether, on restoration, the period of reduction shall operate to postpone future increments and, if so, to",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 29(1) — continuation 2",
+      "kind": "text",
+      "text": "what extent.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.14",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-1-cont-2"
+      ],
+      "slide_id": "E10-S024",
+      "narration": "F R 29(1), continuation 2. what extent.",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 29(2)",
+      "kind": "text",
+      "text": "If a Government servant is reduced as a measure of penalty to a lower service, grade or post or to a lower scale, the authority ordering the reduction shall specify",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.14",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-2"
+      ],
+      "slide_id": "E10-S025",
+      "narration": "F R 29(2). If a Government servant is reduced as a measure of penalty to a lower service, grade or post or to a lower scale, the authority ordering the reduction shall specify",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 29(2)(a)",
+      "kind": "text",
+      "text": "the period for which the reduction shall be effective; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.14",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-2-a"
+      ],
+      "slide_id": "E10-S026",
+      "narration": "F R 29(2)(a). the period for which the reduction shall be effective; and",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 29(2)(b)",
+      "kind": "text",
+      "text": "Whether, on restoration, the period of reduction shall operate to postpone future increments and, if so, to what extent",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.14",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-2-b"
+      ],
+      "slide_id": "E10-S027",
+      "narration": "F R 29(2)(b). Whether, on restoration, the period of reduction shall operate to postpone future increments and, if so, to what extent",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 29(3)",
+      "kind": "text",
+      "text": "The Government servant shall regain his original seniority in the higher service, grade or post on his restoration to the service, grade or post from which he was reduced",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.14",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-3"
+      ],
+      "slide_id": "E10-S028",
+      "narration": "F R 29(3). The Government servant shall regain his original seniority in the higher service, grade or post on his restoration to the service, grade or post from which he was reduced",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 29-A",
+      "kind": "text",
+      "text": "Where an order of penalty of withholding of increment of a",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-A-"
+      ],
+      "slide_id": "E10-S029",
+      "narration": "F R 29-A. Where an order of penalty of withholding of increment of a",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 29-A — continuation 2",
+      "kind": "text",
+      "text": "Government servant or his reduction to a lower service, grade or post, or to a",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-A--cont-2"
+      ],
+      "slide_id": "E10-S030",
+      "narration": "F R 29-A, continuation 2. Government servant or his reduction to a lower service, grade or post, or to a",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 29-A — continuation 3",
+      "kind": "text",
+      "text": "lower time-scale, or to a lower stage in a time-scale, is set aside or modified by",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-A--cont-3"
+      ],
+      "slide_id": "E10-S031",
+      "narration": "F R 29-A, continuation 3. lower time-scale, or to a lower stage in a time-scale, is set aside or modified by",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 29-A — continuation 4",
+      "kind": "text",
+      "text": "a Competent Authority on appeal or review, the pay of the Government servant shall, notwithstanding anything contained in these rules, be regulated in the following manner:",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-A--cont-4"
+      ],
+      "slide_id": "E10-S032",
+      "narration": "F R 29-A, continuation 4. a Competent Authority on appeal or review, the pay of the Government servant shall, notwithstanding anything contained in these rules, be regulated in the following manner:",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 29-A(a)",
+      "kind": "text",
+      "text": "If the said order is set aside, he shall be given for the period such order has been in force, the difference between the pay to which he would have been entitled had that order not been made and the pay he had actually drawn;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-A-a"
+      ],
+      "slide_id": "E10-S033",
+      "narration": "F R 29-A(a). If the said order is set aside, he shall be given for the period such order has been in force, the difference between the pay to which he would have been entitled had that order not been made and the pay he had actually drawn;",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 29-A(b)",
+      "kind": "text",
+      "text": "If the said order is modified, the pay shall be regulated as if the order as so modified had been made in the first instance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-A-b"
+      ],
+      "slide_id": "E10-S034",
+      "narration": "F R 29-A(b). If the said order is modified, the pay shall be regulated as if the order as so modified had been made in the first instance",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 29-A(b) — explanation 1",
+      "kind": "explanation",
+      "text": "Explanation: If the pay drawn by a Government servant in respect of any period prior to the issue of the orders of the Competent Authority under this rule is revised, the leave salary and allowances (other than Travelling Allowance), if any, admissible to him during that period shall be revised on the basis of the revised pay",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.15",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-29-A-b-explanation-1"
+      ],
+      "slide_id": "E10-S035",
+      "narration": "F R 29-A(b), explanation 1. Explanation: If the pay drawn by a Government servant in respect of any period prior to the issue of the orders of the Competent Authority under this rule is revised, the leave salary and allowances (other than Travelling Allowance), if any, admissible to him during that period shall be revised on the basis of the revised pay",
+      "estimated_seconds": 28
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E10-A01",
+      "file": "audio/01.wav",
+      "text": "Source-status note. F R 25. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nF R 26. The following provisions prescribe the conditions on which service counts for increments in a time-scale:\n\nF R 26(a). All duty in a post on a time-scale counts for increments in that time-scale\n\nF R 26(a), proviso 1. Provided that, for the purpose of arriving at the date of the next increment in that time-scale, the total of all such periods as do not count for increment in that time-scale, shall be added to the normal date of\n\nF R 26(a), continuation 2. increment.\n\nF R 26(b)(i). Service in another post, other than a post carrying less pay referred to in 'Clause (a)'of Rule 15, whether in a substantive or officiating capacity, service on deputation out of India and leave except extraordinary leave taken otherwise than on medical certificate shall count for increments in the time-scale applicable to the post on which the Government servant holds a lien, as well as in the time-scale applicable to the post or posts, if any, on which he would hold a lien had his lien not been suspended",
+      "slide_ids": [
+        "E10-S001",
+        "E10-S002",
+        "E10-S003",
+        "E10-S004",
+        "E10-S005",
+        "E10-S006"
+      ],
+      "status": "pending",
+      "character_count": 1138
+    },
+    {
+      "clip_id": "E10-A02",
+      "file": "audio/02.wav",
+      "text": "F R 26(b)(ii). All leave except extraordinary leave taken otherwise than on medical certificate and the period of deputation out of India shall count for increment in the time-scale applicable to a post in which a Government servant was officiating at the time he proceeded on leave or deputation out of India and would have continued to officiate but forms proceeding on leave or deputation out of India\n\nF R 26(b)(ii), proviso 1. Provided that the President may, in any case, in which he is satisfied that the extraordinary leave was taken for any cause beyond the Government servant's control or for prosecuting higher scientific and technical studies, direct that extraordinary leave shall be counted for increments under Clause (i) or (ii).",
+      "slide_ids": [
+        "E10-S007",
+        "E10-S008"
+      ],
+      "status": "pending",
+      "character_count": 745
+    },
+    {
+      "clip_id": "E10-A03",
+      "file": "audio/03.wav",
+      "text": "F R 26(i), part 1/2. If a Government servant, while officiating in a post of holding a temporary post on a time-scale of pay, is appointed to officiate in a higher post or to hold a higher temporary post, his officiating or temporary service in the higher post shall, if he is reappointed to the lower post, or is appointed or reappointed to a post on the same time-scale of pay, count for increments in the time-scale applicable to such lower post. The period of officiating service in the higher post which counts for increment in the lower post is, however, restricted to the period during which the Government servant would have officiated in the lower post but for his appointment to the higher post.\n\nF R 26(i), part 2/2. This clause applies also to a Government servant who is not actually officiating in the lower post at the time of his appointment to the higher post, but who would have so officiated in suchlower post or in a post on the same time-scale of pay had he not been appointed to the higher post",
+      "slide_ids": [
+        "E10-S009",
+        "E10-S010"
+      ],
+      "status": "pending",
+      "character_count": 1016
+    },
+    {
+      "clip_id": "E10-A04",
+      "file": "audio/04.wav",
+      "text": "F R 26(ii). If a Government servant on reversion from an ex cadre post to the parent cadre is appointed to a post on a scale lower than that of the ex-cadre post but not on the same time-scale as the post held at the time of his transfer to the ex-cadre post, the service rendered on the higher scale in the ex-cadre post shall count for increments in the timescale applicable to the cadre post, subject to the same conditions as are laid down for cases falling under proviso (I) (iii) to Rule 22\n\nF R 26(ii)(d). Foreign service counts for increments in the time-scale applicable to\n\nF R 26(i), continuation 2. the post in Government service on which the Government servant concerned holds a lien as well as the post or posts, if any, on which he would hold a lien had his lien not been suspended ,",
+      "slide_ids": [
+        "E10-S011",
+        "E10-S012",
+        "E10-S013"
+      ],
+      "status": "pending",
+      "character_count": 798
+    },
+    {
+      "clip_id": "E10-A05",
+      "file": "audio/05.wav",
+      "text": "F R 26(ii), continuation 2. the post in Government service in which the Government servant was officiating immediately before his transfer to foreign service, for so long as he would have continued to officiate in that post or a post on the same time-scale but for his going of foreign service, and any post in the parent cadre in a lower scale of pay to which the Government servant is appointed on reversion from the ex-cadre post, subject to the fulfilment of the conditions mentioned in proviso (1) (iii) to Rule 22\n\nF R 26(ii)(e). Joining time counts for increment\n\nF R 26(i), continuation 3. If it is under Clause (a) or Clause (c) of Rule 105, in the time-scale applicable to the post on which a Government servant holds a lien or would hold a lien had his lien not been suspended as well as in the time-scale applicable to the post, the pay of which is received by a Government servant during the period; and\n\nF R 26(ii), continuation 3. If it is under Clause (b) of Rule 105, in the time-scale applicable to the post / posts on which the last day of leave before commencement of the joining time counts for increments",
+      "slide_ids": [
+        "E10-S014",
+        "E10-S015",
+        "E10-S016",
+        "E10-S017"
+      ],
+      "status": "pending",
+      "character_count": 1126
+    },
+    {
+      "clip_id": "E10-A06",
+      "file": "audio/06.wav",
+      "text": "F R 26(ii), explanation 1. Explanation: For the purposes of this rule, the period treated as duty under sub-clause (b) of Clause (6) of Rule 9 shall be deemed to be duty in a post, if the Government servant draws pay of that post during such period\n\nF R 27. Subject to any general or special orders that may be made by the President in this behalf, an authority may grant a premature increment to a Government servant on a time-scale of pay, if it has power to create a post in the same cadre on the same scale of pay\n\nF R 28. The authority which orders the transfer of a Government servant as a penalty from a higher to a lower grade or post may allow him to draw any pay\n\nF R 28, continuation 2. not exceeding the maximum of the lower grade or post, which it may think proper:\n\nF R 28, proviso 1. Provided that the pay allowed to be drawn by a Government servant under this rule shall not exceed the pay which he would have drawn by the operation of Rule 22 read with Clause (b)or Clause (c ), as the case may be, of Rule 26",
+      "slide_ids": [
+        "E10-S018",
+        "E10-S019",
+        "E10-S020",
+        "E10-S021",
+        "E10-S022"
+      ],
+      "status": "pending",
+      "character_count": 1026
+    },
+    {
+      "clip_id": "E10-A07",
+      "file": "audio/07.wav",
+      "text": "F R 29(1). If a Government servant is reduced as a measure of penalty to a lower stage in his time-scale, the authority ordering such reduction shall state the period for which it shall be effective and whether, on restoration, the period of reduction shall operate to postpone future increments and, if so, to\n\nF R 29(1), continuation 2. what extent.\n\nF R 29(2). If a Government servant is reduced as a measure of penalty to a lower service, grade or post or to a lower scale, the authority ordering the reduction shall specify\n\nF R 29(2)(a). the period for which the reduction shall be effective; and\n\nF R 29(2)(b). Whether, on restoration, the period of reduction shall operate to postpone future increments and, if so, to what extent\n\nF R 29(3). The Government servant shall regain his original seniority in the higher service, grade or post on his restoration to the service, grade or post from which he was reduced\n\nF R 29-A. Where an order of penalty of withholding of increment of a\n\nF R 29-A, continuation 2. Government servant or his reduction to a lower service, grade or post, or to a",
+      "slide_ids": [
+        "E10-S023",
+        "E10-S024",
+        "E10-S025",
+        "E10-S026",
+        "E10-S027",
+        "E10-S028",
+        "E10-S029",
+        "E10-S030"
+      ],
+      "status": "pending",
+      "character_count": 1096
+    },
+    {
+      "clip_id": "E10-A08",
+      "file": "audio/08.wav",
+      "text": "F R 29-A, continuation 3. lower time-scale, or to a lower stage in a time-scale, is set aside or modified by\n\nF R 29-A, continuation 4. a Competent Authority on appeal or review, the pay of the Government servant shall, notwithstanding anything contained in these rules, be regulated in the following manner:\n\nF R 29-A(a). If the said order is set aside, he shall be given for the period such order has been in force, the difference between the pay to which he would have been entitled had that order not been made and the pay he had actually drawn;\n\nF R 29-A(b). If the said order is modified, the pay shall be regulated as if the order as so modified had been made in the first instance\n\nF R 29-A(b), explanation 1. Explanation: If the pay drawn by a Government servant in respect of any period prior to the issue of the orders of the Competent Authority under this rule is revised, the leave salary and allowances (other than Travelling Allowance), if any, admissible to him during that period shall be revised on the basis of the revised pay",
+      "slide_ids": [
+        "E10-S031",
+        "E10-S032",
+        "E10-S033",
+        "E10-S034",
+        "E10-S035"
+      ],
+      "status": "pending",
+      "character_count": 1045
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E10-Q1",
+      "type": "short_answer",
+      "citation": "FR 26",
+      "question": "What does FR 26 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The following provisions prescribe the conditions on which service counts for increments in a time-scale:",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E10-Q2",
+      "type": "short_answer",
+      "citation": "FR 26(a)",
+      "question": "What does FR 26(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "All duty in a post on a time-scale counts for increments in that time-scale",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E10-Q3",
+      "type": "short_answer",
+      "citation": "FR 26(a) — proviso 1",
+      "question": "What does FR 26(a) — proviso 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Provided that, for the purpose of arriving at the date of the next increment in that time-scale, the total of all such periods as do not count for increment in that time-scale, shall be added to the normal date of",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E10-Q4",
+      "type": "short_answer",
+      "citation": "FR 26(b)(i)",
+      "question": "What does FR 26(b)(i) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Service in another post, other than a post carrying less pay referred to in 'Clause (a)'of Rule 15, whether in a substantive or officiating capacity, service on deputation out of India and leave except extraordinary leave taken otherwise than on medical certificate shall count for increments in the time-scale applicable to the post on which the Government servant holds a lien, as well as in the time-scale applicable to the post or posts, if any, on which he would hold a lien had his lien not been suspended",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E10-Q5",
+      "type": "short_answer",
+      "citation": "FR 26(b)(ii)",
+      "question": "What does FR 26(b)(ii) provide? Answer with the operative rule and any condition.",
+      "model_answer": "All leave except extraordinary leave taken otherwise than on medical certificate and the period of deputation out of India shall count for increment in the time-scale applicable to a post in which a Government servant was officiating at the time he proceeded on leave or deputation out of India and would have continued to officiate but forms proceeding on leave or deputation out of India",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.12",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 8,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

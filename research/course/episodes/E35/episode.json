@@ -1,0 +1,908 @@
+{
+  "episode_id": "E35",
+  "title": "SR 83–92: departmental concessions and local journeys",
+  "objectives": "Handle postal, Survey of India and geological concessions, ferry/toll claims and camp-equipage maintenance.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 33,
+  "audio_clip_count": 9,
+  "estimated_seconds": 647,
+  "narration_words": 1454,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 33,
+  "inventory_segment_ids": [
+    "SR-83",
+    "SR-84",
+    "SR-85-",
+    "SR-85--cont-2",
+    "SR-85-a",
+    "SR-85-b",
+    "SR-85-c",
+    "SR-86-",
+    "SR-86-A-",
+    "SR-87-a",
+    "SR-87-b",
+    "SR-87-b-i",
+    "SR-87-b-ii",
+    "SR-87-b-ii-proviso-1",
+    "SR-87-b-ii-1",
+    "SR-87-b-ii-2",
+    "SR-87-b-iii",
+    "SR-87-c",
+    "SR-88-a-i",
+    "SR-88-a-ii",
+    "SR-88-b",
+    "SR-88-A-",
+    "SR-88-A--proviso-1",
+    "SR-88-B",
+    "SR-89-",
+    "SR-89--note-1",
+    "SR-89--note-2",
+    "SR-90-",
+    "SR-91-",
+    "SR-91-a",
+    "SR-91-b",
+    "SR-91-c",
+    "SR-92"
+  ],
+  "slides": [
+    {
+      "citation": "SR 83",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 83, printed p.18",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-83"
+      ],
+      "slide_id": "E35-S001",
+      "narration": "Source-status note. S R 83. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 84",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 84, printed p.18",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-84"
+      ],
+      "slide_id": "E35-S002",
+      "narration": "Source-status note. S R 84. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 85",
+      "kind": "text",
+      "text": "The following provisions apply to Deputy/Assistant Superintendents and Inspectors of the Railway Mail Service, when they",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.18",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-85-"
+      ],
+      "slide_id": "E35-S003",
+      "narration": "S R 85. The following provisions apply to Deputy/Assistant Superintendents and Inspectors of the Railway Mail Service, when they",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 85 — continuation 2",
+      "kind": "text",
+      "text": "travel on duty by Railway:-",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.18",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-85--cont-2"
+      ],
+      "slide_id": "E35-S004",
+      "narration": "S R 85, continuation 2. travel on duty by Railway:-",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 85(a)",
+      "kind": "text",
+      "text": "For a journey by Railway, they are entitled to free conveyance and may draw in addition a single fare of the lowest class for one servant on their certifying that the fare was actually paid",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.18",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-85-a"
+      ],
+      "slide_id": "E35-S005",
+      "narration": "S R 85(a). For a journey by Railway, they are entitled to free conveyance and may draw in addition a single fare of the lowest class for one servant on their certifying that the fare was actually paid",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 85(b)",
+      "kind": "text",
+      "text": "Not printed",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.18",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-85-b"
+      ],
+      "slide_id": "E35-S006",
+      "narration": "S R 85(b). Not printed",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 85(c)",
+      "kind": "text",
+      "text": "Fora journey by road combined with a journey by Railway they may draw mileage allowance irrespective of the distance travelled",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.18",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-85-c"
+      ],
+      "slide_id": "E35-S007",
+      "narration": "S R 85(c). Fora journey by road combined with a journey by Railway they may draw mileage allowance irrespective of the distance travelled",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 86",
+      "kind": "text",
+      "text": "An Inspector of Post Offices may not exchange daily allowance for mileage allowance on journeys by road. When travelling by Railway, by sea or by river steamer, he may draw, in addition to his daily allowance, a single fare of the class to which his grade entitles him and a single fare of the lowest class for one servant, if actually paid. Daily allowance is, however, not admissible when an Inspector avails himself of board provided on a steamer, the cost of which is included in the cost of the fare",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-86-"
+      ],
+      "slide_id": "E35-S008",
+      "narration": "S R 86. An Inspector of Post Offices may not exchange daily allowance for mileage allowance on journeys by road. When travelling by Railway, by sea or by river steamer, he may draw, in addition to his daily allowance, a single fare of the class to which his grade entitles him and a single fare of the lowest class for one servant, if actually paid. Daily allowance is, however, not admissible when an Inspector avails himself of board provided on a steamer, the cost of which is included in the cost of the fare",
+      "estimated_seconds": 42
+    },
+    {
+      "citation": "SR 86-A",
+      "kind": "text",
+      "text": "As a partial exception to Rule 86, an Inspector of Post Offices may, in cases where two stations are connected by Railway, as well as by public motor service, claim, in addition to his daily allowance, the actual fare paid to the motor company for himself and his servant subject to the condition that in no case should the motor fare exceed the Railway fare claimable under the preceding rule",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-86-A-"
+      ],
+      "slide_id": "E35-S009",
+      "narration": "S R 86-A. As a partial exception to Rule 86, an Inspector of Post Offices may, in cases where two stations are connected by Railway, as well as by public motor service, claim, in addition to his daily allowance, the actual fare paid to the motor company for himself and his servant subject to the condition that in no case should the motor fare exceed the Railway fare claimable under the preceding rule",
+      "estimated_seconds": 32
+    },
+    {
+      "citation": "SR 87(a)",
+      "kind": "text",
+      "text": "Except as provided in Clauses (b) and (c) of this rule, a Government servant of the Survey of India Department may not exchange daily allowance for mileage allowance for a journey in the field",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-87-a"
+      ],
+      "slide_id": "E35-S010",
+      "narration": "S R 87(a). Except as provided in Clauses (b) and (c) of this rule, a Government servant of the Survey of India Department may not exchange daily allowance for mileage allowance for a journey in the field",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 87(b)",
+      "kind": "text",
+      "text": "With the sanction in each case of the Surveyor General or Administrative Superintendent, a Government servant in the Survey of India Department may be granted the following concessions",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-87-b"
+      ],
+      "slide_id": "E35-S011",
+      "narration": "S R 87(b). With the sanction in each case of the Surveyor General or Administrative Superintendent, a Government servant in the Survey of India Department may be granted the following concessions",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 87(b)(i)",
+      "kind": "text",
+      "text": "He may exchange his daily allowance for mileage allowance under Rule 76 for a journey in the field if he is required to travel by public or hired conveyance, or in a motor car/motor cycle owned by him or if he is employed on special duty",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-87-b-i"
+      ],
+      "slide_id": "E35-S012",
+      "narration": "S R 87(b)(i). He may exchange his daily allowance for mileage allowance under Rule 76 for a journey in the field if he is required to travel by public or hired conveyance, or in a motor car/motor cycle owned by him or if he is employed on special duty",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "SR 87(b)(ii)",
+      "kind": "text",
+      "text": "Whenever his actual traveling expenses for a journey to or from the field, or for any other journey, on which he has to travel with camp equipment, exceed the mileage allowance calculated for the journey under the ordinary rules, he may draw such actual expenses, in place of daily allowance. In calculating actual expenses he may include the cost of transporting, whether by public or hired conveyance or otherwise, both himself and such scale of servants, baggage and camp equipment as the President may prescribe;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-87-b-ii"
+      ],
+      "slide_id": "E35-S013",
+      "narration": "S R 87(b)(ii). Whenever his actual traveling expenses for a journey to or from the field, or for any other journey, on which he has to travel with camp equipment, exceed the mileage allowance calculated for the journey under the ordinary rules, he may draw such actual expenses, in place of daily allowance. In calculating actual expenses he may include the cost of transporting, whether by public or hired conveyance or otherwise, both himself and such scale of servants, baggage and camp equipment as the President may prescribe;",
+      "estimated_seconds": 39
+    },
+    {
+      "citation": "SR 87(b)(ii) — proviso 1",
+      "kind": "proviso",
+      "text": "provided that",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-87-b-ii-proviso-1"
+      ],
+      "slide_id": "E35-S014",
+      "narration": "S R 87(b)(ii), proviso 1. provided that",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 87(b)(ii)(1)",
+      "kind": "text",
+      "text": "in applying this rule a journey must be treated as a whole, and a Government servant may not draw actual expenses for a part of a journey and mileage allowance for the remainder; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-87-b-ii-1"
+      ],
+      "slide_id": "E35-S015",
+      "narration": "S R 87(b)(ii)(1). in applying this rule a journey must be treated as a whole, and a Government servant may not draw actual expenses for a part of a journey and mileage allowance for the remainder; and",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 87(b)(ii)(2)",
+      "kind": "text",
+      "text": "actual expenses may not be drawn under this rule for a journey in the field by road only unless the conditions of sub-clause (i) of this clause are fulfilled",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-87-b-ii-2"
+      ],
+      "slide_id": "E35-S016",
+      "narration": "S R 87(b)(ii)(2). actual expenses may not be drawn under this rule for a journey in the field by road only unless the conditions of sub-clause (i) of this clause are fulfilled",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 87(b)(iii)",
+      "kind": "text",
+      "text": "Whenever, for such part of month as he spends in the field, the actual cost of carrying camp equipment and baggage on the scale prescribed under sub clause (ii) above exceeds half the amount of daily allowance admissible for the month, he may retain half of his daily allowance and exchange the other half for such actual cost",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-87-b-iii"
+      ],
+      "slide_id": "E35-S017",
+      "narration": "S R 87(b)(iii). Whenever, for such part of month as he spends in the field, the actual cost of carrying camp equipment and baggage on the scale prescribed under sub clause (ii) above exceeds half the amount of daily allowance admissible for the month, he may retain half of his daily allowance and exchange the other half for such actual cost",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "SR 87(c)",
+      "kind": "text",
+      "text": "Actual expenses under Clause (b) of this rule must be drawn on a bill prepared in detail and countersigned by the sanctioning authority",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-87-c"
+      ],
+      "slide_id": "E35-S018",
+      "narration": "S R 87(c). Actual expenses under Clause (b) of this rule must be drawn on a bill prepared in detail and countersigned by the sanctioning authority",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 88(a)(i)",
+      "kind": "text",
+      "text": "Except as provided in Clause (ii) of this rule a Government servant of the Geological Survey of India Department may not exchange daily allowance for mileage allowance for a journey in the field",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.20",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-88-a-i"
+      ],
+      "slide_id": "E35-S019",
+      "narration": "S R 88(a)(i). Except as provided in Clause (ii) of this rule a Government servant of the Geological Survey of India Department may not exchange daily allowance for mileage allowance for a journey in the field",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 88(a)(ii)",
+      "kind": "text",
+      "text": "With the sanction in each case of the Director of the Geological Survey, a Government servant of the Geological Survey of India Department, may be granted the concessions specified in sub-clauses (i), (ii) and (iii) of clause (b) of Rule 87 on the conditions prescribed in Clause (c) of that rule",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.20",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-88-a-ii"
+      ],
+      "slide_id": "E35-S020",
+      "narration": "S R 88(a)(ii). With the sanction in each case of the Director of the Geological Survey, a Government servant of the Geological Survey of India Department, may be granted the concessions specified in sub-clauses (i), (ii) and (iii) of clause (b) of Rule 87 on the conditions prescribed in Clause (c) of that rule",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 88(b)",
+      "kind": "text",
+      "text": "The Director of the Geological Survey may permit, in any particular case on public grounds, a Government Servant of the Geological Survey of India Department, at the beginning or the end of a field season, to send a portion of his servants, baggage and camp equipment by the direct route to or from the field, when he himself travels by another route, in order to undertake an economic or engineering enquiry or inspection work on the way, and to recover the actual cost of transporting such servants, baggage and camp equipment not exceeding the scale permissible under Rule 87(b)(ii), in addition to travelling allowance admissible under the rules for the journey undertaken by himself",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.20",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-88-b"
+      ],
+      "slide_id": "E35-S021",
+      "narration": "S R 88(b). The Director of the Geological Survey may permit, in any particular case on public grounds, a Government Servant of the Geological Survey of India Department, at the beginning or the end of a field season, to send a portion of his servants, baggage and camp equipment by the direct route to or from the field, when he himself travels by another route, in order to undertake an economic or engineering enquiry or inspection work on the way, and to recover the actual cost of transporting such servants, baggage and camp equipment not exceeding the scale permissible under Rule 87(b)(ii), in addition to travelling allowance admissible under the rules for the journey undertaken by himself",
+      "estimated_seconds": 52
+    },
+    {
+      "citation": "SR 88-A",
+      "kind": "text",
+      "text": "As a partial exception of Rules 87 and 88, in the case of halts on tour, half the daily allowance ordinarily admissible under these rules may be drawn in addition to mileage allowance or actual expenses, as the case may be, on the day of arrival of the Government servant, at a place of halt and on the day of departure,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.20",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-88-A-"
+      ],
+      "slide_id": "E35-S022",
+      "narration": "S R 88-A. As a partial exception of Rules 87 and 88, in the case of halts on tour, half the daily allowance ordinarily admissible under these rules may be drawn in addition to mileage allowance or actual expenses, as the case may be, on the day of arrival of the Government servant, at a place of halt and on the day of departure,",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 88-A — proviso 1",
+      "kind": "proviso",
+      "text": "provided that no daily allowance will be permissible in respect of a place of halt from which a Government servant departs on the same day on which he arrived at it or vice versa",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.20",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-88-A--proviso-1"
+      ],
+      "slide_id": "E35-S023",
+      "narration": "S R 88-A, proviso 1. provided that no daily allowance will be permissible in respect of a place of halt from which a Government servant departs on the same day on which he arrived at it or vice versa",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 88-B",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 88-B, printed p.20",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-88-B"
+      ],
+      "slide_id": "E35-S024",
+      "narration": "Source-status note. S R 88-B. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 89",
+      "kind": "text",
+      "text": "A Competent Authority may, by general or special order, permit any Government servant or class of Government servants to draw the actual cost of hiring a conveyance on a journey for which no travelling allowance is admissible under these rules.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.20",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-89-"
+      ],
+      "slide_id": "E35-S025",
+      "narration": "S R 89. A Competent Authority may, by general or special order, permit any Government servant or class of Government servants to draw the actual cost of hiring a conveyance on a journey for which no travelling allowance is admissible under these rules.",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "SR 89 — note 1",
+      "kind": "note",
+      "text": "Note-1: Reimbursement to Government servants of the cost of hiring conveyance on journeys within a radius of 8 kilometres, for which no travelling allowance is admissible under these rules, is regulated under the provisions of Delegation of Financial Powers Rules, 1978.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.20",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-89--note-1"
+      ],
+      "slide_id": "E35-S026",
+      "narration": "S R 89, note 1. Note-1: Reimbursement to Government servants of the cost of hiring conveyance on journeys within a radius of 8 kilometres, for which no travelling allowance is admissible under these rules, is regulated under the provisions of Delegation of Financial Powers Rules, 1978.",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 89 — note 2",
+      "kind": "note",
+      "text": "Note-2: Heads of Departments who have been declared as such with reference to Rule 2(10) of Supplementary Rules and Heads of Offices under them to whom the Delegation of Financial Powers Rules, 1978, do not apply will also exercise in this regard the same powers as in item No. 3 of the Annexure to Schedule V of the Delegation of Financial Powers Rules, as amended from time to time",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.20",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-89--note-2"
+      ],
+      "slide_id": "E35-S027",
+      "narration": "S R 89, note 2. Note-2: Heads of Departments who have been declared as such with reference to Rule 2(10) of Supplementary Rules and Heads of Offices under them to whom the Delegation of Financial Powers Rules, 1978, do not apply will also exercise in this regard the same powers as in item No. 3 of the Annexure to Schedule V of the Delegation of Financial Powers Rules, as amended from time to time",
+      "estimated_seconds": 33
+    },
+    {
+      "citation": "SR 90",
+      "kind": "text",
+      "text": "A Government servant travelling on duty within eight kilometers of his headquarters is entitled to recover the actual amounts which he may spend in payment of ferry and other tolls and fares for journeys by Railway or other public conveyance. Actual expenses of maintaining camp equipage during a halt at headquarters",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-90-"
+      ],
+      "slide_id": "E35-S028",
+      "narration": "S R 90. A Government servant travelling on duty within eight kilometers of his headquarters is entitled to recover the actual amounts which he may spend in payment of ferry and other tolls and fares for journeys by Railway or other public conveyance. Actual expenses of maintaining camp equipage during a halt at headquarters",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 91",
+      "kind": "text",
+      "text": "On the following conditions and any other conditions which it may think fit to impose, a competent authority may, by general or special order, permit any Government servant or class of Government servants to recover the actual cost of maintaining camp equipage during a halt at headquarters or within eight kilometers of headquarters or during the interval between the Government servant's departure from or arrival at headquarters and that of his camp equipage.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-91-"
+      ],
+      "slide_id": "E35-S029",
+      "narration": "S R 91. On the following conditions and any other conditions which it may think fit to impose, a competent authority may, by general or special order, permit any Government servant or class of Government servants to recover the actual cost of maintaining camp equipage during a halt at headquarters or within eight kilometers of headquarters or during the interval between the Government servant's departure from or arrival at headquarters and that of his camp equipage.",
+      "estimated_seconds": 34
+    },
+    {
+      "citation": "SR 91(a)",
+      "kind": "text",
+      "text": "The amount drawn, together with any amounts recovered under Rule 90, should not exceed the daily allowance of his grade",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-91-a"
+      ],
+      "slide_id": "E35-S030",
+      "narration": "S R 91(a). The amount drawn, together with any amounts recovered under Rule 90, should not exceed the daily allowance of his grade",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 91(b)",
+      "kind": "text",
+      "text": "The period of the halt or interval for which it is granted should not exceed ten days. An absence on duty from the halting place for less than three nights should not be treated as interrupting the halt or interval",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-91-b"
+      ],
+      "slide_id": "E35-S031",
+      "narration": "S R 91(b). The period of the halt or interval for which it is granted should not exceed ten days. An absence on duty from the halting place for less than three nights should not be treated as interrupting the halt or interval",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "SR 91(c)",
+      "kind": "text",
+      "text": "The Government servant must certify that he has maintained the whole or part of his camp equipage during the halt or interval and that the expense of maintenance has not been less that the amount drawn. In the case of a non-Gazetted or Class IV servant, the Head of Office must certify that such maintenance was necessary",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-91-c"
+      ],
+      "slide_id": "E35-S032",
+      "narration": "S R 91(c). The Government servant must certify that he has maintained the whole or part of his camp equipage during the halt or interval and that the expense of maintenance has not been less that the amount drawn. In the case of a non-Gazetted or Class IV servant, the Head of Office must certify that such maintenance was necessary",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "SR 92",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 92, printed p.21",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-92"
+      ],
+      "slide_id": "E35-S033",
+      "narration": "Source-status note. S R 92. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E35-A01",
+      "file": "audio/01.wav",
+      "text": "Source-status note. S R 83. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 84. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 85. The following provisions apply to Deputy/Assistant Superintendents and Inspectors of the Railway Mail Service, when they\n\nS R 85, continuation 2. travel on duty by Railway:-\n\nS R 85(a). For a journey by Railway, they are entitled to free conveyance and may draw in addition a single fare of the lowest class for one servant on their certifying that the fare was actually paid\n\nS R 85(b). Not printed\n\nS R 85(c). Fora journey by road combined with a journey by Railway they may draw mileage allowance irrespective of the distance travelled",
+      "slide_ids": [
+        "E35-S001",
+        "E35-S002",
+        "E35-S003",
+        "E35-S004",
+        "E35-S005",
+        "E35-S006",
+        "E35-S007"
+      ],
+      "status": "pending",
+      "character_count": 814
+    },
+    {
+      "clip_id": "E35-A02",
+      "file": "audio/02.wav",
+      "text": "S R 86. An Inspector of Post Offices may not exchange daily allowance for mileage allowance on journeys by road. When travelling by Railway, by sea or by river steamer, he may draw, in addition to his daily allowance, a single fare of the class to which his grade entitles him and a single fare of the lowest class for one servant, if actually paid. Daily allowance is, however, not admissible when an Inspector avails himself of board provided on a steamer, the cost of which is included in the cost of the fare\n\nS R 86-A. As a partial exception to Rule 86, an Inspector of Post Offices may, in cases where two stations are connected by Railway, as well as by public motor service, claim, in addition to his daily allowance, the actual fare paid to the motor company for himself and his servant subject to the condition that in no case should the motor fare exceed the Railway fare claimable under the preceding rule\n\nS R 87(a). Except as provided in Clauses (b) and (c) of this rule, a Government servant of the Survey of India Department may not exchange daily allowance for mileage allowance for a journey in the field",
+      "slide_ids": [
+        "E35-S008",
+        "E35-S009",
+        "E35-S010"
+      ],
+      "status": "pending",
+      "character_count": 1122
+    },
+    {
+      "clip_id": "E35-A03",
+      "file": "audio/03.wav",
+      "text": "S R 87(b). With the sanction in each case of the Surveyor General or Administrative Superintendent, a Government servant in the Survey of India Department may be granted the following concessions\n\nS R 87(b)(i). He may exchange his daily allowance for mileage allowance under Rule 76 for a journey in the field if he is required to travel by public or hired conveyance, or in a motor car/motor cycle owned by him or if he is employed on special duty\n\nS R 87(b)(ii). Whenever his actual traveling expenses for a journey to or from the field, or for any other journey, on which he has to travel with camp equipment, exceed the mileage allowance calculated for the journey under the ordinary rules, he may draw such actual expenses, in place of daily allowance. In calculating actual expenses he may include the cost of transporting, whether by public or hired conveyance or otherwise, both himself and such scale of servants, baggage and camp equipment as the President may prescribe;\n\nS R 87(b)(ii), proviso 1. provided that",
+      "slide_ids": [
+        "E35-S011",
+        "E35-S012",
+        "E35-S013",
+        "E35-S014"
+      ],
+      "status": "pending",
+      "character_count": 1022
+    },
+    {
+      "clip_id": "E35-A04",
+      "file": "audio/04.wav",
+      "text": "S R 87(b)(ii)(1). in applying this rule a journey must be treated as a whole, and a Government servant may not draw actual expenses for a part of a journey and mileage allowance for the remainder; and\n\nS R 87(b)(ii)(2). actual expenses may not be drawn under this rule for a journey in the field by road only unless the conditions of sub-clause (i) of this clause are fulfilled\n\nS R 87(b)(iii). Whenever, for such part of month as he spends in the field, the actual cost of carrying camp equipment and baggage on the scale prescribed under sub clause (ii) above exceeds half the amount of daily allowance admissible for the month, he may retain half of his daily allowance and exchange the other half for such actual cost\n\nS R 87(c). Actual expenses under Clause (b) of this rule must be drawn on a bill prepared in detail and countersigned by the sanctioning authority\n\nS R 88(a)(i). Except as provided in Clause (ii) of this rule a Government servant of the Geological Survey of India Department may not exchange daily allowance for mileage allowance for a journey in the field",
+      "slide_ids": [
+        "E35-S015",
+        "E35-S016",
+        "E35-S017",
+        "E35-S018",
+        "E35-S019"
+      ],
+      "status": "pending",
+      "character_count": 1079
+    },
+    {
+      "clip_id": "E35-A05",
+      "file": "audio/05.wav",
+      "text": "S R 88(a)(ii). With the sanction in each case of the Director of the Geological Survey, a Government servant of the Geological Survey of India Department, may be granted the concessions specified in sub-clauses (i), (ii) and (iii) of clause (b) of Rule 87 on the conditions prescribed in Clause (c) of that rule\n\nS R 88(b). The Director of the Geological Survey may permit, in any particular case on public grounds, a Government Servant of the Geological Survey of India Department, at the beginning or the end of a field season, to send a portion of his servants, baggage and camp equipment by the direct route to or from the field, when he himself travels by another route, in order to undertake an economic or engineering enquiry or inspection work on the way, and to recover the actual cost of transporting such servants, baggage and camp equipment not exceeding the scale permissible under Rule 87(b)(ii), in addition to travelling allowance admissible under the rules for the journey undertaken by himself",
+      "slide_ids": [
+        "E35-S020",
+        "E35-S021"
+      ],
+      "status": "pending",
+      "character_count": 1011
+    },
+    {
+      "clip_id": "E35-A06",
+      "file": "audio/06.wav",
+      "text": "S R 88-A. As a partial exception of Rules 87 and 88, in the case of halts on tour, half the daily allowance ordinarily admissible under these rules may be drawn in addition to mileage allowance or actual expenses, as the case may be, on the day of arrival of the Government servant, at a place of halt and on the day of departure,\n\nS R 88-A, proviso 1. provided that no daily allowance will be permissible in respect of a place of halt from which a Government servant departs on the same day on which he arrived at it or vice versa\n\nSource-status note. S R 88-B. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 89. A Competent Authority may, by general or special order, permit any Government servant or class of Government servants to draw the actual cost of hiring a conveyance on a journey for which no travelling allowance is admissible under these rules.",
+      "slide_ids": [
+        "E35-S022",
+        "E35-S023",
+        "E35-S024",
+        "E35-S025"
+      ],
+      "status": "pending",
+      "character_count": 917
+    },
+    {
+      "clip_id": "E35-A07",
+      "file": "audio/07.wav",
+      "text": "S R 89, note 1. Note-1: Reimbursement to Government servants of the cost of hiring conveyance on journeys within a radius of 8 kilometres, for which no travelling allowance is admissible under these rules, is regulated under the provisions of Delegation of Financial Powers Rules, 1978.\n\nS R 89, note 2. Note-2: Heads of Departments who have been declared as such with reference to Rule 2(10) of Supplementary Rules and Heads of Offices under them to whom the Delegation of Financial Powers Rules, 1978, do not apply will also exercise in this regard the same powers as in item No. 3 of the Annexure to Schedule V of the Delegation of Financial Powers Rules, as amended from time to time\n\nS R 90. A Government servant travelling on duty within eight kilometers of his headquarters is entitled to recover the actual amounts which he may spend in payment of ferry and other tolls and fares for journeys by Railway or other public conveyance. Actual expenses of maintaining camp equipage during a halt at headquarters",
+      "slide_ids": [
+        "E35-S026",
+        "E35-S027",
+        "E35-S028"
+      ],
+      "status": "pending",
+      "character_count": 1014
+    },
+    {
+      "clip_id": "E35-A08",
+      "file": "audio/08.wav",
+      "text": "S R 91. On the following conditions and any other conditions which it may think fit to impose, a competent authority may, by general or special order, permit any Government servant or class of Government servants to recover the actual cost of maintaining camp equipage during a halt at headquarters or within eight kilometers of headquarters or during the interval between the Government servant's departure from or arrival at headquarters and that of his camp equipage.\n\nS R 91(a). The amount drawn, together with any amounts recovered under Rule 90, should not exceed the daily allowance of his grade\n\nS R 91(b). The period of the halt or interval for which it is granted should not exceed ten days. An absence on duty from the halting place for less than three nights should not be treated as interrupting the halt or interval\n\nS R 91(c). The Government servant must certify that he has maintained the whole or part of his camp equipage during the halt or interval and that the expense of maintenance has not been less that the amount drawn. In the case of a non-Gazetted or Class IV servant, the Head of Office must certify that such maintenance was necessary",
+      "slide_ids": [
+        "E35-S029",
+        "E35-S030",
+        "E35-S031",
+        "E35-S032"
+      ],
+      "status": "pending",
+      "character_count": 1163
+    },
+    {
+      "clip_id": "E35-A09",
+      "file": "audio/09.wav",
+      "text": "Source-status note. S R 92. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E35-S033"
+      ],
+      "status": "pending",
+      "character_count": 132
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E35-Q1",
+      "type": "short_answer",
+      "citation": "SR 85",
+      "question": "What does SR 85 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The following provisions apply to Deputy/Assistant Superintendents and Inspectors of the Railway Mail Service, when they",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.18",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E35-Q2",
+      "type": "short_answer",
+      "citation": "SR 85(a)",
+      "question": "What does SR 85(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "For a journey by Railway, they are entitled to free conveyance and may draw in addition a single fare of the lowest class for one servant on their certifying that the fare was actually paid",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.18",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E35-Q3",
+      "type": "short_answer",
+      "citation": "SR 85(c)",
+      "question": "What does SR 85(c) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Fora journey by road combined with a journey by Railway they may draw mileage allowance irrespective of the distance travelled",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.18",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E35-Q4",
+      "type": "short_answer",
+      "citation": "SR 86",
+      "question": "What does SR 86 provide? Answer with the operative rule and any condition.",
+      "model_answer": "An Inspector of Post Offices may not exchange daily allowance for mileage allowance on journeys by road. When travelling by Railway, by sea or by river steamer, he may draw, in addition to his daily allowance, a single fare of the class to which his grade entitles him and a single fare of the lowest class for one servant, if actually paid. Daily allowance is, however, not admissible when an Inspector avails himself of board provided on a steamer, the cost of which is included in the cost of the fare",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E35-Q5",
+      "type": "short_answer",
+      "citation": "SR 86-A",
+      "question": "What does SR 86-A provide? Answer with the operative rule and any condition.",
+      "model_answer": "As a partial exception to Rule 86, an Inspector of Post Offices may, in cases where two stations are connected by Railway, as well as by public motor service, claim, in addition to his daily allowance, the actual fare paid to the motor company for himself and his servant subject to the condition that in no case should the motor fare exceed the Railway fare claimable under the preceding rule",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.19",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 9,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

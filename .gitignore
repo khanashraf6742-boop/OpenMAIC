@@ -108,3 +108,7 @@ render-service/.owner-bound-parent-*/
 
 # Local forced-child eval results
 eval/orchestration/results-child-failure/
+
+# Python course-builder caches
+__pycache__/
+*.py[cod]

@@ -1,0 +1,414 @@
+{
+  "episode_id": "E25",
+  "title": "FR 108-A–114: private-employment joining time and foreign service",
+  "objectives": "Apply FR 108-A’s pay cap and the conditions governing transfer to foreign service.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 13,
+  "audio_clip_count": 3,
+  "estimated_seconds": 266,
+  "narration_words": 599,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 13,
+  "inventory_segment_ids": [
+    "FR-108-A-",
+    "FR-109-",
+    "FR-110-a",
+    "FR-110-a-proviso-1",
+    "FR-110-b",
+    "FR-111-",
+    "FR-111-a",
+    "FR-111-b",
+    "FR-112-",
+    "FR-113-i",
+    "FR-113-i-cont-2",
+    "FR-113-ii",
+    "FR-114-"
+  ],
+  "slides": [
+    {
+      "citation": "FR 108-A",
+      "kind": "text",
+      "text": "A person in employment other than Government service or on leave granted from such employment, if in the interest of Government he is appointed to a post under the Central Government, may, at the discretion of that Government, be treated as on joining time while he prepares for and makes the journey to join the post under Government, and while he prepares for and makes the journey on reversion from the post under Government to return to his original employment. During such joining time he shall receive pay equal to the pay, or in the case of joining time immediately following leave granted from the private employment, to the leave salary, paid to him by his private employer prior to his appointment to Government service, or pay equal to the pay of the post in Government service, whichever is less",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-108-A-"
+      ],
+      "slide_id": "E25-S001",
+      "narration": "F R 108-A. A person in employment other than Government service or on leave granted from such employment, if in the interest of Government he is appointed to a post under the Central Government, may, at the discretion of that Government, be treated as on joining time while he prepares for and makes the journey to join the post under Government, and while he prepares for and makes the journey on reversion from the post under Government to return to his original employment. During such joining time he shall receive pay equal to the pay, or in the case of joining time immediately following leave granted from the private employment, to the leave salary, paid to him by his private employer prior to his appointment to Government service, or pay equal to the pay of the post in Government service, whichever is less",
+      "estimated_seconds": 64
+    },
+    {
+      "citation": "FR 109",
+      "kind": "text",
+      "text": "The rules in this chapter apply to those Government servants only who are transferred to foreign service after these rules come into force. Government servants transferred previously will remain subject to the rules in force at the time of transfer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-109-"
+      ],
+      "slide_id": "E25-S002",
+      "narration": "F R 109. The rules in this chapter apply to those Government servants only who are transferred to foreign service after these rules come into force. Government servants transferred previously will remain subject to the rules in force at the time of transfer",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 110(a)",
+      "kind": "text",
+      "text": "No Government servant may be transferred to foreign service against his will",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-110-a"
+      ],
+      "slide_id": "E25-S003",
+      "narration": "F R 110(a). No Government servant may be transferred to foreign service against his will",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 110(a) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that this sub-rule shall not apply to the transfer of a Government servant to the service of a body, incorporated or not, which is wholly or substantially owned or controlled by the Government.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-110-a-proviso-1"
+      ],
+      "slide_id": "E25-S004",
+      "narration": "F R 110(a), proviso 1. Provided that this sub-rule shall not apply to the transfer of a Government servant to the service of a body, incorporated or not, which is wholly or substantially owned or controlled by the Government.",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "FR 110(b)",
+      "kind": "text",
+      "text": "Transfer to foreign service outside India and in India may be sanctioned by the Central Government subject to any restrictions, which it may deem tit to impose by general or special order",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-110-b"
+      ],
+      "slide_id": "E25-S005",
+      "narration": "F R 110(b). Transfer to foreign service outside India and in India may be sanctioned by the Central Government subject to any restrictions, which it may deem tit to impose by general or special order",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 111",
+      "kind": "text",
+      "text": "A transfer to foreign service is not admissible unless",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-111-"
+      ],
+      "slide_id": "E25-S006",
+      "narration": "F R 111. A transfer to foreign service is not admissible unless",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 111(a)",
+      "kind": "text",
+      "text": "the duties to be performed after the transfer are such as should, for public reasons, be rendered by a Government servant; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-111-a"
+      ],
+      "slide_id": "E25-S007",
+      "narration": "F R 111(a). the duties to be performed after the transfer are such as should, for public reasons, be rendered by a Government servant; and",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 111(b)",
+      "kind": "text",
+      "text": "the Government servant transferred holds at the time of transfer, a post paid from General Revenues, or holds a lien on a permanent post, or would hold a lien on such a post had his lien not been suspended",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-111-b"
+      ],
+      "slide_id": "E25-S008",
+      "narration": "F R 111(b). the Government servant transferred holds at the time of transfer, a post paid from General Revenues, or holds a lien on a permanent post, or would hold a lien on such a post had his lien not been suspended",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 112",
+      "kind": "text",
+      "text": "If a Government servant is transferred to foreign service whi1e on leave, he ceases, from the date of such transfer, to be on leave and to draw leave salary",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-112-"
+      ],
+      "slide_id": "E25-S009",
+      "narration": "F R 112. If a Government servant is transferred to foreign service whi1e on leave, he ceases, from the date of such transfer, to be on leave and to draw leave salary",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 113(i)",
+      "kind": "text",
+      "text": "A Government servant transferred to foreign service shall remain in the cadre or cadres in which he was included in a substantive or officiating",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-113-i"
+      ],
+      "slide_id": "E25-S010",
+      "narration": "F R 113(i). A Government servant transferred to foreign service shall remain in the cadre or cadres in which he was included in a substantive or officiating",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 113(i) — continuation 2",
+      "kind": "text",
+      "text": "capacity immediately before his transfer and may be given subject to the conditions prescribed under the second proviso to Rule 30 now FR 22 (II) such substantive or officiating promotion in those cadres as the authority competent to order promotion may decide. In giving promotion, such authority shall also take into account the nature of the work performed in foreign service.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-113-i-cont-2"
+      ],
+      "slide_id": "E25-S011",
+      "narration": "F R 113(i), continuation 2. capacity immediately before his transfer and may be given subject to the conditions prescribed under the second proviso to Rule 30 now FR 22 (II) such substantive or officiating promotion in those cadres as the authority competent to order promotion may decide. In giving promotion, such authority shall also take into account the nature of the work performed in foreign service.",
+      "estimated_seconds": 29
+    },
+    {
+      "citation": "FR 113(ii)",
+      "kind": "text",
+      "text": "Nothing in this rule shall prevent a member of a Subordinate service from receiving such other promotion in Government service as the authority, who would have been competent to grant the promotion had he remained in Government service, may decide",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-113-ii"
+      ],
+      "slide_id": "E25-S012",
+      "narration": "F R 113(ii). Nothing in this rule shall prevent a member of a Subordinate service from receiving such other promotion in Government service as the authority, who would have been competent to grant the promotion had he remained in Government service, may decide",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 114",
+      "kind": "text",
+      "text": "A Government servant in foreign service will draw pay from the foreign employer from the date on which he relinquishes charge of his post in Government service. Subject to any restrictions which the President may by general order impose, the amount of his pay, the amount of joining time admissible to him and his pay during such joining time will be fixed by the authority sanctioning the transfer in consultation with the foreign employer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.43",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-114-"
+      ],
+      "slide_id": "E25-S013",
+      "narration": "F R 114. A Government servant in foreign service will draw pay from the foreign employer from the date on which he relinquishes charge of his post in Government service. Subject to any restrictions which the President may by general order impose, the amount of his pay, the amount of joining time admissible to him and his pay during such joining time will be fixed by the authority sanctioning the transfer in consultation with the foreign employer",
+      "estimated_seconds": 34
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E25-A01",
+      "file": "audio/01.wav",
+      "text": "F R 108-A. A person in employment other than Government service or on leave granted from such employment, if in the interest of Government he is appointed to a post under the Central Government, may, at the discretion of that Government, be treated as on joining time while he prepares for and makes the journey to join the post under Government, and while he prepares for and makes the journey on reversion from the post under Government to return to his original employment. During such joining time he shall receive pay equal to the pay, or in the case of joining time immediately following leave granted from the private employment, to the leave salary, paid to him by his private employer prior to his appointment to Government service, or pay equal to the pay of the post in Government service, whichever is less\n\nF R 109. The rules in this chapter apply to those Government servants only who are transferred to foreign service after these rules come into force. Government servants transferred previously will remain subject to the rules in force at the time of transfer\n\nF R 110(a). No Government servant may be transferred to foreign service against his will",
+      "slide_ids": [
+        "E25-S001",
+        "E25-S002",
+        "E25-S003"
+      ],
+      "status": "pending",
+      "character_count": 1167
+    },
+    {
+      "clip_id": "E25-A02",
+      "file": "audio/02.wav",
+      "text": "F R 110(a), proviso 1. Provided that this sub-rule shall not apply to the transfer of a Government servant to the service of a body, incorporated or not, which is wholly or substantially owned or controlled by the Government.\n\nF R 110(b). Transfer to foreign service outside India and in India may be sanctioned by the Central Government subject to any restrictions, which it may deem tit to impose by general or special order\n\nF R 111. A transfer to foreign service is not admissible unless\n\nF R 111(a). the duties to be performed after the transfer are such as should, for public reasons, be rendered by a Government servant; and\n\nF R 111(b). the Government servant transferred holds at the time of transfer, a post paid from General Revenues, or holds a lien on a permanent post, or would hold a lien on such a post had his lien not been suspended\n\nF R 112. If a Government servant is transferred to foreign service whi1e on leave, he ceases, from the date of such transfer, to be on leave and to draw leave salary\n\nF R 113(i). A Government servant transferred to foreign service shall remain in the cadre or cadres in which he was included in a substantive or officiating",
+      "slide_ids": [
+        "E25-S004",
+        "E25-S005",
+        "E25-S006",
+        "E25-S007",
+        "E25-S008",
+        "E25-S009",
+        "E25-S010"
+      ],
+      "status": "pending",
+      "character_count": 1175
+    },
+    {
+      "clip_id": "E25-A03",
+      "file": "audio/03.wav",
+      "text": "F R 113(i), continuation 2. capacity immediately before his transfer and may be given subject to the conditions prescribed under the second proviso to Rule 30 now FR 22 (II) such substantive or officiating promotion in those cadres as the authority competent to order promotion may decide. In giving promotion, such authority shall also take into account the nature of the work performed in foreign service.\n\nF R 113(ii). Nothing in this rule shall prevent a member of a Subordinate service from receiving such other promotion in Government service as the authority, who would have been competent to grant the promotion had he remained in Government service, may decide\n\nF R 114. A Government servant in foreign service will draw pay from the foreign employer from the date on which he relinquishes charge of his post in Government service. Subject to any restrictions which the President may by general order impose, the amount of his pay, the amount of joining time admissible to him and his pay during such joining time will be fixed by the authority sanctioning the transfer in consultation with the foreign employer",
+      "slide_ids": [
+        "E25-S011",
+        "E25-S012",
+        "E25-S013"
+      ],
+      "status": "pending",
+      "character_count": 1120
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E25-Q1",
+      "type": "short_answer",
+      "citation": "FR 109",
+      "question": "What does FR 109 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The rules in this chapter apply to those Government servants only who are transferred to foreign service after these rules come into force. Government servants transferred previously will remain subject to the rules in force at the time of transfer",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E25-Q2",
+      "type": "short_answer",
+      "citation": "FR 110(a)",
+      "question": "What does FR 110(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "No Government servant may be transferred to foreign service against his will",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E25-Q3",
+      "type": "short_answer",
+      "citation": "FR 110(a) — proviso 1",
+      "question": "What does FR 110(a) — proviso 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Provided that this sub-rule shall not apply to the transfer of a Government servant to the service of a body, incorporated or not, which is wholly or substantially owned or controlled by the Government.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E25-Q4",
+      "type": "short_answer",
+      "citation": "FR 110(b)",
+      "question": "What does FR 110(b) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Transfer to foreign service outside India and in India may be sanctioned by the Central Government subject to any restrictions, which it may deem tit to impose by general or special order",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E25-Q5",
+      "type": "short_answer",
+      "citation": "FR 111(a)",
+      "question": "What does FR 111(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "the duties to be performed after the transfer are such as should, for public reasons, be rendered by a Government servant; and",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.42",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 3,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

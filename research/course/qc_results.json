@@ -1,0 +1,369 @@
+{
+  "status": "pass",
+  "passed": 66,
+  "total": 66,
+  "metrics": {
+    "rules": 558,
+    "rules_by_family": {
+      "FR": 147,
+      "SR": 411
+    },
+    "rules_by_status": {
+      "active": 299,
+      "deleted": 74,
+      "not_printed": 179,
+      "cancelled": 5,
+      "omitted": 1
+    },
+    "base_segments": 1677,
+    "overlay_segments": 79,
+    "unique_segment_ids": 1756,
+    "active_rules_checked_for_text_retention": 299,
+    "text_retention_failures": [],
+    "faq_entries": 43,
+    "episodes": 52,
+    "episode_failures": [],
+    "slides": 1771,
+    "unique_slide_ids": 1771,
+    "knowledge_checks": 239,
+    "narration_words": 60029,
+    "estimated_seconds": 26898,
+    "estimated_hours": 7.47,
+    "actual_audio_files": 0,
+    "valid_wav_files": 0,
+    "actual_video_files": 0,
+    "coverage_rows": 558
+  },
+  "checks": [
+    {
+      "check": "file:clause_inventory.json",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "file:clause_ledger.csv",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "file:coverage_matrix.csv",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "file:coverage_matrix.md",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "file:inventory_stats.json",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "file:episode_plan.json",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "file:course_manifest.json",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "file:production_stats.json",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "file:sources/SOURCE_REGISTER.md",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "file:COURSE_FAQ.md",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "file:course_faq.json",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inventory:558 rules",
+      "status": "pass",
+      "detail": "558"
+    },
+    {
+      "check": "inventory:147 FR",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inventory:411 SR",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inventory:unique rule IDs",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inventory:unique segment IDs",
+      "status": "pass",
+      "detail": "0 duplicates"
+    },
+    {
+      "check": "inventory:79 official/status overlays",
+      "status": "pass",
+      "detail": "79"
+    },
+    {
+      "check": "inventory:known status totals",
+      "status": "pass",
+      "detail": "Counter({'active': 299, 'not_printed': 179, 'deleted': 74, 'cancelled': 5, 'omitted': 1})"
+    },
+    {
+      "check": "inventory:every rule has a segment",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inventory:base segment rule references",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inventory:required segment fields",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inventory:source references resolve",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "inventory:source locators present",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "inventory:printed page metadata",
+      "status": "pass",
+      "detail": "{\"FR 1\": 1, \"FR 45-A\": 17, \"SR 116-A\": 28, \"SR 317-B-11\": 55}"
+    },
+    {
+      "check": "inventory:active-rule source token retention",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "citation:FR 45-A licence-fee hierarchy",
+      "status": "pass",
+      "detail": "FR 45-A(III)(b)(i)"
+    },
+    {
+      "check": "citation:FR 45-A Item 8 explanation",
+      "status": "pass",
+      "detail": "FR 45-A(IV)(c)(iii)(8)(a)"
+    },
+    {
+      "check": "citation:FR 45-B requisitioned residence",
+      "status": "pass",
+      "detail": "FR 45-B(III)(a)(ii)"
+    },
+    {
+      "check": "citation:FR 56 Note 6 conditions",
+      "status": "pass",
+      "detail": "FR 56 — Note 6(a)"
+    },
+    {
+      "check": "citation:FR 56 Note 6 conditions",
+      "status": "pass",
+      "detail": "FR 56 — Note 6(b)"
+    },
+    {
+      "check": "citation:FR 56 Note 6 conditions",
+      "status": "pass",
+      "detail": "FR 56 — Note 6(c)"
+    },
+    {
+      "check": "citation:FR 56 shorter notice",
+      "status": "pass",
+      "detail": "FR 56(k)(1-A)(b)"
+    },
+    {
+      "check": "citation:FR 56 withdrawal",
+      "status": "pass",
+      "detail": "FR 56(k)(2)"
+    },
+    {
+      "check": "citation:SR 116 air journey",
+      "status": "pass",
+      "detail": "SR 116(a)(I-A)(ii)"
+    },
+    {
+      "check": "citation:SR 116 family explanation",
+      "status": "pass",
+      "detail": "SR 116(a)(II)(b)(iii)"
+    },
+    {
+      "check": "citation:SR 317-B-8A second Roman list",
+      "status": "pass",
+      "detail": "SR 317-B-8A(ii)(c)"
+    },
+    {
+      "check": "citation:SR 317-B-11 reconstructed table",
+      "status": "pass",
+      "detail": "SR 317-B-11(2) — table item (xiii)"
+    },
+    {
+      "check": "citation:FR 54 missing source item (a)",
+      "status": "pass",
+      "detail": "FR 54(5) — proviso 1 — source item (b)"
+    },
+    {
+      "check": "citation:known malformed paths absent",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "warning:FR 56 OCR withdrawal defect",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "warning:SR 317-B-5 obsolete table",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "warning:SR 317-B-11 flattened table",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "warning:SR 116 missing Note 3 text",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "warning:FR 54 missing item (a)",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "faq:43 sourced course explanations",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "faq:unique IDs",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "faq:citations and sources present",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "faq:working-corpus citations resolve",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "faq:not represented as official",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "course:52 episodes",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "faq:episode references resolve",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "course:manifest episode plan matches",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "course:authority warning",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "course:all episode packages valid",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "course:unique slide IDs",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "course:every inventory item assigned once",
+      "status": "pass",
+      "detail": "assigned=1756, inventory=1756"
+    },
+    {
+      "check": "course:manifest totals",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "course:pending media status explicit",
+      "status": "pass",
+      "detail": "{\"episodes\": 52, \"slides\": 1771, \"required_audio_clips\": 348, \"narration_words\": 60029, \"estimated_hours\": 7.47, \"knowledge_checks\": 239, \"generated_audio_clips\": 0, \"rendered_videos\": 0, \"status\": \"text_packages_complete_audio_video_pending\"}"
+    },
+    {
+      "check": "production:reported audio matches disk",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "production:reported video matches disk",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "coverage:558 rule rows",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "coverage:all rows covered",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "coverage:rule IDs match inventory",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "coverage:episode references resolve",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "check": "ledger:every segment has a row",
+      "status": "pass",
+      "detail": "rows=1756 items=1756"
+    },
+    {
+      "check": "course:no unfinished placeholders",
+      "status": "pass",
+      "detail": ""
+    }
+  ]
+}

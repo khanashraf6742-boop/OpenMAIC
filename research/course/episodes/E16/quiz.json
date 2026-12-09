@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E16-Q1",
+    "type": "short_answer",
+    "citation": "FR 49",
+    "question": "What does FR 49 provide? Answer with the operative rule and any condition.",
+    "model_answer": "The Central Government may appoint a Government servant already holding a post in a substantive or ofticiating capacity to officiate, as a temporary measure, in one or more of other independent posts at one' time under the Government. In such cases, his pay is regulated as follows:-",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.28",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E16-Q2",
+    "type": "short_answer",
+    "citation": "FR 49(i)",
+    "question": "What does FR 49(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "where a Government servant is formally appointed to hold full charge of",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.28",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E16-Q3",
+    "type": "short_answer",
+    "citation": "FR 49(i) — continuation 2",
+    "question": "What does FR 49(i) — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "the duties of a higher post in the same office as his own and in the same cadre/line of promotion, in addition to his ordinary duties, he shall be allowed the pay admissible to him,",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.28",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E16-Q4",
+    "type": "short_answer",
+    "citation": "FR 49(i) — continuation 3",
+    "question": "What does FR 49(i) — continuation 3 provide? Answer with the operative rule and any condition.",
+    "model_answer": "if he is appointed to ofticiate in the higher post, unless the Competent Authority reduces his officiating pay under Rule 35; but no additional pay shall, however, be allowed for performing the duties of a lower post;",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.28",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E16-Q5",
+    "type": "short_answer",
+    "citation": "FR 49(ii)",
+    "question": "What does FR 49(ii) provide? Answer with the operative rule and any condition.",
+    "model_answer": "where a Government servant is formally appointed to hold dual charges of two posts in the same cadre in the same office carrying identical scales of pay, no additional pay shall be admissible irrespective of the period of dual charge",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.28",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

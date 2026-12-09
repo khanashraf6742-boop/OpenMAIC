@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E42-Q1",
+    "type": "short_answer",
+    "citation": "SR 166",
+    "question": "What does SR 166 provide? Answer with the operative rule and any condition.",
+    "model_answer": "The provision by Government of special Railway accommodation for the exclusive use of particular Government servants requires the sanction of the President",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.37",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E42-Q2",
+    "type": "short_answer",
+    "citation": "SR 175",
+    "question": "What does SR 175 provide? Answer with the operative rule and any condition.",
+    "model_answer": "The travelling allowance admissible to a Government servant who makes a journey by Railway in accommodation reserved by requisition is prescribed in sub-section (iv) of Section IX and elsewhere in these rules",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.37",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E42-Q3",
+    "type": "short_answer",
+    "citation": "SR 177",
+    "question": "What does SR 177 provide? Answer with the operative rule and any condition.",
+    "model_answer": "When a Government servant in receipt of permanent travelling allowance uses a free pass on a Railway within his sphere of duty, he must deduct from his permanent travelling allowance for the month the amount of the Railway fares which he would have paid if he had not traveled on a pass",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.38",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E42-Q4",
+    "type": "short_answer",
+    "citation": "SR 178",
+    "question": "What does SR 178 provide? Answer with the operative rule and any condition.",
+    "model_answer": "When a Government servant is permitted to travel by Railway in a higher class on payment of a lower fare, his mileage allowance must be reduced by the amount by which the fare of the class in which he travels exceeds the fare actually paid",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.38",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E42-Q5",
+    "type": "short_answer",
+    "citation": "SR 179",
+    "question": "What does SR 179 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Except as provided in Rule 84, a Government servant travelling with a free pass on an un-opened line of Railway is entitled to the travelling allowance prescribed in rule 182 as limited by Rule 184",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.38",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

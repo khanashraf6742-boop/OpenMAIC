@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E31-Q1",
+    "type": "short_answer",
+    "citation": "SR 21",
+    "question": "What does SR 21 provide? Answer with the operative rule and any condition.",
+    "model_answer": "The following are the different kinds of travelling allowances which may be drawn in different circumstances by Government Servant:-",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E31-Q2",
+    "type": "short_answer",
+    "citation": "SR 22",
+    "question": "What does SR 22 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A permanent monthly travelling allowance may be granted by a competent authority to any Government servant whose duties require him to travel extensively. Such an allowance is granted in lieu of all other forms of travelling allowance for journeys within the Government servant's sphere of duty and is drawn all the year round, whether the Government servant is absent from his headquarters or not",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E31-Q3",
+    "type": "short_answer",
+    "citation": "SR 23",
+    "question": "What does SR 23 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A permanent travelling allowance may not be drawn during leave, temporary transfer, or joining time or, unless in any case it be otherwise expressly provided in these rules during any period for which travelling allowance of any other kind is drawn",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.9",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E31-Q4",
+    "type": "short_answer",
+    "citation": "SR 24",
+    "question": "What does SR 24 provide? Answer with the operative rule and any condition.",
+    "model_answer": "When a Government servant holds, either substantively or in an officiating capacity, two or more posts to each of which a permanent travelling allowance is attached, he may be granted such permanent travelling allowance, not exceeding the total of all the allowances, as a competent authority may consider to be necessary in order to cover the travelling expenses which he has to incur",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.9",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E31-Q5",
+    "type": "short_answer",
+    "citation": "SR 25",
+    "question": "What does SR 25 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A competent authority may grant, on such conditions as it thinks fit to impose, a monthly conveyance or horse allowance to any Government servant who is required to travel extensively at or within a short distance from his headquarters under conditions which do not render him eligible for daily allowance",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.9",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

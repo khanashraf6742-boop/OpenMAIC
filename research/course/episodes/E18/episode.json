@@ -1,0 +1,422 @@
+{
+  "episode_id": "E18",
+  "title": "FR 53: subsistence during suspension",
+  "objectives": "Calculate the subsistence basis and apply the three-month variation and representation rules.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 13,
+  "audio_clip_count": 4,
+  "estimated_seconds": 272,
+  "narration_words": 607,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 12,
+  "inventory_segment_ids": [
+    "FR-53-1",
+    "FR-53-1-i",
+    "FR-53-1-ii",
+    "FR-53-1-ii-a",
+    "FR-53-1-ii-a-proviso-1",
+    "FR-53-1-ii-a-i",
+    "FR-53-1-ii-a-ii",
+    "FR-53-1-ii-a-ii-cont-2",
+    "FR-53-1-ii-a-iii",
+    "FR-53-1-ii-b",
+    "FR-53-2",
+    "FR-53-2-proviso-1"
+  ],
+  "slides": [
+    {
+      "citation": "FR 53(1)",
+      "kind": "text",
+      "text": "A Government servant under suspension or deemed to have been placed under suspension by an order of the appointing authority shall be entitled to the following payments, namely",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-1"
+      ],
+      "slide_id": "E18-S001",
+      "narration": "F R 53(1). A Government servant under suspension or deemed to have been placed under suspension by an order of the appointing authority shall be entitled to the following payments, namely",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 53(1)(i)",
+      "kind": "text",
+      "text": "in the case of a Commissioned Officer of the Indian Medical Department or a Warrant Officer in Civil employ who is liable to revert to Military duty, the pay and allowances to which he would have been entitled had he been suspended while in military employment;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-1-i"
+      ],
+      "slide_id": "E18-S002",
+      "narration": "F R 53(1)(i). in the case of a Commissioned Officer of the Indian Medical Department or a Warrant Officer in Civil employ who is liable to revert to Military duty, the pay and allowances to which he would have been entitled had he been suspended while in military employment;",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "FR 53(1)(ii)",
+      "kind": "text",
+      "text": "in the case of any other Government servant",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-1-ii"
+      ],
+      "slide_id": "E18-S003",
+      "narration": "F R 53(1)(ii). in the case of any other Government servant",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 53(1)(ii)(a)",
+      "kind": "text",
+      "text": "a subsistence allowance at an amount equal to the leave salary which the Government servant would have drawn, if he had been on leave on half average payor on half-pay and in addition, dearness allowance, if admissible on the basis of such leave salary",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-1-ii-a"
+      ],
+      "slide_id": "E18-S004",
+      "narration": "F R 53(1)(ii)(a). a subsistence allowance at an amount equal to the leave salary which the Government servant would have drawn, if he had been on leave on half average payor on half-pay and in addition, dearness allowance, if admissible on the basis of such leave salary",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 53(1)(ii)(a) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that where the period of suspension exceeds three months, the authority which made or is deemed to have made the order of suspension shall be competent to vary the amount of subsistence allowance for any period subsequent to the period of the tirst three months asfollows:",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-1-ii-a-proviso-1"
+      ],
+      "slide_id": "E18-S005",
+      "narration": "F R 53(1)(ii)(a), proviso 1. Provided that where the period of suspension exceeds three months, the authority which made or is deemed to have made the order of suspension shall be competent to vary the amount of subsistence allowance for any period subsequent to the period of the tirst three months asfollows:",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "FR 53(1)(ii)(a)(i)",
+      "kind": "text",
+      "text": "the amount of subsistence allowance may be increased by a suitable amount, not exceeding 50 per cent of the subsistence allowance admissible during the period of the first three months, if, in the opinion of the said authority, the period of suspension has been prolonged for reasons to be recorded in writing, not directly attributable to the Government servant;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-1-ii-a-i"
+      ],
+      "slide_id": "E18-S006",
+      "narration": "F R 53(1)(ii)(a)(i). the amount of subsistence allowance may be increased by a suitable amount, not exceeding 50 per cent of the subsistence allowance admissible during the period of the first three months, if, in the opinion of the said authority, the period of suspension has been prolonged for reasons to be recorded in writing, not directly attributable to the Government servant;",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "FR 53(1)(ii)(a)(ii)",
+      "kind": "text",
+      "text": "the amount of subsistence allowance, may be reduced by a suitable",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-1-ii-a-ii"
+      ],
+      "slide_id": "E18-S007",
+      "narration": "F R 53(1)(ii)(a)(ii). the amount of subsistence allowance, may be reduced by a suitable",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 53(1)(ii)(a)(ii) — continuation 2",
+      "kind": "text",
+      "text": "amount, not exceeding 50 per cent of the subsistence allowance admissible during the period of the first three months, if, in the opinion of the said authority, the period of suspension has been prolonged due to reasons, to be recorded in writing, directly attributable to the Government servant;",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-1-ii-a-ii-cont-2"
+      ],
+      "slide_id": "E18-S008",
+      "narration": "F R 53(1)(ii)(a)(ii), continuation 2. amount, not exceeding 50 per cent of the subsistence allowance admissible during the period of the first three months, if, in the opinion of the said authority, the period of suspension has been prolonged due to reasons, to be recorded in writing, directly attributable to the Government servant;",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 53(1)(ii)(a)(iii)",
+      "kind": "text",
+      "text": "the rate of dearness allowance will be based on the increased or, as the case may be, the decreased amount of subsistence allowance admissible under sub-clauses (i) and (ii) above",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-1-ii-a-iii"
+      ],
+      "slide_id": "E18-S009",
+      "narration": "F R 53(1)(ii)(a)(iii). the rate of dearness allowance will be based on the increased or, as the case may be, the decreased amount of subsistence allowance admissible under sub-clauses (i) and (ii) above",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 53(1)(ii)(b)",
+      "kind": "text",
+      "text": "Any other compensatory allowances admissible from time to time on the basis of pay of which the Government servant was in receipt on the date of suspension subject to the fulfilment of other conditions laid down for the drawal of such allowances",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-1-ii-b"
+      ],
+      "slide_id": "E18-S010",
+      "narration": "F R 53(1)(ii)(b). Any other compensatory allowances admissible from time to time on the basis of pay of which the Government servant was in receipt on the date of suspension subject to the fulfilment of other conditions laid down for the drawal of such allowances",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 53(2)",
+      "kind": "text",
+      "text": "No payment under sub-rule (1) shall be made unless the Government servant furnishes a certificate that he is not engaged in any other employment, business, profession or vocation",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-2"
+      ],
+      "slide_id": "E18-S011",
+      "narration": "F R 53(2). No payment under sub-rule (1) shall be made unless the Government servant furnishes a certificate that he is not engaged in any other employment, business, profession or vocation",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 53(2) — proviso 1 — part 1/2",
+      "kind": "proviso",
+      "text": "Provided that in the case of a Government servant dismissed, removed or compulsorily retired from service, who is deemed to have been placed or to continue to be under suspension from the date of such dismissal or removal or compulsory retirement, under sub-rule (3) or sub-rule (4) of Rule 12 of the Central Civil Services (Classification, Control and Appeal) Rules, 1957, and who fails to produce such a certificate for any period or periods during which he is deemed to be placed or to continue to be under suspension, he shall be entitled to the subsistence allowance and other allowances equal to the amount by which his earnings during such period or periods, as the case may be, fall short of the amount of subsistence allowance and other allowances that would otherwise be admissible to him; where the subsistence allowance and other allowances admissible to him are equal to or less than",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-2-proviso-1"
+      ],
+      "slide_id": "E18-S012",
+      "narration": "F R 53(2), proviso 1, part 1/2. Provided that in the case of a Government servant dismissed, removed or compulsorily retired from service, who is deemed to have been placed or to continue to be under suspension from the date of such dismissal or removal or compulsory retirement, under sub-rule (3) or sub-rule (4) of Rule 12 of the Central Civil Services (Classification, Control and Appeal) Rules, 1957, and who fails to produce such a certificate for any period or periods during which he is deemed to be placed or to continue to be under suspension, he shall be entitled to the subsistence allowance and other allowances equal to the amount by which his earnings during such period or periods, as the case may be, fall short of the amount of subsistence allowance and other allowances that would otherwise be admissible to him; where the subsistence allowance and other allowances admissible to him are equal to or less than",
+      "estimated_seconds": 71
+    },
+    {
+      "citation": "FR 53(2) — proviso 1 — part 2/2",
+      "kind": "proviso",
+      "text": "the amount earned by him, nothing in this proviso shall apply to him",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-53-2-proviso-1"
+      ],
+      "slide_id": "E18-S013",
+      "narration": "F R 53(2), proviso 1, part 2/2. the amount earned by him, nothing in this proviso shall apply to him",
+      "estimated_seconds": 9
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E18-A01",
+      "file": "audio/01.wav",
+      "text": "F R 53(1). A Government servant under suspension or deemed to have been placed under suspension by an order of the appointing authority shall be entitled to the following payments, namely\n\nF R 53(1)(i). in the case of a Commissioned Officer of the Indian Medical Department or a Warrant Officer in Civil employ who is liable to revert to Military duty, the pay and allowances to which he would have been entitled had he been suspended while in military employment;\n\nF R 53(1)(ii). in the case of any other Government servant\n\nF R 53(1)(ii)(a). a subsistence allowance at an amount equal to the leave salary which the Government servant would have drawn, if he had been on leave on half average payor on half-pay and in addition, dearness allowance, if admissible on the basis of such leave salary\n\nF R 53(1)(ii)(a), proviso 1. Provided that where the period of suspension exceeds three months, the authority which made or is deemed to have made the order of suspension shall be competent to vary the amount of subsistence allowance for any period subsequent to the period of the tirst three months asfollows:",
+      "slide_ids": [
+        "E18-S001",
+        "E18-S002",
+        "E18-S003",
+        "E18-S004",
+        "E18-S005"
+      ],
+      "status": "pending",
+      "character_count": 1108
+    },
+    {
+      "clip_id": "E18-A02",
+      "file": "audio/02.wav",
+      "text": "F R 53(1)(ii)(a)(i). the amount of subsistence allowance may be increased by a suitable amount, not exceeding 50 per cent of the subsistence allowance admissible during the period of the first three months, if, in the opinion of the said authority, the period of suspension has been prolonged for reasons to be recorded in writing, not directly attributable to the Government servant;\n\nF R 53(1)(ii)(a)(ii). the amount of subsistence allowance, may be reduced by a suitable\n\nF R 53(1)(ii)(a)(ii), continuation 2. amount, not exceeding 50 per cent of the subsistence allowance admissible during the period of the first three months, if, in the opinion of the said authority, the period of suspension has been prolonged due to reasons, to be recorded in writing, directly attributable to the Government servant;\n\nF R 53(1)(ii)(a)(iii). the rate of dearness allowance will be based on the increased or, as the case may be, the decreased amount of subsistence allowance admissible under sub-clauses (i) and (ii) above",
+      "slide_ids": [
+        "E18-S006",
+        "E18-S007",
+        "E18-S008",
+        "E18-S009"
+      ],
+      "status": "pending",
+      "character_count": 1013
+    },
+    {
+      "clip_id": "E18-A03",
+      "file": "audio/03.wav",
+      "text": "F R 53(1)(ii)(b). Any other compensatory allowances admissible from time to time on the basis of pay of which the Government servant was in receipt on the date of suspension subject to the fulfilment of other conditions laid down for the drawal of such allowances\n\nF R 53(2). No payment under sub-rule (1) shall be made unless the Government servant furnishes a certificate that he is not engaged in any other employment, business, profession or vocation",
+      "slide_ids": [
+        "E18-S010",
+        "E18-S011"
+      ],
+      "status": "pending",
+      "character_count": 454
+    },
+    {
+      "clip_id": "E18-A04",
+      "file": "audio/04.wav",
+      "text": "F R 53(2), proviso 1, part 1/2. Provided that in the case of a Government servant dismissed, removed or compulsorily retired from service, who is deemed to have been placed or to continue to be under suspension from the date of such dismissal or removal or compulsory retirement, under sub-rule (3) or sub-rule (4) of Rule 12 of the Central Civil Services (Classification, Control and Appeal) Rules, 1957, and who fails to produce such a certificate for any period or periods during which he is deemed to be placed or to continue to be under suspension, he shall be entitled to the subsistence allowance and other allowances equal to the amount by which his earnings during such period or periods, as the case may be, fall short of the amount of subsistence allowance and other allowances that would otherwise be admissible to him; where the subsistence allowance and other allowances admissible to him are equal to or less than\n\nF R 53(2), proviso 1, part 2/2. the amount earned by him, nothing in this proviso shall apply to him",
+      "slide_ids": [
+        "E18-S012",
+        "E18-S013"
+      ],
+      "status": "pending",
+      "character_count": 1030
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E18-Q1",
+      "type": "short_answer",
+      "citation": "FR 53(1)",
+      "question": "What does FR 53(1) provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant under suspension or deemed to have been placed under suspension by an order of the appointing authority shall be entitled to the following payments, namely",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E18-Q2",
+      "type": "short_answer",
+      "citation": "FR 53(1)(i)",
+      "question": "What does FR 53(1)(i) provide? Answer with the operative rule and any condition.",
+      "model_answer": "in the case of a Commissioned Officer of the Indian Medical Department or a Warrant Officer in Civil employ who is liable to revert to Military duty, the pay and allowances to which he would have been entitled had he been suspended while in military employment;",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E18-Q3",
+      "type": "short_answer",
+      "citation": "FR 53(1)(ii)(a)",
+      "question": "What does FR 53(1)(ii)(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "a subsistence allowance at an amount equal to the leave salary which the Government servant would have drawn, if he had been on leave on half average payor on half-pay and in addition, dearness allowance, if admissible on the basis of such leave salary",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E18-Q4",
+      "type": "short_answer",
+      "citation": "FR 53(1)(ii)(a) — proviso 1",
+      "question": "What does FR 53(1)(ii)(a) — proviso 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Provided that where the period of suspension exceeds three months, the authority which made or is deemed to have made the order of suspension shall be competent to vary the amount of subsistence allowance for any period subsequent to the period of the tirst three months asfollows:",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E18-Q5",
+      "type": "short_answer",
+      "citation": "FR 53(1)(ii)(a)(i)",
+      "question": "What does FR 53(1)(ii)(a)(i) provide? Answer with the operative rule and any condition.",
+      "model_answer": "the amount of subsistence allowance may be increased by a suitable amount, not exceeding 50 per cent of the subsistence allowance admissible during the period of the first three months, if, in the opinion of the said authority, the period of suspension has been prolonged for reasons to be recorded in writing, not directly attributable to the Government servant;",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.30",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 4,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

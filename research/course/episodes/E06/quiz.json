@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E06-Q1",
+    "type": "short_answer",
+    "citation": "FR 14-A(a)",
+    "question": "What does FR 14-A(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Except as provided in Rule 13 and Clause (d) of this rule, a Government servant's lien on a post may in no circumstances be terminated, if",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.6",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E06-Q2",
+    "type": "short_answer",
+    "citation": "FR 14-A(d)",
+    "question": "What does FR 14-A(d) provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant's lien on a post shall stand terminated on his acquiring a lien on another post (whether under the Central Government or State Government) outside the cadre on which he is borne",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.6",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E06-Q3",
+    "type": "short_answer",
+    "citation": "FR 14-B",
+    "question": "What does FR 14-B provide? Answer with the operative rule and any condition.",
+    "model_answer": "Subject to the provisions of Rule 15, the President may transfer to another post in the same cadre, the lien of a Government servant who is not performing the duties of the post to which the lien relates",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.7",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E06-Q4",
+    "type": "short_answer",
+    "citation": "FR 15(a)",
+    "question": "What does FR 15(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "The President may transfer Government servant from one post to another",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.7",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E06-Q5",
+    "type": "short_answer",
+    "citation": "FR 15(a)(2) — continuation 2",
+    "question": "What does FR 15(a)(2) — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "a Government servant shall not be transferred to, or except in a case covered by Rule 49, appointed to officiate in a post carrying less pay than the pay of the post on which he holds a lien.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.7",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

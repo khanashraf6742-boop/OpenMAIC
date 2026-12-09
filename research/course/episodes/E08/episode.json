@@ -1,0 +1,864 @@
+{
+  "episode_id": "E08",
+  "title": "FR 22: initial pay and the 2018 split option",
+  "objectives": "Work through one-increment fixation, equal/next-higher-cell placement, split option and exceptions.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 31,
+  "audio_clip_count": 9,
+  "estimated_seconds": 725,
+  "narration_words": 1624,
+  "source_ids": [
+    "CGS-FR-2023",
+    "DOPT-FR22-2018"
+  ],
+  "inventory_segment_count": 30,
+  "inventory_segment_ids": [
+    "FR-22-I",
+    "FR-22-I-a-1",
+    "FR-22-I-a-1-cont-2",
+    "FR-22-I-a-1-cont-3",
+    "FR-22-I-a-1-proviso-1",
+    "FR-22-I-a-2",
+    "FR-22-I-a-2-proviso-1",
+    "FR-22-I-a-2-proviso-2",
+    "FR-22-I-a-2-cont-2",
+    "FR-22-I-a-3",
+    "FR-22-I-b",
+    "FR-22-I-b-proviso-1",
+    "FR-22-I-b-1",
+    "FR-22-i",
+    "FR-22-ii",
+    "FR-22-iii",
+    "FR-22-iii-2",
+    "FR-22-iii-2-cont-2",
+    "FR-22-iii-2-a",
+    "FR-22-iii-2-b",
+    "FR-22-iii-2-c",
+    "FR-22-iii-2-c-II",
+    "FR-22-iii-2-c-II-cont-2",
+    "FR-22-iii-2-c-III",
+    "FR-22-iii-2-c-IV",
+    "OV-FR22-base",
+    "OV-FR22-split",
+    "OV-FR22-adhoc",
+    "OV-FR22-retired",
+    "OV-FR22-max"
+  ],
+  "slides": [
+    {
+      "citation": "FR 22(I)",
+      "kind": "text",
+      "text": "The initial pay of a Government servant who is appointed to a post on a time-scale of pay is regulated as follows",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I"
+      ],
+      "slide_id": "E08-S001",
+      "narration": "F R 22(I). The initial pay of a Government servant who is appointed to a post on a time-scale of pay is regulated as follows",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 22(I)(a)(1)",
+      "kind": "text",
+      "text": "(Not printed- see GIO (I) below this Rule)",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-a-1"
+      ],
+      "slide_id": "E08-S002",
+      "narration": "F R 22(I)(a)(1). (Not printed- see GIO (I) below this Rule)",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 22(I)(a)(1) — continuation 2",
+      "kind": "text",
+      "text": "[ Save in cases of appointment on deputation to an ex cadre post, or to a post on ad-hoc basis or on direct recruitment basis], the Government servant shall have the option, to be exercised within one month from the date of the promotion or appointment, as the case may be, to have the pay fixed under this rule from the date of such promotion or appointment or to have the pay fixed initially at the stage of the time-scale of the new above the pay in the lower grade or Post from which he is promoted on regular basis, which may be re-fixed in accordance with this rule on the date of accrual of next increment in the scale of the pay of the lower grade or post. In case where an ad-hoc promotion is followed by regular appointment without break, the option is admissible as",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-a-1-cont-2"
+      ],
+      "slide_id": "E08-S003",
+      "narration": "F R 22(I)(a)(1), continuation 2. [ Save in cases of appointment on deputation to an ex cadre post, or to a post on ad-hoc basis or on direct recruitment basis], the Government servant shall have the option, to be exercised within one month from the date of the promotion or appointment, as the case may be, to have the pay fixed under this rule from the date of such promotion or appointment or to have the pay fixed initially at the stage of the time-scale of the new above the pay in the lower grade or Post from which he is promoted on regular basis, which may be re-fixed in accordance with this rule on the date of accrual of next increment in the scale of the pay of the lower grade or post. In case where an ad-hoc promotion is followed by regular appointment without break, the option is admissible as",
+      "estimated_seconds": 68
+    },
+    {
+      "citation": "FR 22(I)(a)(1) — continuation 3",
+      "kind": "text",
+      "text": "from the date of initial appointment / promotion, to be exercised within in one month from the date of such regular appointment. (See also GIOs( 1 -A) and (1-B) below this Rule).",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-a-1-cont-3"
+      ],
+      "slide_id": "E08-S004",
+      "narration": "F R 22(I)(a)(1), continuation 3. from the date of initial appointment / promotion, to be exercised within in one month from the date of such regular appointment. (See also GIOs( 1 -A) and (1-B) below this Rule).",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 22(I)(a)(1) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that where a Government servant is, immediately before his promotion or appointment on regular basis to a higher post, drawing pay at the maximum of the time-scale of the lower post, his initial pay in the time-scale of the higher post shall be fixed at the stage next above the pay notionally arrived at by increasing his pay in respect of the lower post held by him on regular basis by an amount equal to the last increment in the time-scale of the lower post or rupees one hundred, whichever is more.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-a-1-proviso-1"
+      ],
+      "slide_id": "E08-S005",
+      "narration": "F R 22(I)(a)(1), proviso 1. Provided that where a Government servant is, immediately before his promotion or appointment on regular basis to a higher post, drawing pay at the maximum of the time-scale of the lower post, his initial pay in the time-scale of the higher post shall be fixed at the stage next above the pay notionally arrived at by increasing his pay in respect of the lower post held by him on regular basis by an amount equal to the last increment in the time-scale of the lower post or rupees one hundred, whichever is more.",
+      "estimated_seconds": 44
+    },
+    {
+      "citation": "FR 22(I)(a)(2)",
+      "kind": "text",
+      "text": "When the appointment to the new post does not involve such assumption of duties and responsibilities of greater importance, he shall draw as initial pay, the stage of the time-scale which is equal to his pay in respect of the old post held by him on regular basis, or, if there is no such stage, the stage next above his pay in respect of the old post held by him on regular basis",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-a-2"
+      ],
+      "slide_id": "E08-S006",
+      "narration": "F R 22(I)(a)(2). When the appointment to the new post does not involve such assumption of duties and responsibilities of greater importance, he shall draw as initial pay, the stage of the time-scale which is equal to his pay in respect of the old post held by him on regular basis, or, if there is no such stage, the stage next above his pay in respect of the old post held by him on regular basis",
+      "estimated_seconds": 34
+    },
+    {
+      "citation": "FR 22(I)(a)(2) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that where the minimum pay of the time-scale of the new post is higher than his pay in respect of the post held by him regularly, he shall draw the minimum as the initial pay:",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-a-2-proviso-1"
+      ],
+      "slide_id": "E08-S007",
+      "narration": "F R 22(I)(a)(2), proviso 1. Provided that where the minimum pay of the time-scale of the new post is higher than his pay in respect of the post held by him regularly, he shall draw the minimum as the initial pay:",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 22(I)(a)(2) — proviso 2",
+      "kind": "proviso",
+      "text": "Provided further that in a case where pay is fixed at the same stage, he shall continue to draw that pay until such time as he would have received an increment in the time-scale of the old post, in cases where pay is fixed at the higher stage, he shall get his next increment on completion of the period when an increment is earned in the time-scale of the new post.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-a-2-proviso-2"
+      ],
+      "slide_id": "E08-S008",
+      "narration": "F R 22(I)(a)(2), proviso 2. Provided further that in a case where pay is fixed at the same stage, he shall continue to draw that pay until such time as he would have received an increment in the time-scale of the old post, in cases where pay is fixed at the higher stage, he shall get his next increment on completion of the period when an increment is earned in the time-scale of the new post.",
+      "estimated_seconds": 34
+    },
+    {
+      "citation": "FR 22(I)(a)(2) — continuation 2",
+      "kind": "text",
+      "text": "On appointment on regular basis to such a new post, other than to an ex cadre post on deputation, the Government servant shall have the option, to be exercised within one month from the date of such appointment, for fixation of his pay in the new post with effect from the date of appointment to the new post or with effect from the date of increment in the old post.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-a-2-cont-2"
+      ],
+      "slide_id": "E08-S009",
+      "narration": "F R 22(I)(a)(2), continuation 2. On appointment on regular basis to such a new post, other than to an ex cadre post on deputation, the Government servant shall have the option, to be exercised within one month from the date of such appointment, for fixation of his pay in the new post with effect from the date of appointment to the new post or with effect from the date of increment in the old post.",
+      "estimated_seconds": 33
+    },
+    {
+      "citation": "FR 22(I)(a)(3)",
+      "kind": "text",
+      "text": "When appointment to the new post is made on his own request under sub-rule (a) of Rule 15 of the said rules, and the maximum pay in the time-scale of that post is lower than his pay in respect of the old post held regularly, he shall draw that maximum as his initial pay",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-a-3"
+      ],
+      "slide_id": "E08-S010",
+      "narration": "F R 22(I)(a)(3). When appointment to the new post is made on his own request under sub-rule (a) of Rule 15 of the said rules, and the maximum pay in the time-scale of that post is lower than his pay in respect of the old post held regularly, he shall draw that maximum as his initial pay",
+      "estimated_seconds": 25
+    },
+    {
+      "citation": "FR 22(I)(b)",
+      "kind": "text",
+      "text": "If the conditions prescribed in Clause (a) are not fulfilled, he shall draw as initial pay on the minimum of the time-scale",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-b"
+      ],
+      "slide_id": "E08-S011",
+      "narration": "F R 22(I)(b). If the conditions prescribed in Clause (a) are not fulfilled, he shall draw as initial pay on the minimum of the time-scale",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 22(I)(b) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that, both in cases covered by Clause (a)and in cases, other than the cases of re-employment after resignation or removal or dismissal from the public service, covered by Clause (b), if he-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-b-proviso-1"
+      ],
+      "slide_id": "E08-S012",
+      "narration": "F R 22(I)(b), proviso 1. Provided that, both in cases covered by Clause (a)and in cases, other than the cases of re-employment after resignation or removal or dismissal from the public service, covered by Clause (b), if he-",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "FR 22(I)(b)(1)",
+      "kind": "text",
+      "text": "has previously held substantively or officiated in",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-I-b-1"
+      ],
+      "slide_id": "E08-S013",
+      "narration": "F R 22(I)(b)(1). has previously held substantively or officiated in",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 22(i)",
+      "kind": "text",
+      "text": "the same post, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-i"
+      ],
+      "slide_id": "E08-S014",
+      "narration": "F R 22(i). the same post, or",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 22(ii)",
+      "kind": "text",
+      "text": "a permanent or temporary post on the same time-scale, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-ii"
+      ],
+      "slide_id": "E08-S015",
+      "narration": "F R 22(ii). a permanent or temporary post on the same time-scale, or",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 22(iii)",
+      "kind": "text",
+      "text": "a permanent post or a temporary post (including a post in a body, incorporated or not, which is wholly or substantially owned or controlled by the Government) on an identical time-scale; or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii"
+      ],
+      "slide_id": "E08-S016",
+      "narration": "F R 22(iii). a permanent post or a temporary post (including a post in a body, incorporated or not, which is wholly or substantially owned or controlled by the Government) on an identical time-scale; or",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 22(iii)(2)",
+      "kind": "text",
+      "text": "is appointed subject to the fulfilment of the eligibility conditions as prescribed in the relevant Recruitment Rules to a tenure post on a timescale identical with that of another tenure post which he has previously held on regular basis;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii-2"
+      ],
+      "slide_id": "E08-S017",
+      "narration": "F R 22(iii)(2). is appointed subject to the fulfilment of the eligibility conditions as prescribed in the relevant Recruitment Rules to a tenure post on a timescale identical with that of another tenure post which he has previously held on regular basis;",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 22(iii)(2) — continuation 2 — part 1/2",
+      "kind": "text",
+      "text": "then the initial pay shall not except in cases of reversion to parent cadre governed by proviso (1) (iii) be less than the pay, other than special pay, personal pay or any other emoluments which may be classed as pay by the President under Rule 9 (21) (a) (iii) which he drew on the last occasion, and he shall count the period during which he drew that pay on a regular basis on such last and any previous occasion for increment in the stage of the time-scale equivalent to that pay.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii-2-cont-2"
+      ],
+      "slide_id": "E08-S018",
+      "narration": "F R 22(iii)(2), continuation 2, part 1/2. then the initial pay shall not except in cases of reversion to parent cadre governed by proviso (1) (iii) be less than the pay, other than special pay, personal pay or any other emoluments which may be classed as pay by the President under Rule 9 (21) (a) (iii) which he drew on the last occasion, and he shall count the period during which he drew that pay on a regular basis on such last and any previous occasion for increment in the stage of the time-scale equivalent to that pay.",
+      "estimated_seconds": 44
+    },
+    {
+      "citation": "FR 22(iii)(2) — continuation 2 — part 2/2",
+      "kind": "text",
+      "text": "If, however, the pay last drawn by the Government servant in a temporary post had been inflated by the grant of premature increments, the pay which he would have drawn but for the grant of such increments shall unless otherwise ordered by the authority competent to create the new post, be taken for the purposes of this proviso to be the pay which he last drew in the temporary post which he had held on a regular basis. The service rendered in a post referred to in proviso (1) (iii) shall, on reversion to the parent cadre count towards initial fixation of pay, to the extent and subject to the conditions indicated below-",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii-2-cont-2"
+      ],
+      "slide_id": "E08-S019",
+      "narration": "F R 22(iii)(2), continuation 2, part 2/2. If, however, the pay last drawn by the Government servant in a temporary post had been inflated by the grant of premature increments, the pay which he would have drawn but for the grant of such increments shall unless otherwise ordered by the authority competent to create the new post, be taken for the purposes of this proviso to be the pay which he last drew in the temporary post which he had held on a regular basis. The service rendered in a post referred to in proviso (1) (iii) shall, on reversion to the parent cadre count towards initial fixation of pay, to the extent and subject to the conditions indicated below-",
+      "estimated_seconds": 53
+    },
+    {
+      "citation": "FR 22(iii)(2)(a)",
+      "kind": "text",
+      "text": "the Government servant should have been approved for appointment to the particular grade or post in which the previous service is to be counted;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii-2-a"
+      ],
+      "slide_id": "E08-S020",
+      "narration": "F R 22(iii)(2)(a). the Government servant should have been approved for appointment to the particular grade or post in which the previous service is to be counted;",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 22(iii)(2)(b)",
+      "kind": "text",
+      "text": "all his seniors, except those regarded as unfit for such appointment, were serving in posts carrying the scale of pay in which benefit is to be allowed or in higher posts, whether in the Department itself or elsewhere and at least one junior was holding a post in that Department carrying the scale of pay in which benefit is to be allowed; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii-2-b"
+      ],
+      "slide_id": "E08-S021",
+      "narration": "F R 22(iii)(2)(b). all his seniors, except those regarded as unfit for such appointment, were serving in posts carrying the scale of pay in which benefit is to be allowed or in higher posts, whether in the Department itself or elsewhere and at least one junior was holding a post in that Department carrying the scale of pay in which benefit is to be allowed; and",
+      "estimated_seconds": 29
+    },
+    {
+      "citation": "FR 22(iii)(2)(c)",
+      "kind": "text",
+      "text": "the service will count from the date his junior is promoted on a regular basis and the benefit will be limited to the period the Government servant would have held the post in his parent cadre had he not been appointed to the ex-cadre post",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii-2-c"
+      ],
+      "slide_id": "E08-S022",
+      "narration": "F R 22(iii)(2)(c). the service will count from the date his junior is promoted on a regular basis and the benefit will be limited to the period the Government servant would have held the post in his parent cadre had he not been appointed to the ex-cadre post",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 22(iii)(2)(c)(II)",
+      "kind": "text",
+      "text": "The President may specify posts outside the ordinary line of service the holderof which may, notwithstanding the provisions of this rule and subject to such conditions as the President may prescribe, be given officiating promotion in the cadre of the service which the authority competent to order promotion may decide, and may thereupon be granted the same pay whether",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii-2-c-II"
+      ],
+      "slide_id": "E08-S023",
+      "narration": "F R 22(iii)(2)(c)(II). The President may specify posts outside the ordinary line of service the holderof which may, notwithstanding the provisions of this rule and subject to such conditions as the President may prescribe, be given officiating promotion in the cadre of the service which the authority competent to order promotion may decide, and may thereupon be granted the same pay whether",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "FR 22(iii)(2)(c)(II) — continuation 2",
+      "kind": "text",
+      "text": "with or without any special pay attached to such posts as they would have received if still in the ordinary line.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii-2-c-II-cont-2"
+      ],
+      "slide_id": "E08-S024",
+      "narration": "F R 22(iii)(2)(c)(II), continuation 2. with or without any special pay attached to such posts as they would have received if still in the ordinary line.",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 22(iii)(2)(c)(III)",
+      "kind": "text",
+      "text": "For the purpose of this rule, the appointment shall not be deemed to involve the assumption of duties and responsibilities of greater importance, if the post to which it is made is on the same scale of pay as the post, other than a tenure post, which the Government servant holds on a regular basis at the time of his promotion or appointment or on a scale of pay identical therewith",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii-2-c-III"
+      ],
+      "slide_id": "E08-S025",
+      "narration": "F R 22(iii)(2)(c)(III). For the purpose of this rule, the appointment shall not be deemed to involve the assumption of duties and responsibilities of greater importance, if the post to which it is made is on the same scale of pay as the post, other than a tenure post, which the Government servant holds on a regular basis at the time of his promotion or appointment or on a scale of pay identical therewith",
+      "estimated_seconds": 33
+    },
+    {
+      "citation": "FR 22(iii)(2)(c)(IV)",
+      "kind": "text",
+      "text": "Notwithstanding anything contained in this rule, where a Government servant holding an ex cadre post is promoted or appointed regularly to a post in his cadre, his pay in the cadre post will be fixed only with reference to his presumptive pay in the cadre post which he would have held but for his holding any ex cadre post outside the ordinary line of service by virtue of which he becomes eligible for such promotion or appointment",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-22-iii-2-c-IV"
+      ],
+      "slide_id": "E08-S026",
+      "narration": "F R 22(iii)(2)(c)(IV). Notwithstanding anything contained in this rule, where a Government servant holding an ex cadre post is promoted or appointed regularly to a post in his cadre, his pay in the cadre post will be fixed only with reference to his presumptive pay in the cadre post which he would have held but for his holding any ex cadre post outside the ordinary line of service by virtue of which he becomes eligible for such promotion or appointment",
+      "estimated_seconds": 36
+    },
+    {
+      "citation": "FR 22(I)(a)(1)",
+      "kind": "official_overlay",
+      "text": "On promotion/appointment to a post of greater importance (other than a tenure post), give one increment in the lower level and place at the equal cell in the higher level, or next higher cell if no equal cell exists.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR22-2018",
+          "authority": "official_gazette_mirror",
+          "locator": "FR 22(I)(a)(1)",
+          "url": "https://dtf.in/wp-content/files/DoPT_Notification_dated_19.11.2018_-_Amendment_to_FR_22I.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR22-base"
+      ],
+      "slide_id": "E08-S027",
+      "narration": "Official overlay. F R 22(I)(a)(1). On promotion/appointment to a post of greater importance (other than a tenure post), give one increment in the lower level and place at the equal cell in the higher level, or next higher cell if no equal cell exists.",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 22(I)(a)(1) — split option",
+      "kind": "official_overlay",
+      "text": "Except deputation to ex-cadre, ad hoc or direct-recruitment cases, choose within one month: fix from promotion date, or fix initially at next higher cell and re-fix on accrual of the next lower-level increment using two increments, then equal/next higher cell.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR22-2018",
+          "authority": "official_gazette_mirror",
+          "locator": "FR 22(I)(a)(1) — split option",
+          "url": "https://dtf.in/wp-content/files/DoPT_Notification_dated_19.11.2018_-_Amendment_to_FR_22I.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR22-split"
+      ],
+      "slide_id": "E08-S028",
+      "narration": "Official overlay. F R 22(I)(a)(1), split option. Except deputation to ex-cadre, ad hoc or direct-recruitment cases, choose within one month: fix from promotion date, or fix initially at next higher cell and re-fix on accrual of the next lower-level increment using two increments, then equal/next higher cell.",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 22(I)(a)(1) — ad hoc regularisation",
+      "kind": "official_overlay",
+      "text": "Where ad hoc promotion is followed by regular appointment without break, option runs from initial appointment/promotion and is exercisable within one month of regular appointment.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR22-2018",
+          "authority": "official_gazette_mirror",
+          "locator": "FR 22(I)(a)(1) — ad hoc regularisation",
+          "url": "https://dtf.in/wp-content/files/DoPT_Notification_dated_19.11.2018_-_Amendment_to_FR_22I.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR22-adhoc"
+      ],
+      "slide_id": "E08-S029",
+      "narration": "Official overlay. F R 22(I)(a)(1), ad hoc regularisation. Where ad hoc promotion is followed by regular appointment without break, option runs from initial appointment/promotion and is exercisable within one month of regular appointment.",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 22(I)(a)(1) — retired ad hoc officer",
+      "kind": "official_overlay",
+      "text": "A retired ad hoc officer later found fit with eligible juniors gets the option within three months of the junior’s eligibility; if the retired officer was junior-most, within three months of the immediate senior’s eligibility.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR22-2018",
+          "authority": "official_gazette_mirror",
+          "locator": "FR 22(I)(a)(1) — retired ad hoc officer",
+          "url": "https://dtf.in/wp-content/files/DoPT_Notification_dated_19.11.2018_-_Amendment_to_FR_22I.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR22-retired"
+      ],
+      "slide_id": "E08-S030",
+      "narration": "Official overlay. F R 22(I)(a)(1), retired ad hoc officer. A retired ad hoc officer later found fit with eligible juniors gets the option within three months of the junior’s eligibility; if the retired officer was junior-most, within three months of the immediate senior’s eligibility.",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 22(I)(a)(1) — proviso",
+      "kind": "official_overlay",
+      "text": "If already at the maximum of the lower level, add an amount equal to the last lower-level increment and place at the equal or next higher cell in the higher level.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR22-2018",
+          "authority": "official_gazette_mirror",
+          "locator": "FR 22(I)(a)(1) — proviso",
+          "url": "https://dtf.in/wp-content/files/DoPT_Notification_dated_19.11.2018_-_Amendment_to_FR_22I.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR22-max"
+      ],
+      "slide_id": "E08-S031",
+      "narration": "Official overlay. F R 22(I)(a)(1), proviso. If already at the maximum of the lower level, add an amount equal to the last lower-level increment and place at the equal or next higher cell in the higher level.",
+      "estimated_seconds": 16
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E08-A01",
+      "file": "audio/01.wav",
+      "text": "F R 22(I). The initial pay of a Government servant who is appointed to a post on a time-scale of pay is regulated as follows\n\nF R 22(I)(a)(1). (Not printed- see GIO (I) below this Rule)\n\nF R 22(I)(a)(1), continuation 2. [ Save in cases of appointment on deputation to an ex cadre post, or to a post on ad-hoc basis or on direct recruitment basis], the Government servant shall have the option, to be exercised within one month from the date of the promotion or appointment, as the case may be, to have the pay fixed under this rule from the date of such promotion or appointment or to have the pay fixed initially at the stage of the time-scale of the new above the pay in the lower grade or Post from which he is promoted on regular basis, which may be re-fixed in accordance with this rule on the date of accrual of next increment in the scale of the pay of the lower grade or post. In case where an ad-hoc promotion is followed by regular appointment without break, the option is admissible as",
+      "slide_ids": [
+        "E08-S001",
+        "E08-S002",
+        "E08-S003"
+      ],
+      "status": "pending",
+      "character_count": 996
+    },
+    {
+      "clip_id": "E08-A02",
+      "file": "audio/02.wav",
+      "text": "F R 22(I)(a)(1), continuation 3. from the date of initial appointment / promotion, to be exercised within in one month from the date of such regular appointment. (See also GIOs( 1 -A) and (1-B) below this Rule).\n\nF R 22(I)(a)(1), proviso 1. Provided that where a Government servant is, immediately before his promotion or appointment on regular basis to a higher post, drawing pay at the maximum of the time-scale of the lower post, his initial pay in the time-scale of the higher post shall be fixed at the stage next above the pay notionally arrived at by increasing his pay in respect of the lower post held by him on regular basis by an amount equal to the last increment in the time-scale of the lower post or rupees one hundred, whichever is more.\n\nF R 22(I)(a)(2). When the appointment to the new post does not involve such assumption of duties and responsibilities of greater importance, he shall draw as initial pay, the stage of the time-scale which is equal to his pay in respect of the old post held by him on regular basis, or, if there is no such stage, the stage next above his pay in respect of the old post held by him on regular basis",
+      "slide_ids": [
+        "E08-S004",
+        "E08-S005",
+        "E08-S006"
+      ],
+      "status": "pending",
+      "character_count": 1152
+    },
+    {
+      "clip_id": "E08-A03",
+      "file": "audio/03.wav",
+      "text": "F R 22(I)(a)(2), proviso 1. Provided that where the minimum pay of the time-scale of the new post is higher than his pay in respect of the post held by him regularly, he shall draw the minimum as the initial pay:\n\nF R 22(I)(a)(2), proviso 2. Provided further that in a case where pay is fixed at the same stage, he shall continue to draw that pay until such time as he would have received an increment in the time-scale of the old post, in cases where pay is fixed at the higher stage, he shall get his next increment on completion of the period when an increment is earned in the time-scale of the new post.\n\nF R 22(I)(a)(2), continuation 2. On appointment on regular basis to such a new post, other than to an ex cadre post on deputation, the Government servant shall have the option, to be exercised within one month from the date of such appointment, for fixation of his pay in the new post with effect from the date of appointment to the new post or with effect from the date of increment in the old post.",
+      "slide_ids": [
+        "E08-S007",
+        "E08-S008",
+        "E08-S009"
+      ],
+      "status": "pending",
+      "character_count": 1010
+    },
+    {
+      "clip_id": "E08-A04",
+      "file": "audio/04.wav",
+      "text": "F R 22(I)(a)(3). When appointment to the new post is made on his own request under sub-rule (a) of Rule 15 of the said rules, and the maximum pay in the time-scale of that post is lower than his pay in respect of the old post held regularly, he shall draw that maximum as his initial pay\n\nF R 22(I)(b). If the conditions prescribed in Clause (a) are not fulfilled, he shall draw as initial pay on the minimum of the time-scale\n\nF R 22(I)(b), proviso 1. Provided that, both in cases covered by Clause (a)and in cases, other than the cases of re-employment after resignation or removal or dismissal from the public service, covered by Clause (b), if he-\n\nF R 22(I)(b)(1). has previously held substantively or officiated in\n\nF R 22(i). the same post, or\n\nF R 22(ii). a permanent or temporary post on the same time-scale, or\n\nF R 22(iii). a permanent post or a temporary post (including a post in a body, incorporated or not, which is wholly or substantially owned or controlled by the Government) on an identical time-scale; or",
+      "slide_ids": [
+        "E08-S010",
+        "E08-S011",
+        "E08-S012",
+        "E08-S013",
+        "E08-S014",
+        "E08-S015",
+        "E08-S016"
+      ],
+      "status": "pending",
+      "character_count": 1024
+    },
+    {
+      "clip_id": "E08-A05",
+      "file": "audio/05.wav",
+      "text": "F R 22(iii)(2). is appointed subject to the fulfilment of the eligibility conditions as prescribed in the relevant Recruitment Rules to a tenure post on a timescale identical with that of another tenure post which he has previously held on regular basis;\n\nF R 22(iii)(2), continuation 2, part 1/2. then the initial pay shall not except in cases of reversion to parent cadre governed by proviso (1) (iii) be less than the pay, other than special pay, personal pay or any other emoluments which may be classed as pay by the President under Rule 9 (21) (a) (iii) which he drew on the last occasion, and he shall count the period during which he drew that pay on a regular basis on such last and any previous occasion for increment in the stage of the time-scale equivalent to that pay.",
+      "slide_ids": [
+        "E08-S017",
+        "E08-S018"
+      ],
+      "status": "pending",
+      "character_count": 782
+    },
+    {
+      "clip_id": "E08-A06",
+      "file": "audio/06.wav",
+      "text": "F R 22(iii)(2), continuation 2, part 2/2. If, however, the pay last drawn by the Government servant in a temporary post had been inflated by the grant of premature increments, the pay which he would have drawn but for the grant of such increments shall unless otherwise ordered by the authority competent to create the new post, be taken for the purposes of this proviso to be the pay which he last drew in the temporary post which he had held on a regular basis. The service rendered in a post referred to in proviso (1) (iii) shall, on reversion to the parent cadre count towards initial fixation of pay, to the extent and subject to the conditions indicated below-\n\nF R 22(iii)(2)(a). the Government servant should have been approved for appointment to the particular grade or post in which the previous service is to be counted;\n\nF R 22(iii)(2)(b). all his seniors, except those regarded as unfit for such appointment, were serving in posts carrying the scale of pay in which benefit is to be allowed or in higher posts, whether in the Department itself or elsewhere and at least one junior was holding a post in that Department carrying the scale of pay in which benefit is to be allowed; and",
+      "slide_ids": [
+        "E08-S019",
+        "E08-S020",
+        "E08-S021"
+      ],
+      "status": "pending",
+      "character_count": 1197
+    },
+    {
+      "clip_id": "E08-A07",
+      "file": "audio/07.wav",
+      "text": "F R 22(iii)(2)(c). the service will count from the date his junior is promoted on a regular basis and the benefit will be limited to the period the Government servant would have held the post in his parent cadre had he not been appointed to the ex-cadre post\n\nF R 22(iii)(2)(c)(II). The President may specify posts outside the ordinary line of service the holderof which may, notwithstanding the provisions of this rule and subject to such conditions as the President may prescribe, be given officiating promotion in the cadre of the service which the authority competent to order promotion may decide, and may thereupon be granted the same pay whether\n\nF R 22(iii)(2)(c)(II), continuation 2. with or without any special pay attached to such posts as they would have received if still in the ordinary line.",
+      "slide_ids": [
+        "E08-S022",
+        "E08-S023",
+        "E08-S024"
+      ],
+      "status": "pending",
+      "character_count": 806
+    },
+    {
+      "clip_id": "E08-A08",
+      "file": "audio/08.wav",
+      "text": "F R 22(iii)(2)(c)(III). For the purpose of this rule, the appointment shall not be deemed to involve the assumption of duties and responsibilities of greater importance, if the post to which it is made is on the same scale of pay as the post, other than a tenure post, which the Government servant holds on a regular basis at the time of his promotion or appointment or on a scale of pay identical therewith\n\nF R 22(iii)(2)(c)(IV). Notwithstanding anything contained in this rule, where a Government servant holding an ex cadre post is promoted or appointed regularly to a post in his cadre, his pay in the cadre post will be fixed only with reference to his presumptive pay in the cadre post which he would have held but for his holding any ex cadre post outside the ordinary line of service by virtue of which he becomes eligible for such promotion or appointment\n\nOfficial overlay. F R 22(I)(a)(1). On promotion/appointment to a post of greater importance (other than a tenure post), give one increment in the lower level and place at the equal cell in the higher level, or next higher cell if no equal cell exists.",
+      "slide_ids": [
+        "E08-S025",
+        "E08-S026",
+        "E08-S027"
+      ],
+      "status": "pending",
+      "character_count": 1118
+    },
+    {
+      "clip_id": "E08-A09",
+      "file": "audio/09.wav",
+      "text": "Official overlay. F R 22(I)(a)(1), split option. Except deputation to ex-cadre, ad hoc or direct-recruitment cases, choose within one month: fix from promotion date, or fix initially at next higher cell and re-fix on accrual of the next lower-level increment using two increments, then equal/next higher cell.\n\nOfficial overlay. F R 22(I)(a)(1), ad hoc regularisation. Where ad hoc promotion is followed by regular appointment without break, option runs from initial appointment/promotion and is exercisable within one month of regular appointment.\n\nOfficial overlay. F R 22(I)(a)(1), retired ad hoc officer. A retired ad hoc officer later found fit with eligible juniors gets the option within three months of the junior’s eligibility; if the retired officer was junior-most, within three months of the immediate senior’s eligibility.\n\nOfficial overlay. F R 22(I)(a)(1), proviso. If already at the maximum of the lower level, add an amount equal to the last lower-level increment and place at the equal or next higher cell in the higher level.",
+      "slide_ids": [
+        "E08-S028",
+        "E08-S029",
+        "E08-S030",
+        "E08-S031"
+      ],
+      "status": "pending",
+      "character_count": 1044
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E08-Q1",
+      "type": "short_answer",
+      "citation": "FR 22(I)",
+      "question": "What does FR 22(I) provide? Answer with the operative rule and any condition.",
+      "model_answer": "The initial pay of a Government servant who is appointed to a post on a time-scale of pay is regulated as follows",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E08-Q2",
+      "type": "short_answer",
+      "citation": "FR 22(I)(a)(1) — continuation 3",
+      "question": "What does FR 22(I)(a)(1) — continuation 3 provide? Answer with the operative rule and any condition.",
+      "model_answer": "from the date of initial appointment / promotion, to be exercised within in one month from the date of such regular appointment. (See also GIOs( 1 -A) and (1-B) below this Rule).",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E08-Q3",
+      "type": "short_answer",
+      "citation": "FR 22(I)(a)(1) — proviso 1",
+      "question": "What does FR 22(I)(a)(1) — proviso 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Provided that where a Government servant is, immediately before his promotion or appointment on regular basis to a higher post, drawing pay at the maximum of the time-scale of the lower post, his initial pay in the time-scale of the higher post shall be fixed at the stage next above the pay notionally arrived at by increasing his pay in respect of the lower post held by him on regular basis by an amount equal to the last increment in the time-scale of the lower post or rupees one hundred, whichever is more.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E08-Q4",
+      "type": "short_answer",
+      "citation": "FR 22(I)(a)(2)",
+      "question": "What does FR 22(I)(a)(2) provide? Answer with the operative rule and any condition.",
+      "model_answer": "When the appointment to the new post does not involve such assumption of duties and responsibilities of greater importance, he shall draw as initial pay, the stage of the time-scale which is equal to his pay in respect of the old post held by him on regular basis, or, if there is no such stage, the stage next above his pay in respect of the old post held by him on regular basis",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E08-Q5",
+      "type": "short_answer",
+      "citation": "FR 22(I)(a)(2) — proviso 1",
+      "question": "What does FR 22(I)(a)(2) — proviso 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Provided that where the minimum pay of the time-scale of the new post is higher than his pay in respect of the post held by him regularly, he shall draw the minimum as the initial pay:",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 9,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

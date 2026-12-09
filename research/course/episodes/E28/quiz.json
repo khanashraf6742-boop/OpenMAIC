@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E28-Q1",
+    "type": "short_answer",
+    "citation": "SR 1",
+    "question": "What does SR 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "These rules may be called the Supplementary Rules. They apply to those Government servants only, who are subject to the Fundamental Rules, and whose pay is debitable to Central Revenues. Except where it is otherwise expressly stated in the rules, they apply to all Government servants fulfilling these conditions.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E28-Q2",
+    "type": "short_answer",
+    "citation": "SR 1 — note 1",
+    "question": "What does SR 1 — note 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Note-1: Government servants under the administrative control of the Central Government, whether paid from the Central or State Revenues, will be governed by these rules,",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E28-Q3",
+    "type": "short_answer",
+    "citation": "SR 1 — proviso 1",
+    "question": "What does SR 1 — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "provided that the travelling allowance of the Divisional Accountants whose pay is debitable to the State Revenues will be regulated under the rules of the respective State Governments.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E28-Q4",
+    "type": "short_answer",
+    "citation": "SR 1 — continuation 2",
+    "question": "What does SR 1 — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Exception: Except where otherwise decided, travelling allowance for journey to home town on retirement and Leave Travel concession of Divisional Accountants shall be regulated under these rules, but the incidence of Expenditure on these accounts is debitable to the respective State Governments.",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E28-Q5",
+    "type": "short_answer",
+    "citation": "SR 2",
+    "question": "What does SR 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Unless there is something repugnant in the subject or context, the terms defined in this division are used in the rules in the sense here explained:-",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

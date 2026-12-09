@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E33-Q1",
+    "type": "short_answer",
+    "citation": "SR 49",
+    "question": "What does SR 49 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A daily allowance is a uniform allowance for each day of absence from headquarters, which is intended to cover the ordinary daily charges incurred by a Government servant in consequence of such absence",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.13",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E33-Q2",
+    "type": "short_answer",
+    "citation": "SR 50",
+    "question": "What does SR 50 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Unless in any case it be otherwise expressly provided in these rules, a daily allowance may be drawn while on tour by every Government servant whose duties require that he should travel, and may not be drawn except while on tour",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.13",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E33-Q3",
+    "type": "short_answer",
+    "citation": "SR 52",
+    "question": "What does SR 52 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A competent Authority may, for reasons which should be recorded and on such conditions as it may think fit to impose, sanction for any Government servant or class of Government servants a daily allowance higher or lower than that prescribed in Rule 51, if it considers that the allowance so prescribed is inadequate or excessive",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.13",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E33-Q4",
+    "type": "short_answer",
+    "citation": "SR 53",
+    "question": "What does SR 53 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Unless in any case it be otherwise expressly provided in these rules, no Government servant is entitled to be provided with means of conveyance by or at the expense of Government, or to draw as travelling allowance the actual cost or part of the actual cost of travelling",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.13",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E33-Q5",
+    "type": "short_answer",
+    "citation": "SR 53-A",
+    "question": "What does SR 53-A provide? Answer with the operative rule and any condition.",
+    "model_answer": "The toll tax charged, at any station, by the Municipality, Corporation, etc., limited to the amount actually paid may be allowed to a Government servant proceeding on tour to that station, in addition to the travelling allowance ordinarily admissible to him under the rules, provided the toll tax for that station is reimbursed by the State Government concerned to their employees under their own travelling allowance rules",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.14",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

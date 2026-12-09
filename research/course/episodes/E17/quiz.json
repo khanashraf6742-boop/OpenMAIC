@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E17-Q1",
+    "type": "short_answer",
+    "citation": "FR 50",
+    "question": "What does FR 50 provide? Answer with the operative rule and any condition.",
+    "model_answer": "No deputation of a Government servant out of India shall be sanctioned without the previous approval of the Central Government",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.29",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E17-Q2",
+    "type": "short_answer",
+    "citation": "FR 51(1)",
+    "question": "What does FR 51(1) provide? Answer with the operative rule and any condition.",
+    "model_answer": "When a Government servant is, with proper sanction, temporarily deputed for duty out of India either in connection with the post held by him in India or in connection with any special duty on which he may temporarily be placed, he may be allowed by the President to draw during the period of deputation the same pay which he would have drawn had he remained on duty in India",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.29",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E17-Q3",
+    "type": "short_answer",
+    "citation": "FR 51(1) — proviso 1",
+    "question": "What does FR 51(1) — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that a Government servant, who is placed on deputation while already on leave out of India on average pay, may be required by the President to continue to be on leave, in which case he shall be given during that period, in addition to his leave salary, an honorarium of one sixth of the pay which he would have drawn had. he remained on duty in India; the cost of passages from and to India shall be borne by him.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.29",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E17-Q4",
+    "type": "short_answer",
+    "citation": "FR 51(1) — note 1",
+    "question": "What does FR 51(1) — note 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Note: The portion of the pay which a Government servant may be permitted to draw in foreign currency while on deputation abroad will be determined in accordance with orders issued by the President in this regard from time to time .",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.29",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E17-Q5",
+    "type": "short_answer",
+    "citation": "FR 51(2)",
+    "question": "What does FR 51(2) provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant on deputation may also be granted a compensatory allowance in a foreign country of such amount as the President may think fit",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.29",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

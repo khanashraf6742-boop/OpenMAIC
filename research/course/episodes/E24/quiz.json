@@ -1,0 +1,17 @@
+[
+  {
+    "check_id": "E24-Q1",
+    "type": "short_answer",
+    "citation": "FR 108",
+    "question": "What does FR 108 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant who does not join his post within his joining time is entitled to no pay or leave salary after the end of the joining time. Wilful absence from duty after the expiry of joining time may be treated as misbehaviour forthe purpose of Rule 15",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.42",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

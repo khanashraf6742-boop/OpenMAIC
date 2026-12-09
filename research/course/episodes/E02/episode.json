@@ -1,0 +1,383 @@
+{
+  "episode_id": "E02",
+  "title": "FR 1–8: commencement, application, relaxation and delegation",
+  "objectives": "Explain who is covered, the FR 5-A relaxation limits, and the separate FR 6/7 controls.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 12,
+  "audio_clip_count": 2,
+  "estimated_seconds": 160,
+  "narration_words": 359,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 12,
+  "inventory_segment_ids": [
+    "FR-1-",
+    "FR-2-",
+    "FR-3-",
+    "FR-4",
+    "FR-5",
+    "FR-5-A-",
+    "FR-5-A--proviso-1",
+    "FR-6-",
+    "FR-6-a",
+    "FR-6-b",
+    "FR-7-",
+    "FR-8-"
+  ],
+  "slides": [
+    {
+      "citation": "FR 1",
+      "kind": "text",
+      "text": "These rules come into force from 01.01.1922. Short title and commencement",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-1-"
+      ],
+      "slide_id": "E02-S001",
+      "narration": "F R 1. These rules come into force from 01.01.1922. Short title and commencement",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "FR 2",
+      "kind": "text",
+      "text": "These rules apply, subject to the provisions of rule 3 to all Government servants whose pay is debitable to civil estimates and to any other class of Government servants too which the president may, by general or special order, declare them to applicable",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-2-"
+      ],
+      "slide_id": "E02-S002",
+      "narration": "F R 2. These rules apply, subject to the provisions of rule 3 to all Government servants whose pay is debitable to civil estimates and to any other class of Government servants too which the president may, by general or special order, declare them to applicable",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 3",
+      "kind": "text",
+      "text": "These rules do not apply to Government servants whose conditions of service are governed by Army or Marine Regulations",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-3-"
+      ],
+      "slide_id": "E02-S003",
+      "narration": "F R 3. These rules do not apply to Government servants whose conditions of service are governed by Army or Marine Regulations",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 4",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 4, printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-4"
+      ],
+      "slide_id": "E02-S004",
+      "narration": "Source-status note. F R 4. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 5",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "FR 5, printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-5"
+      ],
+      "slide_id": "E02-S005",
+      "narration": "Source-status note. F R 5. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 5-A",
+      "kind": "text",
+      "text": "Where any Ministry or Department of Government is of opinion that the operation of any of these rules may cause undue hardship to any person, that Ministry or Department, as the case may be, may, by order, for reasons to be recorded in writing, relax the requirements of that rule to such extent and subject to such conditions as it may consider necessary for dealing with the case in a just and equitable manner.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-5-A-"
+      ],
+      "slide_id": "E02-S006",
+      "narration": "F R 5-A. Where any Ministry or Department of Government is of opinion that the operation of any of these rules may cause undue hardship to any person, that Ministry or Department, as the case may be, may, by order, for reasons to be recorded in writing, relax the requirements of that rule to such extent and subject to such conditions as it may consider necessary for dealing with the case in a just and equitable manner.",
+      "estimated_seconds": 34
+    },
+    {
+      "citation": "FR 5-A — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that no such order shall be made except with the concurrence of the Ministry of Finance",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-5-A--proviso-1"
+      ],
+      "slide_id": "E02-S007",
+      "narration": "F R 5-A, proviso 1. Provided that no such order shall be made except with the concurrence of the Ministry of Finance",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 6",
+      "kind": "text",
+      "text": "The Central Government may delegate to any of its officers, subject to any conditions which it may think fit to impose, any powers conferred upon it these rules with the following exceptions-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-6-"
+      ],
+      "slide_id": "E02-S008",
+      "narration": "F R 6. The Central Government may delegate to any of its officers, subject to any conditions which it may think fit to impose, any powers conferred upon it these rules with the following exceptions-",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 6(a)",
+      "kind": "text",
+      "text": "all Power to make rules",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-6-a"
+      ],
+      "slide_id": "E02-S009",
+      "narration": "F R 6(a). all Power to make rules",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 6(b)",
+      "kind": "text",
+      "text": "the other powers conferred by rules 6, 9(6) (b), 44, 45-A, 45-B, 45-C, 83, 108A, 119, 121 and 127 (c) and***",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-6-b"
+      ],
+      "slide_id": "E02-S010",
+      "narration": "F R 6(b). the other powers conferred by rules 6, 9(6) (b), 44, 45-A, 45-B, 45-C, 83, 108A, 119, 121 and 127 (c) and***",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 7",
+      "kind": "text",
+      "text": "No powers may be exercised or delegated under these rules except after consultation with the Ministry of Finance. It shall be open to that Ministry to prescribe, by general or special order, cases in which its consent may be presumed to have been given",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-7-"
+      ],
+      "slide_id": "E02-S011",
+      "narration": "F R 7. No powers may be exercised or delegated under these rules except after consultation with the Ministry of Finance. It shall be open to that Ministry to prescribe, by general or special order, cases in which its consent may be presumed to have been given",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 8",
+      "kind": "text",
+      "text": "The powers of interpreting these rules are reserved to the President. Power reserved to President",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-8-"
+      ],
+      "slide_id": "E02-S012",
+      "narration": "F R 8. The powers of interpreting these rules are reserved to the President. Power reserved to President",
+      "estimated_seconds": 8
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E02-A01",
+      "file": "audio/01.wav",
+      "text": "F R 1. These rules come into force from 01.01.1922. Short title and commencement\n\nF R 2. These rules apply, subject to the provisions of rule 3 to all Government servants whose pay is debitable to civil estimates and to any other class of Government servants too which the president may, by general or special order, declare them to applicable\n\nF R 3. These rules do not apply to Government servants whose conditions of service are governed by Army or Marine Regulations\n\nSource-status note. F R 4. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. F R 5. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nF R 5-A. Where any Ministry or Department of Government is of opinion that the operation of any of these rules may cause undue hardship to any person, that Ministry or Department, as the case may be, may, by order, for reasons to be recorded in writing, relax the requirements of that rule to such extent and subject to such conditions as it may consider necessary for dealing with the case in a just and equitable manner.",
+      "slide_ids": [
+        "E02-S001",
+        "E02-S002",
+        "E02-S003",
+        "E02-S004",
+        "E02-S005",
+        "E02-S006"
+      ],
+      "status": "pending",
+      "character_count": 1152
+    },
+    {
+      "clip_id": "E02-A02",
+      "file": "audio/02.wav",
+      "text": "F R 5-A, proviso 1. Provided that no such order shall be made except with the concurrence of the Ministry of Finance\n\nF R 6. The Central Government may delegate to any of its officers, subject to any conditions which it may think fit to impose, any powers conferred upon it these rules with the following exceptions-\n\nF R 6(a). all Power to make rules\n\nF R 6(b). the other powers conferred by rules 6, 9(6) (b), 44, 45-A, 45-B, 45-C, 83, 108A, 119, 121 and 127 (c) and***\n\nF R 7. No powers may be exercised or delegated under these rules except after consultation with the Ministry of Finance. It shall be open to that Ministry to prescribe, by general or special order, cases in which its consent may be presumed to have been given\n\nF R 8. The powers of interpreting these rules are reserved to the President. Power reserved to President",
+      "slide_ids": [
+        "E02-S007",
+        "E02-S008",
+        "E02-S009",
+        "E02-S010",
+        "E02-S011",
+        "E02-S012"
+      ],
+      "status": "pending",
+      "character_count": 838
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E02-Q1",
+      "type": "short_answer",
+      "citation": "FR 1",
+      "question": "What does FR 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "These rules come into force from 01.01.1922. Short title and commencement",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E02-Q2",
+      "type": "short_answer",
+      "citation": "FR 2",
+      "question": "What does FR 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "These rules apply, subject to the provisions of rule 3 to all Government servants whose pay is debitable to civil estimates and to any other class of Government servants too which the president may, by general or special order, declare them to applicable",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E02-Q3",
+      "type": "short_answer",
+      "citation": "FR 3",
+      "question": "What does FR 3 provide? Answer with the operative rule and any condition.",
+      "model_answer": "These rules do not apply to Government servants whose conditions of service are governed by Army or Marine Regulations",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E02-Q4",
+      "type": "short_answer",
+      "citation": "FR 5-A",
+      "question": "What does FR 5-A provide? Answer with the operative rule and any condition.",
+      "model_answer": "Where any Ministry or Department of Government is of opinion that the operation of any of these rules may cause undue hardship to any person, that Ministry or Department, as the case may be, may, by order, for reasons to be recorded in writing, relax the requirements of that rule to such extent and subject to such conditions as it may consider necessary for dealing with the case in a just and equitable manner.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E02-Q5",
+      "type": "short_answer",
+      "citation": "FR 5-A — proviso 1",
+      "question": "What does FR 5-A — proviso 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Provided that no such order shall be made except with the concurrence of the Ministry of Finance",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 2,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

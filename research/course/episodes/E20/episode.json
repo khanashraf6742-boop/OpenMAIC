@@ -1,0 +1,556 @@
+{
+  "episode_id": "E20",
+  "title": "FR 56(a)–(b): superannuation and workmen",
+  "objectives": "Calculate the retirement date, including the first-of-month proviso and workman definition.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 19,
+  "audio_clip_count": 4,
+  "estimated_seconds": 260,
+  "narration_words": 583,
+  "source_ids": [
+    "CGS-FR-2023",
+    "DOPT-RET-2022"
+  ],
+  "inventory_segment_count": 19,
+  "inventory_segment_ids": [
+    "FR-56-a",
+    "FR-56-a-proviso-1",
+    "FR-56-a-proviso-2",
+    "FR-56-a-cont-2",
+    "FR-56-a-proviso-3",
+    "FR-56-b",
+    "FR-56-b-cont-2",
+    "FR-56-b-note-1",
+    "OV-FR56-a",
+    "OV-FR56-a-p1",
+    "OV-FR56-a-p2",
+    "OV-FR56-b",
+    "OV-FR56-b-note",
+    "OV-FR56-bb-i",
+    "OV-FR56-bb-i-functions",
+    "OV-FR56-bb-i-proviso",
+    "OV-FR56-bb-ii",
+    "OV-FR56-bb-iii",
+    "OV-FR56-bbb"
+  ],
+  "slides": [
+    {
+      "citation": "FR 56(a)",
+      "kind": "text",
+      "text": "Except as otherwise provided in this rule, every Government servant shall retire from service on the afternoon of the last day of the month in which he attains the age of sixty years",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-56-a"
+      ],
+      "slide_id": "E20-S001",
+      "narration": "F R 56(a). Except as otherwise provided in this rule, every Government servant shall retire from service on the afternoon of the last day of the month in which he attains the age of sixty years",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 56(a) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that a Government servant whose date of birth is the first of a month shall retire from service on the afternoon of the last day of the preceding month on attaining the age of sixty years.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-56-a-proviso-1"
+      ],
+      "slide_id": "E20-S002",
+      "narration": "F R 56(a), proviso 1. Provided that a Government servant whose date of birth is the first of a month shall retire from service on the afternoon of the last day of the preceding month on attaining the age of sixty years.",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 56(a) — proviso 2",
+      "kind": "proviso",
+      "text": "Provided further that a Government servant who has attained the age of fifty-eight years on or before the first day of May, 1998 and is on extension in service, shall retire from the service on expiry of his extended period of service.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-56-a-proviso-2"
+      ],
+      "slide_id": "E20-S003",
+      "narration": "F R 56(a), proviso 2. Provided further that a Government servant who has attained the age of fifty-eight years on or before the first day of May, 1998 and is on extension in service, shall retire from the service on expiry of his extended period of service.",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 56(a) — continuation 2",
+      "kind": "text",
+      "text": "or on the expiry of any further extension in service granted by the Central Government in public interest,",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-56-a-cont-2"
+      ],
+      "slide_id": "E20-S004",
+      "narration": "F R 56(a), continuation 2. or on the expiry of any further extension in service granted by the Central Government in public interest,",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 56(a) — proviso 3",
+      "kind": "proviso",
+      "text": "provided that no such extension in service shall be granted beyond the age of 60 years.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-56-a-proviso-3"
+      ],
+      "slide_id": "E20-S005",
+      "narration": "F R 56(a), proviso 3. provided that no such extension in service shall be granted beyond the age of 60 years.",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 56(b)",
+      "kind": "text",
+      "text": "A workman who is governed by these rules shall retire from service on the afternoon of the last day of the month in which he attains the age of",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-56-b"
+      ],
+      "slide_id": "E20-S006",
+      "narration": "F R 56(b). A workman who is governed by these rules shall retire from service on the afternoon of the last day of the month in which he attains the age of",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 56(b) — continuation 2",
+      "kind": "text",
+      "text": "sixty years.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-56-b-cont-2"
+      ],
+      "slide_id": "E20-S007",
+      "narration": "F R 56(b), continuation 2. sixty years.",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 56(b) — note 1",
+      "kind": "note",
+      "text": "Note: In this Clause, a workman means a highly skilled, skilled, semiskilled, or unskilled artisan employed on a monthly rate of pay in an industrial or work-charged establishment.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-56-b-note-1"
+      ],
+      "slide_id": "E20-S008",
+      "narration": "F R 56(b), note 1. Note: In this Clause, a workman means a highly skilled, skilled, semiskilled, or unskilled artisan employed on a monthly rate of pay in an industrial or work-charged establishment.",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 56(a)",
+      "kind": "official_overlay",
+      "text": "General retirement: afternoon of the last day of the month in which age 60 is attained.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(a)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-a"
+      ],
+      "slide_id": "E20-S009",
+      "narration": "Official overlay. F R 56(a). General retirement: afternoon of the last day of the month in which age 60 is attained.",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 56(a) — first proviso",
+      "kind": "official_overlay",
+      "text": "If date of birth is the first of a month, retirement is afternoon of the last day of the preceding month on attaining 60.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(a) — first proviso",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-a-p1"
+      ],
+      "slide_id": "E20-S010",
+      "narration": "Official overlay. F R 56(a), first proviso. If date of birth is the first of a month, retirement is afternoon of the last day of the preceding month on attaining 60.",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 56(a) — second proviso",
+      "kind": "official_overlay",
+      "text": "A servant who attained 58 on/before 1 May 1998 and was on extension retires on expiry of the existing or further public-interest extension, but no extension beyond 60.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(a) — second proviso",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-a-p2"
+      ],
+      "slide_id": "E20-S011",
+      "narration": "Official overlay. F R 56(a), second proviso. A servant who attained 58 on/before 1 May 1998 and was on extension retires on expiry of the existing or further public-interest extension, but no extension beyond 60.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 56(b)",
+      "kind": "official_overlay",
+      "text": "A workman retires on the afternoon of the last day of the month in which he attains 60.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(b)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-b"
+      ],
+      "slide_id": "E20-S012",
+      "narration": "Official overlay. F R 56(b). A workman retires on the afternoon of the last day of the month in which he attains 60.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 56(b) — note",
+      "kind": "official_overlay",
+      "text": "Workman means a highly skilled, skilled, semi-skilled or unskilled artisan on monthly pay in an industrial or work-charged establishment.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(b) — note",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-b-note"
+      ],
+      "slide_id": "E20-S013",
+      "narration": "Official overlay. F R 56(b), note. Workman means a highly skilled, skilled, semi-skilled or unskilled artisan on monthly pay in an industrial or work-charged establishment.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 56(bb)(i)",
+      "kind": "official_overlay",
+      "text": "Doctors in Central Health Service; Indian Railways Medical Service; AYUSH under Ministry of AYUSH; civilian doctors under DGAFMS; Ordnance Factory Health Service medical officers; Health & Family Welfare dental doctors; Railways dental doctors; and Bhopal Memorial Hospital GDMOs, Specialist Grade doctors and Teaching Medical Faculty retire at 62 unless opting for specified functions up to 65.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(bb)(i)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-bb-i"
+      ],
+      "slide_id": "E20-S014",
+      "narration": "Official overlay. F R 56(bb)(i). Doctors in Central Health Service; Indian Railways Medical Service; AYUSH under Ministry of AYUSH; civilian doctors under DGAFMS; Ordnance Factory Health Service medical officers; Health & Family Welfare dental doctors; Railways dental doctors; and Bhopal Memorial Hospital GDMOs, Specialist Grade doctors and Teaching Medical Faculty retire at 62 unless opting for specified functions up to 65.",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "FR 56(bb)(i) — option functions",
+      "kind": "official_overlay",
+      "text": "The option concerns posting to Teaching, Clinical, Patient Care, Implementation of Health programmes, Public Health programmes and advisory/consultancy functions, as decided by the competent authority from time to time.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(bb)(i) — option functions",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-bb-i-functions"
+      ],
+      "slide_id": "E20-S015",
+      "narration": "Official overlay. F R 56(bb)(i), option functions. The option concerns posting to Teaching, Clinical, Patient Care, Implementation of Health programmes, Public Health programmes and advisory/consultancy functions, as decided by the competent authority from time to time.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 56(bb)(i) — proviso",
+      "kind": "official_overlay",
+      "text": "GDMO sub-cadre of CAPF/Assam Rifles and Specialist Medical Officers of CAPF/Assam Rifles retire at 65.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(bb)(i) — proviso",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-bb-i-proviso"
+      ],
+      "slide_id": "E20-S016",
+      "narration": "Official overlay. F R 56(bb)(i), proviso. GDMO sub-cadre of CAPF/Assam Rifles and Specialist Medical Officers of CAPF/Assam Rifles retire at 65.",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 56(bb)(ii)",
+      "kind": "official_overlay",
+      "text": "Serving doctors who had attained 62 or would attain it within six months of Gazette publication could exercise the specified-function option within 30 days of commencement of the 2018 amendment.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(bb)(ii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-bb-ii"
+      ],
+      "slide_id": "E20-S017",
+      "narration": "Official overlay. F R 56(bb)(ii). Serving doctors who had attained 62 or would attain it within six months of Gazette publication could exercise the specified-function option within 30 days of commencement of the 2018 amendment.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 56(bb)(iii)",
+      "kind": "official_overlay",
+      "text": "Serving doctors who did not exercise the option in time superannuate at 62 or 30 days after commencement of the 2018 amendment, whichever is later.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(bb)(iii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-bb-iii"
+      ],
+      "slide_id": "E20-S018",
+      "narration": "Official overlay. F R 56(bb)(iii). Serving doctors who did not exercise the option in time superannuate at 62 or 30 days after commencement of the 2018 amendment, whichever is later.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 56(bbb)",
+      "kind": "official_overlay",
+      "text": "M.Sc. Nursing teaching faculty in Central Government Nursing Institutions retire at 65, subject to continuing as faculty after 60.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-RET-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 56(bbb)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_01.12.2022_-_Superannuation_extension_in_service_re-employment_premature_retirement_and_VRS.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR56-bbb"
+      ],
+      "slide_id": "E20-S019",
+      "narration": "Official overlay. F R 56(bbb). M.Sc. Nursing teaching faculty in Central Government Nursing Institutions retire at 65, subject to continuing as faculty after 60.",
+      "estimated_seconds": 11
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E20-A01",
+      "file": "audio/01.wav",
+      "text": "F R 56(a). Except as otherwise provided in this rule, every Government servant shall retire from service on the afternoon of the last day of the month in which he attains the age of sixty years\n\nF R 56(a), proviso 1. Provided that a Government servant whose date of birth is the first of a month shall retire from service on the afternoon of the last day of the preceding month on attaining the age of sixty years.\n\nF R 56(a), proviso 2. Provided further that a Government servant who has attained the age of fifty-eight years on or before the first day of May, 1998 and is on extension in service, shall retire from the service on expiry of his extended period of service.\n\nF R 56(a), continuation 2. or on the expiry of any further extension in service granted by the Central Government in public interest,\n\nF R 56(a), proviso 3. provided that no such extension in service shall be granted beyond the age of 60 years.\n\nF R 56(b). A workman who is governed by these rules shall retire from service on the afternoon of the last day of the month in which he attains the age of\n\nF R 56(b), continuation 2. sixty years.",
+      "slide_ids": [
+        "E20-S001",
+        "E20-S002",
+        "E20-S003",
+        "E20-S004",
+        "E20-S005",
+        "E20-S006",
+        "E20-S007"
+      ],
+      "status": "pending",
+      "character_count": 1116
+    },
+    {
+      "clip_id": "E20-A02",
+      "file": "audio/02.wav",
+      "text": "F R 56(b), note 1. Note: In this Clause, a workman means a highly skilled, skilled, semiskilled, or unskilled artisan employed on a monthly rate of pay in an industrial or work-charged establishment.\n\nOfficial overlay. F R 56(a). General retirement: afternoon of the last day of the month in which age 60 is attained.\n\nOfficial overlay. F R 56(a), first proviso. If date of birth is the first of a month, retirement is afternoon of the last day of the preceding month on attaining 60.\n\nOfficial overlay. F R 56(a), second proviso. A servant who attained 58 on/before 1 May 1998 and was on extension retires on expiry of the existing or further public-interest extension, but no extension beyond 60.\n\nOfficial overlay. F R 56(b). A workman retires on the afternoon of the last day of the month in which he attains 60.\n\nOfficial overlay. F R 56(b), note. Workman means a highly skilled, skilled, semi-skilled or unskilled artisan on monthly pay in an industrial or work-charged establishment.",
+      "slide_ids": [
+        "E20-S008",
+        "E20-S009",
+        "E20-S010",
+        "E20-S011",
+        "E20-S012",
+        "E20-S013"
+      ],
+      "status": "pending",
+      "character_count": 990
+    },
+    {
+      "clip_id": "E20-A03",
+      "file": "audio/03.wav",
+      "text": "Official overlay. F R 56(bb)(i). Doctors in Central Health Service; Indian Railways Medical Service; AYUSH under Ministry of AYUSH; civilian doctors under DGAFMS; Ordnance Factory Health Service medical officers; Health & Family Welfare dental doctors; Railways dental doctors; and Bhopal Memorial Hospital GDMOs, Specialist Grade doctors and Teaching Medical Faculty retire at 62 unless opting for specified functions up to 65.\n\nOfficial overlay. F R 56(bb)(i), option functions. The option concerns posting to Teaching, Clinical, Patient Care, Implementation of Health programmes, Public Health programmes and advisory/consultancy functions, as decided by the competent authority from time to time.\n\nOfficial overlay. F R 56(bb)(i), proviso. GDMO sub-cadre of CAPF/Assam Rifles and Specialist Medical Officers of CAPF/Assam Rifles retire at 65.\n\nOfficial overlay. F R 56(bb)(ii). Serving doctors who had attained 62 or would attain it within six months of Gazette publication could exercise the specified-function option within 30 days of commencement of the 2018 amendment.",
+      "slide_ids": [
+        "E20-S014",
+        "E20-S015",
+        "E20-S016",
+        "E20-S017"
+      ],
+      "status": "pending",
+      "character_count": 1076
+    },
+    {
+      "clip_id": "E20-A04",
+      "file": "audio/04.wav",
+      "text": "Official overlay. F R 56(bb)(iii). Serving doctors who did not exercise the option in time superannuate at 62 or 30 days after commencement of the 2018 amendment, whichever is later.\n\nOfficial overlay. F R 56(bbb). M.Sc. Nursing teaching faculty in Central Government Nursing Institutions retire at 65, subject to continuing as faculty after 60.",
+      "slide_ids": [
+        "E20-S018",
+        "E20-S019"
+      ],
+      "status": "pending",
+      "character_count": 345
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E20-Q1",
+      "type": "short_answer",
+      "citation": "FR 56(a)",
+      "question": "What does FR 56(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Except as otherwise provided in this rule, every Government servant shall retire from service on the afternoon of the last day of the month in which he attains the age of sixty years",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E20-Q2",
+      "type": "short_answer",
+      "citation": "FR 56(a) — proviso 1",
+      "question": "What does FR 56(a) — proviso 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Provided that a Government servant whose date of birth is the first of a month shall retire from service on the afternoon of the last day of the preceding month on attaining the age of sixty years.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E20-Q3",
+      "type": "short_answer",
+      "citation": "FR 56(a) — proviso 2",
+      "question": "What does FR 56(a) — proviso 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Provided further that a Government servant who has attained the age of fifty-eight years on or before the first day of May, 1998 and is on extension in service, shall retire from the service on expiry of his extended period of service.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E20-Q4",
+      "type": "short_answer",
+      "citation": "FR 56(a) — continuation 2",
+      "question": "What does FR 56(a) — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "or on the expiry of any further extension in service granted by the Central Government in public interest,",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E20-Q5",
+      "type": "short_answer",
+      "citation": "FR 56(a) — proviso 3",
+      "question": "What does FR 56(a) — proviso 3 provide? Answer with the operative rule and any condition.",
+      "model_answer": "provided that no such extension in service shall be granted beyond the age of 60 years.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.36",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 4,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

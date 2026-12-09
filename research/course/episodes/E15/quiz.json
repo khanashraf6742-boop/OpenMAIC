@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E15-Q1",
+    "type": "short_answer",
+    "citation": "FR 46(a)",
+    "question": "What does FR 46(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Fees: Subject to any rule made under Rule 46-A and Rule 47, a Government servant may be permitted, if this can be done without detriment to his official duties and responsibilities, to perform a specified service or series of services for a private person or body or for a public body including a body administering a local fund and to receive a rem uneration therefor, if the service be material, a non-recurring or recurring fee",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.27",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E15-Q2",
+    "type": "short_answer",
+    "citation": "FR 46(a) — note 1",
+    "question": "What does FR 46(a) — note 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Note: This clause does not apply to the acceptance offees by medical officers in civil employ, for professional attendance which is regulated by the orders of the President.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.27",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E15-Q3",
+    "type": "short_answer",
+    "citation": "FR 46(h)",
+    "question": "What does FR 46(h) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Fees and Honoraria: In the case of both fees and honoraria, the sanctioning authority shall record in writing that due regard has been paid to the general principle enunciated in Fundamental Rule 11and shall record also the reasons which in his opinion justify the grant of the extra remuneration",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.27",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E15-Q4",
+    "type": "short_answer",
+    "citation": "FR 46-A",
+    "question": "What does FR 46-A provide? Answer with the operative rule and any condition.",
+    "model_answer": "The President may make rules prescribing the conditions and limits subject to which a fee may be received by a Medical Officer in civil employ for services other than professional attendance",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.27",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E15-Q5",
+    "type": "short_answer",
+    "citation": "FR 47",
+    "question": "What does FR 47 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Subject to the provisions of the rules made by the President under Rule 46-A, the Central Government may make rules prescribing the conditions and limits subject to which authorities subordinate to it may sanction the grant or acceptance of honoraria, and the acceptance of fees other than the acceptance of fees by Medical Officers in civil employ for professional attendance",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.27",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

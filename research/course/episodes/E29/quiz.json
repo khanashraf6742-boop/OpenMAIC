@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E29-Q1",
+    "type": "short_answer",
+    "citation": "SR 5",
+    "question": "What does SR 5 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Save as provided by the rules in this Division, a compensatory allowance attached to a post will cease to be drawn by a Government servant when he vacates the post",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.5",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E29-Q2",
+    "type": "short_answer",
+    "citation": "SR 6(a)",
+    "question": "What does SR 6(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "'Leave' means the entire leave, if it does not exceed four months and the first four months of the leave if the actual duration of the leave exceeds that period but does not include leave preparatory to retirement",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.5",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E29-Q3",
+    "type": "short_answer",
+    "citation": "SR 6(b)",
+    "question": "What does SR 6(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "'Temporary transfer' means a transfer to duty in another station which is expressed to be for a period not exceeding four months. For the purpose of this Division it includes deputation. Subject to the limit of four months, the title to compensatory allowance, if the temporary duty is subsequently extended beyond four months in all, will remain intact upto the date of the orders of extension",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.5",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E29-Q4",
+    "type": "short_answer",
+    "citation": "SR 6(b) — note 1",
+    "question": "What does SR 6(b) — note 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Note: Unless in any case it be otherwise expressly provided in these rules, joining time may be added to the period of four months provided in this rule",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.5",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E29-Q5",
+    "type": "short_answer",
+    "citation": "SR 7",
+    "question": "What does SR 7 provide? Answer with the operative rule and any condition.",
+    "model_answer": "An allowance granted on condition that a horse or other animal is maintained may be drawn during leave or temporary transfer if -",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.5",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

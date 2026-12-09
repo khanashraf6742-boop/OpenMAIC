@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E39-Q1",
+    "type": "short_answer",
+    "citation": "SR 130",
+    "question": "What does SR 130 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant is entitled to draw travelling allowance for the journey to and from the place at which he appears for an examination of any of the following kinds:",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.30",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E39-Q2",
+    "type": "short_answer",
+    "citation": "SR 130(b)",
+    "question": "What does SR 130(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "An examination held under any rules in force in the vernacular language of a frontier or hill tribe",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.30",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E39-Q3",
+    "type": "short_answer",
+    "citation": "SR 130(c)",
+    "question": "What does SR 130(c) provide? Answer with the operative rule and any condition.",
+    "model_answer": "In the case of a military officer in civil employ, an examination for promotion in military rank",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.30",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E39-Q4",
+    "type": "short_answer",
+    "citation": "SR 130(d)",
+    "question": "What does SR 130(d) provide? Answer with the operative rule and any condition.",
+    "model_answer": "In the case of civil assistant surgeon or sub-assistant surgeon, an examination designed to test his fitness to rise above an efficiency bar in a time-scale",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.30",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E39-Q5",
+    "type": "short_answer",
+    "citation": "SR 130(d)(1)",
+    "question": "What does SR 130(d)(1) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Travelling allowance shall not be drawn under this rule more than twice for any particular examination or standard of examination; and",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.30",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

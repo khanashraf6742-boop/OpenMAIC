@@ -1,0 +1,771 @@
+{
+  "episode_id": "E42",
+  "title": "SR 166–184: reserved/free transit and Government conveyances",
+  "objectives": "Apply fare deductions, free-pass reductions and incidental allowances for free locomotion.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 28,
+  "audio_clip_count": 6,
+  "estimated_seconds": 514,
+  "narration_words": 1161,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 28,
+  "inventory_segment_ids": [
+    "SR-166-",
+    "SR-167",
+    "SR-168",
+    "SR-169",
+    "SR-170",
+    "SR-171",
+    "SR-172",
+    "SR-173",
+    "SR-174",
+    "SR-175-",
+    "SR-176-",
+    "SR-176--cont-2",
+    "SR-176-A",
+    "SR-177-",
+    "SR-178-",
+    "SR-179-",
+    "SR-180-",
+    "SR-181-",
+    "SR-181-A-",
+    "SR-181-A--note-1",
+    "SR-181-B-",
+    "SR-181-B--cont-2",
+    "SR-181-B--note-1",
+    "SR-182-",
+    "SR-182--note-1",
+    "SR-183-",
+    "SR-184-",
+    "SR-184--cont-2"
+  ],
+  "slides": [
+    {
+      "citation": "SR 166",
+      "kind": "text",
+      "text": "The provision by Government of special Railway accommodation for the exclusive use of particular Government servants requires the sanction of the President",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-166-"
+      ],
+      "slide_id": "E42-S001",
+      "narration": "S R 166. The provision by Government of special Railway accommodation for the exclusive use of particular Government servants requires the sanction of the President",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 167",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 167, printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-167"
+      ],
+      "slide_id": "E42-S002",
+      "narration": "Source-status note. S R 167. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 168",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 168, printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-168"
+      ],
+      "slide_id": "E42-S003",
+      "narration": "Source-status note. S R 168. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 169",
+      "kind": "status",
+      "text": "Deleted.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 169, printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-169"
+      ],
+      "slide_id": "E42-S004",
+      "narration": "Source-status note. S R 169. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 170",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 170, printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-170"
+      ],
+      "slide_id": "E42-S005",
+      "narration": "Source-status note. S R 170. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 171",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 171, printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-171"
+      ],
+      "slide_id": "E42-S006",
+      "narration": "Source-status note. S R 171. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 172",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 172, printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-172"
+      ],
+      "slide_id": "E42-S007",
+      "narration": "Source-status note. S R 172. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 173",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 173, printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-173"
+      ],
+      "slide_id": "E42-S008",
+      "narration": "Source-status note. S R 173. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 174",
+      "kind": "status",
+      "text": "Not printed",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 174, printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-174"
+      ],
+      "slide_id": "E42-S009",
+      "narration": "Source-status note. S R 174. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 175",
+      "kind": "text",
+      "text": "The travelling allowance admissible to a Government servant who makes a journey by Railway in accommodation reserved by requisition is prescribed in sub-section (iv) of Section IX and elsewhere in these rules",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-175-"
+      ],
+      "slide_id": "E42-S010",
+      "narration": "S R 175. The travelling allowance admissible to a Government servant who makes a journey by Railway in accommodation reserved by requisition is prescribed in sub-section (iv) of Section IX and elsewhere in these rules",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 176",
+      "kind": "text",
+      "text": "When a Government servant is entitled to or is allowed free transit by Railway otherwise than in accommodation reserved by requisition, whether on a free pass or otherwise, the mileage allowance which he draws for the journey must, except in cases covered by Rules 82, 83, 84 or 85, be reduced by the amount of the fare which, but for such free transit, he would have paid. This rule applies to cases in which a free pass is issued on any Railway, whether worked by Government or not. The reduction made must include the full number of fares covered by the pass, unless the Government servant certifies that he did not use the pass in respect of any fare or fares for which no",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-176-"
+      ],
+      "slide_id": "E42-S011",
+      "narration": "S R 176. When a Government servant is entitled to or is allowed free transit by Railway otherwise than in accommodation reserved by requisition, whether on a free pass or otherwise, the mileage allowance which he draws for the journey must, except in cases covered by Rules 82, 83, 84 or 85, be reduced by the amount of the fare which, but for such free transit, he would have paid. This rule applies to cases in which a free pass is issued on any Railway, whether worked by Government or not. The reduction made must include the full number of fares covered by the pass, unless the Government servant certifies that he did not use the pass in respect of any fare or fares for which no",
+      "estimated_seconds": 56
+    },
+    {
+      "citation": "SR 176 — continuation 2",
+      "kind": "text",
+      "text": "reduction is made",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-176--cont-2"
+      ],
+      "slide_id": "E42-S012",
+      "narration": "S R 176, continuation 2. reduction is made",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 176-A",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 176-A, printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-176-A"
+      ],
+      "slide_id": "E42-S013",
+      "narration": "Source-status note. S R 176-A. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 177",
+      "kind": "text",
+      "text": "When a Government servant in receipt of permanent travelling allowance uses a free pass on a Railway within his sphere of duty, he must deduct from his permanent travelling allowance for the month the amount of the Railway fares which he would have paid if he had not traveled on a pass",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-177-"
+      ],
+      "slide_id": "E42-S014",
+      "narration": "S R 177. When a Government servant in receipt of permanent travelling allowance uses a free pass on a Railway within his sphere of duty, he must deduct from his permanent travelling allowance for the month the amount of the Railway fares which he would have paid if he had not traveled on a pass",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 178",
+      "kind": "text",
+      "text": "When a Government servant is permitted to travel by Railway in a higher class on payment of a lower fare, his mileage allowance must be reduced by the amount by which the fare of the class in which he travels exceeds the fare actually paid",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-178-"
+      ],
+      "slide_id": "E42-S015",
+      "narration": "S R 178. When a Government servant is permitted to travel by Railway in a higher class on payment of a lower fare, his mileage allowance must be reduced by the amount by which the fare of the class in which he travels exceeds the fare actually paid",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 179",
+      "kind": "text",
+      "text": "Except as provided in Rule 84, a Government servant travelling with a free pass on an un-opened line of Railway is entitled to the travelling allowance prescribed in rule 182 as limited by Rule 184",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-179-"
+      ],
+      "slide_id": "E42-S016",
+      "narration": "S R 179. Except as provided in Rule 84, a Government servant travelling with a free pass on an un-opened line of Railway is entitled to the travelling allowance prescribed in rule 182 as limited by Rule 184",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 180",
+      "kind": "text",
+      "text": "When a Government servant travels by sea or river, otherwise than on payment of passage money, in a steamer the cost of which is paid by Government or by a local fund, he may draw no travelling allowance except the daily allowance at the ordinary rates prescribed in Supplementary Rule 51",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-180-"
+      ],
+      "slide_id": "E42-S017",
+      "narration": "S R 180. When a Government servant travels by sea or river, otherwise than on payment of passage money, in a steamer the cost of which is paid by Government or by a local fund, he may draw no travelling allowance except the daily allowance at the ordinary rates prescribed in Supplementary Rule 51",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 181",
+      "kind": "text",
+      "text": "When a Government servant is allowed free transit by sea or river steamer, otherwise than in a Government vessel, he mileage allowance which he draws for the journey must be reduced by the amount of the fare which but for such free, transit, he would have paid. If he travels on a free pass, the reduction made must include the full number of fares covered by the pass unless the Government servant certifies that he did not use the pass in respect of any fare or fares of which no reduction is made. This rule does not apply to cases in which a Government servant is allowed a free pass by a steamship company without cost to Government; unless the free pass is issued in connection with his official's status or duties or as part of a regular arrangement with Government for the conveyance of mails, etc",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-181-"
+      ],
+      "slide_id": "E42-S018",
+      "narration": "S R 181. When a Government servant is allowed free transit by sea or river steamer, otherwise than in a Government vessel, he mileage allowance which he draws for the journey must be reduced by the amount of the fare which but for such free, transit, he would have paid. If he travels on a free pass, the reduction made must include the full number of fares covered by the pass unless the Government servant certifies that he did not use the pass in respect of any fare or fares of which no reduction is made. This rule does not apply to cases in which a Government servant is allowed a free pass by a steamship company without cost to Government; unless the free pass is issued in connection with his official's status or duties or as part of a regular arrangement with Government for the conveyance of mails, etc",
+      "estimated_seconds": 67
+    },
+    {
+      "citation": "SR 181-A",
+      "kind": "text",
+      "text": "When a Government servant is allowed free transit by air in a machine owned or chartered by Government, he is entitled to an allowance for incidental expenses calculated under SR 48-C.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-181-A-"
+      ],
+      "slide_id": "E42-S019",
+      "narration": "S R 181-A. When a Government servant is allowed free transit by air in a machine owned or chartered by Government, he is entitled to an allowance for incidental expenses calculated under SR 48-C.",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 181-A — note 1",
+      "kind": "note",
+      "text": "Note: In case the journey is performed by the Government servant on transfer, the allowance for incidental expenses shall be calculated under SR 116 (a) 1 –A",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-181-A--note-1"
+      ],
+      "slide_id": "E42-S020",
+      "narration": "S R 181-A, note 1. Note: In case the journey is performed by the Government servant on transfer, the allowance for incidental expenses shall be calculated under SR 116 (a) 1 –A",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 181-B",
+      "kind": "text",
+      "text": "A Government servant, when making a journey by air in a Government machine or in a machine chartered by Government for the purpose, shall pay a first class full or half Railway fare, as the case may be, to Government on behalf of each person not entitled to travel in that",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-181-B-"
+      ],
+      "slide_id": "E42-S021",
+      "narration": "S R 181-B. A Government servant, when making a journey by air in a Government machine or in a machine chartered by Government for the purpose, shall pay a first class full or half Railway fare, as the case may be, to Government on behalf of each person not entitled to travel in that",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 181-B — continuation 2",
+      "kind": "text",
+      "text": "machine who may accompany him.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-181-B--cont-2"
+      ],
+      "slide_id": "E42-S022",
+      "narration": "S R 181-B, continuation 2. machine who may accompany him.",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 181-B — note 1",
+      "kind": "note",
+      "text": "Note: If a Government servant wishes to take with him any 'non-entitled' person in a Government machine or in a machine chartered by Government, he should obtain the sanction of the Head of the Department or if he himself is the Head of the Department, of the Department of the Government of India administratively concerned. The sanctioning authority; in giving such sanction, should satisfy itself that no extra expenditure is caused to Government thereby",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-181-B--note-1"
+      ],
+      "slide_id": "E42-S023",
+      "narration": "S R 181-B, note 1. Note: If a Government servant wishes to take with him any 'non-entitled' person in a Government machine or in a machine chartered by Government, he should obtain the sanction of the Head of the Department or if he himself is the Head of the Department, of the Department of the Government of India administratively concerned. The sanctioning authority; in giving such sanction, should satisfy itself that no extra expenditure is caused to Government thereby",
+      "estimated_seconds": 35
+    },
+    {
+      "citation": "SR 182",
+      "kind": "text",
+      "text": "Except where otherwise expressly provided in these rules, a Government servant who uses a means of locomotion provided free of charge and does not pay cost of its use of propulsion may draw an allowance for incidental expenses at the rates admissible under SR. 36.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-182-"
+      ],
+      "slide_id": "E42-S024",
+      "narration": "S R 182. Except where otherwise expressly provided in these rules, a Government servant who uses a means of locomotion provided free of charge and does not pay cost of its use of propulsion may draw an allowance for incidental expenses at the rates admissible under SR. 36.",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 182 — note 1",
+      "kind": "note",
+      "text": "Note: The incidental allowance in such cases should be calculated for the distance between the two stations reckoned from bus stop to bus stop and not between the duty points at the two stations",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-182--note-1"
+      ],
+      "slide_id": "E42-S025",
+      "narration": "S R 182, note 1. Note: The incidental allowance in such cases should be calculated for the distance between the two stations reckoned from bus stop to bus stop and not between the duty points at the two stations",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 183",
+      "kind": "text",
+      "text": "When a Government servant is provided with means of locomotion as in Rule 182, but pays all the cost of its use or propulsion; he may draw travelling allowance under the ordinary rules, subject to the deduction of such fixed hire or charge as a Competent Authority may fix",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-183-"
+      ],
+      "slide_id": "E42-S026",
+      "narration": "S R 183. When a Government servant is provided with means of locomotion as in Rule 182, but pays all the cost of its use or propulsion; he may draw travelling allowance under the ordinary rules, subject to the deduction of such fixed hire or charge as a Competent Authority may fix",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "SR 184",
+      "kind": "text",
+      "text": "The provisions of Rules 182 and 183 do not apply to Government servant or class of Government servants to whom a Competent Authority may declare them to be inapplicable.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-184-"
+      ],
+      "slide_id": "E42-S027",
+      "narration": "S R 184. The provisions of Rules 182 and 183 do not apply to Government servant or class of Government servants to whom a Competent Authority may declare them to be inapplicable.",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 184 — continuation 2",
+      "kind": "text",
+      "text": "They do not apply to Government servants who are provided with elephants required for the conduct of professional operations and not for their private use",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.39",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-184--cont-2"
+      ],
+      "slide_id": "E42-S028",
+      "narration": "S R 184, continuation 2. They do not apply to Government servants who are provided with elephants required for the conduct of professional operations and not for their private use",
+      "estimated_seconds": 13
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E42-A01",
+      "file": "audio/01.wav",
+      "text": "S R 166. The provision by Government of special Railway accommodation for the exclusive use of particular Government servants requires the sanction of the President\n\nSource-status note. S R 167. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 168. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 169. Deleted. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 170. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 171. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 172. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 173. Not printed This is a statement about the working source, not a finding that the rule has been repealed.",
+      "slide_ids": [
+        "E42-S001",
+        "E42-S002",
+        "E42-S003",
+        "E42-S004",
+        "E42-S005",
+        "E42-S006",
+        "E42-S007",
+        "E42-S008"
+      ],
+      "status": "pending",
+      "character_count": 1096
+    },
+    {
+      "clip_id": "E42-A02",
+      "file": "audio/02.wav",
+      "text": "Source-status note. S R 174. Not printed This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 175. The travelling allowance admissible to a Government servant who makes a journey by Railway in accommodation reserved by requisition is prescribed in sub-section (iv) of Section IX and elsewhere in these rules\n\nS R 176. When a Government servant is entitled to or is allowed free transit by Railway otherwise than in accommodation reserved by requisition, whether on a free pass or otherwise, the mileage allowance which he draws for the journey must, except in cases covered by Rules 82, 83, 84 or 85, be reduced by the amount of the fare which, but for such free transit, he would have paid. This rule applies to cases in which a free pass is issued on any Railway, whether worked by Government or not. The reduction made must include the full number of fares covered by the pass, unless the Government servant certifies that he did not use the pass in respect of any fare or fares for which no\n\nS R 176, continuation 2. reduction is made",
+      "slide_ids": [
+        "E42-S009",
+        "E42-S010",
+        "E42-S011",
+        "E42-S012"
+      ],
+      "status": "pending",
+      "character_count": 1083
+    },
+    {
+      "clip_id": "E42-A03",
+      "file": "audio/03.wav",
+      "text": "Source-status note. S R 176-A. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 177. When a Government servant in receipt of permanent travelling allowance uses a free pass on a Railway within his sphere of duty, he must deduct from his permanent travelling allowance for the month the amount of the Railway fares which he would have paid if he had not traveled on a pass\n\nS R 178. When a Government servant is permitted to travel by Railway in a higher class on payment of a lower fare, his mileage allowance must be reduced by the amount by which the fare of the class in which he travels exceeds the fare actually paid\n\nS R 179. Except as provided in Rule 84, a Government servant travelling with a free pass on an un-opened line of Railway is entitled to the travelling allowance prescribed in rule 182 as limited by Rule 184\n\nS R 180. When a Government servant travels by sea or river, otherwise than on payment of passage money, in a steamer the cost of which is paid by Government or by a local fund, he may draw no travelling allowance except the daily allowance at the ordinary rates prescribed in Supplementary Rule 51",
+      "slide_ids": [
+        "E42-S013",
+        "E42-S014",
+        "E42-S015",
+        "E42-S016",
+        "E42-S017"
+      ],
+      "status": "pending",
+      "character_count": 1185
+    },
+    {
+      "clip_id": "E42-A04",
+      "file": "audio/04.wav",
+      "text": "S R 181. When a Government servant is allowed free transit by sea or river steamer, otherwise than in a Government vessel, he mileage allowance which he draws for the journey must be reduced by the amount of the fare which but for such free, transit, he would have paid. If he travels on a free pass, the reduction made must include the full number of fares covered by the pass unless the Government servant certifies that he did not use the pass in respect of any fare or fares of which no reduction is made. This rule does not apply to cases in which a Government servant is allowed a free pass by a steamship company without cost to Government; unless the free pass is issued in connection with his official's status or duties or as part of a regular arrangement with Government for the conveyance of mails, etc\n\nS R 181-A. When a Government servant is allowed free transit by air in a machine owned or chartered by Government, he is entitled to an allowance for incidental expenses calculated under SR 48-C.\n\nS R 181-A, note 1. Note: In case the journey is performed by the Government servant on transfer, the allowance for incidental expenses shall be calculated under SR 116 (a) 1 –A",
+      "slide_ids": [
+        "E42-S018",
+        "E42-S019",
+        "E42-S020"
+      ],
+      "status": "pending",
+      "character_count": 1189
+    },
+    {
+      "clip_id": "E42-A05",
+      "file": "audio/05.wav",
+      "text": "S R 181-B. A Government servant, when making a journey by air in a Government machine or in a machine chartered by Government for the purpose, shall pay a first class full or half Railway fare, as the case may be, to Government on behalf of each person not entitled to travel in that\n\nS R 181-B, continuation 2. machine who may accompany him.\n\nS R 181-B, note 1. Note: If a Government servant wishes to take with him any 'non-entitled' person in a Government machine or in a machine chartered by Government, he should obtain the sanction of the Head of the Department or if he himself is the Head of the Department, of the Department of the Government of India administratively concerned. The sanctioning authority; in giving such sanction, should satisfy itself that no extra expenditure is caused to Government thereby\n\nS R 182. Except where otherwise expressly provided in these rules, a Government servant who uses a means of locomotion provided free of charge and does not pay cost of its use of propulsion may draw an allowance for incidental expenses at the rates admissible under SR. 36.",
+      "slide_ids": [
+        "E42-S021",
+        "E42-S022",
+        "E42-S023",
+        "E42-S024"
+      ],
+      "status": "pending",
+      "character_count": 1095
+    },
+    {
+      "clip_id": "E42-A06",
+      "file": "audio/06.wav",
+      "text": "S R 182, note 1. Note: The incidental allowance in such cases should be calculated for the distance between the two stations reckoned from bus stop to bus stop and not between the duty points at the two stations\n\nS R 183. When a Government servant is provided with means of locomotion as in Rule 182, but pays all the cost of its use or propulsion; he may draw travelling allowance under the ordinary rules, subject to the deduction of such fixed hire or charge as a Competent Authority may fix\n\nS R 184. The provisions of Rules 182 and 183 do not apply to Government servant or class of Government servants to whom a Competent Authority may declare them to be inapplicable.\n\nS R 184, continuation 2. They do not apply to Government servants who are provided with elephants required for the conduct of professional operations and not for their private use",
+      "slide_ids": [
+        "E42-S025",
+        "E42-S026",
+        "E42-S027",
+        "E42-S028"
+      ],
+      "status": "pending",
+      "character_count": 855
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E42-Q1",
+      "type": "short_answer",
+      "citation": "SR 166",
+      "question": "What does SR 166 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The provision by Government of special Railway accommodation for the exclusive use of particular Government servants requires the sanction of the President",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E42-Q2",
+      "type": "short_answer",
+      "citation": "SR 175",
+      "question": "What does SR 175 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The travelling allowance admissible to a Government servant who makes a journey by Railway in accommodation reserved by requisition is prescribed in sub-section (iv) of Section IX and elsewhere in these rules",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.37",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E42-Q3",
+      "type": "short_answer",
+      "citation": "SR 177",
+      "question": "What does SR 177 provide? Answer with the operative rule and any condition.",
+      "model_answer": "When a Government servant in receipt of permanent travelling allowance uses a free pass on a Railway within his sphere of duty, he must deduct from his permanent travelling allowance for the month the amount of the Railway fares which he would have paid if he had not traveled on a pass",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E42-Q4",
+      "type": "short_answer",
+      "citation": "SR 178",
+      "question": "What does SR 178 provide? Answer with the operative rule and any condition.",
+      "model_answer": "When a Government servant is permitted to travel by Railway in a higher class on payment of a lower fare, his mileage allowance must be reduced by the amount by which the fare of the class in which he travels exceeds the fare actually paid",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E42-Q5",
+      "type": "short_answer",
+      "citation": "SR 179",
+      "question": "What does SR 179 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Except as provided in Rule 84, a Government servant travelling with a free pass on an un-opened line of Railway is entitled to the travelling allowance prescribed in rule 182 as limited by Rule 184",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.38",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 6,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

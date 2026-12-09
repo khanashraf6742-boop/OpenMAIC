@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E02-Q1",
+    "type": "short_answer",
+    "citation": "FR 1",
+    "question": "What does FR 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "These rules come into force from 01.01.1922. Short title and commencement",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E02-Q2",
+    "type": "short_answer",
+    "citation": "FR 2",
+    "question": "What does FR 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "These rules apply, subject to the provisions of rule 3 to all Government servants whose pay is debitable to civil estimates and to any other class of Government servants too which the president may, by general or special order, declare them to applicable",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E02-Q3",
+    "type": "short_answer",
+    "citation": "FR 3",
+    "question": "What does FR 3 provide? Answer with the operative rule and any condition.",
+    "model_answer": "These rules do not apply to Government servants whose conditions of service are governed by Army or Marine Regulations",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E02-Q4",
+    "type": "short_answer",
+    "citation": "FR 5-A",
+    "question": "What does FR 5-A provide? Answer with the operative rule and any condition.",
+    "model_answer": "Where any Ministry or Department of Government is of opinion that the operation of any of these rules may cause undue hardship to any person, that Ministry or Department, as the case may be, may, by order, for reasons to be recorded in writing, relax the requirements of that rule to such extent and subject to such conditions as it may consider necessary for dealing with the case in a just and equitable manner.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E02-Q5",
+    "type": "short_answer",
+    "citation": "FR 5-A — proviso 1",
+    "question": "What does FR 5-A — proviso 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Provided that no such order shall be made except with the concurrence of the Ministry of Finance",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

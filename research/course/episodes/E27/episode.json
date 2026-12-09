@@ -1,0 +1,436 @@
+{
+  "episode_id": "E27",
+  "title": "FR 121–127: foreign employer benefits, reversion and cost recovery",
+  "objectives": "Apply restrictions on foreign pensions, reversion-date rules and recovery of additional-establishment cost.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 14,
+  "audio_clip_count": 3,
+  "estimated_seconds": 253,
+  "narration_words": 567,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 14,
+  "inventory_segment_ids": [
+    "FR-121-",
+    "FR-122-",
+    "FR-123-a",
+    "FR-123-a-cont-2",
+    "FR-123-b",
+    "FR-124-",
+    "FR-124--cont-2",
+    "FR-125-",
+    "FR-125--proviso-1",
+    "FR-126-",
+    "FR-127-",
+    "FR-127-a",
+    "FR-127-b",
+    "FR-127-c"
+  ],
+  "slides": [
+    {
+      "citation": "FR 121",
+      "kind": "text",
+      "text": "A Government servant transferred to foreign service may not without the sanction of the Central Government, accept a pension or gratuity from his foreign employer in respect of such service",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-121-"
+      ],
+      "slide_id": "E27-S001",
+      "narration": "F R 121. A Government servant transferred to foreign service may not without the sanction of the Central Government, accept a pension or gratuity from his foreign employer in respect of such service",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 122",
+      "kind": "text",
+      "text": "A Government servant in foreign service in India may not be granted leave otherwise than in accordance with the rules applicable to the service of which he is a member and may not take leave or receive leave salary from Government unless he actually quits duty and goes on leave",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-122-"
+      ],
+      "slide_id": "E27-S002",
+      "narration": "F R 122. A Government servant in foreign service in India may not be granted leave otherwise than in accordance with the rules applicable to the service of which he is a member and may not take leave or receive leave salary from Government unless he actually quits duty and goes on leave",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 123(a)",
+      "kind": "text",
+      "text": "A Government servant in foreign service out of India may be granted leave by his employer on such conditions as the employer may determine. In any individual case, the authority sanctioning the transfer may determine beforehand, in consultations with the employer,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-123-a"
+      ],
+      "slide_id": "E27-S003",
+      "narration": "F R 123(a). A Government servant in foreign service out of India may be granted leave by his employer on such conditions as the employer may determine. In any individual case, the authority sanctioning the transfer may determine beforehand, in consultations with the employer,",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 123(a) — continuation 2",
+      "kind": "text",
+      "text": "the conditions on which leave will be granted by the employer. The leave salary in respect of leave granted by the employer will be paid by the employer and the leave will not be debited against the Government servant's leave account.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-123-a-cont-2"
+      ],
+      "slide_id": "E27-S004",
+      "narration": "F R 123(a), continuation 2. the conditions on which leave will be granted by the employer. The leave salary in respect of leave granted by the employer will be paid by the employer and the leave will not be debited against the Government servant's leave account.",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 123(b)",
+      "kind": "text",
+      "text": "In special circumstances, the authority sanctioning a transfer to foreign service out of India may make arrangement with the foreign employer, under which leave may be granted to the Government servant in accordance with the rules applicable to him as a Government servant, if the foreign employer pays to Central Government leave contribution at the rate prescribed under Fundamental Rule 116",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-123-b"
+      ],
+      "slide_id": "E27-S005",
+      "narration": "F R 123(b). In special circumstances, the authority sanctioning a transfer to foreign service out of India may make arrangement with the foreign employer, under which leave may be granted to the Government servant in accordance with the rules applicable to him as a Government servant, if the foreign employer pays to Central Government leave contribution at the rate prescribed under Fundamental Rule 116",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "FR 124",
+      "kind": "text",
+      "text": "A Government servant in foreign service if, appointed to officiate in a post in Government service, will draw pay calculated on the pay of the post in Government service on which he holds a lien or would hold a lien had his lien not been suspended and that of the post in which he officiates. His pay in",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-124-"
+      ],
+      "slide_id": "E27-S006",
+      "narration": "F R 124. A Government servant in foreign service if, appointed to officiate in a post in Government service, will draw pay calculated on the pay of the post in Government service on which he holds a lien or would hold a lien had his lien not been suspended and that of the post in which he officiates. His pay in",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "FR 124 — continuation 2",
+      "kind": "text",
+      "text": "foreign service will not be taken into account in fixing his pay",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-124--cont-2"
+      ],
+      "slide_id": "E27-S007",
+      "narration": "F R 124, continuation 2. foreign service will not be taken into account in fixing his pay",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 125",
+      "kind": "text",
+      "text": "A Government servant reverts from foreign service to Government service on the date on which he takes charge of his post in Government service:",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-125-"
+      ],
+      "slide_id": "E27-S008",
+      "narration": "F R 125. A Government servant reverts from foreign service to Government service on the date on which he takes charge of his post in Government service:",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 125 — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that if he takes leave on the conclusion of foreign service before joining his post, his reversion shall take effect from such date as the Central Government on whose establishment he is borne may decide",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-125--proviso-1"
+      ],
+      "slide_id": "E27-S009",
+      "narration": "F R 125, proviso 1. Provided that if he takes leave on the conclusion of foreign service before joining his post, his reversion shall take effect from such date as the Central Government on whose establishment he is borne may decide",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 126",
+      "kind": "text",
+      "text": "When a Government servant reverts from foreign service to Government service, his pay will cease to be paid by the foreign employer and his contributions will be discontinued, with effect from the date of reversion",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-126-"
+      ],
+      "slide_id": "E27-S010",
+      "narration": "F R 126. When a Government servant reverts from foreign service to Government service, his pay will cease to be paid by the foreign employer and his contributions will be discontinued, with effect from the date of reversion",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "FR 127",
+      "kind": "text",
+      "text": "When an addition is made to a regular establishment on the condition that its cost, or a definite portion of its cost, shall be recovered from the persons for whose benefit the additional establishment is created, recoveries shall be made under the following rules:",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-127-"
+      ],
+      "slide_id": "E27-S011",
+      "narration": "F R 127. When an addition is made to a regular establishment on the condition that its cost, or a definite portion of its cost, shall be recovered from the persons for whose benefit the additional establishment is created, recoveries shall be made under the following rules:",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "FR 127(a)",
+      "kind": "text",
+      "text": "The amount to be recovered shall be the gross sanctioned cost of service, or of the portion of the service, as the case may be, and shall not vary with the actual expenditure of any month",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-127-a"
+      ],
+      "slide_id": "E27-S012",
+      "narration": "F R 127(a). The amount to be recovered shall be the gross sanctioned cost of service, or of the portion of the service, as the case may be, and shall not vary with the actual expenditure of any month",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "FR 127(b)",
+      "kind": "text",
+      "text": "The cost of the service shall include contributions at such rates as may be laid down under Rule 116, and the contributions shall be calculated on the sanctioned rates of pay of the members of the establishment",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-127-b"
+      ],
+      "slide_id": "E27-S013",
+      "narration": "F R 127(b). The cost of the service shall include contributions at such rates as may be laid down under Rule 116, and the contributions shall be calculated on the sanctioned rates of pay of the members of the establishment",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 127(c)",
+      "kind": "text",
+      "text": "The Central Government may reduce the amount of recoveries or may entirely forgo them",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.45",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-127-c"
+      ],
+      "slide_id": "E27-S014",
+      "narration": "F R 127(c). The Central Government may reduce the amount of recoveries or may entirely forgo them",
+      "estimated_seconds": 8
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E27-A01",
+      "file": "audio/01.wav",
+      "text": "F R 121. A Government servant transferred to foreign service may not without the sanction of the Central Government, accept a pension or gratuity from his foreign employer in respect of such service\n\nF R 122. A Government servant in foreign service in India may not be granted leave otherwise than in accordance with the rules applicable to the service of which he is a member and may not take leave or receive leave salary from Government unless he actually quits duty and goes on leave\n\nF R 123(a). A Government servant in foreign service out of India may be granted leave by his employer on such conditions as the employer may determine. In any individual case, the authority sanctioning the transfer may determine beforehand, in consultations with the employer,\n\nF R 123(a), continuation 2. the conditions on which leave will be granted by the employer. The leave salary in respect of leave granted by the employer will be paid by the employer and the leave will not be debited against the Government servant's leave account.",
+      "slide_ids": [
+        "E27-S001",
+        "E27-S002",
+        "E27-S003",
+        "E27-S004"
+      ],
+      "status": "pending",
+      "character_count": 1029
+    },
+    {
+      "clip_id": "E27-A02",
+      "file": "audio/02.wav",
+      "text": "F R 123(b). In special circumstances, the authority sanctioning a transfer to foreign service out of India may make arrangement with the foreign employer, under which leave may be granted to the Government servant in accordance with the rules applicable to him as a Government servant, if the foreign employer pays to Central Government leave contribution at the rate prescribed under Fundamental Rule 116\n\nF R 124. A Government servant in foreign service if, appointed to officiate in a post in Government service, will draw pay calculated on the pay of the post in Government service on which he holds a lien or would hold a lien had his lien not been suspended and that of the post in which he officiates. His pay in\n\nF R 124, continuation 2. foreign service will not be taken into account in fixing his pay\n\nF R 125. A Government servant reverts from foreign service to Government service on the date on which he takes charge of his post in Government service:\n\nF R 125, proviso 1. Provided that if he takes leave on the conclusion of foreign service before joining his post, his reversion shall take effect from such date as the Central Government on whose establishment he is borne may decide",
+      "slide_ids": [
+        "E27-S005",
+        "E27-S006",
+        "E27-S007",
+        "E27-S008",
+        "E27-S009"
+      ],
+      "status": "pending",
+      "character_count": 1198
+    },
+    {
+      "clip_id": "E27-A03",
+      "file": "audio/03.wav",
+      "text": "F R 126. When a Government servant reverts from foreign service to Government service, his pay will cease to be paid by the foreign employer and his contributions will be discontinued, with effect from the date of reversion\n\nF R 127. When an addition is made to a regular establishment on the condition that its cost, or a definite portion of its cost, shall be recovered from the persons for whose benefit the additional establishment is created, recoveries shall be made under the following rules:\n\nF R 127(a). The amount to be recovered shall be the gross sanctioned cost of service, or of the portion of the service, as the case may be, and shall not vary with the actual expenditure of any month\n\nF R 127(b). The cost of the service shall include contributions at such rates as may be laid down under Rule 116, and the contributions shall be calculated on the sanctioned rates of pay of the members of the establishment\n\nF R 127(c). The Central Government may reduce the amount of recoveries or may entirely forgo them",
+      "slide_ids": [
+        "E27-S010",
+        "E27-S011",
+        "E27-S012",
+        "E27-S013",
+        "E27-S014"
+      ],
+      "status": "pending",
+      "character_count": 1023
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E27-Q1",
+      "type": "short_answer",
+      "citation": "FR 121",
+      "question": "What does FR 121 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant transferred to foreign service may not without the sanction of the Central Government, accept a pension or gratuity from his foreign employer in respect of such service",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E27-Q2",
+      "type": "short_answer",
+      "citation": "FR 122",
+      "question": "What does FR 122 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant in foreign service in India may not be granted leave otherwise than in accordance with the rules applicable to the service of which he is a member and may not take leave or receive leave salary from Government unless he actually quits duty and goes on leave",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E27-Q3",
+      "type": "short_answer",
+      "citation": "FR 123(a)",
+      "question": "What does FR 123(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant in foreign service out of India may be granted leave by his employer on such conditions as the employer may determine. In any individual case, the authority sanctioning the transfer may determine beforehand, in consultations with the employer,",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E27-Q4",
+      "type": "short_answer",
+      "citation": "FR 123(a) — continuation 2",
+      "question": "What does FR 123(a) — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "the conditions on which leave will be granted by the employer. The leave salary in respect of leave granted by the employer will be paid by the employer and the leave will not be debited against the Government servant's leave account.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E27-Q5",
+      "type": "short_answer",
+      "citation": "FR 123(b)",
+      "question": "What does FR 123(b) provide? Answer with the operative rule and any condition.",
+      "model_answer": "In special circumstances, the authority sanctioning a transfer to foreign service out of India may make arrangement with the foreign employer, under which leave may be granted to the Government servant in accordance with the rules applicable to him as a Government servant, if the foreign employer pays to Central Government leave contribution at the rate prescribed under Fundamental Rule 116",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.44",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 3,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

@@ -1,0 +1,659 @@
+{
+  "episode_id": "E52",
+  "title": "SR 327–335: FR 45-B and course synthesis",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E52-S001",
+      "citation": "SR 327",
+      "text": "For the purposes of Clause II of Fundamental Rule 45-B, the present value of a residence including its subsidiary buildings and of the site of which it stands, shall be estimated by-",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S002",
+      "citation": "SR 327(a)",
+      "text": "a Public Works Officer, of rank not lower than an Executive Engineer, nominated in that behalf by the Competent Authority;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S003",
+      "citation": "SR 327(a) — continuation 2",
+      "text": "or",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S004",
+      "citation": "SR 327(b)",
+      "text": "a Divisional Engineer of the Indian Posts and Telegraphs Department, when the residence is in charge of the said Department and when",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S005",
+      "citation": "SR 327(b)(i)",
+      "text": "the residence is in the occupation of an officer whose pay does not exceed Rs. 150 a month; or",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S006",
+      "citation": "SR 327(b)(ii)",
+      "text": "the capital cost of the residence and of the subsidiary buildings attached thereto, are known only collectively but not separately",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S007",
+      "citation": "SR 327(b)(ii) — continuation 2",
+      "text": "The estimate shall be forwarded to the Competent Authority, who shall determine the present value of the residence and of the site",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 12,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S008",
+      "citation": "SR 328",
+      "text": "For the purposes of Clause II of Fundamental Rule 45-B, expenditure incurred on such works as-",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S009",
+      "citation": "SR 328(a)",
+      "text": "raising, levelling and dressing sites;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S010",
+      "citation": "SR 328(b)",
+      "text": "construction of revetments, retaining walls, compound walls, fences and gates;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 6,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S011",
+      "citation": "SR 328(c)",
+      "text": "storm-water drainage; and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S012",
+      "citation": "SR 328(d)",
+      "text": "approach roads and paths within the compound;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S013",
+      "citation": "SR 328(d) — continuation 2",
+      "text": "shall be regarded as expenditure upon the preparation of a site",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 7,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S014",
+      "citation": "SR 329",
+      "text": "For the purposes of proviso (vi) to Clause II of Fundamental Rule 45-B, the following shall be regarded as fittings, namely:-",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S015",
+      "citation": "SR 329 — continuation 2",
+      "text": "Electric Fittings",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S016",
+      "citation": "SR 329(a)",
+      "text": "Lamps of all kinds (excluding bulbs);",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S017",
+      "citation": "SR 329(b)",
+      "text": "Fans, including switches and regulators, the hire of which is not charged separately;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 7,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S018",
+      "citation": "SR 329(c)",
+      "text": "Meters;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S019",
+      "citation": "SR 329(d)",
+      "text": "Electric heaters and water heaters, which are fixed to walls, floor or ceilings; and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S020",
+      "citation": "SR 329(e)",
+      "text": "Electric lifts",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S021",
+      "citation": "SR 329(e) — continuation 2",
+      "text": "Sanitary and Water Supply Fittings",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S022",
+      "citation": "SR 329(a) — continuation 2",
+      "text": "Apparatus for hot water supply;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S023",
+      "citation": "SR 329(b) — continuation 2",
+      "text": "Baths, basins and lavatory equipment; and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 5,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S024",
+      "citation": "SR 329(c) — continuation 2",
+      "text": "Meters",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S025",
+      "citation": "SR 330",
+      "text": "In the calculation of the standard licence fee of a leased residence under sub-clause (a) of Clause III of Fundamental Rule 45-B, the addition to be made for meeting the charges on Government other than the sum paid to the lessor shall be-",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 20,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S026",
+      "citation": "SR 330(a)",
+      "text": "for meeting such charges for both ordinary and special maintenance and repairs, the amount estimated by the Competent Authority to be the probable cost of the maintenance and repairs of the residence (including maintenance and repairs of any additional work done at Government expense) and all the rates or taxes in the nature of house or property tax payable in respect of the residence under any law or custom by the owner to a municipality or other local body, unless the amount of such rates or taxes has been included in the sum paid to the lessor; and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 45,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S027",
+      "citation": "SR 330(b)",
+      "text": "for meeting such charges for capital expenditure on additions or alterations and for the interest on such capital expenditure, an amount estimated by the Competent Authority to be sufficient to repay to Government during the period of the lease such charges, or such part thereof as the lessor may not have agreed to reimburse to Government, plus interest calculated at the rate fixed by the President under sub-clause (b) of Clause III of Fundamental Rule 45-B",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 35,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S028",
+      "citation": "SR 330(b)(i)",
+      "text": "if no part of such charges is to be reimbursed by the lessor, on half such charges; or",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 9,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S029",
+      "citation": "SR 330(b)(ii)",
+      "text": "if part of such charges is to be reimbursed by the lessor on the expiry of the lease, on half the sum of such charges and the amount to be reimbursed",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 15,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S030",
+      "citation": "SR 331(1)",
+      "text": "In the calculation under sub-clause (b) of Clause III of Fundamental Rule 45-B of the standard licence fee of a residence owned by Government, the addition to be made for municipal and other taxes payable by Government, and for both ordinary and special maintenance and repairs shall be",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 23,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S031",
+      "citation": "SR 331(1)(a)",
+      "text": "the amount estimated by the Competent Authority to be the probable cost of the maintenance and repairs of the residence plus the amount of the rates or taxes in the nature of house or property tax payable in respect of the residence. under any law or custom by the owner to a municipality or other local body;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 27,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S032",
+      "citation": "SR 331(1)(a) — continuation 2",
+      "text": "or",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S033",
+      "citation": "SR 331(1)(b)",
+      "text": "if no such estimate has been made, a percentage of the sum taken under Clause 11of Fundamental Rule 45-B as the capital cost of the residence, to be fixed by the Competent Authority and based on the average proportion which the amounts actually, ·charged for such taxes, maintenance and repairs in respect of residences of similar design and with similar conveniences in the same locality bear to the capital cost of such residences",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 34,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S034",
+      "citation": "SR 331(2)",
+      "text": "For the purpose of making the estimate or fixing the percentage referred",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 7,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S035",
+      "citation": "SR 331(2) — continuation 2",
+      "text": "to in sub-rule (1)-",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S036",
+      "citation": "SR 331(2)(a)",
+      "text": "\"probable cost\" shall include all charges which may reasonably be expected to be incurred;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S037",
+      "citation": "SR 331(2)(b)",
+      "text": "\"ordinary repairs\" shall include repairs executed annually or periodically, but shall not include special repairs;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S038",
+      "citation": "SR 331(2)(c)",
+      "text": "\"special repairs\" shall include renewal of floors and roofs and other replacements recurring at long intervals; and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 9,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S039",
+      "citation": "SR 331(2)(d)",
+      "text": "the cost or probable cost of repairs necessitated by the occurrence of fire, flood, earthquake, abnormal storm or other natural calamity shall not be taken into consideration",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 13,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S040",
+      "citation": "SR 331(3)",
+      "text": "The Competent Authority may at any time revise the amount estimated or the percentage fixed by it under sub-rule (1) and shall so revise it if no revision has taken place for five years",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S041",
+      "citation": "SR 332",
+      "text": "When the standard licence fee of a residence has been calculated, minor additions and-alterations may be made without the licence fee of the residence being increased, subject to the following conditions, namely:-",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S042",
+      "citation": "SR 332(a)",
+      "text": "the total cost of such additions and alterations shall not exceed 5 percent of the capital cost on which the standard licence was last calculated, and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 13,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S043",
+      "citation": "SR 332(b)",
+      "text": "such additions and alterations shall be made within five years after the last calculation of the standard licence fee",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S044",
+      "citation": "SR 333(1)",
+      "text": "When; by reason of additions and alterations, the capital cost of a residence exceeds by more than 5 percent the capital cost on which the standard licence fee was last calculated, the standard license fee shall be recalculated with effect from the 1st April next following or from the date upon which a new tenant becomes liable for the payment of licence fee, whichever is earlier",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 31,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S045",
+      "citation": "SR 333(2)",
+      "text": "Subject to the provisions of sub-rule (1), the standard licence fee of a residence shall be recalculated on the expiry of five years from the date of the last calculation and the recalculation shall take effect from the 1st April next following or, from such other date as the President may direct",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 24,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S046",
+      "citation": "SR 334(1)",
+      "text": "If a residence is supplied with services such as water supply, sanitary or electric installations and fittings, furniture, tennis court or garden maintained at the cost of Government (other than garden in respect of which rules, other than these rules, made by the President under Clause VI of Fundamental Rule 45-B, are in force) the licence fee to be charged for such services in addition to, and during the same period as, the licence fee payable under Clause IV of Fundamental Rule 45-B shall be determined by the Competent Authority subject to the following provisions, namely",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 44,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S047",
+      "citation": "SR 334(1)(a)",
+      "text": "the licence fee shall, in the case of furniture, be calculated for durable and non-durable articles separately;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 9,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S048",
+      "citation": "SR 334(1)(b)",
+      "text": "the licence fee shall be expressed as a monthly licence fee and shall be ,me-twelfth of the amount annually required for the payment of",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 12,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S049",
+      "citation": "SR 334(1)(b)(i)",
+      "text": "interest at a rate to be fixed from time to time by the",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 7,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S050",
+      "citation": "SR 334(1)(b)(i) — continuation 2",
+      "text": "President in this behalf on the capital cost of such services;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 7,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E52-S051",
+      "citation": "SR 334(1)(b)(ii)",
+      "text": "in the case of such services other than tennis court and garden depreciation and repairs; and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S052",
+      "citation": "SR 334(1)(b)(iii)",
+      "text": "in the case of tennis court and garden, maintenance charges",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 6,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S053",
+      "citation": "SR 334(1)(b)(iii) — proviso 1",
+      "text": "provided that in the case of furniture supplied in Government residence in Simla, New Delhi and Delhi, licence fee shall be calculated in the manner specified in Rules 332 and 333, with the exception that the maximum limit up to which additions and alterations may be made without necessitating an immediate increase in the licence fee shall be 4 percent of the capital cost of furniture, instead of the 5 per cent laid down in those rules. This provisions will also apply mutatis mutandis in the event of a reduction in the scale of furniture; and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 45,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S054",
+      "citation": "SR 334(1)(c)",
+      "text": "if the capital cost of such services is not known, it may be estimated by the Competent Authority",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 9,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S055",
+      "citation": "SR 334(2)",
+      "text": "If a residence is supplied by Government with electric energy and water, the charges for such services shall be recovered in addition to the licence fee payable under sub-rule (1) and under Clause IV of Fundamental Rule 45-B and shall, be determined by the Competent Authority subject to the following provisions, namely",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 24,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S056",
+      "citation": "SR 334(2)(a)",
+      "text": "In the case of electric energy and water, the supply of which is regulated by meters, the charges shall be calculated on the number of units consumed each month as indicated by the meters. The rate of cost per unit shall be so fixed as to include, in addition to such margin of profit to Government as the Competent Authority may deem reasonable, the amount required for the payment of",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 32,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S057",
+      "citation": "SR 334(2)(a)(i)",
+      "text": "interest at a rate to be fixed by the President from time to time in this behalf on the capital outlay incurred on the system up to the point of contact with the internal installation;",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 17,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S058",
+      "citation": "SR 334(2)(a)(ii)",
+      "text": "depreciation and maintenance charges on the capital assets; and",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 5,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S059",
+      "citation": "SR 334(2)(a)(iii)",
+      "text": "actual running expenses",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S060",
+      "citation": "SR 334(2)(b)",
+      "text": "In the case of electric energy and water, the supply of which is not regulated by meters, the charges recoverable shall be fixed at such rates as the Competent Authority may deem reasonable",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S061",
+      "citation": "SR 334(2)(c)",
+      "text": "If the capital outlay or cost mentioned in Clause (a) (i) is not known, it may be estimated by the Competent Authority",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 11,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S062",
+      "citation": "SR 334(2)(c) — proviso 1",
+      "text": "Provided that nothing contained in this sub-rule shall operate to prevent the Competent Authority from grouping a number of residences whether in a particular area or of a particular class or classes for the purpose of assessment of charges for electric energy and water subject to the condition that the basis of assessment is uniform.",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 27,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S063",
+      "citation": "SR 334(3)",
+      "text": "The President may in special circumstances, by order, remit or reduce the additional licence fee and charges referred to in sub-rules (1) and (2) for reasons which should be recorded in the order",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S064",
+      "citation": "SR 335",
+      "text": "Rules 327 to 334, both inclusive, shall be deemed to have come into force on the 3rd August, 1927",
+      "source_ids": [
+        "CGS-SR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": null
+    },
+    {
+      "slide_id": "E52-S065",
+      "citation": "E52 — source gap and verification checklist",
+      "text": "Before acting: identify the exact rule and clause; check the latest official amendment/OM; confirm the employee’s coverage and exceptions; record reasons and approvals; calculate limits and dates; obtain required certificates; and retain a traceable order.",
+      "source_ids": [
+        "DOPT-ARCHIVE-2021"
+      ],
+      "duration_seconds": 18,
+      "warning": null
+    }
+  ]
+}

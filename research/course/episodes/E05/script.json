@@ -1,0 +1,149 @@
+{
+  "episode_id": "E05",
+  "title": "FR 10–13: health, whole-time service and lien",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E05-S001",
+      "citation": "FR 10",
+      "text": "Except as provided by this rule, no person may be appointed In India to a post in Government service without a medical certificate of health. The Central Government may make rules prescribing the form in which medical",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 18,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S002",
+      "citation": "FR 10 — continuation 2",
+      "text": "certificates should be prepared, and the particular medical or other officers by whom they should be signed. It may, in individual cases, dispense with the production of a certificate, and may by general orders exempt any specified class of Government servants from the operation of this rule",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 23,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E05-S003",
+      "citation": "FR 11",
+      "text": "Unless in any case it be otherwise distinctly provided, the whole time of a Government servant is at the disposal of the Government which pays him and he may be employed in any manner required by proper authority, without claim for additional remuneration, whether the services required of him are such as would ordinarily be remunerated from general revenues, from a local fund or from the funds of a body incorporated or not, which is wholly or substantially owned or controlled by the Government",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 39,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S004",
+      "citation": "FR 12",
+      "text": "Deleted",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": "printed in CGS working source"
+    },
+    {
+      "slide_id": "E05-S005",
+      "citation": "FR 12-A",
+      "text": "Unless in any case it is otherwise provided in these rules, a Government servant on acquiring a lien on a post will cease to hold the lien previously acquired on any other post",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 16,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S006",
+      "citation": "FR 13",
+      "text": "A Government servant who has acquired lien on a post retains the lien on that post;",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S007",
+      "citation": "FR 13(a)",
+      "text": "while performing the duties of that post;",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S008",
+      "citation": "FR 13(b)",
+      "text": "while on foreign service, or holding a temporary post, or officiating in another post;",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S009",
+      "citation": "FR 13(c)",
+      "text": "during joining time on transfer to another post, unless he is transferred along with his title to a post on lower pay, in which case his lien is transferred to the new post from the date on which he is relieved of his duties in the earlier post;",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 23,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S010",
+      "citation": "FR 13(d)",
+      "text": "while on leave; and",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S011",
+      "citation": "FR 13(e)",
+      "text": "while under suspension",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 4,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S012",
+      "citation": "FR 13(e) — proviso 1",
+      "text": "Provided that no lien of a Government servant shall be retained:",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 7,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S013",
+      "citation": "FR 13(e)(i)",
+      "text": "Where a Government servant has proceeded on immediate absorption basis to a post or service outside his service/cadre/post in the Government from the date of absorption; and,",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 13,
+      "warning": null
+    },
+    {
+      "slide_id": "E05-S014",
+      "citation": "FR 13(e)(ii)",
+      "text": "On foreign service/deputation beyond the maximum limit admissible under the orders of the Government issued from time to time",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 10,
+      "warning": null
+    }
+  ]
+}

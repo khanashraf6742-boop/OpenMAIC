@@ -1,0 +1,860 @@
+{
+  "episode_id": "E16",
+  "title": "FR 49: additional charge and remuneration",
+  "objectives": "Choose the correct FR 49 clause and avoid paying additional charge where it is barred.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 32,
+  "audio_clip_count": 6,
+  "estimated_seconds": 460,
+  "narration_words": 1027,
+  "source_ids": [
+    "CGS-FR-2023",
+    "DOPT-FR49-2022"
+  ],
+  "inventory_segment_count": 32,
+  "inventory_segment_ids": [
+    "FR-49-",
+    "FR-49-i",
+    "FR-49-i-cont-2",
+    "FR-49-i-cont-3",
+    "FR-49-ii",
+    "FR-49-ii-proviso-1",
+    "FR-49-iii",
+    "FR-49-iii-proviso-1",
+    "FR-49-iv",
+    "FR-49-v",
+    "FR-49-vi",
+    "FR-49-vi-proviso-1",
+    "OV-FR49-A-i",
+    "OV-FR49-A-ii",
+    "OV-FR49-A-iii",
+    "OV-FR49-A-iv",
+    "OV-FR49-A-v",
+    "OV-FR49-A-vi",
+    "OV-FR49-B-1",
+    "OV-FR49-B-2-i",
+    "OV-FR49-B-2-ii",
+    "OV-FR49-C-2",
+    "OV-FR49-C-3",
+    "OV-FR49-D-i",
+    "OV-FR49-D-ii",
+    "OV-FR49-D-iii",
+    "OV-FR49-D-iv",
+    "OV-FR49-D-v",
+    "OV-FR49-D-vi",
+    "OV-FR49-D-vii",
+    "OV-FR49-D-viii",
+    "OV-FR49-D-ix"
+  ],
+  "slides": [
+    {
+      "citation": "FR 49",
+      "kind": "text",
+      "text": "The Central Government may appoint a Government servant already holding a post in a substantive or ofticiating capacity to officiate, as a temporary measure, in one or more of other independent posts at one' time under the Government. In such cases, his pay is regulated as follows:-",
+      "warning": "OCR/working transcription; verify before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-"
+      ],
+      "slide_id": "E16-S001",
+      "narration": "F R 49. The Central Government may appoint a Government servant already holding a post in a substantive or ofticiating capacity to officiate, as a temporary measure, in one or more of other independent posts at one' time under the Government. In such cases, his pay is regulated as follows:-",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "FR 49(i)",
+      "kind": "text",
+      "text": "where a Government servant is formally appointed to hold full charge of",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-i"
+      ],
+      "slide_id": "E16-S002",
+      "narration": "F R 49(i). where a Government servant is formally appointed to hold full charge of",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 49(i) — continuation 2",
+      "kind": "text",
+      "text": "the duties of a higher post in the same office as his own and in the same cadre/line of promotion, in addition to his ordinary duties, he shall be allowed the pay admissible to him,",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-i-cont-2"
+      ],
+      "slide_id": "E16-S003",
+      "narration": "F R 49(i), continuation 2. the duties of a higher post in the same office as his own and in the same cadre/line of promotion, in addition to his ordinary duties, he shall be allowed the pay admissible to him,",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 49(i) — continuation 3",
+      "kind": "text",
+      "text": "if he is appointed to ofticiate in the higher post, unless the Competent Authority reduces his officiating pay under Rule 35; but no additional pay shall, however, be allowed for performing the duties of a lower post;",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-i-cont-3"
+      ],
+      "slide_id": "E16-S004",
+      "narration": "F R 49(i), continuation 3. if he is appointed to ofticiate in the higher post, unless the Competent Authority reduces his officiating pay under Rule 35; but no additional pay shall, however, be allowed for performing the duties of a lower post;",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 49(ii)",
+      "kind": "text",
+      "text": "where a Government servant is formally appointed to hold dual charges of two posts in the same cadre in the same office carrying identical scales of pay, no additional pay shall be admissible irrespective of the period of dual charge",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-ii"
+      ],
+      "slide_id": "E16-S005",
+      "narration": "F R 49(ii). where a Government servant is formally appointed to hold dual charges of two posts in the same cadre in the same office carrying identical scales of pay, no additional pay shall be admissible irrespective of the period of dual charge",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "FR 49(ii) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that, if the Government servant is appointed to an additional post which carries a special pay, he shall be allowed such special pay;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-ii-proviso-1"
+      ],
+      "slide_id": "E16-S006",
+      "narration": "F R 49(ii), proviso 1. Provided that, if the Government servant is appointed to an additional post which carries a special pay, he shall be allowed such special pay;",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 49(iii)",
+      "kind": "text",
+      "text": "where a Government servant is formally appointed to hold charge of another post or posts which is or are not in the same office, or which though in the same office, is or are not in the same cadre/line of promotion, he shall be allowed the pay of the higher post, or of the highest post, if he holds charge of more than two posts, in addition to ten percent of the presumptive pay of the additional post or posts, if the additional charge is held for a period exceeding 45 days but not exceeding 3 months",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-iii"
+      ],
+      "slide_id": "E16-S007",
+      "narration": "F R 49(iii). where a Government servant is formally appointed to hold charge of another post or posts which is or are not in the same office, or which though in the same office, is or are not in the same cadre/line of promotion, he shall be allowed the pay of the higher post, or of the highest post, if he holds charge of more than two posts, in addition to ten percent of the presumptive pay of the additional post or posts, if the additional charge is held for a period exceeding 45 days but not exceeding 3 months",
+      "estimated_seconds": 44
+    },
+    {
+      "citation": "FR 49(iii) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that if in any particular case, it is considered necessary that the Government servant should hold charge of another post or posts for a period exceeding 3 months, the concurrence of the Department of Personnel and Training shall be obtained for the payment of the additional pay beyond the period of 3 months;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-iii-proviso-1"
+      ],
+      "slide_id": "E16-S008",
+      "narration": "F R 49(iii), proviso 1. Provided that if in any particular case, it is considered necessary that the Government servant should hold charge of another post or posts for a period exceeding 3 months, the concurrence of the Department of Personnel and Training shall be obtained for the payment of the additional pay beyond the period of 3 months;",
+      "estimated_seconds": 26
+    },
+    {
+      "citation": "FR 49(iv)",
+      "kind": "text",
+      "text": "where an officer is formally appointed to hold full additional charge of another post, the aggregate of pay and additional pay shall inno case exceed 80,000;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-iv"
+      ],
+      "slide_id": "E16-S009",
+      "narration": "F R 49(iv). where an officer is formally appointed to hold full additional charge of another post, the aggregate of pay and additional pay shall inno case exceed 80,000;",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 49(v)",
+      "kind": "text",
+      "text": "no additional pay shall be admissible to a Government servant who is appointed to hold current charge of the routine duties of another post or posts irrespective of the duration of the additionalcharge;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-v"
+      ],
+      "slide_id": "E16-S010",
+      "narration": "F R 49(v). no additional pay shall be admissible to a Government servant who is appointed to hold current charge of the routine duties of another post or posts irrespective of the duration of the additionalcharge;",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 49(vi)",
+      "kind": "text",
+      "text": "if compensatory or sumptuary allowances are attached to one or more of the posts, the Government servant shall draw such compensatory or sumptuary allowances as the Central Government may fix",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-vi"
+      ],
+      "slide_id": "E16-S011",
+      "narration": "F R 49(vi). if compensatory or sumptuary allowances are attached to one or more of the posts, the Government servant shall draw such compensatory or sumptuary allowances as the Central Government may fix",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "FR 49(vi) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that such allowances shall not exceed the total of the compensatory and sumptuary allowances attached to all the posts",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-49-vi-proviso-1"
+      ],
+      "slide_id": "E16-S012",
+      "narration": "F R 49(vi), proviso 1. Provided that such allowances shall not exceed the total of the compensatory and sumptuary allowances attached to all the posts",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 49(i)",
+      "kind": "official_overlay",
+      "text": "Formal full charge of a higher post in the same office and same cadre/line: allow pay admissible on officiation in the higher post unless reduced under FR 35; no additional pay for a lower post.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(i)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-A-i"
+      ],
+      "slide_id": "E16-S013",
+      "narration": "Official overlay. F R 49(i). Formal full charge of a higher post in the same office and same cadre/line: allow pay admissible on officiation in the higher post unless reduced under FR 35; no additional pay for a lower post.",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "FR 49(ii)",
+      "kind": "official_overlay",
+      "text": "Formal dual charge of two same-cadre, same-office posts with identical scales: no additional pay regardless of duration; special pay attached to the additional post remains allowable.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(ii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-A-ii"
+      ],
+      "slide_id": "E16-S014",
+      "narration": "Official overlay. F R 49(ii). Formal dual charge of two same-cadre, same-office posts with identical scales: no additional pay regardless of duration; special pay attached to the additional post remains allowable.",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "FR 49(iii)",
+      "kind": "official_overlay",
+      "text": "Formal charge of another post outside the office or cadre/line: pay of the higher/highest post plus 10% of presumptive pay of the additional post(s) when charge exceeds 45 days but does not exceed three months; DoPT concurrence is required for additional pay beyond three months.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(iii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-A-iii"
+      ],
+      "slide_id": "E16-S015",
+      "narration": "Official overlay. F R 49(iii). Formal charge of another post outside the office or cadre/line: pay of the higher/highest post plus 10% of presumptive pay of the additional post(s) when charge exceeds 45 days but does not exceed three months; DoPT concurrence is required for additional pay beyond three months.",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "FR 49(iv)",
+      "kind": "official_overlay",
+      "text": "For formal full additional charge, aggregate pay and additional pay must not exceed ₹2,25,000.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(iv)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-A-iv"
+      ],
+      "slide_id": "E16-S016",
+      "narration": "Official overlay. F R 49(iv). For formal full additional charge, aggregate pay and additional pay must not exceed ₹2,25,000.",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 49(v)",
+      "kind": "official_overlay",
+      "text": "Current charge of routine duties of another post or posts carries no additional pay, irrespective of duration.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(v)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-A-v"
+      ],
+      "slide_id": "E16-S017",
+      "narration": "Official overlay. F R 49(v). Current charge of routine duties of another post or posts carries no additional pay, irrespective of duration.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 49(vi)",
+      "kind": "official_overlay",
+      "text": "Compensatory/sumptuary allowances are allowed as Central Government may fix, capped at the total attached to all posts.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49(vi)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-A-vi"
+      ],
+      "slide_id": "E16-S018",
+      "narration": "Official overlay. F R 49(vi). Compensatory/sumptuary allowances are allowed as Central Government may fix, capped at the total attached to all posts.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 49 — guideline B(1)",
+      "kind": "official_overlay",
+      "text": "An ambiguous order does not create remuneration entitlement merely because all functions, including statutory functions, were performed. Formal appointment and competent approval are needed for full additional charge.",
+      "warning": "The source’s section B calls routine current charge FR 49(iv); consolidated clause (v) is the operative numbering. The conflict is retained, not silently resolved.",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline B(1)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-B-1"
+      ],
+      "slide_id": "E16-S019",
+      "narration": "Official overlay. F R 49, guideline B(1). An ambiguous order does not create remuneration entitlement merely because all functions, including statutory functions, were performed. Formal appointment and competent approval are needed for full additional charge.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 49 — guideline B(2)(i)",
+      "kind": "official_overlay",
+      "text": "Where all duties including statutory functions must be discharged, process competent approval and issue formal appointment orders; allow the FR 49 remuneration.",
+      "warning": "The source’s section B calls routine current charge FR 49(iv); consolidated clause (v) is the operative numbering. The conflict is retained, not silently resolved.",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline B(2)(i)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-B-2-i"
+      ],
+      "slide_id": "E16-S020",
+      "narration": "Official overlay. F R 49, guideline B(2)(i). Where all duties including statutory functions must be discharged, process competent approval and issue formal appointment orders; allow the FR 49 remuneration.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 49 — guideline B(2)(ii)",
+      "kind": "official_overlay",
+      "text": "Where only routine non-statutory day-to-day work is required, issue an order specifying included/excluded duties and stating that no additional remuneration is due.",
+      "warning": "The source’s section B calls routine current charge FR 49(iv); consolidated clause (v) is the operative numbering. The conflict is retained, not silently resolved.",
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline B(2)(ii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-B-2-ii"
+      ],
+      "slide_id": "E16-S021",
+      "narration": "Official overlay. F R 49, guideline B(2)(ii). Where only routine non-statutory day-to-day work is required, issue an order specifying included/excluded duties and stating that no additional remuneration is due.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 49 — guideline C(2)",
+      "kind": "official_overlay",
+      "text": "Neither appointment to full additional charge in PSUs/autonomous bodies nor additional pay for it is permissible under FR 49.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline C(2)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-C-2"
+      ],
+      "slide_id": "E16-S022",
+      "narration": "Official overlay. F R 49, guideline C(2). Neither appointment to full additional charge in PSUs/autonomous bodies nor additional pay for it is permissible under FR 49.",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 49 — guideline C(3)",
+      "kind": "official_overlay",
+      "text": "PSU/autonomous-body posts should ordinarily be filled by regular incumbents; additional charge is a rare, exceptional, short stopgap.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline C(3)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-C-3"
+      ],
+      "slide_id": "E16-S023",
+      "narration": "Official overlay. F R 49, guideline C(3). PSU/autonomous-body posts should ordinarily be filled by regular incumbents; additional charge is a rare, exceptional, short stopgap.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "FR 49 — guideline D(i)",
+      "kind": "official_overlay",
+      "text": "FR 49 applies only to Government servants; inter-autonomous-body/PSU appointments are governed by the employer’s rules.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline D(i)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-D-i"
+      ],
+      "slide_id": "E16-S024",
+      "narration": "Official overlay. F R 49, guideline D(i). FR 49 applies only to Government servants; inter-autonomous-body/PSU appointments are governed by the employer’s rules.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 49 — guideline D(ii)",
+      "kind": "official_overlay",
+      "text": "Both the held post and the additional post must be under Government.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline D(ii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-D-ii"
+      ],
+      "slide_id": "E16-S025",
+      "narration": "Official overlay. F R 49, guideline D(ii). Both the held post and the additional post must be under Government.",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 49 — guideline D(iii)",
+      "kind": "official_overlay",
+      "text": "No FR 49 additional pay for PSU/autonomous-body posts.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline D(iii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-D-iii"
+      ],
+      "slide_id": "E16-S026",
+      "narration": "Official overlay. F R 49, guideline D(iii). No FR 49 additional pay for PSU/autonomous-body posts.",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 49 — guideline D(iv)",
+      "kind": "official_overlay",
+      "text": "Use FR 49 only for short-term requirements, not to confer promotional benefits indirectly.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline D(iv)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-D-iv"
+      ],
+      "slide_id": "E16-S027",
+      "narration": "Official overlay. F R 49, guideline D(iv). Use FR 49 only for short-term requirements, not to confer promotional benefits indirectly.",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 49 — guideline D(v)",
+      "kind": "official_overlay",
+      "text": "Observe Ministry of Finance economy/abolition instructions and obtain approval for revival of posts where necessary before assigning additional charge.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline D(v)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-D-v"
+      ],
+      "slide_id": "E16-S028",
+      "narration": "Official overlay. F R 49, guideline D(v). Observe Ministry of Finance economy/abolition instructions and obtain approval for revival of posts where necessary before assigning additional charge.",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 49 — guideline D(vi)",
+      "kind": "official_overlay",
+      "text": "Do not appoint to a post next above or higher without DoPT approval.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline D(vi)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-D-vi"
+      ],
+      "slide_id": "E16-S029",
+      "narration": "Official overlay. F R 49, guideline D(vi). Do not appoint to a post next above or higher without DoPT approval.",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "FR 49 — guideline D(vii)",
+      "kind": "official_overlay",
+      "text": "FR 49(i) appointment is not promotion, although higher-post pay is drawn. Prefer the senior-most suitable lower-post officer; specialized skill/training may determine suitability.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline D(vii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-D-vii"
+      ],
+      "slide_id": "E16-S030",
+      "narration": "Official overlay. F R 49, guideline D(vii). FR 49(i) appointment is not promotion, although higher-post pay is drawn. Prefer the senior-most suitable lower-post officer; specialized skill/training may determine suitability.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "FR 49 — guideline D(viii)",
+      "kind": "official_overlay",
+      "text": "Do not give additional charge to a person facing disciplinary proceedings or otherwise unsuitable, including a recent adverse APAR.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline D(viii)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-D-viii"
+      ],
+      "slide_id": "E16-S031",
+      "narration": "Official overlay. F R 49, guideline D(viii). Do not give additional charge to a person facing disciplinary proceedings or otherwise unsuitable, including a recent adverse APAR.",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 49 — guideline D(ix)",
+      "kind": "official_overlay",
+      "text": "Issue appointment orders only after approval of the authority competent to appoint to the post.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "DOPT-FR49-2022",
+          "authority": "official_om_mirror",
+          "locator": "FR 49 — guideline D(ix)",
+          "url": "https://dtf.in/wp-content/files/DoPT_O.M._dated_30.09.2022_-_Combination_of_appointments_FR_49.pdf"
+        }
+      ],
+      "segment_ids": [
+        "OV-FR49-D-ix"
+      ],
+      "slide_id": "E16-S032",
+      "narration": "Official overlay. F R 49, guideline D(ix). Issue appointment orders only after approval of the authority competent to appoint to the post.",
+      "estimated_seconds": 10
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E16-A01",
+      "file": "audio/01.wav",
+      "text": "F R 49. The Central Government may appoint a Government servant already holding a post in a substantive or ofticiating capacity to officiate, as a temporary measure, in one or more of other independent posts at one' time under the Government. In such cases, his pay is regulated as follows:-\n\nF R 49(i). where a Government servant is formally appointed to hold full charge of\n\nF R 49(i), continuation 2. the duties of a higher post in the same office as his own and in the same cadre/line of promotion, in addition to his ordinary duties, he shall be allowed the pay admissible to him,\n\nF R 49(i), continuation 3. if he is appointed to ofticiate in the higher post, unless the Competent Authority reduces his officiating pay under Rule 35; but no additional pay shall, however, be allowed for performing the duties of a lower post;\n\nF R 49(ii). where a Government servant is formally appointed to hold dual charges of two posts in the same cadre in the same office carrying identical scales of pay, no additional pay shall be admissible irrespective of the period of dual charge",
+      "slide_ids": [
+        "E16-S001",
+        "E16-S002",
+        "E16-S003",
+        "E16-S004",
+        "E16-S005"
+      ],
+      "status": "pending",
+      "character_count": 1078
+    },
+    {
+      "clip_id": "E16-A02",
+      "file": "audio/02.wav",
+      "text": "F R 49(ii), proviso 1. Provided that, if the Government servant is appointed to an additional post which carries a special pay, he shall be allowed such special pay;\n\nF R 49(iii). where a Government servant is formally appointed to hold charge of another post or posts which is or are not in the same office, or which though in the same office, is or are not in the same cadre/line of promotion, he shall be allowed the pay of the higher post, or of the highest post, if he holds charge of more than two posts, in addition to ten percent of the presumptive pay of the additional post or posts, if the additional charge is held for a period exceeding 45 days but not exceeding 3 months\n\nF R 49(iii), proviso 1. Provided that if in any particular case, it is considered necessary that the Government servant should hold charge of another post or posts for a period exceeding 3 months, the concurrence of the Department of Personnel and Training shall be obtained for the payment of the additional pay beyond the period of 3 months;\n\nF R 49(iv). where an officer is formally appointed to hold full additional charge of another post, the aggregate of pay and additional pay shall inno case exceed 80,000;",
+      "slide_ids": [
+        "E16-S006",
+        "E16-S007",
+        "E16-S008",
+        "E16-S009"
+      ],
+      "status": "pending",
+      "character_count": 1200
+    },
+    {
+      "clip_id": "E16-A03",
+      "file": "audio/03.wav",
+      "text": "F R 49(v). no additional pay shall be admissible to a Government servant who is appointed to hold current charge of the routine duties of another post or posts irrespective of the duration of the additionalcharge;\n\nF R 49(vi). if compensatory or sumptuary allowances are attached to one or more of the posts, the Government servant shall draw such compensatory or sumptuary allowances as the Central Government may fix\n\nF R 49(vi), proviso 1. Provided that such allowances shall not exceed the total of the compensatory and sumptuary allowances attached to all the posts\n\nOfficial overlay. F R 49(i). Formal full charge of a higher post in the same office and same cadre/line: allow pay admissible on officiation in the higher post unless reduced under FR 35; no additional pay for a lower post.\n\nOfficial overlay. F R 49(ii). Formal dual charge of two same-cadre, same-office posts with identical scales: no additional pay regardless of duration; special pay attached to the additional post remains allowable.",
+      "slide_ids": [
+        "E16-S010",
+        "E16-S011",
+        "E16-S012",
+        "E16-S013",
+        "E16-S014"
+      ],
+      "status": "pending",
+      "character_count": 1010
+    },
+    {
+      "clip_id": "E16-A04",
+      "file": "audio/04.wav",
+      "text": "Official overlay. F R 49(iii). Formal charge of another post outside the office or cadre/line: pay of the higher/highest post plus 10% of presumptive pay of the additional post(s) when charge exceeds 45 days but does not exceed three months; DoPT concurrence is required for additional pay beyond three months.\n\nOfficial overlay. F R 49(iv). For formal full additional charge, aggregate pay and additional pay must not exceed ₹2,25,000.\n\nOfficial overlay. F R 49(v). Current charge of routine duties of another post or posts carries no additional pay, irrespective of duration.\n\nOfficial overlay. F R 49(vi). Compensatory/sumptuary allowances are allowed as Central Government may fix, capped at the total attached to all posts.\n\nOfficial overlay. F R 49, guideline B(1). An ambiguous order does not create remuneration entitlement merely because all functions, including statutory functions, were performed. Formal appointment and competent approval are needed for full additional charge.\n\nOfficial overlay. F R 49, guideline B(2)(i). Where all duties including statutory functions must be discharged, process competent approval and issue formal appointment orders; allow the FR 49 remuneration.",
+      "slide_ids": [
+        "E16-S015",
+        "E16-S016",
+        "E16-S017",
+        "E16-S018",
+        "E16-S019",
+        "E16-S020"
+      ],
+      "status": "pending",
+      "character_count": 1196
+    },
+    {
+      "clip_id": "E16-A05",
+      "file": "audio/05.wav",
+      "text": "Official overlay. F R 49, guideline B(2)(ii). Where only routine non-statutory day-to-day work is required, issue an order specifying included/excluded duties and stating that no additional remuneration is due.\n\nOfficial overlay. F R 49, guideline C(2). Neither appointment to full additional charge in PSUs/autonomous bodies nor additional pay for it is permissible under FR 49.\n\nOfficial overlay. F R 49, guideline C(3). PSU/autonomous-body posts should ordinarily be filled by regular incumbents; additional charge is a rare, exceptional, short stopgap.\n\nOfficial overlay. F R 49, guideline D(i). FR 49 applies only to Government servants; inter-autonomous-body/PSU appointments are governed by the employer’s rules.\n\nOfficial overlay. F R 49, guideline D(ii). Both the held post and the additional post must be under Government.\n\nOfficial overlay. F R 49, guideline D(iii). No FR 49 additional pay for PSU/autonomous-body posts.\n\nOfficial overlay. F R 49, guideline D(iv). Use FR 49 only for short-term requirements, not to confer promotional benefits indirectly.",
+      "slide_ids": [
+        "E16-S021",
+        "E16-S022",
+        "E16-S023",
+        "E16-S024",
+        "E16-S025",
+        "E16-S026",
+        "E16-S027"
+      ],
+      "status": "pending",
+      "character_count": 1067
+    },
+    {
+      "clip_id": "E16-A06",
+      "file": "audio/06.wav",
+      "text": "Official overlay. F R 49, guideline D(v). Observe Ministry of Finance economy/abolition instructions and obtain approval for revival of posts where necessary before assigning additional charge.\n\nOfficial overlay. F R 49, guideline D(vi). Do not appoint to a post next above or higher without DoPT approval.\n\nOfficial overlay. F R 49, guideline D(vii). FR 49(i) appointment is not promotion, although higher-post pay is drawn. Prefer the senior-most suitable lower-post officer; specialized skill/training may determine suitability.\n\nOfficial overlay. F R 49, guideline D(viii). Do not give additional charge to a person facing disciplinary proceedings or otherwise unsuitable, including a recent adverse APAR.\n\nOfficial overlay. F R 49, guideline D(ix). Issue appointment orders only after approval of the authority competent to appoint to the post.",
+      "slide_ids": [
+        "E16-S028",
+        "E16-S029",
+        "E16-S030",
+        "E16-S031",
+        "E16-S032"
+      ],
+      "status": "pending",
+      "character_count": 849
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E16-Q1",
+      "type": "short_answer",
+      "citation": "FR 49",
+      "question": "What does FR 49 provide? Answer with the operative rule and any condition.",
+      "model_answer": "The Central Government may appoint a Government servant already holding a post in a substantive or ofticiating capacity to officiate, as a temporary measure, in one or more of other independent posts at one' time under the Government. In such cases, his pay is regulated as follows:-",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E16-Q2",
+      "type": "short_answer",
+      "citation": "FR 49(i)",
+      "question": "What does FR 49(i) provide? Answer with the operative rule and any condition.",
+      "model_answer": "where a Government servant is formally appointed to hold full charge of",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E16-Q3",
+      "type": "short_answer",
+      "citation": "FR 49(i) — continuation 2",
+      "question": "What does FR 49(i) — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "the duties of a higher post in the same office as his own and in the same cadre/line of promotion, in addition to his ordinary duties, he shall be allowed the pay admissible to him,",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E16-Q4",
+      "type": "short_answer",
+      "citation": "FR 49(i) — continuation 3",
+      "question": "What does FR 49(i) — continuation 3 provide? Answer with the operative rule and any condition.",
+      "model_answer": "if he is appointed to ofticiate in the higher post, unless the Competent Authority reduces his officiating pay under Rule 35; but no additional pay shall, however, be allowed for performing the duties of a lower post;",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E16-Q5",
+      "type": "short_answer",
+      "citation": "FR 49(ii)",
+      "question": "What does FR 49(ii) provide? Answer with the operative rule and any condition.",
+      "model_answer": "where a Government servant is formally appointed to hold dual charges of two posts in the same cadre in the same office carrying identical scales of pay, no additional pay shall be admissible irrespective of the period of dual charge",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.28",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 6,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

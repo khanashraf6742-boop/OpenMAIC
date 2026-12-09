@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E05-Q1",
+    "type": "short_answer",
+    "citation": "FR 10",
+    "question": "What does FR 10 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Except as provided by this rule, no person may be appointed In India to a post in Government service without a medical certificate of health. The Central Government may make rules prescribing the form in which medical",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.5",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E05-Q2",
+    "type": "short_answer",
+    "citation": "FR 10 — continuation 2",
+    "question": "What does FR 10 — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "certificates should be prepared, and the particular medical or other officers by whom they should be signed. It may, in individual cases, dispense with the production of a certificate, and may by general orders exempt any specified class of Government servants from the operation of this rule",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.5",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E05-Q3",
+    "type": "short_answer",
+    "citation": "FR 11",
+    "question": "What does FR 11 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Unless in any case it be otherwise distinctly provided, the whole time of a Government servant is at the disposal of the Government which pays him and he may be employed in any manner required by proper authority, without claim for additional remuneration, whether the services required of him are such as would ordinarily be remunerated from general revenues, from a local fund or from the funds of a body incorporated or not, which is wholly or substantially owned or controlled by the Government",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.6",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E05-Q4",
+    "type": "short_answer",
+    "citation": "FR 12-A",
+    "question": "What does FR 12-A provide? Answer with the operative rule and any condition.",
+    "model_answer": "Unless in any case it is otherwise provided in these rules, a Government servant on acquiring a lien on a post will cease to hold the lien previously acquired on any other post",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.6",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E05-Q5",
+    "type": "short_answer",
+    "citation": "FR 13",
+    "question": "What does FR 13 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant who has acquired lien on a post retains the lien on that post;",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.6",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2146 @@
+{
+  "episode_id": "E49",
+  "title": "SR 317-B-8–15: pools, offers, retention and surrender",
+  "objectives": "Apply special pools, refusal consequences, retention periods, licence-fee liability and ten-day surrender notice.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 86,
+  "audio_clip_count": 17,
+  "estimated_seconds": 1329,
+  "narration_words": 2979,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 86,
+  "inventory_segment_ids": [
+    "SR-317-B-8-1",
+    "SR-317-B-8-1-i",
+    "SR-317-B-8-1-ii",
+    "SR-317-B-8-1-ii-explanation-1",
+    "SR-317-B-8-1-ii-a",
+    "SR-317-B-8-1-b",
+    "SR-317-B-8-2",
+    "SR-317-B-8-3",
+    "SR-317-B-8-3-cont-2",
+    "SR-317-B-8-3-proviso-1",
+    "SR-317-B-8-4",
+    "SR-317-B-8-4-a",
+    "SR-317-B-8-4-b",
+    "SR-317-B-8-4-b-proviso-1",
+    "SR-317-B-8A-",
+    "SR-317-B-8A-i",
+    "SR-317-B-8A-i-a",
+    "SR-317-B-8A-i-b",
+    "SR-317-B-8A-ii",
+    "SR-317-B-8A-ii-a",
+    "SR-317-B-8A-ii-b",
+    "SR-317-B-8A-ii-c",
+    "SR-317-B-9",
+    "SR-317-B-10-1",
+    "SR-317-B-10-1-cont-2",
+    "SR-317-B-10-2",
+    "SR-317-B-10-2-a",
+    "SR-317-B-10-2-b",
+    "SR-317-B-10-2-b-cont-2",
+    "SR-317-B-11-1",
+    "SR-317-B-11-1-a",
+    "SR-317-B-11-1-b",
+    "SR-317-B-11-1-c",
+    "SR-317-B-11-1-d",
+    "SR-317-B-11-2",
+    "SR-317-B-11-2-proviso-1",
+    "SR-317-B-11-table-header",
+    "SR-317-B-11-table-i",
+    "SR-317-B-11-table-ii",
+    "SR-317-B-11-table-pre-2013",
+    "SR-317-B-11-table-iii",
+    "SR-317-B-11-table-iv",
+    "SR-317-B-11-table-v",
+    "SR-317-B-11-table-vi",
+    "SR-317-B-11-table-vii",
+    "SR-317-B-11-table-viii",
+    "SR-317-B-11-table-viii-a",
+    "SR-317-B-11-table-ix",
+    "SR-317-B-11-table-x",
+    "SR-317-B-11-table-x-a",
+    "SR-317-B-11-table-x-b",
+    "SR-317-B-11-table-post-2013",
+    "SR-317-B-11-table-xi",
+    "SR-317-B-11-table-xii",
+    "SR-317-B-11-table-xiii",
+    "SR-317-B-11-table-explanation-1",
+    "SR-317-B-11-table-explanation-2",
+    "SR-317-B-11-3",
+    "SR-317-B-11-3-A",
+    "SR-317-B-11-4",
+    "SR-317-B-11-4-proviso-1",
+    "SR-317-B-11-5",
+    "SR-317-B-11-5-cont-2",
+    "SR-317-B-11-following-heading",
+    "SR-317-B-12-1",
+    "SR-317-B-12-1-cont-2",
+    "SR-317-B-12-1-proviso-1",
+    "SR-317-B-12-2",
+    "SR-317-B-12-2-proviso-1",
+    "SR-317-B-12-2-cont-2",
+    "SR-317-B-13-1",
+    "SR-317-B-13-2",
+    "SR-317-B-13-2-cont-2",
+    "SR-317-B-13-3",
+    "SR-317-B-13-3-cont-2",
+    "SR-317-B-14-1",
+    "SR-317-B-14-1-proviso-1",
+    "SR-317-B-14-2",
+    "SR-317-B-14-2-cont-2",
+    "SR-317-B-15-1",
+    "SR-317-B-15-2",
+    "SR-317-B-15-3",
+    "SR-317-B-15-3-proviso-1",
+    "SR-317-B-15-4",
+    "SR-317-B-15-5",
+    "SR-317-B-15-5-cont-2"
+  ],
+  "slides": [
+    {
+      "citation": "SR 317-B-8(1)",
+      "kind": "text",
+      "text": "Notwithstanding anything contained in these the following pools shall be maintained, namely",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-1"
+      ],
+      "slide_id": "E49-S001",
+      "narration": "S R 317-B-8(1). Notwithstanding anything contained in these the following pools shall be maintained, namely",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 317-B-8(1)(i)",
+      "kind": "text",
+      "text": "Lady Officers' Pools separately for married lady officers and single lady officers; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-1-i"
+      ],
+      "slide_id": "E49-S002",
+      "narration": "S R 317-B-8(1)(i). Lady Officers' Pools separately for married lady officers and single lady officers; and",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 317-B-8(1)(ii)",
+      "kind": "text",
+      "text": "Tenure Officers' Pool for the officers of the Indian Administrative Service, the Indian Forest Service and the Indian Police Service on duty with the Central Government or the Delhi Administration1 on tenure basis or in the office of the Resident Commissioners of various State / UT Government at Delhi",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-1-ii"
+      ],
+      "slide_id": "E49-S003",
+      "narration": "S R 317-B-8(1)(ii). Tenure Officers' Pool for the officers of the Indian Administrative Service, the Indian Forest Service and the Indian Police Service on duty with the Central Government or the Delhi Administration1 on tenure basis or in the office of the Resident Commissioners of various State / UT Government at Delhi",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "SR 317-B-8(1)(ii) — explanation 1",
+      "kind": "explanation",
+      "text": "Explanation: In Clause (i)-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-1-ii-explanation-1"
+      ],
+      "slide_id": "E49-S004",
+      "narration": "S R 317-B-8(1)(ii), explanation 1. Explanation: In Clause (i)-",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 317-B-8(1)(ii)(a)",
+      "kind": "text",
+      "text": "\"married lady officer\" means a lady officer whose marriage is subsisting and who is not judicially separated from her husband;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-1-ii-a"
+      ],
+      "slide_id": "E49-S005",
+      "narration": "S R 317-B-8(1)(ii)(a). \"married lady officer\" means a lady officer whose marriage is subsisting and who is not judicially separated from her husband;",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 317-B-8(1)(b)",
+      "kind": "text",
+      "text": "\"single lady officer\" means a lady officer who is not a married lady officer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-1-b"
+      ],
+      "slide_id": "E49-S006",
+      "narration": "S R 317-B-8(1)(b). \"single lady officer\" means a lady officer who is not a married lady officer",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 317-B-8(2)",
+      "kind": "text",
+      "text": "The number and types of residences to be placed in these pools shall be determined by the Government from time to time",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-2"
+      ],
+      "slide_id": "E49-S007",
+      "narration": "S R 317-B-8(2). The number and types of residences to be placed in these pools shall be determined by the Government from time to time",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 317-B-8(3)",
+      "kind": "text",
+      "text": "The officers shall be entitled to allotment of accommodation, in the said",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-3"
+      ],
+      "slide_id": "E49-S008",
+      "narration": "S R 317-B-8(3). The officers shall be entitled to allotment of accommodation, in the said",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 317-B-8(3) — continuation 2",
+      "kind": "text",
+      "text": "pools in the type next below the type to which they are entitled under the provisions of SR 317-B-5:",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-3-cont-2"
+      ],
+      "slide_id": "E49-S009",
+      "narration": "S R 317-B-8(3), continuation 2. pools in the type next below the type to which they are entitled under the provisions of SR 317-B-5:",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 317-B-8(3) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided the officers shall also be entitled to allotment of accommodation in the entitled type from Tenure Officers' Pool.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-3-proviso-1"
+      ],
+      "slide_id": "E49-S010",
+      "narration": "S R 317-B-8(3), proviso 1. Provided the officers shall also be entitled to allotment of accommodation in the entitled type from Tenure Officers' Pool.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 317-B-8(4)",
+      "kind": "text",
+      "text": "The inter-se-seniority of the officers eligible for the allotment of residences under this rule shall be determined in the following manner, namely",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-4"
+      ],
+      "slide_id": "E49-S011",
+      "narration": "S R 317-B-8(4). The inter-se-seniority of the officers eligible for the allotment of residences under this rule shall be determined in the following manner, namely",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 317-B-8(4)(a)",
+      "kind": "text",
+      "text": "In the Lady Officers' Pools, on the basis of the priority date on which each such officer became eligible for the type of residence in that pool;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-4-a"
+      ],
+      "slide_id": "E49-S012",
+      "narration": "S R 317-B-8(4)(a). In the Lady Officers' Pools, on the basis of the priority date on which each such officer became eligible for the type of residence in that pool;",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 317-B-8(4)(b)",
+      "kind": "text",
+      "text": "in the Tenure Officers' Pool, the inter se seniority shall be determined in relation to their counterparts on central deputation in Delhi on the basis of their seniority in their respective batches",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-4-b"
+      ],
+      "slide_id": "E49-S013",
+      "narration": "S R 317-B-8(4)(b). in the Tenure Officers' Pool, the inter se seniority shall be determined in relation to their counterparts on central deputation in Delhi on the basis of their seniority in their respective batches",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 317-B-8(4)(b) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that the allotment of accommodation to the officers of the All India Services working in the office of the Resident Commissioners of various State Governments or Union Territories at Delhi shall be restricted to the number of residential units prescribed for them and up to Type VI-A[C-II] accommodation only",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8-4-b-proviso-1"
+      ],
+      "slide_id": "E49-S014",
+      "narration": "S R 317-B-8(4)(b), proviso 1. Provided that the allotment of accommodation to the officers of the All India Services working in the office of the Resident Commissioners of various State Governments or Union Territories at Delhi shall be restricted to the number of residential units prescribed for them and up to Type VI-A[C-II] accommodation only",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 317-B-8A",
+      "kind": "text",
+      "text": "Out-of-turn Allotment - Notwithstanding the provisions of S.R. 317-B-7-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8A-"
+      ],
+      "slide_id": "E49-S015",
+      "narration": "S R 317-B-8A. Out-of-turn Allotment - Notwithstanding the provisions of S.R. 317-B-7-",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 317-B-8A(i)",
+      "kind": "text",
+      "text": "entitled type of accommodation may be allotted, immediately on out-of-turn basis, if the exigencies of duties so demand to the personal staff attached to the following dignitaries, as per the prescribed numbers, namely",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8A-i"
+      ],
+      "slide_id": "E49-S016",
+      "narration": "S R 317-B-8A(i). entitled type of accommodation may be allotted, immediately on out-of-turn basis, if the exigencies of duties so demand to the personal staff attached to the following dignitaries, as per the prescribed numbers, namely",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 317-B-8A(i)(a)",
+      "kind": "text",
+      "text": "not exceeding three units in the case of Cabinet Minister, and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8A-i-a"
+      ],
+      "slide_id": "E49-S017",
+      "narration": "S R 317-B-8A(i)(a). not exceeding three units in the case of Cabinet Minister, and",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 317-B-8A(i)(b)",
+      "kind": "text",
+      "text": "not exceeding two units in the case of Minister of State",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8A-i-b"
+      ],
+      "slide_id": "E49-S018",
+      "narration": "S R 317-B-8A(i)(b). not exceeding two units in the case of Minister of State",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 317-B-8A(ii)",
+      "kind": "text",
+      "text": "one type below the entitled type of accommodation may be allotted, immediately on out-of-turn basis, if the exigencies of duties so demand to the personal staff attached to the following dignitaries, as per the prescribed numbers, namely,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8A-ii"
+      ],
+      "slide_id": "E49-S019",
+      "narration": "S R 317-B-8A(ii). one type below the entitled type of accommodation may be allotted, immediately on out-of-turn basis, if the exigencies of duties so demand to the personal staff attached to the following dignitaries, as per the prescribed numbers, namely,",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 317-B-8A(ii)(a)",
+      "kind": "text",
+      "text": "not exceeding three units in the case of Deputy Chairman, Planning Commission;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8A-ii-a"
+      ],
+      "slide_id": "E49-S020",
+      "narration": "S R 317-B-8A(ii)(a). not exceeding three units in the case of Deputy Chairman, Planning Commission;",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 317-B-8A(ii)(b)",
+      "kind": "text",
+      "text": "not exceeding three units each in the case of Speaker, Lok Sabha and Deputy Chairman, Rajya Sabha;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8A-ii-b"
+      ],
+      "slide_id": "E49-S021",
+      "narration": "S R 317-B-8A(ii)(b). not exceeding three units each in the case of Speaker, Lok Sabha and Deputy Chairman, Rajya Sabha;",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "SR 317-B-8A(ii)(c)",
+      "kind": "text",
+      "text": "not exceeding seven units in the case of the Chief Justice of India and not exceeding two units in the case of Judges of the Supreme Court",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-8A-ii-c"
+      ],
+      "slide_id": "E49-S022",
+      "narration": "S R 317-B-8A(ii)(c). not exceeding seven units in the case of the Chief Justice of India and not exceeding two units in the case of Judges of the Supreme Court",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 317-B-9",
+      "kind": "status",
+      "text": "Deleted",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-9, printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-9"
+      ],
+      "slide_id": "E49-S023",
+      "narration": "Source-status note. S R 317-B-9. Deleted This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 317-B-10(1)",
+      "kind": "text",
+      "text": "If any officer fails to accept the allotment of a residence",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-10-1"
+      ],
+      "slide_id": "E49-S024",
+      "narration": "S R 317-B-10(1). If any officer fails to accept the allotment of a residence",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 317-B-10(1) — continuation 2",
+      "kind": "text",
+      "text": "within five days or fails to take possession of that residence after acceptance within eight days from the date of receipt of the letter of allotment, he shall not be eligible for another allotment for a period of one year from the date of the allotment letter.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-10-1-cont-2"
+      ],
+      "slide_id": "E49-S025",
+      "narration": "S R 317-B-10(1), continuation 2. within five days or fails to take possession of that residence after acceptance within eight days from the date of receipt of the letter of allotment, he shall not be eligible for another allotment for a period of one year from the date of the allotment letter.",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "SR 317-B-10(2)",
+      "kind": "text",
+      "text": "If an officer occupying a lower type residence is allotted or offered A residence of the type for which he is eligible under SR 317-B-5 or for which he has applied under SR 317-B-7 (1) (iii), he may, on refusal of the laid allotment or offer of allotment, be permitted to continue in the previously allotted residence on the following conditions, namely",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-10-2"
+      ],
+      "slide_id": "E49-S026",
+      "narration": "S R 317-B-10(2). If an officer occupying a lower type residence is allotted or offered A residence of the type for which he is eligible under SR 317-B-5 or for which he has applied under SR 317-B-7 (1) (iii), he may, on refusal of the laid allotment or offer of allotment, be permitted to continue in the previously allotted residence on the following conditions, namely",
+      "estimated_seconds": 29
+    },
+    {
+      "citation": "SR 317-B-10(2)(a)",
+      "kind": "text",
+      "text": "that such an officer shall not be eligible for another allotment for the remaining period of the allotment year in which he has declined the allotment or offer;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-10-2-a"
+      ],
+      "slide_id": "E49-S027",
+      "narration": "S R 317-B-10(2)(a). that such an officer shall not be eligible for another allotment for the remaining period of the allotment year in which he has declined the allotment or offer;",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 317-B-10(2)(b)",
+      "kind": "text",
+      "text": "while retaining the existing residence, he shall be charged the same licence fee which he would have had to pay under FR 45-A in respect of the residence so allotted or offered or the licence fee payable in respect of the residence already in his occupation, whichever is higher",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-10-2-b"
+      ],
+      "slide_id": "E49-S028",
+      "narration": "S R 317-B-10(2)(b). while retaining the existing residence, he shall be charged the same licence fee which he would have had to pay under FR 45-A in respect of the residence so allotted or offered or the licence fee payable in respect of the residence already in his occupation, whichever is higher",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "SR 317-B-10(2)(b) — continuation 2",
+      "kind": "text",
+      "text": "Period for which allotment subsists and the concessional period for further retention",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.54",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-10-2-b-cont-2"
+      ],
+      "slide_id": "E49-S029",
+      "narration": "S R 317-B-10(2)(b), continuation 2. Period for which allotment subsists and the concessional period for further retention",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 317-B-11(1)",
+      "kind": "text",
+      "text": "An allotment shall be effective from the date on which it is accepted by the officer and shall continue in force until,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-1"
+      ],
+      "slide_id": "E49-S030",
+      "narration": "S R 317-B-11(1). An allotment shall be effective from the date on which it is accepted by the officer and shall continue in force until,",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 317-B-11(1)(a)",
+      "kind": "text",
+      "text": "the expiry of the concessional period permissible under sub-clause (2) after the officer ceases to be on duty in an eligible office in Delhi",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-1-a"
+      ],
+      "slide_id": "E49-S031",
+      "narration": "S R 317-B-11(1)(a). the expiry of the concessional period permissible under sub-clause (2) after the officer ceases to be on duty in an eligible office in Delhi",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 317-B-11(1)(b)",
+      "kind": "text",
+      "text": "it is cancelled by the Director of Estates or is deemed to have been cancelled under any provision in these rules;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-1-b"
+      ],
+      "slide_id": "E49-S032",
+      "narration": "S R 317-B-11(1)(b). it is cancelled by the Director of Estates or is deemed to have been cancelled under any provision in these rules;",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 317-B-11(1)(c)",
+      "kind": "text",
+      "text": "it is surrendered by the officer, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-1-c"
+      ],
+      "slide_id": "E49-S033",
+      "narration": "S R 317-B-11(1)(c). it is surrendered by the officer, or",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 317-B-11(1)(d)",
+      "kind": "text",
+      "text": "the officer ceases to occupy the residence",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-1-d"
+      ],
+      "slide_id": "E49-S034",
+      "narration": "S R 317-B-11(1)(d). the officer ceases to occupy the residence",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 317-B-11(2)",
+      "kind": "text",
+      "text": "A residence allotted to an officer may, subject to sub-rule (3) be retained on the happening of any of the events specified in Column (1) of the table below for the period specified in the corresponding entry in Column (2) thereof,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-2"
+      ],
+      "slide_id": "E49-S035",
+      "narration": "S R 317-B-11(2). A residence allotted to an officer may, subject to sub-rule (3) be retained on the happening of any of the events specified in Column (1) of the table below for the period specified in the corresponding entry in Column (2) thereof,",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 317-B-11(2) — proviso 1",
+      "kind": "proviso",
+      "text": "provided that the residence is required for the bona fide use of the officer or members of his family",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-2-proviso-1"
+      ],
+      "slide_id": "E49-S036",
+      "narration": "S R 317-B-11(2), proviso 1. provided that the residence is required for the bona fide use of the officer or members of his family",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 317-B-11(2) — table header",
+      "kind": "table_row",
+      "text": "Events (1) Permissible period for retention of the residence (2)",
+      "warning": "Reconstructed from a flattened CGS table; Table header recovered from flattened source. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-header"
+      ],
+      "slide_id": "E49-S037",
+      "narration": "S R 317-B-11(2), table header. Events (1) Permissible period for retention of the residence (2)",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (i)",
+      "kind": "table_row",
+      "text": "Resignation, dismissal or removal from service, termination of service or unauthorized absence without permission | Permissible period: 12 months Now 2 years.- See SR 317-B-22.",
+      "warning": "Reconstructed from a flattened CGS table; Period appears in the on/after 1-7-2013 block; the source itself points to SR 317-B-22. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-i"
+      ],
+      "slide_id": "E49-S038",
+      "narration": "S R 317-B-11(2), table item (i). Resignation, dismissal or removal from service, termination of service or unauthorized absence without permission | Permissible period: 12 months Now 2 years.- See SR 317-B-22.",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (ii)",
+      "kind": "table_row",
+      "text": "Retirement or terminal leave. | Permissible period: 1 month.; 2 months.",
+      "warning": "Reconstructed from a flattened CGS table; The source prints 1 month immediately after Item (ii) and 2 months in the later period block; both are retained pending official verification. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-ii"
+      ],
+      "slide_id": "E49-S039",
+      "narration": "S R 317-B-11(2), table item (ii). Retirement or terminal leave. | Permissible period: 1 month.; 2 months.",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 317-B-11(2) — table pre 2013",
+      "kind": "table_row",
+      "text": "In cases of accommodation allotted prior to 1-7-2013:",
+      "warning": "Reconstructed from a flattened CGS table; Source table subsection. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-pre-2013"
+      ],
+      "slide_id": "E49-S040",
+      "narration": "S R 317-B-11(2), table pre 2013. In cases of accommodation allotted prior to 1-7-2013:",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (iii)",
+      "kind": "table_row",
+      "text": "Death of the allottee | Permissible period: 2 months.",
+      "warning": "Reconstructed from a flattened CGS table; Period recovered from the later period block; verify the original table layout. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-iii"
+      ],
+      "slide_id": "E49-S041",
+      "narration": "S R 317-B-11(2), table item (iii). Death of the allottee | Permissible period: 2 months.",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (iv)",
+      "kind": "table_row",
+      "text": "Transfer to a place outside Delhi | Permissible period: 2 months.",
+      "warning": "Reconstructed from a flattened CGS table; Period recovered from the later period block; verify the original table layout. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-iv"
+      ],
+      "slide_id": "E49-S042",
+      "narration": "S R 317-B-11(2), table item (iv). Transfer to a place outside Delhi | Permissible period: 2 months.",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (v)",
+      "kind": "table_row",
+      "text": "Transfer to an ineligible office in Delhi",
+      "warning": "Reconstructed from a flattened CGS table; No unambiguous period cell is recoverable from the flattened working source. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-v"
+      ],
+      "slide_id": "E49-S043",
+      "narration": "S R 317-B-11(2), table item (v). Transfer to an ineligible office in Delhi",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (vi)",
+      "kind": "table_row",
+      "text": "On proceeding on foreign service in India",
+      "warning": "Reconstructed from a flattened CGS table; No unambiguous period cell is recoverable from the flattened working source. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-vi"
+      ],
+      "slide_id": "E49-S044",
+      "narration": "S R 317-B-11(2), table item (vi). On proceeding on foreign service in India",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (vii)",
+      "kind": "table_row",
+      "text": "Temporary transfer in India or transfer to a place outside India | Permissible period: 4 months.",
+      "warning": "Reconstructed from a flattened CGS table; Period recovered from the later period block; verify the original table layout. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-vii"
+      ],
+      "slide_id": "E49-S045",
+      "narration": "S R 317-B-11(2), table item (vii). Temporary transfer in India or transfer to a place outside India | Permissible period: 4 months.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (viii)",
+      "kind": "table_row",
+      "text": "Leave (other than leave preparatory to retirement, medical leave, maternity leave or study leave) | Permissible period: For the period of leave but not exceeding four months.",
+      "warning": "Reconstructed from a flattened CGS table; Period recovered from the later period block; verify the original table layout. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-viii"
+      ],
+      "slide_id": "E49-S046",
+      "narration": "S R 317-B-11(2), table item (viii). Leave (other than leave preparatory to retirement, medical leave, maternity leave or study leave) | Permissible period: For the period of leave but not exceeding four months.",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (viii-a)",
+      "kind": "table_row",
+      "text": "Maternity leave | Permissible period: For the period of maternity leave plus leave granted in continuation subject to a maximumof five months.",
+      "warning": "Reconstructed from a flattened CGS table; Sub-item (a) under Item (viii); period recovered from the later block. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-viii-a"
+      ],
+      "slide_id": "E49-S047",
+      "narration": "S R 317-B-11(2), table item (viii-a). Maternity leave | Permissible period: For the period of maternity leave plus leave granted in continuation subject to a maximumof five months.",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (ix)",
+      "kind": "table_row",
+      "text": "Leave preparatory to retirement | Permissible period: For the full period of leave on full average pay subject to a maximum 180 days in the case of leave preparatory to retirement inclusive of the period permissible in the case of retirement.",
+      "warning": "Reconstructed from a flattened CGS table; Period recovered from the later period block; verify the original table layout. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-ix"
+      ],
+      "slide_id": "E49-S048",
+      "narration": "S R 317-B-11(2), table item (ix). Leave preparatory to retirement | Permissible period: For the full period of leave on full average pay subject to a maximum 180 days in the case of leave preparatory to retirement inclusive of the period permissible in the case of retirement.",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (x)",
+      "kind": "table_row",
+      "text": "Study leave in or outside India | Permissible period: Pre-1-7-2013 text: 2 months on normal licence fee, another 2 months on double of the normal licence fee, further 2months on four times of the normal licence fee and subsequent 2months on six times of the normal fee. On/after-1-7-2013 text: 2 months on normal licence fee, another 2 months on double of the normal licence fee, further 2months on four times of the normal licence fee.",
+      "warning": "Reconstructed from a flattened CGS table; Both printed study-leave period strings are retained with their source-block context. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-x"
+      ],
+      "slide_id": "E49-S049",
+      "narration": "S R 317-B-11(2), table item (x). Study leave in or outside India | Permissible period: Pre-1-7-2013 text: 2 months on normal licence fee, another 2 months on double of the normal licence fee, further 2months on four times of the normal licence fee and subsequent 2months on six times of the normal fee. On/after-1-7-2013 text: 2 months on normal licence fee, another 2 months on double of the normal licence fee, further 2months on four times of the normal licence fee.",
+      "estimated_seconds": 36
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (x-a)",
+      "kind": "table_row",
+      "text": "In case the officer is in occupation of accommodation below his entitlement, for the entire period of study leave.",
+      "warning": "Reconstructed from a flattened CGS table; Study-leave sub-item; no separate period cell beyond the event text. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-x-a"
+      ],
+      "slide_id": "E49-S050",
+      "narration": "S R 317-B-11(2), table item (x-a). In case the officer is in occupation of accommodation below his entitlement, for the entire period of study leave.",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (x-b)",
+      "kind": "table_row",
+      "text": "In case the officer is in occupation of his entitled type accommodation, for the period of study leave but not exceeding six months: | Permissible period: Provided that where the study leave extends beyond six months, he may be allotted alternative accommodation, one type below his entitlement, on the expiry of six months or from the date of commencement of the study leave, if he so desires.",
+      "warning": "Reconstructed from a flattened CGS table; The source splits this cell across a page boundary; joined here with a warning. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-x-b"
+      ],
+      "slide_id": "E49-S051",
+      "narration": "S R 317-B-11(2), table item (x-b). In case the officer is in occupation of his entitled type accommodation, for the period of study leave but not exceeding six months: | Permissible period: Provided that where the study leave extends beyond six months, he may be allotted alternative accommodation, one type below his entitlement, on the expiry of six months or from the date of commencement of the study leave, if he so desires.",
+      "estimated_seconds": 32
+    },
+    {
+      "citation": "SR 317-B-11(2) — table post 2013",
+      "kind": "table_row",
+      "text": "In cases of accommodation allotted on or after 1-7-2013:",
+      "warning": "Reconstructed from a flattened CGS table; Source table subsection. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-post-2013"
+      ],
+      "slide_id": "E49-S052",
+      "narration": "S R 317-B-11(2), table post 2013. In cases of accommodation allotted on or after 1-7-2013:",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (xi)",
+      "kind": "table_row",
+      "text": "Deputation outside India | Permissible period: For the period of deputation but not exceeding six months.",
+      "warning": "Reconstructed from a flattened CGS table; Period recovered from the later period block; verify the original table layout. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-xi"
+      ],
+      "slide_id": "E49-S053",
+      "narration": "S R 317-B-11(2), table item (xi). Deputation outside India | Permissible period: For the period of deputation but not exceeding six months.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (xii)",
+      "kind": "table_row",
+      "text": "Leave on medical grounds | Permissible period: Full period of leave.",
+      "warning": "Reconstructed from a flattened CGS table; Period recovered from the later period block; verify the original table layout. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-xii"
+      ],
+      "slide_id": "E49-S054",
+      "narration": "S R 317-B-11(2), table item (xii). Leave on medical grounds | Permissible period: Full period of leave.",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 317-B-11(2) — table item (xiii)",
+      "kind": "table_row",
+      "text": "On proceeding on training | Permissible period: For full period of training.",
+      "warning": "Reconstructed from a flattened CGS table; Period recovered from the later period block; verify the original table layout. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-xiii"
+      ],
+      "slide_id": "E49-S055",
+      "narration": "S R 317-B-11(2), table item (xiii). On proceeding on training | Permissible period: For full period of training.",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 317-B-11(2) — table explanation 1",
+      "kind": "table_row",
+      "text": "Explanation-I: Where an officer on transfer or foreign service in India is sanctioned leave and avails of it before joining duty at the new office, he may be permitted to retain the residence for the period mentioned against Items (iv), (v), (vi) and (vii) or for the period of leave, whichever is more.",
+      "warning": "Reconstructed from a flattened CGS table; Table explanation. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-explanation-1"
+      ],
+      "slide_id": "E49-S056",
+      "narration": "S R 317-B-11(2), table explanation 1. Explanation-I: Where an officer on transfer or foreign service in India is sanctioned leave and avails of it before joining duty at the new office, he may be permitted to retain the residence for the period mentioned against Items (iv), (v), (vi) and (vii) or for the period of leave, whichever is more.",
+      "estimated_seconds": 26
+    },
+    {
+      "citation": "SR 317-B-11(2) — table explanation 2",
+      "kind": "table_row",
+      "text": "Explanation-II: Where an order of transfer or foreign service in India is issued to an officer while he is already on leave, the period permissible under Explanation I, shall count from the date of issue of such order.",
+      "warning": "Reconstructed from a flattened CGS table; Table explanation. Verify against the official/current table before reliance.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 317-B-11(2) table, printed pp.56–57",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-table-explanation-2"
+      ],
+      "slide_id": "E49-S057",
+      "narration": "S R 317-B-11(2), table explanation 2. Explanation-II: Where an order of transfer or foreign service in India is issued to an officer while he is already on leave, the period permissible under Explanation I, shall count from the date of issue of such order.",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "SR 317-B-11(3)",
+      "kind": "text",
+      "text": "Where a residence is retained under sub-rule (2), the allotment shall be deemed to be cancelled on the expiry of the admissible concessional periods unless immediately on the expiry thereof the officer resumes duty in an eligible office in Delhi",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-3"
+      ],
+      "slide_id": "E49-S058",
+      "narration": "S R 317-B-11(3). Where a residence is retained under sub-rule (2), the allotment shall be deemed to be cancelled on the expiry of the admissible concessional periods unless immediately on the expiry thereof the officer resumes duty in an eligible office in Delhi",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "SR 317-B-11(3-A)",
+      "kind": "text",
+      "text": "Where an officer is on medical leave without pay and allowances, he may retain his residence by virtue of the concession under Item (xii) of the Table below sub-rule (2), provided he remits the licence fee for such residence in cash every month and where he fails to remit such licence fee for more than two months, the allotment shall stand cancelled",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-3-A"
+      ],
+      "slide_id": "E49-S059",
+      "narration": "S R 317-B-11(3-A). Where an officer is on medical leave without pay and allowances, he may retain his residence by virtue of the concession under Item (xii) of the Table below sub-rule (2), provided he remits the licence fee for such residence in cash every month and where he fails to remit such licence fee for more than two months, the allotment shall stand cancelled",
+      "estimated_seconds": 29
+    },
+    {
+      "citation": "SR 317-B-11(4)",
+      "kind": "text",
+      "text": "An officer who has retained the residence by virtue of the concession under Item (i) or Item (ii) of the Table below sub-rule (2) shall, on reemployment in an eligible office, within the period specified in the said Table, be entitled to retain that residence and he shall also be eligible for any further allotment of residence under these rules",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-4"
+      ],
+      "slide_id": "E49-S060",
+      "narration": "S R 317-B-11(4). An officer who has retained the residence by virtue of the concession under Item (i) or Item (ii) of the Table below sub-rule (2) shall, on reemployment in an eligible office, within the period specified in the said Table, be entitled to retain that residence and he shall also be eligible for any further allotment of residence under these rules",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 317-B-11(4) — proviso 1",
+      "kind": "proviso",
+      "text": "provided that if the emoluments of the officer on such re-employment do not entitle him to the type of residence occupied by him, he shall be allotted a lower type of residence.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-4-proviso-1"
+      ],
+      "slide_id": "E49-S061",
+      "narration": "S R 317-B-11(4), proviso 1. provided that if the emoluments of the officer on such re-employment do not entitle him to the type of residence occupied by him, he shall be allotted a lower type of residence.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 317-B-11(5)",
+      "kind": "text",
+      "text": "Notwithstanding anything contained in sub-rule (2) or sub-rule (3) or sub-rule (4), when an officer is dismissed or removed from service or when his services have been terminated and the Head of the Department in respect of the office in which such officer was employed immediately",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-5"
+      ],
+      "slide_id": "E49-S062",
+      "narration": "S R 317-B-11(5). Notwithstanding anything contained in sub-rule (2) or sub-rule (3) or sub-rule (4), when an officer is dismissed or removed from service or when his services have been terminated and the Head of the Department in respect of the office in which such officer was employed immediately",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "SR 317-B-11(5) — continuation 2",
+      "kind": "text",
+      "text": "before such dismissal, removal or termination is satisfied that it is necessary or expedient in the public interest so to do, he may require the Director of Estates to cancel the allotment of the residence made to such officer either forthwith or with effect from such date prior to the expiry of the period of one month referred to in Item (i) of the Table below sub-rule (2) as he may specify and the Director of Estates shall act accordingly.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-5-cont-2"
+      ],
+      "slide_id": "E49-S063",
+      "narration": "S R 317-B-11(5), continuation 2. before such dismissal, removal or termination is satisfied that it is necessary or expedient in the public interest so to do, he may require the Director of Estates to cancel the allotment of the residence made to such officer either forthwith or with effect from such date prior to the expiry of the period of one month referred to in Item (i) of the Table below sub-rule (2) as he may specify and the Director of Estates shall act accordingly.",
+      "estimated_seconds": 38
+    },
+    {
+      "citation": "SR 317-B-11 — following section heading",
+      "kind": "source_heading",
+      "text": "Provisions relating to Licence Fee",
+      "warning": "This heading introduces the following licence-fee provisions; it is not a clause of SR 317-B-11.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.55",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-11-following-heading"
+      ],
+      "slide_id": "E49-S064",
+      "narration": "S R 317-B-11, following section heading. Provisions relating to Licence Fee",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 317-B-12(1)",
+      "kind": "text",
+      "text": "Where an allotment of accommodation or native accommodation has been accepted, the liability for licence fee shall commence from the date of occupation or the eighth day from the date receipt of the allotment, whichever is earlier.;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-12-1"
+      ],
+      "slide_id": "E49-S065",
+      "narration": "S R 317-B-12(1). Where an allotment of accommodation or native accommodation has been accepted, the liability for licence fee shall commence from the date of occupation or the eighth day from the date receipt of the allotment, whichever is earlier.;",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 317-B-12(1) — continuation 2",
+      "kind": "text",
+      "text": "An officer who, after acceptance, fails to take possession of accommodation within eight days from the date of receipt of the allotment letter, shall be charged licence fee from such date up to a period of twelve days,",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-12-1-cont-2"
+      ],
+      "slide_id": "E49-S066",
+      "narration": "S R 317-B-12(1), continuation 2. An officer who, after acceptance, fails to take possession of accommodation within eight days from the date of receipt of the allotment letter, shall be charged licence fee from such date up to a period of twelve days,",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "SR 317-B-12(1) — proviso 1",
+      "kind": "proviso",
+      "text": "provided that nothing contained herein shall apply where the Central Public Works Department certifies that the accommodation is not fit for occupation and as a result thereof the officer does not occupy the accommodation within the period aforesaid.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-12-1-proviso-1"
+      ],
+      "slide_id": "E49-S067",
+      "narration": "S R 317-B-12(1), proviso 1. provided that nothing contained herein shall apply where the Central Public Works Department certifies that the accommodation is not fit for occupation and as a result thereof the officer does not occupy the accommodation within the period aforesaid.",
+      "estimated_seconds": 19
+    },
+    {
+      "citation": "SR 317-B-12(2)",
+      "kind": "text",
+      "text": "Where an officer, who is in occupation of a residence, is allotted another residence and he occupies new residence, the allotment of former residence shall be deemed to be cancelled from the date of occupation of the new residence. After such date of occupation, he may, however, retain the former residence on payment of normal licence fee therefor, for a period of 15 days for shifting to the allotted accommodation in change",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-12-2"
+      ],
+      "slide_id": "E49-S068",
+      "narration": "S R 317-B-12(2). Where an officer, who is in occupation of a residence, is allotted another residence and he occupies new residence, the allotment of former residence shall be deemed to be cancelled from the date of occupation of the new residence. After such date of occupation, he may, however, retain the former residence on payment of normal licence fee therefor, for a period of 15 days for shifting to the allotted accommodation in change",
+      "estimated_seconds": 33
+    },
+    {
+      "citation": "SR 317-B-12(2) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that if the former residence is not vacated within 15 days, the officer shall be liable to pay damages for use and occupation of said residence, furniture and garden charges as may be determined by Government from time to time with effect from sixteenth day from the date of occupation of the new residence.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-12-2-proviso-1"
+      ],
+      "slide_id": "E49-S069",
+      "narration": "S R 317-B-12(2), proviso 1. Provided that if the former residence is not vacated within 15 days, the officer shall be liable to pay damages for use and occupation of said residence, furniture and garden charges as may be determined by Government from time to time with effect from sixteenth day from the date of occupation of the new residence.",
+      "estimated_seconds": 27
+    },
+    {
+      "citation": "SR 317-B-12(2) — continuation 2",
+      "kind": "text",
+      "text": "Personal Liability of the officer for payment of licence fee till the residence is vacated and furnishing of surety by Temporary Officers",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-12-2-cont-2"
+      ],
+      "slide_id": "E49-S070",
+      "narration": "S R 317-B-12(2), continuation 2. Personal Liability of the officer for payment of licence fee till the residence is vacated and furnishing of surety by Temporary Officers",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 317-B-13(1)",
+      "kind": "text",
+      "text": "The officer to whom a residence has been allotted shall be personally liable for the licence fee thereof, and for any damage beyond fair wear and tear caused thereto or to the furniture, fixtures or fittings or services provided therein by Government during the period for which the residence has been and remains allotted to him, or where the allotment has been cancelled under any of the provisions in these rules, until the residence along with the outhouses appurtenant thereto have been vacated and full vacant possession thereof has been restored to Government",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-13-1"
+      ],
+      "slide_id": "E49-S071",
+      "narration": "S R 317-B-13(1). The officer to whom a residence has been allotted shall be personally liable for the licence fee thereof, and for any damage beyond fair wear and tear caused thereto or to the furniture, fixtures or fittings or services provided therein by Government during the period for which the residence has been and remains allotted to him, or where the allotment has been cancelled under any of the provisions in these rules, until the residence along with the outhouses appurtenant thereto have been vacated and full vacant possession thereof has been restored to Government",
+      "estimated_seconds": 43
+    },
+    {
+      "citation": "SR 317-B-13(2)",
+      "kind": "text",
+      "text": "Where the officer to whom a residence has been allotted is neither a permanent nor a quasi-permanent Government servant, he shall execute a Security Bond in the form prescribed in this behalf by the Central Government with a surety who shall be a permanent Government servant",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-13-2"
+      ],
+      "slide_id": "E49-S072",
+      "narration": "S R 317-B-13(2). Where the officer to whom a residence has been allotted is neither a permanent nor a quasi-permanent Government servant, he shall execute a Security Bond in the form prescribed in this behalf by the Central Government with a surety who shall be a permanent Government servant",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "SR 317-B-13(2) — continuation 2",
+      "kind": "text",
+      "text": "serving under the Central Government for due payment of licence fee other charges due from him in respect of such residence and services and any other residence provided in lieu.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-13-2-cont-2"
+      ],
+      "slide_id": "E49-S073",
+      "narration": "S R 317-B-13(2), continuation 2. serving under the Central Government for due payment of licence fee other charges due from him in respect of such residence and services and any other residence provided in lieu.",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 317-B-13(3)",
+      "kind": "text",
+      "text": "If the surety ceases to be in Government service or becomes insolvent or ceases to be available for any other reasons, the officer furnish a fresh Bond executed by another surety within thirty days the date of his acquiring knowledge of such event or fact; and if he fails do so, the allotment of the residence to him shall, unless otherwise decided by the Director of Estate, be deemed to have been cancelled with effect from date of that event",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-13-3"
+      ],
+      "slide_id": "E49-S074",
+      "narration": "S R 317-B-13(3). If the surety ceases to be in Government service or becomes insolvent or ceases to be available for any other reasons, the officer furnish a fresh Bond executed by another surety within thirty days the date of his acquiring knowledge of such event or fact; and if he fails do so, the allotment of the residence to him shall, unless otherwise decided by the Director of Estate, be deemed to have been cancelled with effect from date of that event",
+      "estimated_seconds": 37
+    },
+    {
+      "citation": "SR 317-B-13(3) — continuation 2",
+      "kind": "text",
+      "text": "Surrender of an allotment and period of notice",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.58",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-13-3-cont-2"
+      ],
+      "slide_id": "E49-S075",
+      "narration": "S R 317-B-13(3), continuation 2. Surrender of an allotment and period of notice",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 317-B-14(1)",
+      "kind": "text",
+      "text": "An officer may at any time surrender an allotment by giving intimation so as to reach the Director of Estates at least ten days before the date of vacation of the residence. The allotment of the residence shall be deemed to be cancelled with effect from the eleventh day after the day on which the letter is received by the Director of Estates or the date specified in the letter, whichever is later. If he fails to give due notice, he shall be responsible for payment of licence fee for ten days or the number of days by which the notice given by him falls short of ten days,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-14-1"
+      ],
+      "slide_id": "E49-S076",
+      "narration": "S R 317-B-14(1). An officer may at any time surrender an allotment by giving intimation so as to reach the Director of Estates at least ten days before the date of vacation of the residence. The allotment of the residence shall be deemed to be cancelled with effect from the eleventh day after the day on which the letter is received by the Director of Estates or the date specified in the letter, whichever is later. If he fails to give due notice, he shall be responsible for payment of licence fee for ten days or the number of days by which the notice given by him falls short of ten days,",
+      "estimated_seconds": 50
+    },
+    {
+      "citation": "SR 317-B-14(1) — proviso 1",
+      "kind": "proviso",
+      "text": "provided that the Director of Estates may accept a notice for a short period",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-14-1-proviso-1"
+      ],
+      "slide_id": "E49-S077",
+      "narration": "S R 317-B-14(1), proviso 1. provided that the Director of Estates may accept a notice for a short period",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 317-B-14(2)",
+      "kind": "text",
+      "text": "An officer who surrenders the residence under sub-rule (1) shall not be considered again for allotment of Government accommodation at the same station for a period of one year from the date of such surrender",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-14-2"
+      ],
+      "slide_id": "E49-S078",
+      "narration": "S R 317-B-14(2). An officer who surrenders the residence under sub-rule (1) shall not be considered again for allotment of Government accommodation at the same station for a period of one year from the date of such surrender",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 317-B-14(2) — continuation 2",
+      "kind": "text",
+      "text": "Change of Residence",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-14-2-cont-2"
+      ],
+      "slide_id": "E49-S079",
+      "narration": "S R 317-B-14(2), continuation 2. Change of Residence",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 317-B-15(1)",
+      "kind": "text",
+      "text": "An officer to whom a residence has been allotted under these rules may apply for a change to another residence of the same type or a residence of the type to which he is eligible under SR 317-B-5, whichever is lower. Not more than one change shall be allowed in respect of one type of residence allotted to the officer",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-15-1"
+      ],
+      "slide_id": "E49-S080",
+      "narration": "S R 317-B-15(1). An officer to whom a residence has been allotted under these rules may apply for a change to another residence of the same type or a residence of the type to which he is eligible under SR 317-B-5, whichever is lower. Not more than one change shall be allowed in respect of one type of residence allotted to the officer",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 317-B-15(2)",
+      "kind": "text",
+      "text": "An officer who intends to change the accommodation already allotted to him shall make application in the prescribed form to the Directorate of Estates. After acceptance by the Competent Authority, the name of the applicant shall be included in the computerized waiting list. The inter se seniority of the applicant so included shall be determined 'on first-come first-served basis'",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-15-2"
+      ],
+      "slide_id": "E49-S081",
+      "narration": "S R 317-B-15(2). An officer who intends to change the accommodation already allotted to him shall make application in the prescribed form to the Directorate of Estates. After acceptance by the Competent Authority, the name of the applicant shall be included in the computerized waiting list. The inter se seniority of the applicant so included shall be determined 'on first-come first-served basis'",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 317-B-15(3)",
+      "kind": "text",
+      "text": "Change shall be offered in order of seniority determined in accordance with sub-rule (2) and having regard to the officer's preferences as far as possible",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-15-3"
+      ],
+      "slide_id": "E49-S082",
+      "narration": "S R 317-B-15(3). Change shall be offered in order of seniority determined in accordance with sub-rule (2) and having regard to the officer's preferences as far as possible",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 317-B-15(3) — proviso 1",
+      "kind": "proviso",
+      "text": "Provided that no change of residence shall be allowed during a period of six months immediately preceding the date of superannuation.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-15-3-proviso-1"
+      ],
+      "slide_id": "E49-S083",
+      "narration": "S R 317-B-15(3), proviso 1. Provided that no change of residence shall be allowed during a period of six months immediately preceding the date of superannuation.",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 317-B-15(4)",
+      "kind": "text",
+      "text": "If an officer fails to accept a change of residence offered to him within five days of the issue of such offer or allotment; he shall not be considered again for a change of residence of that type",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-15-4"
+      ],
+      "slide_id": "E49-S084",
+      "narration": "S R 317-B-15(4). If an officer fails to accept a change of residence offered to him within five days of the issue of such offer or allotment; he shall not be considered again for a change of residence of that type",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 317-B-15(5)",
+      "kind": "text",
+      "text": "An officer who, after accepting a change of residence fails to take possession of the same, shall be charged licence fee for such residence in accordance with the provisions of sub-rule (1) of SR 317-B-12 in addition to the normal licence fee under FR 45-A for the residence already in his possession, the allotment of which shall continue to subsist",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-15-5"
+      ],
+      "slide_id": "E49-S085",
+      "narration": "S R 317-B-15(5). An officer who, after accepting a change of residence fails to take possession of the same, shall be charged licence fee for such residence in accordance with the provisions of sub-rule (1) of SR 317-B-12 in addition to the normal licence fee under FR 45-A for the residence already in his possession, the allotment of which shall continue to subsist",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "SR 317-B-15(5) — continuation 2",
+      "kind": "text",
+      "text": "Change of residence in the event of death of a member of the family",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.59",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-317-B-15-5-cont-2"
+      ],
+      "slide_id": "E49-S086",
+      "narration": "S R 317-B-15(5), continuation 2. Change of residence in the event of death of a member of the family",
+      "estimated_seconds": 8
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E49-A01",
+      "file": "audio/01.wav",
+      "text": "S R 317-B-8(1). Notwithstanding anything contained in these the following pools shall be maintained, namely\n\nS R 317-B-8(1)(i). Lady Officers' Pools separately for married lady officers and single lady officers; and\n\nS R 317-B-8(1)(ii). Tenure Officers' Pool for the officers of the Indian Administrative Service, the Indian Forest Service and the Indian Police Service on duty with the Central Government or the Delhi Administration1 on tenure basis or in the office of the Resident Commissioners of various State / UT Government at Delhi\n\nS R 317-B-8(1)(ii), explanation 1. Explanation: In Clause (i)-\n\nS R 317-B-8(1)(ii)(a). \"married lady officer\" means a lady officer whose marriage is subsisting and who is not judicially separated from her husband;\n\nS R 317-B-8(1)(b). \"single lady officer\" means a lady officer who is not a married lady officer\n\nS R 317-B-8(2). The number and types of residences to be placed in these pools shall be determined by the Government from time to time\n\nS R 317-B-8(3). The officers shall be entitled to allotment of accommodation, in the said",
+      "slide_ids": [
+        "E49-S001",
+        "E49-S002",
+        "E49-S003",
+        "E49-S004",
+        "E49-S005",
+        "E49-S006",
+        "E49-S007",
+        "E49-S008"
+      ],
+      "status": "pending",
+      "character_count": 1078
+    },
+    {
+      "clip_id": "E49-A02",
+      "file": "audio/02.wav",
+      "text": "S R 317-B-8(3), continuation 2. pools in the type next below the type to which they are entitled under the provisions of SR 317-B-5:\n\nS R 317-B-8(3), proviso 1. Provided the officers shall also be entitled to allotment of accommodation in the entitled type from Tenure Officers' Pool.\n\nS R 317-B-8(4). The inter-se-seniority of the officers eligible for the allotment of residences under this rule shall be determined in the following manner, namely\n\nS R 317-B-8(4)(a). In the Lady Officers' Pools, on the basis of the priority date on which each such officer became eligible for the type of residence in that pool;\n\nS R 317-B-8(4)(b). in the Tenure Officers' Pool, the inter se seniority shall be determined in relation to their counterparts on central deputation in Delhi on the basis of their seniority in their respective batches\n\nS R 317-B-8(4)(b), proviso 1. Provided that the allotment of accommodation to the officers of the All India Services working in the office of the Resident Commissioners of various State Governments or Union Territories at Delhi shall be restricted to the number of residential units prescribed for them and up to Type VI-A[C-II] accommodation only",
+      "slide_ids": [
+        "E49-S009",
+        "E49-S010",
+        "E49-S011",
+        "E49-S012",
+        "E49-S013",
+        "E49-S014"
+      ],
+      "status": "pending",
+      "character_count": 1182
+    },
+    {
+      "clip_id": "E49-A03",
+      "file": "audio/03.wav",
+      "text": "S R 317-B-8A. Out-of-turn Allotment - Notwithstanding the provisions of S.R. 317-B-7-\n\nS R 317-B-8A(i). entitled type of accommodation may be allotted, immediately on out-of-turn basis, if the exigencies of duties so demand to the personal staff attached to the following dignitaries, as per the prescribed numbers, namely\n\nS R 317-B-8A(i)(a). not exceeding three units in the case of Cabinet Minister, and\n\nS R 317-B-8A(i)(b). not exceeding two units in the case of Minister of State\n\nS R 317-B-8A(ii). one type below the entitled type of accommodation may be allotted, immediately on out-of-turn basis, if the exigencies of duties so demand to the personal staff attached to the following dignitaries, as per the prescribed numbers, namely,\n\nS R 317-B-8A(ii)(a). not exceeding three units in the case of Deputy Chairman, Planning Commission;\n\nS R 317-B-8A(ii)(b). not exceeding three units each in the case of Speaker, Lok Sabha and Deputy Chairman, Rajya Sabha;\n\nS R 317-B-8A(ii)(c). not exceeding seven units in the case of the Chief Justice of India and not exceeding two units in the case of Judges of the Supreme Court",
+      "slide_ids": [
+        "E49-S015",
+        "E49-S016",
+        "E49-S017",
+        "E49-S018",
+        "E49-S019",
+        "E49-S020",
+        "E49-S021",
+        "E49-S022"
+      ],
+      "status": "pending",
+      "character_count": 1125
+    },
+    {
+      "clip_id": "E49-A04",
+      "file": "audio/04.wav",
+      "text": "Source-status note. S R 317-B-9. Deleted This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 317-B-10(1). If any officer fails to accept the allotment of a residence\n\nS R 317-B-10(1), continuation 2. within five days or fails to take possession of that residence after acceptance within eight days from the date of receipt of the letter of allotment, he shall not be eligible for another allotment for a period of one year from the date of the allotment letter.\n\nS R 317-B-10(2). If an officer occupying a lower type residence is allotted or offered A residence of the type for which he is eligible under SR 317-B-5 or for which he has applied under SR 317-B-7 (1) (iii), he may, on refusal of the laid allotment or offer of allotment, be permitted to continue in the previously allotted residence on the following conditions, namely\n\nS R 317-B-10(2)(a). that such an officer shall not be eligible for another allotment for the remaining period of the allotment year in which he has declined the allotment or offer;",
+      "slide_ids": [
+        "E49-S023",
+        "E49-S024",
+        "E49-S025",
+        "E49-S026",
+        "E49-S027"
+      ],
+      "status": "pending",
+      "character_count": 1061
+    },
+    {
+      "clip_id": "E49-A05",
+      "file": "audio/05.wav",
+      "text": "S R 317-B-10(2)(b). while retaining the existing residence, he shall be charged the same licence fee which he would have had to pay under FR 45-A in respect of the residence so allotted or offered or the licence fee payable in respect of the residence already in his occupation, whichever is higher\n\nS R 317-B-10(2)(b), continuation 2. Period for which allotment subsists and the concessional period for further retention\n\nS R 317-B-11(1). An allotment shall be effective from the date on which it is accepted by the officer and shall continue in force until,\n\nS R 317-B-11(1)(a). the expiry of the concessional period permissible under sub-clause (2) after the officer ceases to be on duty in an eligible office in Delhi\n\nS R 317-B-11(1)(b). it is cancelled by the Director of Estates or is deemed to have been cancelled under any provision in these rules;\n\nS R 317-B-11(1)(c). it is surrendered by the officer, or\n\nS R 317-B-11(1)(d). the officer ceases to occupy the residence",
+      "slide_ids": [
+        "E49-S028",
+        "E49-S029",
+        "E49-S030",
+        "E49-S031",
+        "E49-S032",
+        "E49-S033",
+        "E49-S034"
+      ],
+      "status": "pending",
+      "character_count": 979
+    },
+    {
+      "clip_id": "E49-A06",
+      "file": "audio/06.wav",
+      "text": "S R 317-B-11(2). A residence allotted to an officer may, subject to sub-rule (3) be retained on the happening of any of the events specified in Column (1) of the table below for the period specified in the corresponding entry in Column (2) thereof,\n\nS R 317-B-11(2), proviso 1. provided that the residence is required for the bona fide use of the officer or members of his family\n\nS R 317-B-11(2), table header. Events (1) Permissible period for retention of the residence (2)\n\nS R 317-B-11(2), table item (i). Resignation, dismissal or removal from service, termination of service or unauthorized absence without permission | Permissible period: 12 months Now 2 years.- See SR 317-B-22.\n\nS R 317-B-11(2), table item (ii). Retirement or terminal leave. | Permissible period: 1 month.; 2 months.\n\nS R 317-B-11(2), table pre 2013. In cases of accommodation allotted prior to 1-7-2013:\n\nS R 317-B-11(2), table item (iii). Death of the allottee | Permissible period: 2 months.\n\nS R 317-B-11(2), table item (iv). Transfer to a place outside Delhi | Permissible period: 2 months.\n\nS R 317-B-11(2), table item (v). Transfer to an ineligible office in Delhi",
+      "slide_ids": [
+        "E49-S035",
+        "E49-S036",
+        "E49-S037",
+        "E49-S038",
+        "E49-S039",
+        "E49-S040",
+        "E49-S041",
+        "E49-S042",
+        "E49-S043"
+      ],
+      "status": "pending",
+      "character_count": 1149
+    },
+    {
+      "clip_id": "E49-A07",
+      "file": "audio/07.wav",
+      "text": "S R 317-B-11(2), table item (vi). On proceeding on foreign service in India\n\nS R 317-B-11(2), table item (vii). Temporary transfer in India or transfer to a place outside India | Permissible period: 4 months.\n\nS R 317-B-11(2), table item (viii). Leave (other than leave preparatory to retirement, medical leave, maternity leave or study leave) | Permissible period: For the period of leave but not exceeding four months.\n\nS R 317-B-11(2), table item (viii-a). Maternity leave | Permissible period: For the period of maternity leave plus leave granted in continuation subject to a maximumof five months.\n\nS R 317-B-11(2), table item (ix). Leave preparatory to retirement | Permissible period: For the full period of leave on full average pay subject to a maximum 180 days in the case of leave preparatory to retirement inclusive of the period permissible in the case of retirement.",
+      "slide_ids": [
+        "E49-S044",
+        "E49-S045",
+        "E49-S046",
+        "E49-S047",
+        "E49-S048"
+      ],
+      "status": "pending",
+      "character_count": 880
+    },
+    {
+      "clip_id": "E49-A08",
+      "file": "audio/08.wav",
+      "text": "S R 317-B-11(2), table item (x). Study leave in or outside India | Permissible period: Pre-1-7-2013 text: 2 months on normal licence fee, another 2 months on double of the normal licence fee, further 2months on four times of the normal licence fee and subsequent 2months on six times of the normal fee. On/after-1-7-2013 text: 2 months on normal licence fee, another 2 months on double of the normal licence fee, further 2months on four times of the normal licence fee.\n\nS R 317-B-11(2), table item (x-a). In case the officer is in occupation of accommodation below his entitlement, for the entire period of study leave.\n\nS R 317-B-11(2), table item (x-b). In case the officer is in occupation of his entitled type accommodation, for the period of study leave but not exceeding six months: | Permissible period: Provided that where the study leave extends beyond six months, he may be allotted alternative accommodation, one type below his entitlement, on the expiry of six months or from the date of commencement of the study leave, if he so desires.\n\nS R 317-B-11(2), table post 2013. In cases of accommodation allotted on or after 1-7-2013:",
+      "slide_ids": [
+        "E49-S049",
+        "E49-S050",
+        "E49-S051",
+        "E49-S052"
+      ],
+      "status": "pending",
+      "character_count": 1143
+    },
+    {
+      "clip_id": "E49-A09",
+      "file": "audio/09.wav",
+      "text": "S R 317-B-11(2), table item (xi). Deputation outside India | Permissible period: For the period of deputation but not exceeding six months.\n\nS R 317-B-11(2), table item (xii). Leave on medical grounds | Permissible period: Full period of leave.\n\nS R 317-B-11(2), table item (xiii). On proceeding on training | Permissible period: For full period of training.\n\nS R 317-B-11(2), table explanation 1. Explanation-I: Where an officer on transfer or foreign service in India is sanctioned leave and avails of it before joining duty at the new office, he may be permitted to retain the residence for the period mentioned against Items (iv), (v), (vi) and (vii) or for the period of leave, whichever is more.\n\nS R 317-B-11(2), table explanation 2. Explanation-II: Where an order of transfer or foreign service in India is issued to an officer while he is already on leave, the period permissible under Explanation I, shall count from the date of issue of such order.",
+      "slide_ids": [
+        "E49-S053",
+        "E49-S054",
+        "E49-S055",
+        "E49-S056",
+        "E49-S057"
+      ],
+      "status": "pending",
+      "character_count": 959
+    },
+    {
+      "clip_id": "E49-A10",
+      "file": "audio/10.wav",
+      "text": "S R 317-B-11(3). Where a residence is retained under sub-rule (2), the allotment shall be deemed to be cancelled on the expiry of the admissible concessional periods unless immediately on the expiry thereof the officer resumes duty in an eligible office in Delhi\n\nS R 317-B-11(3-A). Where an officer is on medical leave without pay and allowances, he may retain his residence by virtue of the concession under Item (xii) of the Table below sub-rule (2), provided he remits the licence fee for such residence in cash every month and where he fails to remit such licence fee for more than two months, the allotment shall stand cancelled\n\nS R 317-B-11(4). An officer who has retained the residence by virtue of the concession under Item (i) or Item (ii) of the Table below sub-rule (2) shall, on reemployment in an eligible office, within the period specified in the said Table, be entitled to retain that residence and he shall also be eligible for any further allotment of residence under these rules",
+      "slide_ids": [
+        "E49-S058",
+        "E49-S059",
+        "E49-S060"
+      ],
+      "status": "pending",
+      "character_count": 999
+    },
+    {
+      "clip_id": "E49-A11",
+      "file": "audio/11.wav",
+      "text": "S R 317-B-11(4), proviso 1. provided that if the emoluments of the officer on such re-employment do not entitle him to the type of residence occupied by him, he shall be allotted a lower type of residence.\n\nS R 317-B-11(5). Notwithstanding anything contained in sub-rule (2) or sub-rule (3) or sub-rule (4), when an officer is dismissed or removed from service or when his services have been terminated and the Head of the Department in respect of the office in which such officer was employed immediately\n\nS R 317-B-11(5), continuation 2. before such dismissal, removal or termination is satisfied that it is necessary or expedient in the public interest so to do, he may require the Director of Estates to cancel the allotment of the residence made to such officer either forthwith or with effect from such date prior to the expiry of the period of one month referred to in Item (i) of the Table below sub-rule (2) as he may specify and the Director of Estates shall act accordingly.\n\nS R 317-B-11, following section heading. Provisions relating to Licence Fee",
+      "slide_ids": [
+        "E49-S061",
+        "E49-S062",
+        "E49-S063",
+        "E49-S064"
+      ],
+      "status": "pending",
+      "character_count": 1062
+    },
+    {
+      "clip_id": "E49-A12",
+      "file": "audio/12.wav",
+      "text": "S R 317-B-12(1). Where an allotment of accommodation or native accommodation has been accepted, the liability for licence fee shall commence from the date of occupation or the eighth day from the date receipt of the allotment, whichever is earlier.;\n\nS R 317-B-12(1), continuation 2. An officer who, after acceptance, fails to take possession of accommodation within eight days from the date of receipt of the allotment letter, shall be charged licence fee from such date up to a period of twelve days,\n\nS R 317-B-12(1), proviso 1. provided that nothing contained herein shall apply where the Central Public Works Department certifies that the accommodation is not fit for occupation and as a result thereof the officer does not occupy the accommodation within the period aforesaid.",
+      "slide_ids": [
+        "E49-S065",
+        "E49-S066",
+        "E49-S067"
+      ],
+      "status": "pending",
+      "character_count": 782
+    },
+    {
+      "clip_id": "E49-A13",
+      "file": "audio/13.wav",
+      "text": "S R 317-B-12(2). Where an officer, who is in occupation of a residence, is allotted another residence and he occupies new residence, the allotment of former residence shall be deemed to be cancelled from the date of occupation of the new residence. After such date of occupation, he may, however, retain the former residence on payment of normal licence fee therefor, for a period of 15 days for shifting to the allotted accommodation in change\n\nS R 317-B-12(2), proviso 1. Provided that if the former residence is not vacated within 15 days, the officer shall be liable to pay damages for use and occupation of said residence, furniture and garden charges as may be determined by Government from time to time with effect from sixteenth day from the date of occupation of the new residence.\n\nS R 317-B-12(2), continuation 2. Personal Liability of the officer for payment of licence fee till the residence is vacated and furnishing of surety by Temporary Officers",
+      "slide_ids": [
+        "E49-S068",
+        "E49-S069",
+        "E49-S070"
+      ],
+      "status": "pending",
+      "character_count": 962
+    },
+    {
+      "clip_id": "E49-A14",
+      "file": "audio/14.wav",
+      "text": "S R 317-B-13(1). The officer to whom a residence has been allotted shall be personally liable for the licence fee thereof, and for any damage beyond fair wear and tear caused thereto or to the furniture, fixtures or fittings or services provided therein by Government during the period for which the residence has been and remains allotted to him, or where the allotment has been cancelled under any of the provisions in these rules, until the residence along with the outhouses appurtenant thereto have been vacated and full vacant possession thereof has been restored to Government\n\nS R 317-B-13(2). Where the officer to whom a residence has been allotted is neither a permanent nor a quasi-permanent Government servant, he shall execute a Security Bond in the form prescribed in this behalf by the Central Government with a surety who shall be a permanent Government servant\n\nS R 317-B-13(2), continuation 2. serving under the Central Government for due payment of licence fee other charges due from him in respect of such residence and services and any other residence provided in lieu.",
+      "slide_ids": [
+        "E49-S071",
+        "E49-S072",
+        "E49-S073"
+      ],
+      "status": "pending",
+      "character_count": 1090
+    },
+    {
+      "clip_id": "E49-A15",
+      "file": "audio/15.wav",
+      "text": "S R 317-B-13(3). If the surety ceases to be in Government service or becomes insolvent or ceases to be available for any other reasons, the officer furnish a fresh Bond executed by another surety within thirty days the date of his acquiring knowledge of such event or fact; and if he fails do so, the allotment of the residence to him shall, unless otherwise decided by the Director of Estate, be deemed to have been cancelled with effect from date of that event\n\nS R 317-B-13(3), continuation 2. Surrender of an allotment and period of notice\n\nS R 317-B-14(1). An officer may at any time surrender an allotment by giving intimation so as to reach the Director of Estates at least ten days before the date of vacation of the residence. The allotment of the residence shall be deemed to be cancelled with effect from the eleventh day after the day on which the letter is received by the Director of Estates or the date specified in the letter, whichever is later. If he fails to give due notice, he shall be responsible for payment of licence fee for ten days or the number of days by which the notice given by him falls short of ten days,",
+      "slide_ids": [
+        "E49-S074",
+        "E49-S075",
+        "E49-S076"
+      ],
+      "status": "pending",
+      "character_count": 1138
+    },
+    {
+      "clip_id": "E49-A16",
+      "file": "audio/16.wav",
+      "text": "S R 317-B-14(1), proviso 1. provided that the Director of Estates may accept a notice for a short period\n\nS R 317-B-14(2). An officer who surrenders the residence under sub-rule (1) shall not be considered again for allotment of Government accommodation at the same station for a period of one year from the date of such surrender\n\nS R 317-B-14(2), continuation 2. Change of Residence\n\nS R 317-B-15(1). An officer to whom a residence has been allotted under these rules may apply for a change to another residence of the same type or a residence of the type to which he is eligible under SR 317-B-5, whichever is lower. Not more than one change shall be allowed in respect of one type of residence allotted to the officer\n\nS R 317-B-15(2). An officer who intends to change the accommodation already allotted to him shall make application in the prescribed form to the Directorate of Estates. After acceptance by the Competent Authority, the name of the applicant shall be included in the computerized waiting list. The inter se seniority of the applicant so included shall be determined 'on first-come first-served basis'",
+      "slide_ids": [
+        "E49-S077",
+        "E49-S078",
+        "E49-S079",
+        "E49-S080",
+        "E49-S081"
+      ],
+      "status": "pending",
+      "character_count": 1121
+    },
+    {
+      "clip_id": "E49-A17",
+      "file": "audio/17.wav",
+      "text": "S R 317-B-15(3). Change shall be offered in order of seniority determined in accordance with sub-rule (2) and having regard to the officer's preferences as far as possible\n\nS R 317-B-15(3), proviso 1. Provided that no change of residence shall be allowed during a period of six months immediately preceding the date of superannuation.\n\nS R 317-B-15(4). If an officer fails to accept a change of residence offered to him within five days of the issue of such offer or allotment; he shall not be considered again for a change of residence of that type\n\nS R 317-B-15(5). An officer who, after accepting a change of residence fails to take possession of the same, shall be charged licence fee for such residence in accordance with the provisions of sub-rule (1) of SR 317-B-12 in addition to the normal licence fee under FR 45-A for the residence already in his possession, the allotment of which shall continue to subsist\n\nS R 317-B-15(5), continuation 2. Change of residence in the event of death of a member of the family",
+      "slide_ids": [
+        "E49-S082",
+        "E49-S083",
+        "E49-S084",
+        "E49-S085",
+        "E49-S086"
+      ],
+      "status": "pending",
+      "character_count": 1020
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E49-Q1",
+      "type": "short_answer",
+      "citation": "SR 317-B-8(1)",
+      "question": "What does SR 317-B-8(1) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Notwithstanding anything contained in these the following pools shall be maintained, namely",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E49-Q2",
+      "type": "short_answer",
+      "citation": "SR 317-B-8(1)(i)",
+      "question": "What does SR 317-B-8(1)(i) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Lady Officers' Pools separately for married lady officers and single lady officers; and",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E49-Q3",
+      "type": "short_answer",
+      "citation": "SR 317-B-8(1)(ii)",
+      "question": "What does SR 317-B-8(1)(ii) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Tenure Officers' Pool for the officers of the Indian Administrative Service, the Indian Forest Service and the Indian Police Service on duty with the Central Government or the Delhi Administration1 on tenure basis or in the office of the Resident Commissioners of various State / UT Government at Delhi",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E49-Q4",
+      "type": "short_answer",
+      "citation": "SR 317-B-8(1)(ii)(a)",
+      "question": "What does SR 317-B-8(1)(ii)(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "\"married lady officer\" means a lady officer whose marriage is subsisting and who is not judicially separated from her husband;",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E49-Q5",
+      "type": "short_answer",
+      "citation": "SR 317-B-8(1)(b)",
+      "question": "What does SR 317-B-8(1)(b) provide? Answer with the operative rule and any condition.",
+      "model_answer": "\"single lady officer\" means a lady officer who is not a married lady officer",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.53",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 17,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

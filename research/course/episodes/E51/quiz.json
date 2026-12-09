@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E51-Q1",
+    "type": "short_answer",
+    "citation": "SR 318",
+    "question": "What does SR 318 provide? Answer with the operative rule and any condition.",
+    "model_answer": "For the purposes of Clause II of Fundamental Rule 45-A, the present value of a residence including its subsidiary buildings, and of the site on which it stands, shall be estimated by-",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.63",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E51-Q2",
+    "type": "short_answer",
+    "citation": "SR 318(a)",
+    "question": "What does SR 318(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "a Public Works Officer, of rank not lower than an Executive Engineer, nominated in that behalf by the competent authority; or",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.63",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E51-Q3",
+    "type": "short_answer",
+    "citation": "SR 318(b)",
+    "question": "What does SR 318(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "a Divisional Engineer of the Indian Posts and Telegraphs Department, when the residence is in charge of the said Department, and when",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.63",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E51-Q4",
+    "type": "short_answer",
+    "citation": "SR 318(b)(i)",
+    "question": "What does SR 318(b)(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "the residence is in occupation of an officer whose pay does not exceed Rs. 150 a month; or",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.63",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E51-Q5",
+    "type": "short_answer",
+    "citation": "SR 318(b)(ii)",
+    "question": "What does SR 318(b)(ii) provide? Answer with the operative rule and any condition.",
+    "model_answer": "the capital costs of the residence and of the subsidiary buildings attached thereto, are known only collectively but not separately",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.63",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]

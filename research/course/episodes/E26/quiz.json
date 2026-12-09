@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E26-Q1",
+    "type": "short_answer",
+    "citation": "FR 115(a)",
+    "question": "What does FR 115(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "While a Government servant is in foreign service, contribution towards the cost of his pension must be paid to general revenues on his behalf",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.43",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E26-Q2",
+    "type": "short_answer",
+    "citation": "FR 115(d)",
+    "question": "What does FR 115(d) provide? Answer with the operative rule and any condition.",
+    "model_answer": "If the foreign service is in India, contributions must be paid on account of the cost of leave salary also",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.43",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E26-Q3",
+    "type": "short_answer",
+    "citation": "FR 115(c)",
+    "question": "What does FR 115(c) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Contributions due under Clauses (a) and (b) above shall be paid by the Government servant himself, unless the foreign employer consents to pay them. They shall not be payable during leave taken while in foreign service",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.43",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E26-Q4",
+    "type": "short_answer",
+    "citation": "FR 115(d) — continuation 2",
+    "question": "What does FR 115(d) — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "By special arrangement made under Rule 123 (b), contributions on account of leave salary may be required in the case of foreign service out ofIndia also, the contributions being paid by the foreign employer",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.43",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E26-Q5",
+    "type": "short_answer",
+    "citation": "FR 115(d) — note 1",
+    "question": "What does FR 115(d) — note 1 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Note-1: Pensions, throughout this Chapter, include Government contribution, if any, payable to a Government servant's credit in a Provident Fund.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.43",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

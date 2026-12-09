@@ -1,0 +1,149 @@
+{
+  "episode_id": "E27",
+  "title": "FR 121–127: foreign employer benefits, reversion and cost recovery",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "slide_id": "E27-S001",
+      "citation": "FR 121",
+      "text": "A Government servant transferred to foreign service may not without the sanction of the Central Government, accept a pension or gratuity from his foreign employer in respect of such service",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 15,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S002",
+      "citation": "FR 122",
+      "text": "A Government servant in foreign service in India may not be granted leave otherwise than in accordance with the rules applicable to the service of which he is a member and may not take leave or receive leave salary from Government unless he actually quits duty and goes on leave",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 24,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S003",
+      "citation": "FR 123(a)",
+      "text": "A Government servant in foreign service out of India may be granted leave by his employer on such conditions as the employer may determine. In any individual case, the authority sanctioning the transfer may determine beforehand, in consultations with the employer,",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 20,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S004",
+      "citation": "FR 123(a) — continuation 2",
+      "text": "the conditions on which leave will be granted by the employer. The leave salary in respect of leave granted by the employer will be paid by the employer and the leave will not be debited against the Government servant's leave account.",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 20,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E27-S005",
+      "citation": "FR 123(b)",
+      "text": "In special circumstances, the authority sanctioning a transfer to foreign service out of India may make arrangement with the foreign employer, under which leave may be granted to the Government servant in accordance with the rules applicable to him as a Government servant, if the foreign employer pays to Central Government leave contribution at the rate prescribed under Fundamental Rule 116",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 28,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S006",
+      "citation": "FR 124",
+      "text": "A Government servant in foreign service if, appointed to officiate in a post in Government service, will draw pay calculated on the pay of the post in Government service on which he holds a lien or would hold a lien had his lien not been suspended and that of the post in which he officiates. His pay in",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 27,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S007",
+      "citation": "FR 124 — continuation 2",
+      "text": "foreign service will not be taken into account in fixing his pay",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence."
+    },
+    {
+      "slide_id": "E27-S008",
+      "citation": "FR 125",
+      "text": "A Government servant reverts from foreign service to Government service on the date on which he takes charge of his post in Government service:",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 12,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S009",
+      "citation": "FR 125 — proviso 1",
+      "text": "Provided that if he takes leave on the conclusion of foreign service before joining his post, his reversion shall take effect from such date as the Central Government on whose establishment he is borne may decide",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 18,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S010",
+      "citation": "FR 126",
+      "text": "When a Government servant reverts from foreign service to Government service, his pay will cease to be paid by the foreign employer and his contributions will be discontinued, with effect from the date of reversion",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 17,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S011",
+      "citation": "FR 127",
+      "text": "When an addition is made to a regular establishment on the condition that its cost, or a definite portion of its cost, shall be recovered from the persons for whose benefit the additional establishment is created, recoveries shall be made under the following rules:",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 21,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S012",
+      "citation": "FR 127(a)",
+      "text": "The amount to be recovered shall be the gross sanctioned cost of service, or of the portion of the service, as the case may be, and shall not vary with the actual expenditure of any month",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 17,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S013",
+      "citation": "FR 127(b)",
+      "text": "The cost of the service shall include contributions at such rates as may be laid down under Rule 116, and the contributions shall be calculated on the sanctioned rates of pay of the members of the establishment",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 18,
+      "warning": null
+    },
+    {
+      "slide_id": "E27-S014",
+      "citation": "FR 127(c)",
+      "text": "The Central Government may reduce the amount of recoveries or may entirely forgo them",
+      "source_ids": [
+        "CGS-FR-2023"
+      ],
+      "duration_seconds": 8,
+      "warning": null
+    }
+  ]
+}

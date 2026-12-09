@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E04-Q1",
+    "type": "short_answer",
+    "citation": "FR 9(21)(i)",
+    "question": "What does FR 9(21)(i) provide? Answer with the operative rule and any condition.",
+    "model_answer": "the pay, other than special pay or pay granted in view of his personal qualifications, which has been sanctioned for a post held by him substantively or in an officiating capacity, or to which he is entitled by reason of his position in a cadre; and",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E04-Q2",
+    "type": "short_answer",
+    "citation": "FR 9(22)",
+    "question": "What does FR 9(22) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Permanent post: a post carrying a definite rate of pay sanctioned without limit of time",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E04-Q3",
+    "type": "short_answer",
+    "citation": "FR 9(23)(a)",
+    "question": "What does FR 9(23)(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "to save him from a loss of substantive pay in respect of a permanent post other than a tenure post due to a revision of pay or to any reduction of such substantive pay otherwise than as a disciplinary measure; or",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E04-Q4",
+    "type": "short_answer",
+    "citation": "FR 9(24)",
+    "question": "What does FR 9(24) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Presumptive pay of a post, when used with reference to any particular Government servant: the pay to which he would be entitled if he held the post substantively and were performing its duties; but it does not include special pay unless the Government servant performs or discharges the work or responsibility, in consideration of which the special pay was sanctioned",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E04-Q5",
+    "type": "short_answer",
+    "citation": "FR 9(25)",
+    "question": "What does FR 9(25) provide? Answer with the operative rule and any condition.",
+    "model_answer": "Special Pay: an addition, of the nature of pay, to the emoluments of a post or of a Government servant, granted in consideration of",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.1",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

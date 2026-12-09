@@ -1,0 +1,1423 @@
+{
+  "episode_id": "E28",
+  "title": "SR 1–4-A: application, definitions and medical fitness",
+  "objectives": "Use SR definitions and identify who signs or is exempt from medical fitness certification.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 56,
+  "audio_clip_count": 10,
+  "estimated_seconds": 748,
+  "narration_words": 1642,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 56,
+  "inventory_segment_ids": [
+    "SR-1-",
+    "SR-1--note-1",
+    "SR-1--proviso-1",
+    "SR-1--cont-2",
+    "SR-1--note-2",
+    "SR-1--note-3",
+    "SR-1--note-4",
+    "SR-2-",
+    "SR-2-i",
+    "SR-2-ii",
+    "SR-2-ii-cont-2",
+    "SR-2-iii",
+    "SR-2-iv",
+    "SR-2-v",
+    "SR-2-vi",
+    "SR-2-vii",
+    "SR-2-viii",
+    "SR-2-viii-note-1",
+    "SR-2-viii-note-2",
+    "SR-2-ix",
+    "SR-2-A",
+    "SR-2-x",
+    "SR-2-xi",
+    "SR-2-xii",
+    "SR-2-xii-a",
+    "SR-2-xii-b",
+    "SR-2-xii-b-cont-2",
+    "SR-2-xiii",
+    "SR-2-xiv",
+    "SR-2-xv",
+    "SR-2-xvi",
+    "SR-2-xvii",
+    "SR-2-xviii",
+    "SR-2-xviii-a",
+    "SR-2-xviii-b",
+    "SR-3-",
+    "SR-3--cont-2",
+    "SR-4-1",
+    "SR-4-2-a",
+    "SR-4-2-b",
+    "SR-4-3",
+    "SR-4-4",
+    "SR-4-A-",
+    "SR-4-A-1-i",
+    "SR-4-A-1-ii",
+    "SR-4-A-2",
+    "SR-4-A-3",
+    "SR-4-A-3-A",
+    "SR-4-A-4",
+    "SR-4-A-5",
+    "SR-4-A-5-note-1",
+    "SR-4-A-5-a",
+    "SR-4-A-1",
+    "SR-4-A-2-cont-2",
+    "SR-4-A-2-b",
+    "SR-4-A-2-b-note-2"
+  ],
+  "slides": [
+    {
+      "citation": "SR 1",
+      "kind": "text",
+      "text": "These rules may be called the Supplementary Rules. They apply to those Government servants only, who are subject to the Fundamental Rules, and whose pay is debitable to Central Revenues. Except where it is otherwise expressly stated in the rules, they apply to all Government servants fulfilling these conditions.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-1-"
+      ],
+      "slide_id": "E28-S001",
+      "narration": "S R 1. These rules may be called the Supplementary Rules. They apply to those Government servants only, who are subject to the Fundamental Rules, and whose pay is debitable to Central Revenues. Except where it is otherwise expressly stated in the rules, they apply to all Government servants fulfilling these conditions.",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "SR 1 — note 1",
+      "kind": "note",
+      "text": "Note-1: Government servants under the administrative control of the Central Government, whether paid from the Central or State Revenues, will be governed by these rules,",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-1--note-1"
+      ],
+      "slide_id": "E28-S002",
+      "narration": "S R 1, note 1. Note-1: Government servants under the administrative control of the Central Government, whether paid from the Central or State Revenues, will be governed by these rules,",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 1 — proviso 1",
+      "kind": "proviso",
+      "text": "provided that the travelling allowance of the Divisional Accountants whose pay is debitable to the State Revenues will be regulated under the rules of the respective State Governments.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-1--proviso-1"
+      ],
+      "slide_id": "E28-S003",
+      "narration": "S R 1, proviso 1. provided that the travelling allowance of the Divisional Accountants whose pay is debitable to the State Revenues will be regulated under the rules of the respective State Governments.",
+      "estimated_seconds": 15
+    },
+    {
+      "citation": "SR 1 — continuation 2",
+      "kind": "text",
+      "text": "Exception: Except where otherwise decided, travelling allowance for journey to home town on retirement and Leave Travel concession of Divisional Accountants shall be regulated under these rules, but the incidence of Expenditure on these accounts is debitable to the respective State Governments.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-1--cont-2"
+      ],
+      "slide_id": "E28-S004",
+      "narration": "S R 1, continuation 2. Exception: Except where otherwise decided, travelling allowance for journey to home town on retirement and Leave Travel concession of Divisional Accountants shall be regulated under these rules, but the incidence of Expenditure on these accounts is debitable to the respective State Governments.",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 1 — note 2",
+      "kind": "note",
+      "text": "Note-2: Deleted.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-1--note-2"
+      ],
+      "slide_id": "E28-S005",
+      "narration": "S R 1, note 2. Note-2: Deleted.",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 1 — note 3",
+      "kind": "note",
+      "text": "Note-3: Subject to the provisions in Rule 201 of the Indian Railways Establishment Code, Government servants of the Railway Audit Branch of the Indian Audit Department who are under the rule making control of the President and are eligible for the concession of privilege passes on Railways are governed in respect of travelling allowance by the rules contained in Chapters II and III of Indian Railways Establishment Code. Any provision with regard to the travelling allowance of this personnel in these rules will, therefore, be treated as null and void.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-1--note-3"
+      ],
+      "slide_id": "E28-S006",
+      "narration": "S R 1, note 3. Note-3: Subject to the provisions in Rule 201 of the Indian Railways Establishment Code, Government servants of the Railway Audit Branch of the Indian Audit Department who are under the rule making control of the President and are eligible for the concession of privilege passes on Railways are governed in respect of travelling allowance by the rules contained in Chapters II and III of Indian Railways Establishment Code. Any provision with regard to the travelling allowance of this personnel in these rules will, therefore, be treated as null and void.",
+      "estimated_seconds": 42
+    },
+    {
+      "citation": "SR 1 — note 4",
+      "kind": "note",
+      "text": "Note-4: Not printed",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-1--note-4"
+      ],
+      "slide_id": "E28-S007",
+      "narration": "S R 1, note 4. Note-4: Not printed",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 2",
+      "kind": "text",
+      "text": "Unless there is something repugnant in the subject or context, the terms defined in this division are used in the rules in the sense here explained:-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-"
+      ],
+      "slide_id": "E28-S008",
+      "narration": "S R 2. Unless there is something repugnant in the subject or context, the terms defined in this division are used in the rules in the sense here explained:-",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 2(i)",
+      "kind": "text",
+      "text": "\"Actual travelling expenses\" means the actual cost of transporting a Government servant with his servants and personal luggage, including charges for ferry and other tolls and for carriage of camp equipment, if necessary. It does not include charges for hotels, traveler's bungalows or refreshments or for the carriage of stores or conveyances or for presents to coachmen and the like; or any allowance for such incidental losses or expenses as the breakage of crockery, wear and tear of furniture and the employment of additional servants",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-i"
+      ],
+      "slide_id": "E28-S009",
+      "narration": "S R 2(i). \"Actual travelling expenses\" means the actual cost of transporting a Government servant with his servants and personal luggage, including charges for ferry and other tolls and for carriage of camp equipment, if necessary. It does not include charges for hotels, traveler's bungalows or refreshments or for the carriage of stores or conveyances or for presents to coachmen and the like; or any allowance for such incidental losses or expenses as the breakage of crockery, wear and tear of furniture and the employment of additional servants",
+      "estimated_seconds": 39
+    },
+    {
+      "citation": "SR 2(ii)",
+      "kind": "text",
+      "text": "\"Apprentice\" means a person deputed for training in a trade or business with a view to employment in Government service, who draws pay at monthly rates from Government during such training but",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-ii"
+      ],
+      "slide_id": "E28-S010",
+      "narration": "S R 2(ii). \"Apprentice\" means a person deputed for training in a trade or business with a view to employment in Government service, who draws pay at monthly rates from Government during such training but",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 2(ii) — continuation 2",
+      "kind": "text",
+      "text": "is not employed in or against a substantive vacancy in the cadre of a department.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-ii-cont-2"
+      ],
+      "slide_id": "E28-S011",
+      "narration": "S R 2(ii), continuation 2. is not employed in or against a substantive vacancy in the cadre of a department.",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "SR 2(iii)",
+      "kind": "text",
+      "text": "\"Audit Officer\" means such Audit Officer as the Comptroller and Auditor General may by general or special order designate in each case",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-iii"
+      ],
+      "slide_id": "E28-S012",
+      "narration": "S R 2(iii). \"Audit Officer\" means such Audit Officer as the Comptroller and Auditor General may by general or special order designate in each case",
+      "estimated_seconds": 11
+    },
+    {
+      "citation": "SR 2(iv)",
+      "kind": "text",
+      "text": "\"Camp equipage\" means the apparatus for moving a camp",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-iv"
+      ],
+      "slide_id": "E28-S013",
+      "narration": "S R 2(iv). \"Camp equipage\" means the apparatus for moving a camp",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 2(v)",
+      "kind": "text",
+      "text": "\"Camp equipment\" means tents and the requisites for pitching and furnishing them or, where tents are not carried, such articles of camp furniture as it may be necessary, in the interests of the public service, for a Government servant to take with him on tour",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-v"
+      ],
+      "slide_id": "E28-S014",
+      "narration": "S R 2(v). \"Camp equipment\" means tents and the requisites for pitching and furnishing them or, where tents are not carried, such articles of camp furniture as it may be necessary, in the interests of the public service, for a Government servant to take with him on tour",
+      "estimated_seconds": 21
+    },
+    {
+      "citation": "SR 2(vi)",
+      "kind": "text",
+      "text": "\"Competent Authority\", in relation to the exercise of any power, means, the President or any authority to which the power is delegated by or under these rules",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-vi"
+      ],
+      "slide_id": "E28-S015",
+      "narration": "S R 2(vi). \"Competent Authority\", in relation to the exercise of any power, means, the President or any authority to which the power is delegated by or under these rules",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 2(vii)",
+      "kind": "text",
+      "text": "Except as otherwise provided in these rules, \"Day\" means a calendar day, beginning and ending at midnight;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-vii"
+      ],
+      "slide_id": "E28-S016",
+      "narration": "S R 2(vii). Except as otherwise provided in these rules, \"Day\" means a calendar day, beginning and ending at midnight;",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "SR 2(viii)",
+      "kind": "text",
+      "text": "\"Family\" means a Government Servant's wife or husband, as the case may be, residing with the Government Servant and legitimate children and stepchildren residing with the wholly dependent upon the Government Servant",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-viii"
+      ],
+      "slide_id": "E28-S017",
+      "narration": "S R 2(viii). \"Family\" means a Government Servant's wife or husband, as the case may be, residing with the Government Servant and legitimate children and stepchildren residing with the wholly dependent upon the Government Servant",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "SR 2(viii) — note 1",
+      "kind": "note",
+      "text": "Note: Not more than one wife is included in the term 'family' for the purposes of these rules.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-viii-note-1"
+      ],
+      "slide_id": "E28-S018",
+      "narration": "S R 2(viii), note 1. Note: Not more than one wife is included in the term 'family' for the purposes of these rules.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 2(viii) — note 2",
+      "kind": "note",
+      "text": "Note: An adopted child shall be considered to be a legitimate child if, under the personal law of the Government servant, adoption is legally recognized as conferring on it the status of a natural child.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-viii-note-2"
+      ],
+      "slide_id": "E28-S019",
+      "narration": "S R 2(viii), note 2. Note: An adopted child shall be considered to be a legitimate child if, under the personal law of the Government servant, adoption is legally recognized as conferring on it the status of a natural child.",
+      "estimated_seconds": 18
+    },
+    {
+      "citation": "SR 2(ix)",
+      "kind": "text",
+      "text": "Deleted.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-ix"
+      ],
+      "slide_id": "E28-S020",
+      "narration": "S R 2(ix). Deleted.",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 2(A)",
+      "kind": "text",
+      "text": "\"Grain compensation allowance\" is a form of compensatory allowance which may be granted to low paid Government servants on account of a temporary and abnormal rise in prices of foodgrains in the locality where they serve",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-A"
+      ],
+      "slide_id": "E28-S021",
+      "narration": "S R 2(A). \"Grain compensation allowance\" is a form of compensatory allowance which may be granted to low paid Government servants on account of a temporary and abnormal rise in prices of foodgrains in the locality where they serve",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 2(x)",
+      "kind": "text",
+      "text": "\"Head of a Department\" means any authority which the President may by order declare to be the Head of a Department for the purposes of these rules.",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-x"
+      ],
+      "slide_id": "E28-S022",
+      "narration": "S R 2(x). \"Head of a Department\" means any authority which the President may by order declare to be the Head of a Department for the purposes of these rules.",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 2(xi)",
+      "kind": "text",
+      "text": "\"Hill Station\" means any place which a Competent Authority may declare to be a hill station",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xi"
+      ],
+      "slide_id": "E28-S023",
+      "narration": "S R 2(xi). \"Hill Station\" means any place which a Competent Authority may declare to be a hill station",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 2(xii)",
+      "kind": "text",
+      "text": "\"Holiday\" means",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xii"
+      ],
+      "slide_id": "E28-S024",
+      "narration": "S R 2(xii). \"Holiday\" means",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 2(xii)(a)",
+      "kind": "text",
+      "text": "A holiday prescribed or notified by or under Section 25 of the Negotiable Instruments Act, 1881, and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xii-a"
+      ],
+      "slide_id": "E28-S025",
+      "narration": "S R 2(xii)(a). A holiday prescribed or notified by or under Section 25 of the Negotiable Instruments Act, 1881, and",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "SR 2(xii)(b)",
+      "kind": "text",
+      "text": "in relation to any particular office, a day on which such office is",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xii-b"
+      ],
+      "slide_id": "E28-S026",
+      "narration": "S R 2(xii)(b). in relation to any particular office, a day on which such office is",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 2(xii)(b) — continuation 2",
+      "kind": "text",
+      "text": "ordered to be closed by a Competent Authority for the transaction of Government business without reserve or qualification.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xii-b-cont-2"
+      ],
+      "slide_id": "E28-S027",
+      "narration": "S R 2(xii)(b), continuation 2. ordered to be closed by a Competent Authority for the transaction of Government business without reserve or qualification.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 2(xiii)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xiii"
+      ],
+      "slide_id": "E28-S028",
+      "narration": "S R 2(xiii). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 2(xiv)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xiv"
+      ],
+      "slide_id": "E28-S029",
+      "narration": "S R 2(xiv). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 2(xv)",
+      "kind": "text",
+      "text": "\"Probationer\" means a Government servant employed on probation in or against a substantive vacancy in the cadre of a department",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xv"
+      ],
+      "slide_id": "E28-S030",
+      "narration": "S R 2(xv). \"Probationer\" means a Government servant employed on probation in or against a substantive vacancy in the cadre of a department",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 2(xvi)",
+      "kind": "text",
+      "text": "\"Public conveyance\" means a train, steamer or other conveyance which plies regularly for the conveyance of passengers",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xvi"
+      ],
+      "slide_id": "E28-S031",
+      "narration": "S R 2(xvi). \"Public conveyance\" means a train, steamer or other conveyance which plies regularly for the conveyance of passengers",
+      "estimated_seconds": 9
+    },
+    {
+      "citation": "SR 2(xvii)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xvii"
+      ],
+      "slide_id": "E28-S032",
+      "narration": "S R 2(xvii). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 2(xviii)",
+      "kind": "text",
+      "text": "\"Transfer\" means the movements of a Government servant from one headquarter station in which he is employed to another such station, either –",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xviii"
+      ],
+      "slide_id": "E28-S033",
+      "narration": "S R 2(xviii). \"Transfer\" means the movements of a Government servant from one headquarter station in which he is employed to another such station, either –",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 2(xviii)(a)",
+      "kind": "text",
+      "text": "to take up the duties of a new post, or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xviii-a"
+      ],
+      "slide_id": "E28-S034",
+      "narration": "S R 2(xviii)(a). to take up the duties of a new post, or",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 2(xviii)(b)",
+      "kind": "text",
+      "text": "in consequence of a change of his headquarters",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-2-xviii-b"
+      ],
+      "slide_id": "E28-S035",
+      "narration": "S R 2(xviii)(b). in consequence of a change of his headquarters",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 3",
+      "kind": "text",
+      "text": "A medical certificate of fitness for Government service shall be in the following forms:-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.3",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-3-"
+      ],
+      "slide_id": "E28-S036",
+      "narration": "S R 3. A medical certificate of fitness for Government service shall be in the following forms:-",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 3 — continuation 2",
+      "kind": "text",
+      "text": "\"I hereby certify that I have examined A.B., a candidate for employment in the Department, and cannot discover that ………………. has any disease (communicable or otherwise), constitutional weakness or bodily infirmity except……….. I do not consider this a disqualification for employment in the office of ………..\"",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.3",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-3--cont-2"
+      ],
+      "slide_id": "E28-S037",
+      "narration": "S R 3, continuation 2. \"I hereby certify that I have examined A.B., a candidate for employment in the Department, and cannot discover that ………………. has any disease (communicable or otherwise), constitutional weakness or bodily infirmity except……….. I do not consider this a disqualification for employment in the office of ………..\"",
+      "estimated_seconds": 23
+    },
+    {
+      "citation": "SR 4(1)",
+      "kind": "text",
+      "text": "Such a certificate shall be signed by a Medical Board in the case of a Gazetted Government servant and by a Civil Surgeon or a District Medical Officer or a Medical Officer of equivalent status in the case of a non-gazetted Government servant other than Class IV",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.3",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-1"
+      ],
+      "slide_id": "E28-S038",
+      "narration": "S R 4(1). Such a certificate shall be signed by a Medical Board in the case of a Gazetted Government servant and by a Civil Surgeon or a District Medical Officer or a Medical Officer of equivalent status in the case of a non-gazetted Government servant other than Class IV",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "SR 4(2)(a)",
+      "kind": "text",
+      "text": "In the case of a female candidate appointed to a Gazetted post, the medical certificate shall be signed by a Medical Board consisting of a woman Doctor possessing medical qualification included in one of the Schedules to the Indian Medical Council Act, 1956 (102 of 1956), as one of its members; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.3",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-2-a"
+      ],
+      "slide_id": "E28-S039",
+      "narration": "S R 4(2)(a). In the case of a female candidate appointed to a Gazetted post, the medical certificate shall be signed by a Medical Board consisting of a woman Doctor possessing medical qualification included in one of the Schedules to the Indian Medical Council Act, 1956 (102 of 1956), as one of its members; and",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "SR 4(2)(b)",
+      "kind": "text",
+      "text": "In the case of a female candidate appointed to a non-gazetted post (i) in Delhi, the medical certificate shall be signed by an Assistant Surgeon Grade I (Woman) under the Contributory Health Service Scheme; and (ii) in any other place by a registered female medical practitioner possessing a medical qualification included in one of the schedules to the Indian Medical Council Act, 1956 (102 of 1956) Indian Medical Central Act, 1970 and Homoeopathy Central Council Act, 1973",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.3",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-2-b"
+      ],
+      "slide_id": "E28-S040",
+      "narration": "S R 4(2)(b). In the case of a female candidate appointed to a non-gazetted post (i) in Delhi, the medical certificate shall be signed by an Assistant Surgeon Grade I (Woman) under the Contributory Health Service Scheme; and (ii) in any other place by a registered female medical practitioner possessing a medical qualification included in one of the schedules to the Indian Medical Council Act, 1956 (102 of 1956) Indian Medical Central Act, 1970 and Homoeopathy Central Council Act, 1973",
+      "estimated_seconds": 36
+    },
+    {
+      "citation": "SR 4(3)",
+      "kind": "text",
+      "text": "In the case of Class IV Government servants, the medical certificate shall be signed by the Authorized Medical Attendant possessing a medical qualification included in one of the schedules to the Indian Medical Council Act, 1956 (102 of 1956) and when there is no such Authorized Medical Attendant by a Government Medical Officer of the nearest dispensary or hospital possessing such qualification",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.3",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-3"
+      ],
+      "slide_id": "E28-S041",
+      "narration": "S R 4(3). In the case of Class IV Government servants, the medical certificate shall be signed by the Authorized Medical Attendant possessing a medical qualification included in one of the schedules to the Indian Medical Council Act, 1956 (102 of 1956) and when there is no such Authorized Medical Attendant by a Government Medical Officer of the nearest dispensary or hospital possessing such qualification",
+      "estimated_seconds": 29
+    },
+    {
+      "citation": "SR 4(4)",
+      "kind": "text",
+      "text": "A candidate, who is likely to be employed in a temporary capacity continuously for a period exceeding three months, shall produce either before or within a week from the date of employment, the certificate from the competent medical authority as prescribed in this rule. When, however, a Government servant initially employed in an office in a temporary capacity for a period not exceeding three months is subsequently retained in that office or is transferred without a break to another office and the total period of continuous service under Government is expected to last for a period exceeding three months, he shall produce such a certificate within a week from the date of the orders sanctioning his retention in that office or joining the new office",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.3",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-4"
+      ],
+      "slide_id": "E28-S042",
+      "narration": "S R 4(4). A candidate, who is likely to be employed in a temporary capacity continuously for a period exceeding three months, shall produce either before or within a week from the date of employment, the certificate from the competent medical authority as prescribed in this rule. When, however, a Government servant initially employed in an office in a temporary capacity for a period not exceeding three months is subsequently retained in that office or is transferred without a break to another office and the total period of continuous service under Government is expected to last for a period exceeding three months, he shall produce such a certificate within a week from the date of the orders sanctioning his retention in that office or joining the new office",
+      "estimated_seconds": 57
+    },
+    {
+      "citation": "SR 4-A",
+      "kind": "text",
+      "text": "Except where a competent authority by general or special order directs otherwise, the following classes of Government servants are exempted from producing a medical certificate of health:-",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-"
+      ],
+      "slide_id": "E28-S043",
+      "narration": "S R 4-A. Except where a competent authority by general or special order directs otherwise, the following classes of Government servants are exempted from producing a medical certificate of health:-",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 4-A(1)(i)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-1-i"
+      ],
+      "slide_id": "E28-S044",
+      "narration": "S R 4-A(1)(i). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 4-A(1)(ii)",
+      "kind": "text",
+      "text": "A Government servant recruited through a competitive examination who had to undergo medical examination in accordance with the regulations prescribed for appointment to service under Government",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-1-ii"
+      ],
+      "slide_id": "E28-S045",
+      "narration": "S R 4-A(1)(ii). A Government servant recruited through a competitive examination who had to undergo medical examination in accordance with the regulations prescribed for appointment to service under Government",
+      "estimated_seconds": 13
+    },
+    {
+      "citation": "SR 4-A(2)",
+      "kind": "text",
+      "text": "A qualified student of the Thomason College, Roorkee, permanently appointed to the Public Works Department within 18 months from the date of the health certificate granted to him on the completion of the College course",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-2"
+      ],
+      "slide_id": "E28-S046",
+      "narration": "S R 4-A(2). A qualified student of the Thomason College, Roorkee, permanently appointed to the Public Works Department within 18 months from the date of the health certificate granted to him on the completion of the College course",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 4-A(3)",
+      "kind": "text",
+      "text": "A Government servant appointed in a temporary vacancy for a period not exceeding three months",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-3"
+      ],
+      "slide_id": "E28-S047",
+      "narration": "S R 4-A(3). A Government servant appointed in a temporary vacancy for a period not exceeding three months",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "SR 4-A(3-A)",
+      "kind": "text",
+      "text": "Not printed",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-3-A"
+      ],
+      "slide_id": "E28-S048",
+      "narration": "S R 4-A(3-A). Not printed",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 4-A(4)",
+      "kind": "text",
+      "text": "A temporary Government servant, who has already been medically examined in one office, if transferred to another office without a break in his service",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-4"
+      ],
+      "slide_id": "E28-S049",
+      "narration": "S R 4-A(4). A temporary Government servant, who has already been medically examined in one office, if transferred to another office without a break in his service",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 4-A(5)",
+      "kind": "text",
+      "text": "A retired Government servant re-employed immediately after retirement",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-5"
+      ],
+      "slide_id": "E28-S050",
+      "narration": "S R 4-A(5). A retired Government servant re-employed immediately after retirement",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "SR 4-A(5) — note 1",
+      "kind": "note",
+      "text": "Note-1:",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-5-note-1"
+      ],
+      "slide_id": "E28-S051",
+      "narration": "S R 4-A(5), note 1. Note-1:",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "SR 4-A(5)(a)",
+      "kind": "text",
+      "text": "The production of a medical certificate is necessary when –",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-5-a"
+      ],
+      "slide_id": "E28-S052",
+      "narration": "S R 4-A(5)(a). The production of a medical certificate is necessary when –",
+      "estimated_seconds": 6
+    },
+    {
+      "citation": "SR 4-A(1)",
+      "kind": "text",
+      "text": "a Government servant is promoted from non-qualifying service paid from a local fund to a post in Government service;",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-1"
+      ],
+      "slide_id": "E28-S053",
+      "narration": "S R 4-A(1). a Government servant is promoted from non-qualifying service paid from a local fund to a post in Government service;",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 4-A(2) — continuation 2",
+      "kind": "text",
+      "text": "a person is re-employed after resignation or forfeiture of past service",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-2-cont-2"
+      ],
+      "slide_id": "E28-S054",
+      "narration": "S R 4-A(2), continuation 2. a person is re-employed after resignation or forfeiture of past service",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "SR 4-A(2)(b)",
+      "kind": "text",
+      "text": "When a person is re-employed in circumstances other than those referred to in Clause (a) (2) above, the appointing authority will decide whether a medical certificate should be produced",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-2-b"
+      ],
+      "slide_id": "E28-S055",
+      "narration": "S R 4-A(2)(b). When a person is re-employed in circumstances other than those referred to in Clause (a) (2) above, the appointing authority will decide whether a medical certificate should be produced",
+      "estimated_seconds": 14
+    },
+    {
+      "citation": "SR 4-A(2)(b) — note 2",
+      "kind": "note",
+      "text": "Note-2: Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.4",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-4-A-2-b-note-2"
+      ],
+      "slide_id": "E28-S056",
+      "narration": "S R 4-A(2)(b), note 2. Note-2: Deleted",
+      "estimated_seconds": 4
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E28-A01",
+      "file": "audio/01.wav",
+      "text": "S R 1. These rules may be called the Supplementary Rules. They apply to those Government servants only, who are subject to the Fundamental Rules, and whose pay is debitable to Central Revenues. Except where it is otherwise expressly stated in the rules, they apply to all Government servants fulfilling these conditions.\n\nS R 1, note 1. Note-1: Government servants under the administrative control of the Central Government, whether paid from the Central or State Revenues, will be governed by these rules,\n\nS R 1, proviso 1. provided that the travelling allowance of the Divisional Accountants whose pay is debitable to the State Revenues will be regulated under the rules of the respective State Governments.\n\nS R 1, continuation 2. Exception: Except where otherwise decided, travelling allowance for journey to home town on retirement and Leave Travel concession of Divisional Accountants shall be regulated under these rules, but the incidence of Expenditure on these accounts is debitable to the respective State Governments.\n\nS R 1, note 2. Note-2: Deleted.",
+      "slide_ids": [
+        "E28-S001",
+        "E28-S002",
+        "E28-S003",
+        "E28-S004",
+        "E28-S005"
+      ],
+      "status": "pending",
+      "character_count": 1063
+    },
+    {
+      "clip_id": "E28-A02",
+      "file": "audio/02.wav",
+      "text": "S R 1, note 3. Note-3: Subject to the provisions in Rule 201 of the Indian Railways Establishment Code, Government servants of the Railway Audit Branch of the Indian Audit Department who are under the rule making control of the President and are eligible for the concession of privilege passes on Railways are governed in respect of travelling allowance by the rules contained in Chapters II and III of Indian Railways Establishment Code. Any provision with regard to the travelling allowance of this personnel in these rules will, therefore, be treated as null and void.\n\nS R 1, note 4. Note-4: Not printed\n\nS R 2. Unless there is something repugnant in the subject or context, the terms defined in this division are used in the rules in the sense here explained:-",
+      "slide_ids": [
+        "E28-S006",
+        "E28-S007",
+        "E28-S008"
+      ],
+      "status": "pending",
+      "character_count": 765
+    },
+    {
+      "clip_id": "E28-A03",
+      "file": "audio/03.wav",
+      "text": "S R 2(i). \"Actual travelling expenses\" means the actual cost of transporting a Government servant with his servants and personal luggage, including charges for ferry and other tolls and for carriage of camp equipment, if necessary. It does not include charges for hotels, traveler's bungalows or refreshments or for the carriage of stores or conveyances or for presents to coachmen and the like; or any allowance for such incidental losses or expenses as the breakage of crockery, wear and tear of furniture and the employment of additional servants\n\nS R 2(ii). \"Apprentice\" means a person deputed for training in a trade or business with a view to employment in Government service, who draws pay at monthly rates from Government during such training but\n\nS R 2(ii), continuation 2. is not employed in or against a substantive vacancy in the cadre of a department.\n\nS R 2(iii). \"Audit Officer\" means such Audit Officer as the Comptroller and Auditor General may by general or special order designate in each case\n\nS R 2(iv). \"Camp equipage\" means the apparatus for moving a camp",
+      "slide_ids": [
+        "E28-S009",
+        "E28-S010",
+        "E28-S011",
+        "E28-S012",
+        "E28-S013"
+      ],
+      "status": "pending",
+      "character_count": 1078
+    },
+    {
+      "clip_id": "E28-A04",
+      "file": "audio/04.wav",
+      "text": "S R 2(v). \"Camp equipment\" means tents and the requisites for pitching and furnishing them or, where tents are not carried, such articles of camp furniture as it may be necessary, in the interests of the public service, for a Government servant to take with him on tour\n\nS R 2(vi). \"Competent Authority\", in relation to the exercise of any power, means, the President or any authority to which the power is delegated by or under these rules\n\nS R 2(vii). Except as otherwise provided in these rules, \"Day\" means a calendar day, beginning and ending at midnight;\n\nS R 2(viii). \"Family\" means a Government Servant's wife or husband, as the case may be, residing with the Government Servant and legitimate children and stepchildren residing with the wholly dependent upon the Government Servant\n\nS R 2(viii), note 1. Note: Not more than one wife is included in the term 'family' for the purposes of these rules.\n\nS R 2(viii), note 2. Note: An adopted child shall be considered to be a legitimate child if, under the personal law of the Government servant, adoption is legally recognized as conferring on it the status of a natural child.\n\nS R 2(ix). Deleted.",
+      "slide_ids": [
+        "E28-S014",
+        "E28-S015",
+        "E28-S016",
+        "E28-S017",
+        "E28-S018",
+        "E28-S019",
+        "E28-S020"
+      ],
+      "status": "pending",
+      "character_count": 1154
+    },
+    {
+      "clip_id": "E28-A05",
+      "file": "audio/05.wav",
+      "text": "S R 2(A). \"Grain compensation allowance\" is a form of compensatory allowance which may be granted to low paid Government servants on account of a temporary and abnormal rise in prices of foodgrains in the locality where they serve\n\nS R 2(x). \"Head of a Department\" means any authority which the President may by order declare to be the Head of a Department for the purposes of these rules.\n\nS R 2(xi). \"Hill Station\" means any place which a Competent Authority may declare to be a hill station\n\nS R 2(xii). \"Holiday\" means\n\nS R 2(xii)(a). A holiday prescribed or notified by or under Section 25 of the Negotiable Instruments Act, 1881, and\n\nS R 2(xii)(b). in relation to any particular office, a day on which such office is\n\nS R 2(xii)(b), continuation 2. ordered to be closed by a Competent Authority for the transaction of Government business without reserve or qualification.\n\nS R 2(xiii). Deleted\n\nS R 2(xiv). Deleted\n\nS R 2(xv). \"Probationer\" means a Government servant employed on probation in or against a substantive vacancy in the cadre of a department\n\nS R 2(xvi). \"Public conveyance\" means a train, steamer or other conveyance which plies regularly for the conveyance of passengers",
+      "slide_ids": [
+        "E28-S021",
+        "E28-S022",
+        "E28-S023",
+        "E28-S024",
+        "E28-S025",
+        "E28-S026",
+        "E28-S027",
+        "E28-S028",
+        "E28-S029",
+        "E28-S030",
+        "E28-S031"
+      ],
+      "status": "pending",
+      "character_count": 1192
+    },
+    {
+      "clip_id": "E28-A06",
+      "file": "audio/06.wav",
+      "text": "S R 2(xvii). Deleted\n\nS R 2(xviii). \"Transfer\" means the movements of a Government servant from one headquarter station in which he is employed to another such station, either –\n\nS R 2(xviii)(a). to take up the duties of a new post, or\n\nS R 2(xviii)(b). in consequence of a change of his headquarters\n\nS R 3. A medical certificate of fitness for Government service shall be in the following forms:-\n\nS R 3, continuation 2. \"I hereby certify that I have examined A.B., a candidate for employment in the Department, and cannot discover that ………………. has any disease (communicable or otherwise), constitutional weakness or bodily infirmity except……….. I do not consider this a disqualification for employment in the office of ………..\"\n\nS R 4(1). Such a certificate shall be signed by a Medical Board in the case of a Gazetted Government servant and by a Civil Surgeon or a District Medical Officer or a Medical Officer of equivalent status in the case of a non-gazetted Government servant other than Class IV",
+      "slide_ids": [
+        "E28-S032",
+        "E28-S033",
+        "E28-S034",
+        "E28-S035",
+        "E28-S036",
+        "E28-S037",
+        "E28-S038"
+      ],
+      "status": "pending",
+      "character_count": 1002
+    },
+    {
+      "clip_id": "E28-A07",
+      "file": "audio/07.wav",
+      "text": "S R 4(2)(a). In the case of a female candidate appointed to a Gazetted post, the medical certificate shall be signed by a Medical Board consisting of a woman Doctor possessing medical qualification included in one of the Schedules to the Indian Medical Council Act, 1956 (102 of 1956), as one of its members; and\n\nS R 4(2)(b). In the case of a female candidate appointed to a non-gazetted post (i) in Delhi, the medical certificate shall be signed by an Assistant Surgeon Grade I (Woman) under the Contributory Health Service Scheme; and (ii) in any other place by a registered female medical practitioner possessing a medical qualification included in one of the schedules to the Indian Medical Council Act, 1956 (102 of 1956) Indian Medical Central Act, 1970 and Homoeopathy Central Council Act, 1973",
+      "slide_ids": [
+        "E28-S039",
+        "E28-S040"
+      ],
+      "status": "pending",
+      "character_count": 802
+    },
+    {
+      "clip_id": "E28-A08",
+      "file": "audio/08.wav",
+      "text": "S R 4(3). In the case of Class IV Government servants, the medical certificate shall be signed by the Authorized Medical Attendant possessing a medical qualification included in one of the schedules to the Indian Medical Council Act, 1956 (102 of 1956) and when there is no such Authorized Medical Attendant by a Government Medical Officer of the nearest dispensary or hospital possessing such qualification\n\nS R 4(4). A candidate, who is likely to be employed in a temporary capacity continuously for a period exceeding three months, shall produce either before or within a week from the date of employment, the certificate from the competent medical authority as prescribed in this rule. When, however, a Government servant initially employed in an office in a temporary capacity for a period not exceeding three months is subsequently retained in that office or is transferred without a break to another office and the total period of continuous service under Government is expected to last for a period exceeding three months, he shall produce such a certificate within a week from the date of the orders sanctioning his retention in that office or joining the new office",
+      "slide_ids": [
+        "E28-S041",
+        "E28-S042"
+      ],
+      "status": "pending",
+      "character_count": 1175
+    },
+    {
+      "clip_id": "E28-A09",
+      "file": "audio/09.wav",
+      "text": "S R 4-A. Except where a competent authority by general or special order directs otherwise, the following classes of Government servants are exempted from producing a medical certificate of health:-\n\nS R 4-A(1)(i). Deleted\n\nS R 4-A(1)(ii). A Government servant recruited through a competitive examination who had to undergo medical examination in accordance with the regulations prescribed for appointment to service under Government\n\nS R 4-A(2). A qualified student of the Thomason College, Roorkee, permanently appointed to the Public Works Department within 18 months from the date of the health certificate granted to him on the completion of the College course\n\nS R 4-A(3). A Government servant appointed in a temporary vacancy for a period not exceeding three months\n\nS R 4-A(3-A). Not printed\n\nS R 4-A(4). A temporary Government servant, who has already been medically examined in one office, if transferred to another office without a break in his service\n\nS R 4-A(5). A retired Government servant re-employed immediately after retirement\n\nS R 4-A(5), note 1. Note-1:\n\nS R 4-A(5)(a). The production of a medical certificate is necessary when –",
+      "slide_ids": [
+        "E28-S043",
+        "E28-S044",
+        "E28-S045",
+        "E28-S046",
+        "E28-S047",
+        "E28-S048",
+        "E28-S049",
+        "E28-S050",
+        "E28-S051",
+        "E28-S052"
+      ],
+      "status": "pending",
+      "character_count": 1150
+    },
+    {
+      "clip_id": "E28-A10",
+      "file": "audio/10.wav",
+      "text": "S R 4-A(1). a Government servant is promoted from non-qualifying service paid from a local fund to a post in Government service;\n\nS R 4-A(2), continuation 2. a person is re-employed after resignation or forfeiture of past service\n\nS R 4-A(2)(b). When a person is re-employed in circumstances other than those referred to in Clause (a) (2) above, the appointing authority will decide whether a medical certificate should be produced\n\nS R 4-A(2)(b), note 2. Note-2: Deleted",
+      "slide_ids": [
+        "E28-S053",
+        "E28-S054",
+        "E28-S055",
+        "E28-S056"
+      ],
+      "status": "pending",
+      "character_count": 471
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E28-Q1",
+      "type": "short_answer",
+      "citation": "SR 1",
+      "question": "What does SR 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "These rules may be called the Supplementary Rules. They apply to those Government servants only, who are subject to the Fundamental Rules, and whose pay is debitable to Central Revenues. Except where it is otherwise expressly stated in the rules, they apply to all Government servants fulfilling these conditions.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E28-Q2",
+      "type": "short_answer",
+      "citation": "SR 1 — note 1",
+      "question": "What does SR 1 — note 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Note-1: Government servants under the administrative control of the Central Government, whether paid from the Central or State Revenues, will be governed by these rules,",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E28-Q3",
+      "type": "short_answer",
+      "citation": "SR 1 — proviso 1",
+      "question": "What does SR 1 — proviso 1 provide? Answer with the operative rule and any condition.",
+      "model_answer": "provided that the travelling allowance of the Divisional Accountants whose pay is debitable to the State Revenues will be regulated under the rules of the respective State Governments.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E28-Q4",
+      "type": "short_answer",
+      "citation": "SR 1 — continuation 2",
+      "question": "What does SR 1 — continuation 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Exception: Except where otherwise decided, travelling allowance for journey to home town on retirement and Leave Travel concession of Divisional Accountants shall be regulated under these rules, but the incidence of Expenditure on these accounts is debitable to the respective State Governments.",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E28-Q5",
+      "type": "short_answer",
+      "citation": "SR 2",
+      "question": "What does SR 2 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Unless there is something repugnant in the subject or context, the terms defined in this division are used in the rules in the sense here explained:-",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 10,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

@@ -1,0 +1,280 @@
+{
+  "episode_id": "E30",
+  "title": "SR 13–20: cancelled rules, pay grades and part-time service",
+  "objectives": "Read the SR 17 grouping instruction without treating not-printed text as a live rate table.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 8,
+  "audio_clip_count": 2,
+  "estimated_seconds": 122,
+  "narration_words": 278,
+  "source_ids": [
+    "CGS-SR-2023"
+  ],
+  "inventory_segment_count": 8,
+  "inventory_segment_ids": [
+    "SR-13",
+    "SR-14",
+    "SR-15",
+    "SR-16",
+    "SR-17",
+    "SR-18-",
+    "SR-19-",
+    "SR-20-"
+  ],
+  "slides": [
+    {
+      "citation": "SR 13",
+      "kind": "status",
+      "text": "Cancelled.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 13, printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-13"
+      ],
+      "slide_id": "E30-S001",
+      "narration": "Source-status note. S R 13. Cancelled. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 14",
+      "kind": "status",
+      "text": "Cancelled.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 14, printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-14"
+      ],
+      "slide_id": "E30-S002",
+      "narration": "Source-status note. S R 14. Cancelled. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 15",
+      "kind": "status",
+      "text": "Cancelled.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 15, printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-15"
+      ],
+      "slide_id": "E30-S003",
+      "narration": "Source-status note. S R 15. Cancelled. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 16",
+      "kind": "status",
+      "text": "Cancelled.",
+      "warning": "range heading in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 16, printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-16"
+      ],
+      "slide_id": "E30-S004",
+      "narration": "Source-status note. S R 16. Cancelled. This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "SR 17",
+      "kind": "status",
+      "text": "Not Printed (superseded by GIO below) Grouping of pay ranges are revised as follows w.e.f. 1-07-2017 Officers drawing pay as per pay level in pay matrix- (i) 14 and above (ii) 12 and 13 (iii) 9 to 11 (iv) 6 to 8 (v) 5 and below [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]",
+      "warning": "printed in CGS working source",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 17, printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-17"
+      ],
+      "slide_id": "E30-S005",
+      "narration": "Source-status note. S R 17. Not Printed (superseded by GIO below) Grouping of pay ranges are revised as follows w.e.f. 1-07-2017 Officers drawing pay as per pay level in pay matrix- (i) 14 and above (ii) 12 and 13 (iii) 9 to 11 (iv) 6 to 8 (v) 5 and below [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017] This is a statement about the working source, not a finding that the rule has been repealed.",
+      "estimated_seconds": 34
+    },
+    {
+      "citation": "SR 18",
+      "kind": "text",
+      "text": "A competent authority may, for reasons which should be recorded, order that any Government servant or class of Government servants shall be included in a grade higher or lower than that prescribed in Rule 17",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-18-"
+      ],
+      "slide_id": "E30-S006",
+      "narration": "S R 18. A competent authority may, for reasons which should be recorded, order that any Government servant or class of Government servants shall be included in a grade higher or lower than that prescribed in Rule 17",
+      "estimated_seconds": 17
+    },
+    {
+      "citation": "SR 19",
+      "kind": "text",
+      "text": "A Government servant in transit from one post to another ranks in the grade to which the lower of the two posts would entitled him",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-19-"
+      ],
+      "slide_id": "E30-S007",
+      "narration": "S R 19. A Government servant in transit from one post to another ranks in the grade to which the lower of the two posts would entitled him",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "SR 20",
+      "kind": "text",
+      "text": "A Government servant whose whole time is not retained from the public service, or who is remunerated wholly or partly by fees, ranks in such grade as a competent authority may, with due regard to the Government Servant's status, declare",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ],
+      "segment_ids": [
+        "SR-20-"
+      ],
+      "slide_id": "E30-S008",
+      "narration": "S R 20. A Government servant whose whole time is not retained from the public service, or who is remunerated wholly or partly by fees, ranks in such grade as a competent authority may, with due regard to the Government Servant's status, declare",
+      "estimated_seconds": 19
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E30-A01",
+      "file": "audio/01.wav",
+      "text": "Source-status note. S R 13. Cancelled. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 14. Cancelled. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 15. Cancelled. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 16. Cancelled. This is a statement about the working source, not a finding that the rule has been repealed.\n\nSource-status note. S R 17. Not Printed (superseded by GIO below) Grouping of pay ranges are revised as follows w.e.f. 1-07-2017 Officers drawing pay as per pay level in pay matrix- (i) 14 and above (ii) 12 and 13 (iii) 9 to 11 (iv) 6 to 8 (v) 5 and below [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017] This is a statement about the working source, not a finding that the rule has been repealed.\n\nS R 18. A competent authority may, for reasons which should be recorded, order that any Government servant or class of Government servants shall be included in a grade higher or lower than that prescribed in Rule 17",
+      "slide_ids": [
+        "E30-S001",
+        "E30-S002",
+        "E30-S003",
+        "E30-S004",
+        "E30-S005",
+        "E30-S006"
+      ],
+      "status": "pending",
+      "character_count": 1160
+    },
+    {
+      "clip_id": "E30-A02",
+      "file": "audio/02.wav",
+      "text": "S R 19. A Government servant in transit from one post to another ranks in the grade to which the lower of the two posts would entitled him\n\nS R 20. A Government servant whose whole time is not retained from the public service, or who is remunerated wholly or partly by fees, ranks in such grade as a competent authority may, with due regard to the Government Servant's status, declare",
+      "slide_ids": [
+        "E30-S007",
+        "E30-S008"
+      ],
+      "status": "pending",
+      "character_count": 384
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E30-Q1",
+      "type": "short_answer",
+      "citation": "SR 17",
+      "question": "What does SR 17 provide? Answer with the operative rule and any condition.",
+      "model_answer": "Not Printed (superseded by GIO below) Grouping of pay ranges are revised as follows w.e.f. 1-07-2017 Officers drawing pay as per pay level in pay matrix- (i) 14 and above (ii) 12 and 13 (iii) 9 to 11 (iv) 6 to 8 (v) 5 and below [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "SR 17, printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E30-Q2",
+      "type": "short_answer",
+      "citation": "SR 18",
+      "question": "What does SR 18 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A competent authority may, for reasons which should be recorded, order that any Government servant or class of Government servants shall be included in a grade higher or lower than that prescribed in Rule 17",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E30-Q3",
+      "type": "short_answer",
+      "citation": "SR 19",
+      "question": "What does SR 19 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant in transit from one post to another ranks in the grade to which the lower of the two posts would entitled him",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E30-Q4",
+      "type": "short_answer",
+      "citation": "SR 20",
+      "question": "What does SR 20 provide? Answer with the operative rule and any condition.",
+      "model_answer": "A Government servant whose whole time is not retained from the public service, or who is remunerated wholly or partly by fees, ranks in such grade as a competent authority may, with due regard to the Government Servant's status, declare",
+      "source_refs": [
+        {
+          "source_id": "CGS-SR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.8",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 2,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

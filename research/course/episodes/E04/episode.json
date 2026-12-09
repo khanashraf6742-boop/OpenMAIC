@@ -1,0 +1,643 @@
+{
+  "episode_id": "E04",
+  "title": "FR 9(21)–(32): pay, posts and travelling allowance",
+  "objectives": "Use presumptive pay, special pay, substantive pay and time-scale definitions accurately.",
+  "status": "text_complete_audio_video_pending",
+  "slide_count": 23,
+  "audio_clip_count": 4,
+  "estimated_seconds": 283,
+  "narration_words": 623,
+  "source_ids": [
+    "CGS-FR-2023"
+  ],
+  "inventory_segment_count": 23,
+  "inventory_segment_ids": [
+    "FR-9-21",
+    "FR-9-21-i",
+    "FR-9-21-ii",
+    "FR-9-21-iii",
+    "FR-9-21-iii-cont-2",
+    "FR-9-22",
+    "FR-9-23",
+    "FR-9-23-a",
+    "FR-9-23-b",
+    "FR-9-24",
+    "FR-9-25",
+    "FR-9-25-a",
+    "FR-9-25-b",
+    "FR-9-26",
+    "FR-9-27",
+    "FR-9-28",
+    "FR-9-29",
+    "FR-9-30",
+    "FR-9-30-A",
+    "FR-9-31-a",
+    "FR-9-31-b",
+    "FR-9-31-c",
+    "FR-9-32"
+  ],
+  "slides": [
+    {
+      "citation": "FR 9(21)",
+      "kind": "text",
+      "text": "Pay – means the amount drawn monthly by a Government servant as—",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-21"
+      ],
+      "slide_id": "E04-S001",
+      "narration": "F R 9(21). Pay – means the amount drawn monthly by a Government servant as—",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 9(21)(i)",
+      "kind": "text",
+      "text": "the pay, other than special pay or pay granted in view of his personal qualifications, which has been sanctioned for a post held by him substantively or in an officiating capacity, or to which he is entitled by reason of his position in a cadre; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-21-i"
+      ],
+      "slide_id": "E04-S002",
+      "narration": "F R 9(21)(i). the pay, other than special pay or pay granted in view of his personal qualifications, which has been sanctioned for a post held by him substantively or in an officiating capacity, or to which he is entitled by reason of his position in a cadre; and",
+      "estimated_seconds": 22
+    },
+    {
+      "citation": "FR 9(21)(ii)",
+      "kind": "text",
+      "text": "overseas pay, special pay and personal pay; and",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-21-ii"
+      ],
+      "slide_id": "E04-S003",
+      "narration": "F R 9(21)(ii). overseas pay, special pay and personal pay; and",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 9(21)(iii)",
+      "kind": "text",
+      "text": "any other emoluments which may be specially classed as pay by the",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-21-iii"
+      ],
+      "slide_id": "E04-S004",
+      "narration": "F R 9(21)(iii). any other emoluments which may be specially classed as pay by the",
+      "estimated_seconds": 7
+    },
+    {
+      "citation": "FR 9(21)(iii) — continuation 2",
+      "kind": "text",
+      "text": "President.",
+      "warning": "Repeated parent citation in working source; segment ID distinguishes this occurrence.",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-21-iii-cont-2"
+      ],
+      "slide_id": "E04-S005",
+      "narration": "F R 9(21)(iii), continuation 2. President.",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(22)",
+      "kind": "text",
+      "text": "Permanent post: a post carrying a definite rate of pay sanctioned without limit of time",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-22"
+      ],
+      "slide_id": "E04-S006",
+      "narration": "F R 9(22). Permanent post: a post carrying a definite rate of pay sanctioned without limit of time",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 9(23)",
+      "kind": "text",
+      "text": "Personal pay: additional, pay granted to a Government Servant",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-23"
+      ],
+      "slide_id": "E04-S007",
+      "narration": "F R 9(23). Personal pay: additional, pay granted to a Government Servant",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 9(23)(a)",
+      "kind": "text",
+      "text": "to save him from a loss of substantive pay in respect of a permanent post other than a tenure post due to a revision of pay or to any reduction of such substantive pay otherwise than as a disciplinary measure; or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-23-a"
+      ],
+      "slide_id": "E04-S008",
+      "narration": "F R 9(23)(a). to save him from a loss of substantive pay in respect of a permanent post other than a tenure post due to a revision of pay or to any reduction of such substantive pay otherwise than as a disciplinary measure; or",
+      "estimated_seconds": 20
+    },
+    {
+      "citation": "FR 9(23)(b)",
+      "kind": "text",
+      "text": "in exceptional circumstances, on other personal considerations",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-23-b"
+      ],
+      "slide_id": "E04-S009",
+      "narration": "F R 9(23)(b). in exceptional circumstances, on other personal considerations",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(24)",
+      "kind": "text",
+      "text": "Presumptive pay of a post, when used with reference to any particular Government servant: the pay to which he would be entitled if he held the post substantively and were performing its duties; but it does not include special pay unless the Government servant performs or discharges the work or responsibility, in consideration of which the special pay was sanctioned",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-24"
+      ],
+      "slide_id": "E04-S010",
+      "narration": "F R 9(24). Presumptive pay of a post, when used with reference to any particular Government servant: the pay to which he would be entitled if he held the post substantively and were performing its duties; but it does not include special pay unless the Government servant performs or discharges the work or responsibility, in consideration of which the special pay was sanctioned",
+      "estimated_seconds": 28
+    },
+    {
+      "citation": "FR 9(25)",
+      "kind": "text",
+      "text": "Special Pay: an addition, of the nature of pay, to the emoluments of a post or of a Government servant, granted in consideration of",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-25"
+      ],
+      "slide_id": "E04-S011",
+      "narration": "F R 9(25). Special Pay: an addition, of the nature of pay, to the emoluments of a post or of a Government servant, granted in consideration of",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 9(25)(a)",
+      "kind": "text",
+      "text": "the specially arduous nature of the duties; or",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-25-a"
+      ],
+      "slide_id": "E04-S012",
+      "narration": "F R 9(25)(a). the specially arduous nature of the duties; or",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 9(25)(b)",
+      "kind": "text",
+      "text": "a specific addition to the work or responsibility",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-25-b"
+      ],
+      "slide_id": "E04-S013",
+      "narration": "F R 9(25)(b). a specific addition to the work or responsibility",
+      "estimated_seconds": 5
+    },
+    {
+      "citation": "FR 9(26)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-26"
+      ],
+      "slide_id": "E04-S014",
+      "narration": "F R 9(26). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(27)",
+      "kind": "text",
+      "text": "Subsistence grant: a monthly grant made to a Government servant who is not in receipt of pay or leave salary",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-27"
+      ],
+      "slide_id": "E04-S015",
+      "narration": "F R 9(27). Subsistence grant: a monthly grant made to a Government servant who is not in receipt of pay or leave salary",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 9(28)",
+      "kind": "text",
+      "text": "Substantive pay: the pay other than special pay, personal pay or emoluments classed as pay by the President under Rule 9 (21) (a)(iii), to which a Government servant is entitled on account of a post to which he has been appointed substantively or by reason of his substantive position in a cadre",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-28"
+      ],
+      "slide_id": "E04-S016",
+      "narration": "F R 9(28). Substantive pay: the pay other than special pay, personal pay or emoluments classed as pay by the President under Rule 9 (21) (a)(iii), to which a Government servant is entitled on account of a post to which he has been appointed substantively or by reason of his substantive position in a cadre",
+      "estimated_seconds": 24
+    },
+    {
+      "citation": "FR 9(29)",
+      "kind": "text",
+      "text": "Deleted",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-29"
+      ],
+      "slide_id": "E04-S017",
+      "narration": "F R 9(29). Deleted",
+      "estimated_seconds": 4
+    },
+    {
+      "citation": "FR 9(30)",
+      "kind": "text",
+      "text": "Temporary post: a post carrying a definite rate of pay sanctioned for a limited time",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-30"
+      ],
+      "slide_id": "E04-S018",
+      "narration": "F R 9(30). Temporary post: a post carrying a definite rate of pay sanctioned for a limited time",
+      "estimated_seconds": 8
+    },
+    {
+      "citation": "FR 9(30-A)",
+      "kind": "text",
+      "text": "Tenure post: a permanent post which an individual Government servant may not hold for more than a limited period",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-30-A"
+      ],
+      "slide_id": "E04-S019",
+      "narration": "F R 9(30-A). Tenure post: a permanent post which an individual Government servant may not hold for more than a limited period",
+      "estimated_seconds": 10
+    },
+    {
+      "citation": "FR 9(31)(a)",
+      "kind": "text",
+      "text": "Time-scale pay: pay which, subject to any condition prescribed in these rules, rises by periodical increments from a minimum to a maximum. It includes the class of pay hitherto known as progressive",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-31-a"
+      ],
+      "slide_id": "E04-S020",
+      "narration": "F R 9(31)(a). Time-scale pay: pay which, subject to any condition prescribed in these rules, rises by periodical increments from a minimum to a maximum. It includes the class of pay hitherto known as progressive",
+      "estimated_seconds": 16
+    },
+    {
+      "citation": "FR 9(31)(b)",
+      "kind": "text",
+      "text": "Time-scales are said to be identical if the minimum, the maximum, the period of increment and the rate of increment of the time-scales are identical",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-31-b"
+      ],
+      "slide_id": "E04-S021",
+      "narration": "F R 9(31)(b). Time-scales are said to be identical if the minimum, the maximum, the period of increment and the rate of increment of the time-scales are identical",
+      "estimated_seconds": 12
+    },
+    {
+      "citation": "FR 9(31)(c)",
+      "kind": "text",
+      "text": "A post is said to be on the same time-scale as another post on a time-scale if the two time-scales are identical and the posts fall within a cadre, or a class in a cadre, such cadre or class having been created in order to fill all posts involving duties of approximately the same character or degree of responsibility, in a service or establishment or group of establishments, so that the pay of the holder of any particular post is determined by his position in the cadre or class and not by the fact that he holds the post",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-31-c"
+      ],
+      "slide_id": "E04-S022",
+      "narration": "F R 9(31)(c). A post is said to be on the same time-scale as another post on a time-scale if the two time-scales are identical and the posts fall within a cadre, or a class in a cadre, such cadre or class having been created in order to fill all posts involving duties of approximately the same character or degree of responsibility, in a service or establishment or group of establishments, so that the pay of the holder of any particular post is determined by his position in the cadre or class and not by the fact that he holds the post",
+      "estimated_seconds": 45
+    },
+    {
+      "citation": "FR 9(32)",
+      "kind": "text",
+      "text": "Travelling Allowance: an allowance granted to a Government servant to cover the expenses which he incurs in travelling in the interests of the public service. It includes allowances granted for the maintenance of conveyances, horses and tents",
+      "warning": null,
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ],
+      "segment_ids": [
+        "FR-9-32"
+      ],
+      "slide_id": "E04-S023",
+      "narration": "F R 9(32). Travelling Allowance: an allowance granted to a Government servant to cover the expenses which he incurs in travelling in the interests of the public service. It includes allowances granted for the maintenance of conveyances, horses and tents",
+      "estimated_seconds": 18
+    }
+  ],
+  "audio_plan": [
+    {
+      "clip_id": "E04-A01",
+      "file": "audio/01.wav",
+      "text": "F R 9(21). Pay – means the amount drawn monthly by a Government servant as—\n\nF R 9(21)(i). the pay, other than special pay or pay granted in view of his personal qualifications, which has been sanctioned for a post held by him substantively or in an officiating capacity, or to which he is entitled by reason of his position in a cadre; and\n\nF R 9(21)(ii). overseas pay, special pay and personal pay; and\n\nF R 9(21)(iii). any other emoluments which may be specially classed as pay by the\n\nF R 9(21)(iii), continuation 2. President.\n\nF R 9(22). Permanent post: a post carrying a definite rate of pay sanctioned without limit of time\n\nF R 9(23). Personal pay: additional, pay granted to a Government Servant\n\nF R 9(23)(a). to save him from a loss of substantive pay in respect of a permanent post other than a tenure post due to a revision of pay or to any reduction of such substantive pay otherwise than as a disciplinary measure; or\n\nF R 9(23)(b). in exceptional circumstances, on other personal considerations",
+      "slide_ids": [
+        "E04-S001",
+        "E04-S002",
+        "E04-S003",
+        "E04-S004",
+        "E04-S005",
+        "E04-S006",
+        "E04-S007",
+        "E04-S008",
+        "E04-S009"
+      ],
+      "status": "pending",
+      "character_count": 1011
+    },
+    {
+      "clip_id": "E04-A02",
+      "file": "audio/02.wav",
+      "text": "F R 9(24). Presumptive pay of a post, when used with reference to any particular Government servant: the pay to which he would be entitled if he held the post substantively and were performing its duties; but it does not include special pay unless the Government servant performs or discharges the work or responsibility, in consideration of which the special pay was sanctioned\n\nF R 9(25). Special Pay: an addition, of the nature of pay, to the emoluments of a post or of a Government servant, granted in consideration of\n\nF R 9(25)(a). the specially arduous nature of the duties; or\n\nF R 9(25)(b). a specific addition to the work or responsibility\n\nF R 9(26). Deleted\n\nF R 9(27). Subsistence grant: a monthly grant made to a Government servant who is not in receipt of pay or leave salary\n\nF R 9(28). Substantive pay: the pay other than special pay, personal pay or emoluments classed as pay by the President under Rule 9 (21) (a)(iii), to which a Government servant is entitled on account of a post to which he has been appointed substantively or by reason of his substantive position in a cadre\n\nF R 9(29). Deleted",
+      "slide_ids": [
+        "E04-S010",
+        "E04-S011",
+        "E04-S012",
+        "E04-S013",
+        "E04-S014",
+        "E04-S015",
+        "E04-S016",
+        "E04-S017"
+      ],
+      "status": "pending",
+      "character_count": 1118
+    },
+    {
+      "clip_id": "E04-A03",
+      "file": "audio/03.wav",
+      "text": "F R 9(30). Temporary post: a post carrying a definite rate of pay sanctioned for a limited time\n\nF R 9(30-A). Tenure post: a permanent post which an individual Government servant may not hold for more than a limited period\n\nF R 9(31)(a). Time-scale pay: pay which, subject to any condition prescribed in these rules, rises by periodical increments from a minimum to a maximum. It includes the class of pay hitherto known as progressive\n\nF R 9(31)(b). Time-scales are said to be identical if the minimum, the maximum, the period of increment and the rate of increment of the time-scales are identical\n\nF R 9(31)(c). A post is said to be on the same time-scale as another post on a time-scale if the two time-scales are identical and the posts fall within a cadre, or a class in a cadre, such cadre or class having been created in order to fill all posts involving duties of approximately the same character or degree of responsibility, in a service or establishment or group of establishments, so that the pay of the holder of any particular post is determined by his position in the cadre or class and not by the fact that he holds the post",
+      "slide_ids": [
+        "E04-S018",
+        "E04-S019",
+        "E04-S020",
+        "E04-S021",
+        "E04-S022"
+      ],
+      "status": "pending",
+      "character_count": 1140
+    },
+    {
+      "clip_id": "E04-A04",
+      "file": "audio/04.wav",
+      "text": "F R 9(32). Travelling Allowance: an allowance granted to a Government servant to cover the expenses which he incurs in travelling in the interests of the public service. It includes allowances granted for the maintenance of conveyances, horses and tents",
+      "slide_ids": [
+        "E04-S023"
+      ],
+      "status": "pending",
+      "character_count": 253
+    }
+  ],
+  "knowledge_checks": [
+    {
+      "check_id": "E04-Q1",
+      "type": "short_answer",
+      "citation": "FR 9(21)(i)",
+      "question": "What does FR 9(21)(i) provide? Answer with the operative rule and any condition.",
+      "model_answer": "the pay, other than special pay or pay granted in view of his personal qualifications, which has been sanctioned for a post held by him substantively or in an officiating capacity, or to which he is entitled by reason of his position in a cadre; and",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E04-Q2",
+      "type": "short_answer",
+      "citation": "FR 9(22)",
+      "question": "What does FR 9(22) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Permanent post: a post carrying a definite rate of pay sanctioned without limit of time",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E04-Q3",
+      "type": "short_answer",
+      "citation": "FR 9(23)(a)",
+      "question": "What does FR 9(23)(a) provide? Answer with the operative rule and any condition.",
+      "model_answer": "to save him from a loss of substantive pay in respect of a permanent post other than a tenure post due to a revision of pay or to any reduction of such substantive pay otherwise than as a disciplinary measure; or",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E04-Q4",
+      "type": "short_answer",
+      "citation": "FR 9(24)",
+      "question": "What does FR 9(24) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Presumptive pay of a post, when used with reference to any particular Government servant: the pay to which he would be entitled if he held the post substantively and were performing its duties; but it does not include special pay unless the Government servant performs or discharges the work or responsibility, in consideration of which the special pay was sanctioned",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    },
+    {
+      "check_id": "E04-Q5",
+      "type": "short_answer",
+      "citation": "FR 9(25)",
+      "question": "What does FR 9(25) provide? Answer with the operative rule and any condition.",
+      "model_answer": "Special Pay: an addition, of the nature of pay, to the emoluments of a post or of a Government servant, granted in consideration of",
+      "source_refs": [
+        {
+          "source_id": "CGS-FR-2023",
+          "authority": "non_authoritative_secondary",
+          "locator": "printed p.1",
+          "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+        }
+      ]
+    }
+  ],
+  "required_audio_clips": 4,
+  "generated_audio_clips": 0,
+  "rendered_videos": 0,
+  "production_status": "text_complete_audio_video_pending"
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "check_id": "E27-Q1",
+    "type": "short_answer",
+    "citation": "FR 121",
+    "question": "What does FR 121 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant transferred to foreign service may not without the sanction of the Central Government, accept a pension or gratuity from his foreign employer in respect of such service",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.44",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E27-Q2",
+    "type": "short_answer",
+    "citation": "FR 122",
+    "question": "What does FR 122 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant in foreign service in India may not be granted leave otherwise than in accordance with the rules applicable to the service of which he is a member and may not take leave or receive leave salary from Government unless he actually quits duty and goes on leave",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.44",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E27-Q3",
+    "type": "short_answer",
+    "citation": "FR 123(a)",
+    "question": "What does FR 123(a) provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant in foreign service out of India may be granted leave by his employer on such conditions as the employer may determine. In any individual case, the authority sanctioning the transfer may determine beforehand, in consultations with the employer,",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.44",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E27-Q4",
+    "type": "short_answer",
+    "citation": "FR 123(a) — continuation 2",
+    "question": "What does FR 123(a) — continuation 2 provide? Answer with the operative rule and any condition.",
+    "model_answer": "the conditions on which leave will be granted by the employer. The leave salary in respect of leave granted by the employer will be paid by the employer and the leave will not be debited against the Government servant's leave account.",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.44",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E27-Q5",
+    "type": "short_answer",
+    "citation": "FR 123(b)",
+    "question": "What does FR 123(b) provide? Answer with the operative rule and any condition.",
+    "model_answer": "In special circumstances, the authority sanctioning a transfer to foreign service out of India may make arrangement with the foreign employer, under which leave may be granted to the Government servant in accordance with the rules applicable to him as a Government servant, if the foreign employer pays to Central Government leave contribution at the rate prescribed under Fundamental Rule 116",
+    "source_refs": [
+      {
+        "source_id": "CGS-FR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.44",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/FR%20(1-127).pdf"
+      }
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "check_id": "E30-Q1",
+    "type": "short_answer",
+    "citation": "SR 17",
+    "question": "What does SR 17 provide? Answer with the operative rule and any condition.",
+    "model_answer": "Not Printed (superseded by GIO below) Grouping of pay ranges are revised as follows w.e.f. 1-07-2017 Officers drawing pay as per pay level in pay matrix- (i) 14 and above (ii) 12 and 13 (iii) 9 to 11 (iv) 6 to 8 (v) 5 and below [Please refer MOF OM No.19030/1/2017-E.IV, dated 13 July 2017]",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "SR 17, printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E30-Q2",
+    "type": "short_answer",
+    "citation": "SR 18",
+    "question": "What does SR 18 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A competent authority may, for reasons which should be recorded, order that any Government servant or class of Government servants shall be included in a grade higher or lower than that prescribed in Rule 17",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E30-Q3",
+    "type": "short_answer",
+    "citation": "SR 19",
+    "question": "What does SR 19 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant in transit from one post to another ranks in the grade to which the lower of the two posts would entitled him",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  },
+  {
+    "check_id": "E30-Q4",
+    "type": "short_answer",
+    "citation": "SR 20",
+    "question": "What does SR 20 provide? Answer with the operative rule and any condition.",
+    "model_answer": "A Government servant whose whole time is not retained from the public service, or who is remunerated wholly or partly by fees, ranks in such grade as a competent authority may, with due regard to the Government Servant's status, declare",
+    "source_refs": [
+      {
+        "source_id": "CGS-SR-2023",
+        "authority": "non_authoritative_secondary",
+        "locator": "printed p.8",
+        "url": "https://www.cgspublicationindia.com/Pdf/FRSR/SR(1-335).pdf"
+      }
+    ]
+  }
+]
