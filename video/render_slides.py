@@ -77,6 +77,24 @@ CALLOUTS = {
  "c12_foreign_govt": ("Rule 10", "employment under a\nforeign Government"),
  "c13_forms_map": ("Form map", "every form and format\nin one place"),
  "c14_handoff": ("Ch III", "next — qualifying\nservice, Rules 11-30"),
+ "d01_chapter3_map": ("11-30", "Chapter III —\nthe counting house"),
+ "d02_rule11_commencement": ("18 yrs", "age bar for\nthe count"),
+ "d03_rule12_conditions": ("Rule 12", "consolidated\nor local fund"),
+ "d04_rule13_state_govt": ("31.12.2003", "the cut-off —\nstate service"),
+ "d05_rule14_autonomous": ("PSU", "never counts\nas qualifying"),
+ "d06_rule15_casual": ("50 %", "of temporary-status\nservice counts"),
+ "d07_rule16_17_probation": ("Rule 17", "apprentice —\nno count"),
+ "d08_rule18_contract": ("CPF", "refund the employer\nshare to convert"),
+ "d09_rule19_reemployed": ("36", "monthly instalments\nto refund"),
+ "d10_rule20_military": ("Rule 20", "military → civil —\nrefund & count"),
+ "d11_rule21_leave": ("EOL", "only the certified\nkind counts"),
+ "d12_rule22_training": ("Rule 22(4)", "regularised gaps\ncount"),
+ "d13_rule23_suspension": ("Rule 23", "vindication unlocks\nthe count"),
+ "d14_rules24_26_forfeit": ("Rule 26(8)", "absorption resignations\nnot forfeited"),
+ "d15_rules27_28_interruption": ("Rule 28", "condonation is\nautomatic by default"),
+ "d16_rule29_un": ("Rule 29", "contribute, or\ncarry the gap"),
+ "d17_rule30_verification": ("Format 4", "two audits —\nfinal thereafter"),
+ "d18_handoff": ("Ch IV", "next — emoluments\n& average, Rules 31-32"),
 }
 
 def dot_grid(d):
@@ -171,7 +189,12 @@ def title_block(d, slide, idx):
     return yline + 18
 
 def progress_rail(d, idx, total):
-    seg_w, gap, seg_h = 20, 4, 9
+    if total > 80:
+        seg_w, gap, seg_h = 10, 3, 8
+    elif total > 55:
+        seg_w, gap, seg_h = 14, 3, 9
+    else:
+        seg_w, gap, seg_h = 20, 4, 9
     total_w = total * (seg_w + gap) - gap
     x0 = W - 66 - total_w
     y = H - 52
@@ -200,10 +223,18 @@ def callout_note(d, text2, label):
     for i, ln in enumerate(label.split("\n")):
         d.text((x1 + 28, ly + i*34), ln, font=lf, fill=(74, 66, 30))
 
-def footer(d):
+def footer(d, total=0):
     d.line([(64, H - 96), (W - 64, H - 96)], fill=(210, 207, 197), width=2)
-    d.text((66, H - 58), "CCS (Pension) Rules, 2021  ·  whiteboard explainer  ·  not legal advice — verify before acting",
-           font=F_SMALL(19), fill=GRAY)
+    f = F_SMALL(17)
+    txt = "CCS (Pension) Rules 2021  ·  whiteboard explainer  ·  not legal advice — verify before acting"
+    # keep clear of the progress rail on the right
+    if total > 80: seg_w, gap = 10, 3
+    elif total > 55: seg_w, gap = 14, 3
+    else: seg_w, gap = 20, 4
+    rail_x = W - 66 - (total * (seg_w + gap) - gap) if total else W - 66
+    while d.textlength(txt, font=f) > rail_x - 80 and len(txt) > 20:
+        txt = txt[:-1]
+    d.text((66, H - 57), txt, font=f, fill=GRAY)
 
 def hero_slide(slide, idx, total):
     im = Image.new("RGB", (W, H), PAPER)
@@ -246,7 +277,7 @@ def hero_slide(slide, idx, total):
     d.line([(131, H - 215), (199, H - 215)], fill=(178, 60, 50), width=4)
     draw_doc(d, W - 235, H - 270, 0.9)
     progress_rail(d, idx, total)
-    footer(d)
+    footer(d, total)
     im.save(os.path.join(FRAMES, f"{slide['key']}.jpg"), quality=95)
 
 
@@ -372,17 +403,17 @@ def render(slide, idx, total):
     stype = slide.get("type", "bullets")
     if stype == "table":
         draw_table(d, slide, 64, y_body, col_w)
-        progress_rail(d, idx, total); footer(d)
+        progress_rail(d, idx, total); footer(d, total)
         im.save(os.path.join(FRAMES, f"{slide['key']}.jpg"), quality=95)
         return
     if stype == "flowchart":
         draw_flow(d, slide, 64, y_body, col_w)
-        progress_rail(d, idx, total); footer(d)
+        progress_rail(d, idx, total); footer(d, total)
         im.save(os.path.join(FRAMES, f"{slide['key']}.jpg"), quality=95)
         return
     if stype == "compare":
         draw_compare(d, slide, 64, y_body, col_w)
-        progress_rail(d, idx, total); footer(d)
+        progress_rail(d, idx, total); footer(d, total)
         im.save(os.path.join(FRAMES, f"{slide['key']}.jpg"), quality=95)
         return
 
@@ -411,7 +442,7 @@ def render(slide, idx, total):
         cy += row_h
 
     progress_rail(d, idx, total)
-    footer(d)
+    footer(d, total)
     im.save(os.path.join(FRAMES, f"{slide['key']}.jpg"), quality=95)
 
 def main():
