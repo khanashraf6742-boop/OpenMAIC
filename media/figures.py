@@ -11,6 +11,26 @@ Types
 """
 from board import BLUE, INK, RED
 
+TABLE_ROADMAP = {
+    "type": "table",
+    "cols": [0.55, 1.5, 1.15],
+    "head": ["Part", "What it settles", "The boards"],
+    "rows": [
+        ["1 - 2", "Who is bound, and what the words mean", "1 to 2 - start here if you are new"],
+        ["3 - 4", "The general code - integrity, duty, courtesy, harassment", "3 to 4 - the rules a charge sheet most often cites"],
+        ["5 - 12", "Politics, associations, strikes, the press, criticism, evidence, information, collections",
+         "5 to 11 - the neutrality rules"],
+        ["13 - 14", "Gifts, dowry, testimonials - the money figures", "12 to 14 - the limits that changed in 2014 and 2019"],
+        ["15 - 17", "Private trade, fees, accommodation, speculation, loans", "15 to 18 - what you may do with your own money"],
+        ["18", "Property returns - the dates that are enforced", "19 to 20 - 31 December, 31 January, 31 March"],
+        ["19 - 22", "Lawsuits, outside influence, marriage, intoxicants, child labour", "21 to 22"],
+        ["23 - 25", "Interpretation, relaxation, delegation, repeal", "23 - the escape hatch"],
+        ["FAQs", "The questions officers actually ask", "24 to 25 - gifts, family, media, property, loans"],
+    ],
+    "notes": ["Fifty six minutes, one rule at a time. Every figure on these boards is the current one, with the order that fixed it."],
+}
+
+
 FLOW_RULE1 = {
     "type": "flow",
     "w": 1520,

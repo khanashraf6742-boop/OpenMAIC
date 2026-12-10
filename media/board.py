@@ -401,7 +401,7 @@ def ffmpeg_bin() -> str:
 
 
 def render_scene(scene: dict, audio: str, audio_dur: float, out_path: str,
-                 header: dict, fps: int = 15):
+                 header: dict, fps: int = 25, crf: int = 24):
     strokes = layout(scene)
     hdr = header_layer(header)
     base = np.asarray(PAPER_IMG, dtype=np.uint8).copy()
@@ -436,8 +436,9 @@ def render_scene(scene: dict, audio: str, audio_dur: float, out_path: str,
     cmd = [ffmpeg_bin(), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
            "-i", audio,
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "30", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "112k", "-shortest", out_path]
+           "-c:v", "libx264", "-preset", "medium", "-crf", str(crf), "-tune", "animation",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-shortest",
+           out_path]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for fi in range(nframes):
         now = fi / fps

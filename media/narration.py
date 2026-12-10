@@ -7,6 +7,27 @@ around 55 minutes in total.
 """
 
 NARRATION = [
+    # 0
+    (
+        "Namaste. This is the Central Civil Services Conduct Rules, 1964 - the whole rulebook, rule by rule, with "
+        "the orders that have moved the figures and the dates. Twenty five rule boards, a set of twice asked "
+        "questions, and a closing card that names every order I rely on."
+        "\n\n"
+        "The table on the board is your roadmap. Boards one and two settle who is bound and what the words mean. "
+        "Boards three and four are the general code - integrity, devotion to duty, courtesy, and the substituted "
+        "Rule 3-C on sexual harassment. Boards five to eleven are the neutrality rules: politics, associations, "
+        "strikes, the press, criticism of Government, evidence, official information and collections."
+        "\n\n"
+        "Then the money boards, twelve to fourteen, where the gift limits changed twice - 2014 for reporting, "
+        "2019 for sanction. Boards fifteen to eighteen are your own money: private trade, fees, accommodation, "
+        "speculation and loans. Board nineteen onwards is property - the returns, the three dates that are "
+        "actually enforced, and the foreign property rule. Boards twenty one and twenty two cover lawsuits, "
+        "outside influence, marriage, intoxicants and child labour. Board twenty three is the escape hatch, the "
+        "relaxation power."
+        "\n\n"
+        "If you are short of time, read the table now, and start where your own doubt is. Every board stands on "
+        "its own."
+    ),
     # 1
     (
         "Look at the tree on the board. Read it top to bottom, and answer one question at a time. Are you a civil "
@@ -767,5 +788,28 @@ NARRATION = [
         "publication, previous knowledge for property, and the return in by the thirty first of January. These "
         "rules are not a trap for the honest officer, they are the fence that keeps him safe. Thank you for "
         "watching, and do read the rule, not only the summary."
+    ),
+    # 26
+    (
+        "Before we close, the orders behind this film, and the way to use it."
+        "\n\n"
+        "Read the Conduct Rules with the CCS Classification, Control and Appeal Rules of 1965. The conduct rule "
+        "tells you what you must not do; the CCA Rules tell you what happens if you do it, and they are the rules "
+        "that govern the charge sheet, the inquiry and the penalty. Beyond those two, four statutes sit in the "
+        "background: Article 311 of the Constitution, the Lokpal and Lokayuktas Act 2013, the Prevention of "
+        "Corruption Act 1988, and the Sexual Harassment Act 2013 with its rules."
+        "\n\n"
+        "The figures on these boards come from four orders. G.S.R. 370 E of the ninth of May 2011 for movable "
+        "property, which brought in two months basic pay. G.S.R. 149 E of the fourth of March 2014 for the gift "
+        "reporting limits. G.S.R. 823 E of the nineteenth of November 2014, which substituted Rule 3-C in full. "
+        "And G.S.R. 531 E of the twenty ninth of July 2019 for the gift sanction limits."
+        "\n\n"
+        "Two notes on method. Rule numbers, sub-rules and provisos are quoted as they stand in the consolidated "
+        "text; where an order has since superseded a figure, the order is named on the board rather than the old "
+        "figure. And this is a teaching film, not a legal opinion. If you are facing a live case, read the rule, "
+        "then the latest DoPT order, then ask your vigilance section."
+        "\n\n"
+        "That is the rulebook - Rules one to twenty five, with 3-A, 3-B, 3-C, 13-A, 15-A, 18-A and 22-A. Thank "
+        "you for watching, and keep the file clean."
     ),
 ]

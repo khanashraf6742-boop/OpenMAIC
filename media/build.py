@@ -139,9 +139,15 @@ def cmd_audio(only: list[int] | None = None):
                 if k < n - 1:
                     chain.append(f"[s{k}]")
             filt.append("".join(chain) + f"concat=n={2 * n - 1}:v=0:a=1[join]")
+        # a quiet, deliberately dulled room-tone bed under the voice so the track
+        # does not read as a dry studio recording; ~24 dB below speech
         filt.append("[join]highpass=f=90,equalizer=f=240:t=q:w=1.1:g=-1.5,"
                     "acompressor=threshold=-18dB:ratio=2.2:attack=12:release=180:makeup=1.4,"
-                    "loudnorm=I=-16:TP=-1.5:LRA=9[out]")
+                    "loudnorm=I=-16:TP=-1.5:LRA=9,aresample=48000,volume=+5.5dB[voice]")
+        filt.append("anoisesrc=colour=brown:amplitude=0.05:seed=7:sample_rate=48000,"
+                    "highpass=f=60,lowpass=f=2600,volume=-31dB,"
+                    "afade=t=in:d=0.4,aresample=48000[air]")
+        filt.append("[voice][air]amix=inputs=2:duration=first:normalize=1[out]")
         out = os.path.join(AUDIO, f"scene{i:02d}.m4a")
         sh([ffmpeg(), "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(filt),
             "-map", "[out]", "-c:a", "aac", "-b:a", "160k", out])
@@ -174,8 +180,11 @@ def cmd_scenes(only: list[int] | None = None):
         n, strokes = board.render_scene(
             dict(s), audio, dur, seg,
             {"left": "CCS (Conduct) Rules, 1964",
-             "right": f"Part {i + 1} of {len(SCENES)}",
-             "chapter": s.get("chapter", 0), "chapters": 9})
+             "right": ("Introduction" if i == 0 else
+                       "Sources and closing" if i == len(SCENES) - 1 else
+                       f"Part {i} of {len(SCENES) - 2}"),
+             "chapter": s.get("chapter", 0), "chapters": 9},
+            fps=25, crf=24)
         print(f"segment {i}: {n / 60:.2f} min, {strokes} strokes -> {seg}")
 
 
