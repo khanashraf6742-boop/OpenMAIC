@@ -169,7 +169,7 @@ def flow(spec, width, scale=1.0):
             hand_rect(d, (3, 3, w - 4, h - 4), col, 3, rng, fill=fill)
         f = font("kb" if node.get("bold") else "k", fs)
         probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
-        inner = w - 90 if node["kind"] == "dec" else w - 30
+        inner = int(w * 0.52) if node["kind"] == "dec" else w - 30
         lines = wrap(node["text"], f, inner, probe)
         lh = int(fs * 1.4)
         ty = (h - lh * len(lines)) / 2
@@ -342,15 +342,24 @@ def build(spec, width, scale=1.0):
     if kind == "flow":
         # scale node geometry to the requested width
         base = spec.get("w", 1560)
+        g = 0.82 + 0.18 * scale            # geometry shrinks with the text
         k = width / base
         nodes = []
         for n in spec["nodes"]:
             m = dict(n)
             for key in ("x", "y", "w", "h"):
-                m[key] = n[key] * k
+                m[key] = n[key] * k * g
             nodes.append(m)
+        if spec.get("cx"):
+            minx = min(n["x"] for n in nodes)
+            maxx = max(n["x"] + n["w"] for n in nodes)
+            dx = (width - (maxx - minx)) / 2 - minx
+            for n in nodes:
+                n["x"] += dx
         sp = dict(spec, nodes=nodes)
         els, h = flow(sp, width, scale)
+        els = [(img, (x + int(off), y), w) for img, (x, y), w in els
+               for off in [round(min(n2["x"] for n2 in nodes)) if spec.get("dx") else 0]]
         return els, h
     if kind == "compare":
         return compare(spec, width, scale)
