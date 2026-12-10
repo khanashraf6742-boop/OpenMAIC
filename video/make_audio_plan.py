@@ -1,6 +1,9 @@
 import json, os, re
 ROOT = os.path.dirname(os.path.abspath(__file__))
-slides = json.load(open(os.path.join(ROOT, 'script_a.json'))) + json.load(open(os.path.join(ROOT, 'script_b.json')))
+import glob
+slides = []
+for _p in sorted(glob.glob(os.path.join(ROOT, 'script_*.json'))):
+    slides += json.load(open(_p))
 plan = []
 for slide in slides:
     text = slide['narration']

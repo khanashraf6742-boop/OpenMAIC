@@ -7,10 +7,12 @@ FRAMES = os.path.join(ROOT, 'frames')
 TMP = os.path.join(ROOT, 'tmp')
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 
+import glob
+
 def slides():
     out = []
-    for name in ('script_a.json', 'script_b.json'):
-        out += json.load(open(os.path.join(ROOT, name)))
+    for path in sorted(glob.glob(os.path.join(ROOT, 'script_*.json'))):
+        out += json.load(open(path))
     return out
 
 def parse_range(spec, n):

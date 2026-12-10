@@ -4,7 +4,8 @@ import json, math, os, random
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-DATA = [os.path.join(ROOT, "script_a.json"), os.path.join(ROOT, "script_b.json")]
+import glob
+DATA = sorted(glob.glob(os.path.join(ROOT, "script_*.json")))
 FRAMES = os.path.join(ROOT, "frames")
 FONTS = os.path.join(ROOT, "assets", "fonts")
 os.makedirs(FRAMES, exist_ok=True)
@@ -62,6 +63,20 @@ CALLOUTS = {
  "32_appeals_review": ("2 years", "no adverse revision\nwithout DoPPW"),
  "33_osm_dr_other_benefits": ("63 %", "DR from 01.07.2026\n+ 8th CPC due ~ May ’27"),
  "34_common_myths": ("5", "costly mix-ups\nto avoid"),
+ "c01_notification": ("868(E)", "the Gazette that\nstarted it — 20.12.2021"),
+ "c02_application_h": ("(a)-(h)", "who these rules\nare NOT for"),
+ "c03_explanations": ("6", "explanation categories\nthat extend coverage"),
+ "c04_definitions": ("Rule 3", "the dictionary —\nevery term defined"),
+ "c05_transfer_in": ("Rule 4", "transfer in +\nwritten election"),
+ "c06_claims_double": ("Rule 5 / 6", "claims at entitlement\nno double pensions"),
+ "c07_good_conduct": ("Rule 7", "future good conduct —\nan implied condition"),
+ "c08_rule8_flow": ("1/3", "max monthly recovery\nfrom pension"),
+ "c09_provisional": ("Rule 8(4)", "provisional pension —\ngratuity frozen meanwhile"),
+ "c10_commercial_flow": ("1 year", "bar on post-retirement\ncommercial employment"),
+ "c11_commercial_parts": ("(i)-(ii)", "what ‘commercial\nemployment’ means"),
+ "c12_foreign_govt": ("Rule 10", "employment under a\nforeign Government"),
+ "c13_forms_map": ("Form map", "every form and format\nin one place"),
+ "c14_handoff": ("Ch III", "next — qualifying\nservice, Rules 11-30"),
 }
 
 def dot_grid(d):
@@ -234,6 +249,105 @@ def hero_slide(slide, idx, total):
     footer(d)
     im.save(os.path.join(FRAMES, f"{slide['key']}.jpg"), quality=95)
 
+
+def draw_table(d, slide, x, y, col_w):
+    cols = slide["columns"]; rows = slide["rows"]
+    n = len(cols)
+    avail = H - 118 - y
+    fracs = slide.get("col_fracs") or [1.0/n]*n
+    for fsize in (22, 20, 18, 16):
+        header_f = F_KICK(21 if fsize > 18 else fsize); body_f = F_BODY(fsize)
+        widths = [int(col_w*fr/sum(fracs)) for fr in fracs]
+        pad = 12
+        heights = []
+        for row in rows:
+            max_lines = 1
+            for j, cell in enumerate(row):
+                cw = widths[j]
+                lines = wrap(d, str(cell), body_f, cw - 2*pad)
+                max_lines = max(max_lines, len(lines))
+            heights.append(max_lines*(fsize+6) + 14)
+        head_h = 44
+        total = head_h + sum(heights)
+        if total <= avail:
+            break
+    header_f = F_KICK(21 if fsize > 18 else fsize); body_f = F_BODY(fsize)
+    cw_list = [int(col_w*fr/sum(fracs)) for fr in fracs]
+    pad = 12
+    yy = y
+    d.rounded_rectangle([x, yy, x + col_w, yy + head_h], radius=10, fill=TEAL)
+    cx = x
+    for j, c in enumerate(cols):
+        d.text((cx + pad, yy + 10), str(c).upper(), font=header_f, fill=(255, 255, 255))
+        cx += cw_list[j]
+    yy += head_h
+    for i, row in enumerate(rows):
+        h = heights[i]
+        fill = (255, 255, 255) if i % 2 == 0 else (246, 248, 248)
+        d.rectangle([x, yy, x + col_w, yy + h], fill=fill, outline=(214, 214, 208), width=1)
+        cx = x
+        for j, cell in enumerate(row):
+            cw = cw_list[j]
+            d.line([(cx + cw, yy), (cx + cw, yy + h)], fill=(224, 224, 218), width=1)
+            ly = yy + 7
+            for ln in wrap(d, str(cell), body_f, cw - 2*pad):
+                d.text((cx + pad, ly), ln, font=body_f, fill=INK)
+                ly += fsize + 6
+            cx += cw
+        yy += h
+    d.rounded_rectangle([x, y, x + col_w, yy], radius=10, outline=INK, width=3)
+    return yy
+
+def draw_flow(d, slide, x, y, col_w):
+    nodes = slide["nodes"]
+    nf = F_BODY(26)
+    max_w = col_w - 60
+    heights = [max(1, len(wrap(d, str(n), nf, max_w - 80)))*36 + 30 for n in nodes]
+    avail = H - 118 - y
+    gap = min(34, max(12, (avail - sum(heights)) // max(len(nodes) - 1, 1)))
+    cy = y
+    for i, n in enumerate(nodes):
+        h = heights[i]
+        bw = min(max_w, 200 + d.textlength(str(n).split("\n")[0], font=nf))
+        bw = max_w
+        d.rounded_rectangle([x, cy, x + bw, cy + h], radius=18, fill=(243, 250, 251), outline=TEAL, width=3)
+        d.ellipse([x + 16, cy + h//2 - 17, x + 50, cy + h//2 + 17], fill=TEAL)
+        d.text((x + 26, cy + h//2 - 13), str(i+1), font=F_KICK(24), fill=(255,255,255))
+        ty = cy + (h - max(1, len(wrap(d, str(n), nf, bw - 90)))*36)//2 + 2
+        for ln in wrap(d, str(n), nf, bw - 90):
+            d.text((x + 66, ty), ln, font=nf, fill=INK)
+            ty += 36
+        cy += h
+        if i < len(nodes) - 1:
+            ax = x + 36
+            d.line([(ax, cy), (ax, cy + gap)], fill=TEAL, width=6)
+            d.polygon([(ax - 12, cy + gap - 2), (ax + 12, cy + gap - 2), (ax, cy + gap + 14)], fill=TEAL)
+            cy += gap
+    return cy
+
+def draw_compare(d, slide, x, y, col_w):
+    left, right = slide["left"], slide["right"]
+    half = (col_w - 40) // 2
+    header_f = F_KICK(24); body_f = F_BODY(22)
+    for j, panel in enumerate((left, right)):
+        px = x + j*(half + 40)
+        d.rounded_rectangle([px, y, px + half, y + 56], radius=12, fill=(BLUE if j == 0 else RED))
+        d.text((px + 18, y + 12), str(panel["title"]).upper(), font=header_f, fill=(255,255,255))
+        yy = y + 56
+        rows = panel["rows"]
+        hh = 1
+        for r in rows:
+            hh = max(hh, len(wrap(d, str(r), body_f, half - 44)) * 30 + 18)
+        for i, r in enumerate(rows):
+            fill = (255,255,255) if i % 2 == 0 else (247,247,243)
+            d.rectangle([px, yy, px + half, yy + hh], fill=fill, outline=(214,214,208), width=1)
+            ly = yy + 9
+            for ln in wrap(d, str(r), body_f, half - 44):
+                d.text((px + 18, ly), ln, font=body_f, fill=INK)
+                ly += 30
+            yy += hh
+        d.rounded_rectangle([px, y, px + half, yy], radius=12, outline=INK, width=3)
+
 def render(slide, idx, total):
     rng = random.Random(idx * 131 + 7)
     if slide["key"] == "01_rebuild_title":
@@ -251,9 +365,26 @@ def render(slide, idx, total):
     y_body = title_block(d, slide, idx) + 26
 
     callout = CALLOUTS.get(slide["key"])
-    col_w = (W - 110 - 420) if callout else (W - 130)
+    col_w = (W - 110 - 440) if callout else (W - 130)
     if callout:
         callout_note(d, callout[0], callout[1])
+
+    stype = slide.get("type", "bullets")
+    if stype == "table":
+        draw_table(d, slide, 64, y_body, col_w)
+        progress_rail(d, idx, total); footer(d)
+        im.save(os.path.join(FRAMES, f"{slide['key']}.jpg"), quality=95)
+        return
+    if stype == "flowchart":
+        draw_flow(d, slide, 64, y_body, col_w)
+        progress_rail(d, idx, total); footer(d)
+        im.save(os.path.join(FRAMES, f"{slide['key']}.jpg"), quality=95)
+        return
+    if stype == "compare":
+        draw_compare(d, slide, 64, y_body, col_w)
+        progress_rail(d, idx, total); footer(d)
+        im.save(os.path.join(FRAMES, f"{slide['key']}.jpg"), quality=95)
+        return
 
     bullets = [str(b) for b in slide.get("bullets", [])]
     # choose chip cycle by content
