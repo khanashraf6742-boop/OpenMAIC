@@ -108,3 +108,8 @@ render-service/.owner-bound-parent-*/
 
 # Local forced-child eval results
 eval/orchestration/results-child-failure/
+
+# media build scratch
+media/__pycache__/
+media/segments/
+*.mp4
