@@ -15,7 +15,7 @@
    ["16+17", "Probation & apprentice", "Probation counts; apprentice does not"],
    ["18", "Contract service", "Counts if CPF refunded"],
    ["19", "Re-employed civilian", "Refund incl. gratuity — counts again"],
-   ["20", "Military→civil", "Earlier military service — refund & count"],
+   ["20", "Militarytocivil", "Earlier military service — refund & count"],
    ["21", "Leave", "Which leave periods count"],
    ["22", "Training", "Training periods that count"],
    ["23", "Suspension", "Counts only on vindication"],
@@ -144,7 +144,7 @@
   "bullets": [
    "Superannuation pensioner re-employed with fresh qualifying service can bring the past service into the new count",
    "Price: refund Government CPF contribution + retirement/service gratuity you drew (incl. interest)",
-   "Refund ordinarily in ≤ 36 monthly instalments from pay",
+   "Refund ordinarily in <= 36 monthly instalments from pay",
    "Capital value of the gratuity portion computed per Commutation of Pension Rules, 1981",
    "After full refund, earlier service counts for the new pension in the usual way",
    "Rule 6 still bars TWO pensions for the same service — this is credit-transfer, not duplication"
@@ -159,11 +159,11 @@
   "type": "bullets",
   "bullets": [
    "Military service followed by civil appointment — earlier service counts on refund of pensionary benefits drawn",
-   "Refund: service/retirement gratuity + CPF contribution — ≤ 36 monthly instalments from pay",
+   "Refund: service/retirement gratuity + CPF contribution — <= 36 monthly instalments from pay",
    "Explanations 1-3 to Rule 20 deal with reservist/territorial/ex-military retiree edge cases",
    "Joined Armed Forces AFTER 31.12.2003 then took civil post — civil post is NPS; military pension stays payable",
    "Option under the 1972 Rules honoured where already exercised",
-   "Deemed condonation of technical interruptions in military→civil transfer"
+   "Deemed condonation of technical interruptions in militarytocivil transfer"
   ],
   "sources": ["Rule 20 + Explanations 1-3, G.S.R. 868(E)"],
   "narration": "Rule twenty runs the rail-to-civil line. Serve in the Armed Forces, discharge, take a civil post in Government service — the earlier military service counts, if you refund the gratuity and the employer's provident fund contribution you drew, in thirty-six monthly instalments or in one go. The Explanations to the rule carry the awkward cases — reservists, re-engaged effectives, pre-appointed transferees. Two hard boundaries: if you joined the forces after the cut-off date, your civil post is NPS and the military pension continues separately; and options validly exercised under the nineteen seventy two rules stand. Technical gaps on transfer are deemed condoned — no fresh sanction needed."
@@ -226,7 +226,7 @@
   "columns": ["Event", "Pension impact", "The escape hatch"],
   "col_fracs": [0.22, 0.34, 0.44],
   "rows": [
-   ["Dismissal (Rule 24)", "All past service forfeits — pension, gratuity, family pension", "None — but Rule 41 compassionate allowance (≤ 2/3) is discretionary"],
+   ["Dismissal (Rule 24)", "All past service forfeits — pension, gratuity, family pension", "None — but Rule 41 compassionate allowance (<= 2/3) is discretionary"],
    ["Removal (Rule 24)", "Same forfeiture", "Same Rule 41 lever"],
    ["Suspension (Rule 23)", "Counts if exonerated / minor penalty + wholly unjustified", "Otherwise as expressly declared"],
    ["Reinstatement (Rule 25)", "Past service revives and counts; O.M. 26.10.2026 restates Rule 25(2)", "Order must say ‘the service will count’ — silence invites doubt"],

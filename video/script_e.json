@@ -1,0 +1,183 @@
+[
+ {
+  "key": "e01_chapter4_map",
+  "kicker": "Chapter IV · Emoluments",
+  "title": "Chapter IV — The Two Numbers That Feed Every Formula",
+  "type": "table",
+  "columns": ["Rule", "Defines", "Feeds"],
+  "col_fracs": [0.12, 0.38, 0.50],
+  "rows": [
+   ["31", "Emoluments — your pay on the day you retire", "Pension formula (Rule 44); service gratuity; DA-linked gratuity"],
+   ["32", "Average emoluments — best sustained 10-month pay", "Pension where pay fell in last 10 months; lower of the two is used only when 31 says so (Rule 44(2))"],
+   ["31+32", "What counts, what doesn't", "Family pension (Rule 50): pay = emoluments or average, whichever more (Explanation 1 to 50(2)(a))"],
+   ["45", "DA on the date of retirement/death counts for gratuity", "Retirement & death gratuity ceilings (Rule 45)"]
+  ],
+  "sources": ["Rules 31, 32, 44, 45, 50; G.S.R. 868(E)"],
+  "narration": "Chapter four is mercifully short and absolutely central. Rule thirty one defines emoluments — the pay you draw on your last working day. Rule thirty two defines average emoluments — your ten-month sustained pay, used when the last ten months fell or were irregular. Every formula in the rest of this film quotes one of these two numbers. The pension at Rule forty four is fifty percent of either figure. The family pension at Rule fifty picks the higher of the two. And the gratuity at Rule forty five adds the dearness allowance in force on your last day to whatever emoluments it finds. Learn these two rules and the arithmetic everywhere else becomes routine."
+ },
+ {
+  "key": "e02_rule31_core",
+  "kicker": "Rule 31 · Emoluments",
+  "title": "Emoluments = Basic Pay + NPA (Medical) + Stagnation",
+  "type": "bullets",
+  "bullets": [
+   "Rule 31(1): emoluments = pay drawn under FR 9(21)(a)(i) on the date of retirement",
+   "FR 9(21)(a)(i) = basic pay + level pay in pay matrix — NOT allowances",
+   "Non-practising allowance (NPA) for medical officers counts",
+   "Stagnation increment — counts (expressly included)",
+   "Pay drawn = pay of the post held at retirement — plus special pay if in the same post",
+   "Allowances (DA, HRA, TA, compensatory) — excluded from emoluments",
+   "DA still counts — but only for gratuity (Rule 45) and for DR (Rule 52)"
+  ],
+  "sources": ["Rule 31(1)-(4); FR 9(21)(a)(i); Rule 45(6) proviso, G.S.R. 868(E)"],
+  "narration": "Rule thirty one core: emoluments equal your pay drawn under Fundamental Rule nine sub-rule twenty-one — basic pay in the matrix level, plus non-practising allowance if you're a medical officer, plus stagnation increment which the rule expressly counts. Special pay attached to your post is part of that pay. Everything called an allowance — dearness, house rent, transport, compensatory, honorarium — stays outside. The one meaningful mercy: dearness allowance in force on your last day counts as emoluments for gratuity, under the second proviso to Rule forty five sub-rule six. For the pension formula itself, only basic pay plus NPA plus stagnation."
+ },
+ {
+  "key": "e03_rule31_count_table",
+  "kicker": "Rule 31 · What Counts",
+  "title": "Emoluments Ledger — Counts vs Doesn't",
+  "type": "table",
+  "columns": ["Component / period", "Emoluments?", "Why"],
+  "col_fracs": [0.36, 0.12, 0.52],
+  "rows": [
+   ["Basic pay in FR 9(21) matrix level", "Yes", "The definition itself"],
+   ["NPA — medical officers", "Yes", "Expressly included in Rule 31"],
+   ["Stagnation increment", "Yes", "Expressly included"],
+   ["Leave with pay (incl. EOL on medical)", "Yes", "Pay last drawn before leave — would-have-drawn pay"],
+   ["Suspension period followed by reinstatement", "Yes", "If reinstatement order saves pay, the would-have-drawn pay counts (Rule 31(4))"],
+   ["Higher officiating post", "Conditional", "Counts only if adequacy certified by the appointing authority — else officiating pay is ignored"],
+   ["Retrospective notional pay (sub-rules (10)-(11))", "Yes", "Notional fixations ordered by courts/Govt count at the notional figure on the retirement date"],
+   ["PSU-deputation pay during conversion cases (Rules 37-38)", "Yes", "Pay of Central PC treated as emoluments"],
+   ["Deputation to State Govt / foreign service", "No", "Excluded — deputation pay is not FR pay"],
+   ["Allowances of any kind (DA/HRA/TA/CCA/honorarium)", "No", "Outside FR 9(21)(a)(i)"],
+   ["Personal pay granted on personal grounds", "No", "Not FR pay of the post"]
+  ],
+  "sources": ["Rule 31(1)-(11), G.S.R. 868(E)"],
+  "narration": "The ledger, line by line. Pay drawn at retirement — counts. NPA for medical officers and stagnation increment — count. Leave with pay and extraordinary leave on medical grounds — count, and the rule says the pay you would have drawn counts, not the subsistence. Suspension followed by reinstatement — same principle through Rule thirty one sub-rule four, if the reinstatement order spares your pay. Officiating in a higher post — counts only with the appointing authority's adequacy certificate; without it, the officiating rate is ignored and the substantive rate stands. Notional pay fixed retrospectively by court orders or Government — counts at the notional figure as on retirement day. During PSU conversion deputation, the pay of the Central pasting is treated as emoluments. And the exclusions — deputation to State Government, foreign service pay, allowances, personal pay — stay out. When in doubt, the service book and the fixation order are the arbiters."
+ },
+ {
+  "key": "e04_rule31_sub_rules",
+  "kicker": "Rule 31(4)-(11) · Gaps",
+  "title": "The Gap Rules — How Missing Pay Still Counts",
+  "type": "bullets",
+  "bullets": [
+   "Rule 31(4): on reinstatement/EOL-medical — emoluments = pay you WOULD have drawn",
+   "Rule 31(5): retirement during suspension settled in your favour to pay as revoked",
+   "Rule 31(6)-(7): officiating pay — only with adequacy certification; otherwise substantive pay",
+   "Rule 31(8): deputation / foreign service — FR pay stands; deputation pay ignored",
+   "Rule 31(9): transfer to PSU on conversion — Central pasting pay is emoluments",
+   "Rule 31(10)-(11): notional retrospective fixations (court-directed) — count at the notional figure",
+   "Death/invalidation before retirement — pay on which family pension is computed mirrors the same rules"
+  ],
+  "sources": ["Rule 31(4)-(11), G.S.R. 868(E)"],
+  "narration": "The gap rules exist so that a calendar artifact does not cost you money. Leave on medical — the pay you would have drawn. Suspension revoked or settled in your favour — again the pay as if you had been on duty. Officiating higher post — the appointing authority certifies adequacy or the substantive pay governs; an uncertified officiating rate is simply not in play. Deputation and foreign service — the FR pay you left behind stands for pension purposes. Conversion deputation into a PSU — the Central pasting keeps your pay alive for this formula. Notional retrospective fixation after a court order — rule thirty one sub-rules ten and eleven import the notional figure exactly as of retirement date. Every one of these is an affirmative bridge; without them the file computes your pension on a stub."
+ },
+ {
+  "key": "e05_rule32_average",
+  "kicker": "Rule 32 · Average Emoluments",
+  "title": "Ten Months, Thirty Days a Month — the Average Rule",
+  "type": "bullets",
+  "bullets": [
+   "Rule 32(1): average emoluments = mean of emoluments drawn during the last 10 months of service",
+   "Each month counts as 30 days — never 28/29/31",
+   "Rule 32(2): EOL (non-qualifying) or suspension period in the last 10 months — disregarded; earlier period pulled in to make 10 qualifying months",
+   "Rule 32(3): pay reduced in the last 10 months (minor penalty/other) — average over last 10 qualifying months instead",
+   "Rule 32(4): worked illustration in the rule itself — retirement on 16 July 2019",
+   "Rule 32(5): fraction of a month — split emoluments pro-rata on 30-day basis (14/30, 16/30)",
+   "Rule 32(6): where no 10 qualifying months exist — whole service averaged"
+  ],
+  "sources": ["Rule 32(1)-(6), G.S.R. 868(E)"],
+  "narration": "Rule thirty two is the parachute for the final ten months. Average emoluments equal the mean of the emoluments drawn in the last ten months of service — with every month artificially fixed at thirty days, so February and August weigh the same. If any part of those ten months was non-qualifying extraordinary leave, or suspension that never counted, that stretch is struck out and an equal length from before it is pulled in. If your pay dropped late — a penalty, a medical downgrade — the average is computed from the last ten qualifying months instead. And the rule carries its own worked example: retiring on the sixteenth of July two thousand nineteen, with sixteen days at one rate and fourteen at another, split pro rata on thirty. If you don't have ten qualifying months at all — probationary temporary engagement — your whole service is averaged."
+ },
+ {
+  "key": "e06_rule32_worked",
+  "kicker": "Rule 32 · Worked Example",
+  "title": "Worked Example — Retirement on 16 July 2019",
+  "type": "table",
+  "columns": ["Period", "Days", "Pay drawn", "Rule-32 weighting"],
+  "col_fracs": [0.26, 0.10, 0.24, 0.40],
+  "rows": [
+   ["16 Oct 2018 - 31 Oct 2018", "16/30", "Rs 60,000", "Counts — first month pro-rated"],
+   ["Nov 2018 - Jun 2019", "8 months x 30", "Rs 60,000", "Full months — unchanged"],
+   ["01 Jul 2019 - 15 Jul 2019", "15/30", "Rs 63,500 (pay revision from 01.07)", "New rate counts"],
+   ["16 Jul 2019 (retirement day)", "—", "—", "Day of retirement = completed working day (Rule 5(2))"],
+   ["Average emoluments", "=", "sum / 10", "~ Rs 60,000 x 8.9/10 + 63,500 x 1.1/10 (illustrative)"]
+  ],
+  "sources": ["Rule 32, illustration to sub-rule (5); Rule 5(2); Rule 44(2), G.S.R. 868(E)"],
+  "narration": "Let's walk the rule's own illustration. Retire on the sixteenth of July two thousand nineteen, ten months back lands on the sixteenth of October two thousand eighteen — that first partial month counts at sixteen thirtieths. Eight full months from November to June run at the old rate. The pay revision bites from first July, so the first fifteen days of July count at the new rate. The sixteenth of July itself counts as a completed working day under Rule five sub-rule two. The average distributes the fractions exactly — no day of yours disappears into a rounding decision. If your last ten months contained a suspension that never got regularised, strike those days out and pull in a like number from earlier months — the illustration shows the same arithmetic."
+ },
+ {
+  "key": "e07_emol_vs_avg",
+  "kicker": "Rule 31 vs Rule 32",
+  "title": "Which Number Wins — The Two-Formula Showdown",
+  "type": "compare",
+  "left": {
+   "title": "Emoluments · Rule 31",
+   "rows": [
+    "Snapshot on the day of retirement",
+    "FR 9(21)(a)(i) basic pay + NPA + stagnation",
+    "Higher when the last stretch was promotion-fed",
+    "Used for Rule 44 pension when it is the higher figure",
+    "DA on the date is added ONLY for gratuity (Rule 45)"
+   ]
+  },
+  "right": {
+   "title": "Average Emoluments · Rule 32",
+   "rows": [
+    "Sustained 10-month mean, 30-day months",
+    "Suspension/non-qualifying EOL disregarded & replaced",
+    "Higher when pay dropped late (penalty, downgrade)",
+    "Used for gratuity when last-10-months pay fell (Rule 45(6) proviso)",
+    "Explanation 1 to 50(2)(a): family pension uses the MORE of the two"
+   ]
+  },
+  "sources": ["Rules 31, 32, 44(2), 45(6), Explanation 1 to Rule 50(2)(a), G.S.R. 868(E)"],
+  "narration": "Two numbers, one decision per rule. Rule thirty one is a photograph of your pay packet on the day you retire — best when your career ended on an upswing. Rule thirty two is a moving average of the last ten months — best when the last ten months went wrong, because the suspension or the pay cut is struck out and replaced with earlier numbers. The pension formula in Rule forty four uses whichever figure the rules prescribe; for gratuity, when your pay fell in the final stretch, the average replaces the photograph; and for family pension, Explanation one to Rule fifty picks the higher of the two automatically. You don't elect between them — the rules route around the damage for you."
+ },
+ {
+  "key": "e08_gr_and_da",
+  "kicker": "Rule 45 · DA Linkage",
+  "title": "DA at Retirement — The Gratuity Side Door",
+  "type": "bullets",
+  "bullets": [
+   "DA in force on the date of retirement/death counts as emoluments for gratuity (Rule 45(6), 2nd proviso)",
+   "This is separate from compensation DA-DR treatment elsewhere",
+   "Gratuity ceiling: Rs 25 lakh from 01.01.2024 (O.M. 30.05.2024)",
+   "If last-10-months pay fell, average emoluments are used for gratuity (1st proviso to Rule 45(6))",
+   "Pension/family pension ceilings use basic emoluments — NOT DA-inflated"
+  ],
+  "sources": ["Rule 45(6), G.S.R. 868(E); O.M. 30.05.2024; Rule 44(2)-(3)"],
+  "narration": "One door the law leaves ajar deliberately: for gratuity, dearness allowance in force on your last day counts as emoluments — under the second proviso to Rule forty five sub-rule six. So your gratuity computation sees basic pay plus dearness relief in force that month, even though the pension formula never does. If your pay fell in the last ten months, the average takes the place of the photograph there as well, via the first proviso. And keep the gratuity ceiling in your pocket: twenty five lakh rupees from first January two thousand twenty four, which the Government raised with dearness-linked indexation in two thousand nineteen and again in twenty twenty four."
+ },
+ {
+  "key": "e09_rule31_death",
+  "kicker": "Rule 31(11) · Death Cases",
+  "title": "When Death Interrupts — Which Pay Computes the Pension",
+  "type": "bullets",
+  "bullets": [
+   "Government servant dies in harness — family pension computed on pay he/she would have drawn",
+   "Notional pay (court-fixed retrospectively) counts as if drawn",
+   "Rule 32(6): no 10 months? — whole service averaged, not just the deck months",
+   "Invalidated/compulsorily retired — same emolument snapshot, same rules",
+   "Rule 50 Explanation 1: family pension pay = max(emoluments, average emoluments)",
+   "Invalid pension (Rule 39) uses Rule 31/32 identically"
+  ],
+  "sources": ["Rule 31(10)-(11); Rule 32(6); Explanation 1 to Rule 50(2)(a); Rule 39, G.S.R. 868(E)"],
+  "narration": "Death in harness is not supposed to pay less because of a calendar accident. Family pension is computed on the pay the deceased would have drawn — the rules read the appointment letter, not the last salary bill, and the same notional-fixation principle in Rule thirty one sub-rules ten and eleven applies. Rule thirty two sub-rule six covers short service — if ten qualifying months don't exist, the whole of the service is averaged. The family-pension explanation in Rule fifty Explanation one then picks the higher of emoluments and average emoluments in every case. Invalid pension and compulsory retirement computations run the same machinery. No formula in this chapter is cruel on purpose — but all of them reward the file that is complete."
+ },
+ {
+  "key": "e10_handoff",
+  "kicker": "Handoff",
+  "title": "Chapter IV Done — Formula Fuel Is Ready",
+  "type": "bullets",
+  "bullets": [
+   "Emoluments = FR pay + NPA + stagnation — snapshot day (Rule 31)",
+   "Average = 30-day months, last 10, damaged months pulled out & replaced (Rule 32)",
+   "DA joins ONLY for gratuity — and the gratuity ceiling is Rs 25 lakh (01.01.2024)",
+   "Family pension uses the higher of the two automatically (Rule 50, Explanation 1)",
+   "Next — Chapter V: the pension classes themselves — Rules 33 to 43"
+  ],
+  "sources": ["Chapter IV, G.S.R. 868(E)"],
+  "narration": "Chapter four closes with the ledger balanced. Emoluments photograph the final day; average emoluments protect the final ten months; dearness allowance enters only through the gratuity door; and family pension automatically takes the higher of the two numbers without your asking. With fuel in the tank, the engine comes next. Chapter five is the showroom of pension classes — superannuation, retiring, absorption, invalid, compulsory retirement, compassionate allowance and the two voluntary retirement routes — Rules thirty three to forty three, and it is where most lives change their ending."
+ }
+]

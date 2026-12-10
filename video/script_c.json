@@ -71,7 +71,7 @@
   "type": "bullets",
   "bullets": [
    "(1) Induction training on/before 31.12.2003 followed by regular appointment — training counts if it was essential and stipend/salary was admissible (as per 1972 Rules)",
-   "(2) Initially appointed (on/before 31.12.2003) in a non-CCS(72) pensionable scheme or similar State/autonomous scheme → later appointed under these rules after 31.12.2003 — earlier service may count",
+   "(2) Initially appointed (on/before 31.12.2003) in a non-CCS(72) pensionable scheme or similar State/autonomous scheme to later appointed under these rules after 31.12.2003 — earlier service may count",
    "(3) Appointed after 31.12.2003 only if a special/general order extends coverage",
    "(4) Regularly appointed after 31.12.2003 but with temporary status on/before 31.12.2003 (Casual Labourers Scheme 1993) — subject to Rule 15",
    "(5) NPS-covered employee (post-2004), on death or invalidation: Invalid Pension (Rule 39) + Family Pension (Rule 50) if Rule 10 of NPS Implementation Rules option exercised, or default option applies",
@@ -89,11 +89,11 @@
   "type": "bullets",
   "bullets": [
    "Words defined in the Fundamental Rules, 1922 keep their FR meaning (Rule 3(2))",
-   "‘emoluments’ → Rule 31 (basic pay + NPA(medical officer) + stagnation increment etc.)",
-   "‘average emoluments’ → Rule 32 (best of last 10 months; month = 30 days)",
+   "‘emoluments’ to Rule 31 (basic pay + NPA(medical officer) + stagnation increment etc.)",
+   "‘average emoluments’ to Rule 32 (best of last 10 months; month = 30 days)",
    "‘pension’/‘family pension’ exclude Dearness Relief (DR is an add-on, Rule 52)",
    "‘Form’ / ‘Format’ — the appended forms and formats to these rules",
-   "‘Head of Department’ → Delegation of Financial Powers Rules, 1978; ‘Head of Office’ → Rule 14 DFPR 1978",
+   "‘Head of Department’ to Delegation of Financial Powers Rules, 1978; ‘Head of Office’ to Rule 14 DFPR 1978",
    "‘service’ — a department whose pay comes from Consolidated Fund or a Local Fund it administers",
    "‘minor’ — under 18 years; ‘Pension Disbursing Authority’ — Bank/Post Office/Treasury/Accounts Officer"
   ],
@@ -108,7 +108,7 @@
   "title": "Crossing Into These Rules — and the Six-Month Election",
   "type": "bullets",
   "bullets": [
-   "Rule 4(1): permanent transfer INTO a post to which these rules apply → from the transfer date, these rules govern",
+   "Rule 4(1): permanent transfer INTO a post to which these rules apply to from the transfer date, these rules govern",
    "Proviso: 6 months from the transfer order (or from return from leave, whichever later) to elect the pension rules you were under",
    "Rule 4(2): election must be in writing, communicated to the transferring authority",
    "Rule 4(3): once exercised, the option is final — no take-backs"
@@ -127,8 +127,8 @@
    "Rule 5(1): claim regulated by the rules in force when you retire / are discharged / resign / die",
    "Rule 5(2): retirement day (or death) = last completed working day (leave/suspension covers it if absent)",
    "Rule 6(1): no two pensions for the same service or post at the same time",
-   "Rule 6(2): superannuation/retiring/compulsory-retirement pensioner re-employed → no separate pension/gratuity for re-employment (except Rule 19/20 cases)",
-   "Proviso: proper-permission transfer from autonomous body/PSU into Govt service on/before 31.12.2003 → pension from both, gratuity capped at combined-service ceiling",
+   "Rule 6(2): superannuation/retiring/compulsory-retirement pensioner re-employed to no separate pension/gratuity for re-employment (except Rule 19/20 cases)",
+   "Proviso: proper-permission transfer from autonomous body/PSU into Govt service on/before 31.12.2003 to pension from both, gratuity capped at combined-service ceiling",
    "Explanation 2: the body/PSU pays its own pension — Government bears no liability"
   ],
   "sources": [
@@ -164,7 +164,7 @@
    "Event: departmental/judicial proceedings find grave misconduct or negligence in service (incl. re-employment)",
    "Notice to pensioner: action proposed + grounds + 15 days to represent (+15 more) — sub-rule (3)(a)",
    "Union Public Service Commission must be consulted before final orders — proviso to sub-rule (1)",
-   "Order: withhold/withdraw pension (full/part; permanent/period) and/or recover pecuniary loss — at ≤ 1/3 pension per month normally",
+   "Order: withhold/withdraw pension (full/part; permanent/period) and/or recover pecuniary loss — at <= 1/3 pension per month normally",
    "Floor protected: withheld part never reduces pension below Rule 44 minimum (Rs 9,000)",
    "Post-order: representation within 30 days; or President calls for records at any time; or review on new material"
   ],
@@ -179,11 +179,11 @@
   "title": "Pending Proceedings — Provisional Rules Apply",
   "type": "bullets",
   "bullets": [
-   "Rule 8(3): proceedings instituted or Rule 14 CCS(CCA) continued after retirement → provisional pension mandatory",
+   "Rule 8(3): proceedings instituted or Rule 14 CCS(CCA) continued after retirement to provisional pension mandatory",
    "Rule 8(4)(a): provisional pension = max pension admissible on qualifying service up to retirement (or pre-suspension date)",
    "Rule 8(4)(b): authorised from day following retirement till final orders after proceedings conclude",
    "Rule 8(4)(c): NO gratuity until proceedings conclude and final orders issue",
-   "Rule 8(4)(d): if no proceedings instituted by retirement / pending investigation only → pension + gratuity per Rule 63",
+   "Rule 8(4)(d): if no proceedings instituted by retirement / pending investigation only to pension + gratuity per Rule 63",
    "Rule 8(5): provisional pension adjusted against final benefits — but no recovery if final pension is lower",
    "Rule 8(2)(c)(i)-(iii): post-retirement proceedings need President's sanction (Format 2); 4-year time bar; MoC in Format 3"
   ],
@@ -198,7 +198,7 @@
   "title": "One Year After Retirement: The Gate You Must Open",
   "type": "flowchart",
   "nodes": [
-   "Retired from Group ‘A’ service → intends to accept commercial employment within 1 year of retirement",
+   "Retired from Group ‘A’ service to intends to accept commercial employment within 1 year of retirement",
    "Submit application in Form 1 before accepting; checklist in Form 2 maintained by office",
    "Government weighs factors (a)-(g): cadre history; sensitive info of last 3 years; conflict of interest; org's antecedents; integrity record; industry-standard pay; other relevant factors",
    "Decisions: grant (with conditions) / refuse (reasons recorded) — in writing",
@@ -235,9 +235,9 @@
   "title": "Accepting Employment Under a Foreign Government?",
   "type": "bullets",
   "bullets": [
-   "Group ‘A’ pensioner immediately before retirement → prior permission of Central Government mandatory",
+   "Group ‘A’ pensioner immediately before retirement to prior permission of Central Government mandatory",
    "No pension payable for the period of employment without permission (or longer if Government directs)",
-   "Leave preparatory to retirement + permitted foreign Government employment → no fresh permission needed",
+   "Leave preparatory to retirement + permitted foreign Government employment to no fresh permission needed",
    "Request considered under Transaction of Business Rules, 1961 + DoPT instructions",
    "Rule 12 (conditions of service) — service counts only where duties/pay are regulated by Government"
   ],

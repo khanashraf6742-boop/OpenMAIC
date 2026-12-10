@@ -34,7 +34,7 @@
   "bullets": [
    "Rule 11-12: service before/after commencement counts as provided",
    "Rule 13-14: probation counts; lien period normally excluded",
-   "Qualifying service below 10 years → no pension",
+   "Qualifying service below 10 years to no pension",
    "Rules 17-19: extraordinary leave and break in service — condonable, not always countable",
    "Rule 22: time of joining / rejoining after leave or transfer",
    "Verification of service conditions: Rule 26 (18 yrs) and Rule 27 (5 yrs left)",
@@ -92,7 +92,7 @@
   "title": "The NPS Option Nobody Reads — Invalid and Family Pension",
   "bullets": [
    "NPS-covered employees: Invalid Pension (Rule 39) and Family Pension (Rule 50) payable on death/invalidation",
-   "…if the NPS option (or default option) for benefits under these rules is on file",
+   "...if the NPS option (or default option) for benefits under these rules is on file",
    "Rule 2(5) expressly carries this coverage",
    "Ordinary Rule 2 date line otherwise excludes post-31.12.2003 NPS appointees",
    "Verify the operative option on file — do not assume release of benefits"
@@ -120,8 +120,8 @@
   "title": "Retirement Gratuity Slabs and the Rs 25 Lakh Cap",
   "bullets": [
    "Payable after 5 years qualifying service",
-   "¼ of emoluments per completed 6-monthly period",
-   "Maximum: 16½ × emoluments overall",
+   "1/4 of emoluments per completed 6-monthly period",
+   "Maximum: 161/2 x emoluments overall",
    "01.01.2024 onwards: Rs 25 lakh ceiling (was Rs 20 lakh)",
    "10+ years, maximum slab reached by ~33 years"
   ],
@@ -133,11 +133,11 @@
   "kicker": "Chapter VI · Rule 45(4)-(5)",
   "title": "Death Gratuity: the Slab Ladder",
   "bullets": [
-   "Below 1 year: 2 × emoluments",
-   "1-5 years: 6 × emoluments",
-   "5-11 years: 12 × emoluments",
-   "11-20 years: 20 × emoluments",
-   "20+ years: ½ month emoluments per completed 6-month period up to 33 ×",
+   "Below 1 year: 2 x emoluments",
+   "1-5 years: 6 x emoluments",
+   "5-11 years: 12 x emoluments",
+   "11-20 years: 20 x emoluments",
+   "20+ years: 1/2 month emoluments per completed 6-month period up to 33 x",
    "Same overall ceiling: Rs 25 lakh from 01.01.2024"
   ],
   "sources": ["Rule 45(4)-(5); O.M. 30.05.2024"],
@@ -149,7 +149,7 @@
   "title": "Residuary Gratuity: the Safety Net for Early Deaths",
   "bullets": [
    "Trigger: pensioner dies within 5 years of retirement",
-   "Top-up to 12 × emoluments if (gratuity/pension + retirement gratuity + commuted value) < 12×",
+   "Top-up to 12 x emoluments if (gratuity/pension + retirement gratuity + commuted value) < 12x",
    "Notice: family pension itself not counted — the sums received come from gratuity/pension lines",
    "Payable to family in the same way as death gratuity (Rule 47(1))",
    "Payable to family in the same priority order as gratuity",
@@ -166,7 +166,7 @@
    "Nomination in Form 3 — can be changed at any time with due acknowledgement",
    "No valid nomination: family shares per rule — spouse/parents/children equally (wife gets same share as child)",
    "If no family: residuary estate per rules, not the nominee",
-   "Reminder: ‘nomination ≠ inheritance’ — nominee holds in trust for legal heirs",
+   "Reminder: ‘nomination != inheritance’ — nominee holds in trust for legal heirs",
    "Common Nomination Form A: family pension nomination, separate from Form 6-A"
   ],
   "sources": ["Rule 46; Rule 47; O.M. 11.09.2024; Form 3; Form A"],
@@ -238,7 +238,7 @@
   "title": "Commutation: Forty Percent Up Front, Restoration in 15",
   "bullets": [
    "Up to 40% of pension can be commuted for a lump sum",
-   "Commuted value = 40% × pension × commutation factor (age-set table)",
+   "Commuted value = 40% x pension x commutation factor (age-set table)",
    "DR continues on the FULL pension, not the unreduced",
    "Restoration after 15 years from date of commutation",
    "Form 6-A substituted provisio: spouse-filed form blocks commutation till own application"
@@ -265,10 +265,10 @@
   "kicker": "Chapter X · Rule 57 & Form 6-A",
   "title": "Form 6-A: the Single Pension Application",
   "bullets": [
-   "G.S.R. 410(E), 16.07.2024: nine Forms/Formats merged → Form 6-A (Forms 3, 4, 6, 8, A; Formats 1, 9; FMA; Zero-Option)",
+   "G.S.R. 410(E), 16.07.2024: nine Forms/Formats merged to Form 6-A (Forms 3, 4, 6, 8, A; Formats 1, 9; FMA; Zero-Option)",
    "From 15.10.2024: live on Bhavishya / e-HRMS (O.M. dated 15.10.2024) — 120-day clause notwithstanding",
    "6 months prior to superannuation; non-super: immediately after approval",
-   "Super on e-HRMS → e-HRMS only; others → Bhavishya",
+   "Super on e-HRMS to e-HRMS only; others to Bhavishya",
    "Spouse/family-filed Form 6-A blocks commutation till own application",
    "No correction in service book after Form 6-A is signed without procedure"
   ],
@@ -280,9 +280,9 @@
   "kicker": "Chapter X · Rule 60-63",
   "title": "From Office to Accounts Officer to PPO and CPAO",
   "bullets": [
-   "Rule 60: HOO forwards case ≤4 months before retirement; within 2 months of receiving papers",
+   "Rule 60: HOO forwards case <=4 months before retirement; within 2 months of receiving papers",
    "Part-I Form 7 + Format 10 checklist within 4 months",
-   "Rule 63: Accounts Officer issues PPO ≥2 months before retirement",
+   "Rule 63: Accounts Officer issues PPO >=2 months before retirement",
    "Rule 63(4)(a): PPO + undertaking to CPAO within 2 months of receipt",
    "Rule 63(4)(b): CPAO issues Special Seal within 21 days",
    "Rule 63(5): fresh PPO after proceedings conclude — Form 7-A"
@@ -296,10 +296,10 @@
   "title": "When the Servant Dies: 15-Day Provisional Family Pension",
   "bullets": [
    "Rule 71: on intimation of death of serving GS — HOO initiates FP & death gratuity action",
-   "Rule 75(1): eligibility not disputed → provisional family pension within 15 days of claim",
+   "Rule 75(1): eligibility not disputed to provisional family pension within 15 days of claim",
    "Nominated/eligible recipients approached in Formats 11/12; claims in Form 9/10",
    "In-service death gratuity: Rule 45 slabs; family shares per Form 3 nomination",
-   "Death of pensioner: residuary gratuity under Rule 45(3) if 12× emoluments shortfall in 5 years",
+   "Death of pensioner: residuary gratuity under Rule 45(3) if 12x emoluments shortfall in 5 years",
    "O.M. 29.10.2026 reiterates the 15-day norm + paperwork for deceased GS cases"
   ],
   "sources": ["Rules 71-80; Rule 75(1); Rule 45(3); O.M. 29.10.2026 (death/disappearance of serving GS)"],
@@ -311,7 +311,7 @@
   "title": "If You Disagree: Finality, Review and Appeal",
   "bullets": [
    "Rule 66(2): once authorised after final assessment, no revision to your disadvantage — except clerical error",
-   "Clerical error found after 2 years → no adverse revision without DoPPW concurrence (O.M. 30.10.2025; reiterates O.M. 18.10.2024)",
+   "Clerical error found after 2 years to no adverse revision without DoPPW concurrence (O.M. 30.10.2025; reiterates O.M. 18.10.2024)",
    "Administrative Ministry decides what is a clerical error; excess recovery examined for waiver first",
    "Notice then 2 months to refund; failure may lead to instalment adjustments to pension",
    "Judicial review survives — a writ court can examine arbitrariness and violation of natural justice"
@@ -326,7 +326,7 @@
   "bullets": [
    "DR: 63% of basic pension (incl. additional pension) from 01.07.2026 — O.M. 04.11.2026 (No.42/02/2024-P&PW(D)/E-9475)",
    "Additional pension (Rule 44(6)) & additional family pension (Rule 50(3)): 20/30/40/50/100%",
-   "…payable from the 1st day of the calendar month in which it falls due (DoPPW O.M. 2025/38/10(03)/2025-P&PW(A))",
+   "...payable from the 1st day of the calendar month in which it falls due (DoPPW O.M. 2025/38/10(03)/2025-P&PW(A))",
    "DR applies on additional pension and additional family pension too",
    "8th CPC: ToR approved 28.10.2025; constituted 03.11.2025 (Justice Ranjana Prakash Desai); report within 18 months — ~May 2027"
   ],
@@ -338,10 +338,10 @@
   "kicker": "FAQ · Distinguish the lookalikes",
   "title": "Five Distinctions That Cost People Money",
   "bullets": [
-   "Rule 8 provisional pension ≠ final pension after proceedings conclude — gratuity frozen meanwhile",
+   "Rule 8 provisional pension != final pension after proceedings conclude — gratuity frozen meanwhile",
    "Form 6-A in place of Form 10 when no eligible family member & a gratuity nomination exists (Form 6-A proviso; G.S.R. 410(E) as applied)",
-   "Nomination Form 6-A/Form 3 ≠ Common Nomination Form A (used post-retirement or for changes — O.M. 11.09.2024)",
-   "‘Retirement’ gratuity ladder (¼ per 6-monthly period, 16½× cap) ≠ death gratuity slabs (2/6/12/20/33×)",
+   "Nomination Form 6-A/Form 3 != Common Nomination Form A (used post-retirement or for changes — O.M. 11.09.2024)",
+   "‘Retirement’ gratuity ladder (1/4 per 6-monthly period, 161/2x cap) != death gratuity slabs (2/6/12/20/33x)",
    "Missing person: FP from latest of leave/pay/police-report date — not from Form 10 filing date"
   ],
   "sources": ["Rule 8; Rule 50(8); Rule 51; G.S.R. 410(E) & O.M. 11.09.2024; Rules 45-47"],

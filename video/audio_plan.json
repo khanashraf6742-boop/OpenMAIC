@@ -333,5 +333,145 @@
   "key": "d18_handoff",
   "file": "audio/d18_handoff_p1.mp3",
   "text": "That closes the counting chapter. The three lessons to carry forward: service counts in completed six-monthly blocks; the thirty-first of December two thousand three is the boundary every later rule leans on; and the count you see at eighteen years and again at five-years-to-go is the count that survives to retirement — verification is final. With the years settled, we can now put money on the table. Chapter four defines emoluments in Rule thirty one and the ten-month average in Rule thirty two — the two numbers that the fifty percent formula, the gratuity ceiling and the family pension all multiply."
+ },
+ {
+  "key": "e01_chapter4_map",
+  "file": "audio/e01_chapter4_map_p1.mp3",
+  "text": "Chapter four is mercifully short and absolutely central. Rule thirty one defines emoluments — the pay you draw on your last working day. Rule thirty two defines average emoluments — your ten-month sustained pay, used when the last ten months fell or were irregular. Every formula in the rest of this film quotes one of these two numbers. The pension at Rule forty four is fifty percent of either figure. The family pension at Rule fifty picks the higher of the two. And the gratuity at Rule forty five adds the dearness allowance in force on your last day to whatever emoluments it finds. Learn these two rules and the arithmetic everywhere else becomes routine."
+ },
+ {
+  "key": "e02_rule31_core",
+  "file": "audio/e02_rule31_core_p1.mp3",
+  "text": "Rule thirty one core: emoluments equal your pay drawn under Fundamental Rule nine sub-rule twenty-one — basic pay in the matrix level, plus non-practising allowance if you're a medical officer, plus stagnation increment which the rule expressly counts. Special pay attached to your post is part of that pay. Everything called an allowance — dearness, house rent, transport, compensatory, honorarium — stays outside. The one meaningful mercy: dearness allowance in force on your last day counts as emoluments for gratuity, under the second proviso to Rule forty five sub-rule six. For the pension formula itself, only basic pay plus NPA plus stagnation."
+ },
+ {
+  "key": "e03_rule31_count_table",
+  "file": "audio/e03_rule31_count_table_p1.mp3",
+  "text": "The ledger, line by line. Pay drawn at retirement — counts. NPA for medical officers and stagnation increment — count. Leave with pay and extraordinary leave on medical grounds — count, and the rule says the pay you would have drawn counts, not the subsistence. Suspension followed by reinstatement — same principle through Rule thirty one sub-rule four, if the reinstatement order spares your pay. Officiating in a higher post — counts only with the appointing authority's adequacy certificate; without it, the officiating rate is ignored and the substantive rate stands. Notional pay fixed retrospectively by court orders or Government — counts at the notional figure as on retirement day. During PSU conversion deputation, the pay of the Central pasting is treated as emoluments. And the exclusions — deputation to State Government, foreign service pay, allowances, personal pay — stay out. When in doubt, the service book and the fixation order are the arbiters."
+ },
+ {
+  "key": "e04_rule31_sub_rules",
+  "file": "audio/e04_rule31_sub_rules_p1.mp3",
+  "text": "The gap rules exist so that a calendar artifact does not cost you money. Leave on medical — the pay you would have drawn. Suspension revoked or settled in your favour — again the pay as if you had been on duty. Officiating higher post — the appointing authority certifies adequacy or the substantive pay governs; an uncertified officiating rate is simply not in play. Deputation and foreign service — the FR pay you left behind stands for pension purposes. Conversion deputation into a PSU — the Central pasting keeps your pay alive for this formula. Notional retrospective fixation after a court order — rule thirty one sub-rules ten and eleven import the notional figure exactly as of retirement date. Every one of these is an affirmative bridge; without them the file computes your pension on a stub."
+ },
+ {
+  "key": "e05_rule32_average",
+  "file": "audio/e05_rule32_average_p1.mp3",
+  "text": "Rule thirty two is the parachute for the final ten months. Average emoluments equal the mean of the emoluments drawn in the last ten months of service — with every month artificially fixed at thirty days, so February and August weigh the same. If any part of those ten months was non-qualifying extraordinary leave, or suspension that never counted, that stretch is struck out and an equal length from before it is pulled in. If your pay dropped late — a penalty, a medical downgrade — the average is computed from the last ten qualifying months instead. And the rule carries its own worked example: retiring on the sixteenth of July two thousand nineteen, with sixteen days at one rate and fourteen at another, split pro rata on thirty. If you don't have ten qualifying months at all — probationary temporary engagement — your whole service is averaged."
+ },
+ {
+  "key": "e06_rule32_worked",
+  "file": "audio/e06_rule32_worked_p1.mp3",
+  "text": "Let's walk the rule's own illustration. Retire on the sixteenth of July two thousand nineteen, ten months back lands on the sixteenth of October two thousand eighteen — that first partial month counts at sixteen thirtieths. Eight full months from November to June run at the old rate. The pay revision bites from first July, so the first fifteen days of July count at the new rate. The sixteenth of July itself counts as a completed working day under Rule five sub-rule two. The average distributes the fractions exactly — no day of yours disappears into a rounding decision. If your last ten months contained a suspension that never got regularised, strike those days out and pull in a like number from earlier months — the illustration shows the same arithmetic."
+ },
+ {
+  "key": "e07_emol_vs_avg",
+  "file": "audio/e07_emol_vs_avg_p1.mp3",
+  "text": "Two numbers, one decision per rule. Rule thirty one is a photograph of your pay packet on the day you retire — best when your career ended on an upswing. Rule thirty two is a moving average of the last ten months — best when the last ten months went wrong, because the suspension or the pay cut is struck out and replaced with earlier numbers. The pension formula in Rule forty four uses whichever figure the rules prescribe; for gratuity, when your pay fell in the final stretch, the average replaces the photograph; and for family pension, Explanation one to Rule fifty picks the higher of the two automatically. You don't elect between them — the rules route around the damage for you."
+ },
+ {
+  "key": "e08_gr_and_da",
+  "file": "audio/e08_gr_and_da_p1.mp3",
+  "text": "One door the law leaves ajar deliberately: for gratuity, dearness allowance in force on your last day counts as emoluments — under the second proviso to Rule forty five sub-rule six. So your gratuity computation sees basic pay plus dearness relief in force that month, even though the pension formula never does. If your pay fell in the last ten months, the average takes the place of the photograph there as well, via the first proviso. And keep the gratuity ceiling in your pocket: twenty five lakh rupees from first January two thousand twenty four, which the Government raised with dearness-linked indexation in two thousand nineteen and again in twenty twenty four."
+ },
+ {
+  "key": "e09_rule31_death",
+  "file": "audio/e09_rule31_death_p1.mp3",
+  "text": "Death in harness is not supposed to pay less because of a calendar accident. Family pension is computed on the pay the deceased would have drawn — the rules read the appointment letter, not the last salary bill, and the same notional-fixation principle in Rule thirty one sub-rules ten and eleven applies. Rule thirty two sub-rule six covers short service — if ten qualifying months don't exist, the whole of the service is averaged. The family-pension explanation in Rule fifty Explanation one then picks the higher of emoluments and average emoluments in every case. Invalid pension and compulsory retirement computations run the same machinery. No formula in this chapter is cruel on purpose — but all of them reward the file that is complete."
+ },
+ {
+  "key": "e10_handoff",
+  "file": "audio/e10_handoff_p1.mp3",
+  "text": "Chapter four closes with the ledger balanced. Emoluments photograph the final day; average emoluments protect the final ten months; dearness allowance enters only through the gratuity door; and family pension automatically takes the higher of the two numbers without your asking. With fuel in the tank, the engine comes next. Chapter five is the showroom of pension classes — superannuation, retiring, absorption, invalid, compulsory retirement, compassionate allowance and the two voluntary retirement routes — Rules thirty three to forty three, and it is where most lives change their ending."
+ },
+ {
+  "key": "f01_chapter5_map",
+  "file": "audio/f01_chapter5_map_p1.mp3",
+  "text": "Chapter five is the showroom — eleven ways a career ends in pension, each with its own paperwork, its own trigger, and its own calculation quirks. Superannuation is the quiet one — the calendar retires you. Retiring pension covers your own early exit and the Government's surplus-staff route. Rules thirty five through thirty eight are the four absorption and conversion corridors — the routes that move you from Government to State service, to a company, to a PSU, to an autonomous body, and they are where more pension disputes are born than anywhere else in the book. Rules thirty nine and forty are the medical and penalty routes. Rule forty one is the dismissed servant's thin cushion. And Rules forty two and forty three are the dignity exits — thirty years and twenty years. Walk in rule by rule."
+ },
+ {
+  "key": "f02_rule33_super",
+  "file": "audio/f02_rule33_super_p1.mp3",
+  "text": "Rule thirty three is the retirement nobody argues about. The calendar, not the file, ends your service — you reach the age fixed for your post and the pension becomes payable the very next day. Sixty is the default, sixty five for medical faculty posts under the relevant fundamental rule, and teaching cadres carry their own ages. No application creates the entitlement — the paperwork only organises payment. What you do verify: the exact age recorded against your post in your service book, and the class of your pension. Superannuation and retiring pension share a formula but not a name, and the name matters when someone asks whether your benefits can be recovered on a later finding of misconduct."
+ },
+ {
+  "key": "f03_rule34_retiring",
+  "file": "audio/f03_rule34_retiring_p1.mp3",
+  "text": "Rule thirty four collects the voluntary and the ordered exits. Sub-rule one clause a — your own volition before the normal age; clause b — the Voluntary Retirement Scheme for Surplus Staff, the nineteenth February two thousand two office memorandum scheme; clause c — the Government retiring you in the public interest, which is Rule forty two's thirty-year game wearing a different label. Sub-rule two sweetens the surplus-staff deal: opt for the scheme and take your ex-gratia alongside the retirement gratuity. The maths — fifty percent of emoluments or average, whichever the rules prescribe — is identical to superannuation. The difference between clauses is who writes the trigger, and whether a file has to say yes."
+ },
+ {
+  "key": "f04_rule35_state_absorption",
+  "file": "audio/f04_rule35_state_absorption_p1.mp3",
+  "text": "Rule thirty five is the deputation-to-State settlement rule. You go on deputation to a State, you stay, and the Central Government needs to know what you are — the answer is in your option. Absorption means you are deemed to retire from Central service on the day you actually join the State, or, if you were on deputation with an unqualified resignation in hand, on the day that resignation is accepted — with Rule thirty five handling leave-and-extraordinary-leave gaps in between. Format five is the relieving order and the service book carries it. Then the election: option a — take your pension and gratuity under Central rules right now; option b — bank the whole combined career with the State, and the State pays the eventual pension while the Centre contributes nothing further. Option b is usually rational if the State scale is kinder at the end."
+ },
+ {
+  "key": "f05_rule35_option_compare",
+  "file": "audio/f05_rule35_option_compare_p1.mp3",
+  "text": "Lay the two options flat. Option a: the Centre cuts the cheque now — pension based on your Central service up to absorption, gratuity likewise, and your book with the Centre is closed. Your later State service runs into the State's pension or NPS stream. Option b: you defer payment; the Centre discharges its liability at absorption; your Central service travels to the State and the State computes everything at your eventual retirement on combined service under its own rules and dearness relief regime. Decide before you sign the joining report; the rules permit the option only once, and the office will not chase you for it afterwards."
+ },
+ {
+  "key": "f06_rule36_psu_body",
+  "file": "audio/f06_rule36_psu_body_p1.mp3",
+  "text": "Rule thirty six is Rule thirty five's bigger sibling — absorption into a company, a PSU, or an autonomous or statutory body. Same deemed-retirement doctrine, same Format five, same election. Option a again pays you now. Option b routes you into the body's pension scheme, and the Centre settles its share by paying a capitalised lump sum into the body's fund — computed under the Commutation of Pension Rules nineteen eighty one, so the body's actuary and the Government's table agree on the transfer value. The practical sequence: the option letter first, the joining report second, the service book endorsed third. Reverse that order and you will spend months arguing about which side counts your service."
+ },
+ {
+  "key": "f07_absorption_ladder",
+  "file": "audio/f07_absorption_ladder_p1.mp3",
+  "text": "The four corridors in one frame. Thirty five — State Government, pension from the State at your end. Thirty six — company or body you joined one-to-one, pension from the employer, capitalised lump sum from the Centre into the fund. Thirty seven — your entire department becomes a PSU — think BSNL, MTNL, airline ground handling — and you are converted with it en masse; pension shifts into the PSU's pension fund trust, formed under the rule's model, with a board on which Department of Expenditure, Department of Pension, Ministry of Labour and the PSU itself sit. Thirty eight is the same design for autonomous bodies — Prasar Bharati being the named statutory child. Every route has the same fork — benefits now, or combined service with the successor paying — and every route rewards the officer who reads his option papers before signing them."
+ },
+ {
+  "key": "f08_rule37_conversion",
+  "file": "audio/f08_rule37_conversion_p1.mp3",
+  "text": "Rule thirty seven is thirty-one clauses of survival engineering, included for one reason: if your department is converted into a PSU, this rule is your whole future. On conversion day you are deemed deputationised to the successor — no deputation allowance — for up to five years, with three months to opt plus three more under grace. Opt a — you keep Central pasting and retire later on combined formula. Opt b — you are absorbed permanently, posts vanish in the parent department, and within two years, if surplus reversion is approved, you may come back if a suitable post exists. Staying silent is not an option — silence means deemed absorbed. Pay of the Central pasting computes your emoluments. Dearness relief follows Industrial da rates, not the Central rates — the single biggest financial difference on the form. Ten combined years and you may voluntarily retire. The pension fund trust model means the Centre pays one lump sum and walks; and if the Government later disinvests below fifty-one percent, the rule builds in safeguards, including the right to voluntary retirement. And BSNL and MTNL sit under their own sub-rules — twenty six to twenty eight — with separate orders."
+ },
+ {
+  "key": "f09_rule37_flow",
+  "file": "audio/f09_rule37_flow_p1.mp3",
+  "text": "Put the conversion on a wall timeline. Stage one — the conversion notification, an appointed day. Stage two — overnight, your department's servants are deemed deputed to the successor, unpaid for that deputation. Stage three — the option window, three months plus the grace. Stage four — the election papers land in your controlling officer's file. Stage five — miss the window and the rule deems you absorbed with no second chance, barring the two-year reversion corridor. Stage six — the pension fund trust is born and the Government pays its lump-sum and is released. Stage seven — after absorption, dearness relief follows industrial da, and ten combined years unlock voluntary retirement. Pin this flowchart beside your option letter."
+ },
+ {
+  "key": "f10_rule38_autonomous",
+  "file": "audio/f10_rule38_autonomous_p1.mp3",
+  "text": "Rule thirty eight is the same machine rerouted. A department becomes an autonomous body — the example everyone uses is Prasar Bharati's birth in nineteen ninety seven — and the officers in it are, again, deemed deputed from day one, again without deputation allowance, again subject to the same five-year ceiling and option window and deemed-absorption trap and two-year reversion corridor and identical pension discharge design. One clause matters disproportionately: sub-rule twenty nine — the Prasar Bharati carve-out — carves out the Indian Information Service, Central Secretariat Service and similarly situated cadres whose work moves to the body but who do not convert with it; they keep Central status and return to Government. If your cadre is named anywhere in a conversion scheme, the carve-outs are where you live — read them before the option window opens, not after."
+ },
+ {
+  "key": "f11_rule39_invalid_a",
+  "file": "audio/f11_rule39_invalid_a_p1.mp3",
+  "text": "Rule thirty nine is the invalid-pension rule, and its first door is not in these rules at all — it is section twenty of the Rights of Persons with Disabilities Act two thousand sixteen: a disability certificate under the R P w D Rules two thousand seventeen can carry you straight to invalidation, whether or not you have ten years' service. Door two is the classical route — application to the Head of Department, followed by a mandatory medical examination within thirty days; a Medical Board sits for gazetted officers or anyone earning above fifty four thousand a month at matrix pay level, everyone else goes to the Civil Surgeon or the District Medical Officer. Format six is the certificate that says bodily or mental infirmity incapacitates you from service. The order sanctioning pension must issue within forty five days. And the sub-ten-year rule everyone gets wrong — a person declared medically fit before appointment who becomes incapacitated after joining qualifies too, if the other conditions are met. Alternatively, if you are fit for a lower post, the offer of lower-post employment comes first."
+ },
+ {
+  "key": "f12_rule39_flow",
+  "file": "audio/f12_rule39_flow_p1.mp3",
+  "text": "Walk the tree slowly, because the fork is final. Incapacity certified under the RPwD door or by Format six under the classical door — both end in the same place: a sanction order within forty five days and pension from the date relief is granted. Two checks at the bottom of the tree: if you can perform a lower post, the Government may — not must — offer that instead of pension; and if your qualifying service is under ten years, the pension is still payable if you were certified fit at appointment, but otherwise Rule forty four drops you to the service gratuity computation. Keep the medical paperwork identical to what the appointing authority saw before you joined — mismatches are the commonest reason Rule thirty nine files bounce."
+ },
+ {
+  "key": "f13_rule40_compulsory",
+  "file": "audio/f13_rule40_compulsory_p1.mp3",
+  "text": "Rule forty is the penalty route with arithmetic. Compulsory retirement as a penalty — the eleventh charge-sheet flavour of the CCS Conduct and Appeal Rules — does not zero the pension. The default is two-thirds of the superannuation pension you would have earned. The authority inflicting the penalty may sanction more — up to the full amount — but crossing the two-thirds line rides on Union Public Service Commission consultation, always. If the pension order does not arrive with the penalty order, two-thirds runs provisionally and the excess, if any, follows later; the final figure must be decided within three months of the penalty. The nine-thousand-rupee floor from Rule forty four binds here too, and the gratuity is scaled proportionately within the same twenty-five lakh ceiling."
+ },
+ {
+  "key": "f14_rule41_compassionate",
+  "file": "audio/f14_rule41_compassionate_p1.mp3",
+  "text": "Rule forty one is the law admitting its own severity. Dismissal and removal forfeit your past service wholesale — every six-month block, every rupee. Rule forty one reopens the door a crack for the genuinely deserving: up to two-thirds of the superannuation pension you would have drawn, granted as a compassionate allowance — not of right, but in recorded discretion, with the file noting why you deserve it — misconduct driven by medical emergency, family catastrophe, decades of spotless service before the one failure. The order must come within three months of dismissal or removal — six in old cases already pending at commencement. The nine-thousand floor applies here as well. The family half of this story belongs to Rule fifty — keep those two rules in separate files in your head, because families, not dismissed servants, are the intended beneficiaries of the compassionate scheme in hard cases."
+ },
+ {
+  "key": "f15_rule42_30yr",
+  "file": "audio/f15_rule42_30yr_p1.mp3",
+  "text": "Rule forty two is the thirty-year valve. After thirty years of qualifying service, the file may retire you in the public interest — or you may retire yourself with full formula intact. Three months' notice, or pay in lieu for the unexpired notice period, and the procedure walks the Department of Personnel and Training's instructions issued for Fundamental Rule fifty six cases — the same machinery used for premature retirement, with the same safeguards including a reasoned order and review. The pension flows from the date you demit office. If you hit thirty years five years past your fifty-fourth birthday, this rule, not Rule forty three, is usually the better door — better arithmetic, same silence."
+ },
+ {
+  "key": "f16_rule43_vr",
+  "file": "audio/f16_rule43_vr_p1.mp3",
+  "text": "Rule forty three is the twenty-year door, and it has locks, springs and a silent latch. You may retire any time after twenty years of qualifying service by giving three months' written notice. The administration must certify the twenty years within fifteen days — or you retire anyway. The appointing authority must verify the count before accepting, and note well — the six-month rounding in Rule forty four sub-rule seven is not allowed for this verification; twenty means twenty. Officers on foreign postings under I T E C and similar schemes cannot voluntarily retire — they must be back home at least a year. Silence equals acceptance at the expiry of the three months — acceptance not communicated by that date retires you automatically. Unless you are suspended or charged with grave misconduct — then acceptance is barred, and only the President may override. Commutation is barred in the first three months from notice. Withdrawal of notice requires approval at least fifteen days before the date. And the exit is shut to SVRS and absorption cohorts — those ride their own rules. Disability cases interlock here via the Rights of Persons with Disabilities Advisory."
+ },
+ {
+  "key": "f17_rule43_flow",
+  "file": "audio/f17_rule43_flow_p1.mp3",
+  "text": "The runway in six steps. Day zero — your written notice lands. Within fifteen days the administration certifies the twenty years or tells you why not. In parallel, the withholding check fires — suspension, pending charges, cognizance by a court for grave misconduct — and acceptance is barred unless the President overrules. Verification follows, strictly at twenty completed years on the calendar, no rounding. By day ninety either a signed acceptance emerges, or the calendar itself accepts on your behalf. From that date, three months of notice become your notice period — commutation is locked for its first ninety days, withdrawal needs approval at least fifteen days ahead, and your pension starts from the date you walk out."
+ },
+ {
+  "key": "f18_handoff",
+  "file": "audio/f18_handoff_p1.mp3",
+  "text": "Eleven doors, one corridor behind them all. Whichever way a career ends, Chapter five funnels every pension class into the same computation in Chapters six and seven — the fifty percent formula, the service gratuity for the under-ten-year brigade, retirement gratuity, death gratuity, the residuary gratuity, and the ceilings. Decide your option in the absorption corridors before you sign the joining papers, not after; remember that the RPwD Act is your friend in the invalid corridor; and before you file the voluntary retirement notice, verify your twenty years against Rule forty four sub-rule seven — because this time the rounding does not work for you. Next, the formula itself."
  }
 ]
