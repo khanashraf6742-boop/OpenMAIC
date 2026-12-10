@@ -1,0 +1,6 @@
+# Generated media — regenerate via make_audio_plan.py + TTS + render_slides.py + assemble.py
+audio/
+frames/
+tmp/
+*.mp4
+check_rebuild*.jpg

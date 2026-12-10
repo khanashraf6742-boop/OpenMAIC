@@ -1,0 +1,172 @@
+[
+ {
+  "key": "01_rebuild_title",
+  "file": "audio/01_rebuild_title_p1.mp3",
+  "text": "Welcome. This is a whiteboard explainer of the Central Civil Services Pension Rules, 2021: what they cover, how qualifying service is measured, how pension and gratuity are calculated, who gets family pension, and the deadlines that keep retirement moving. The official text and the later DoPPW orders are the authority. This recording is educational, not a case specific legal opinion. Keep that in mind throughout."
+ },
+ {
+  "key": "02_bigpicture",
+  "file": "audio/02_bigpicture_p1.mp3",
+  "text": "The rules are not just a pension table. They start with coverage, then define what counts as qualifying service, how pay is measured, how long your family benefits run, and the exact forms and timelines officers must follow. If you joined under the newer National Pension System or the Unified Pension Scheme, parts will look different; this explainer is for the defined benefit framework of the CCS Pension Rules."
+ },
+ {
+  "key": "03_chapter_map",
+  "file": "audio/03_chapter_map_p1.mp3",
+  "text": "Think of the rules as a factory line. Chapter one says whether you are in the factory. Chapter two asks whether proceedings or post retirement conduct can touch your pension. Chapter three measures qualifying service. Chapter four prices that service. Chapters five to seven create pension and gratuity. Chapter eight and nine are for family pension and dearness relief. The remaining chapters run the machinery: lists, verification, Form six A, forwarding to the Accounts Officer, PPO, death claims and appeals."
+ },
+ {
+  "key": "04_eligibility",
+  "file": "audio/04_eligibility_p1.mp3",
+  "text": "The date line is the thirtieth first of December two thousand three. If you were appointed substantively before that, you are usually in. The exclusions matter: Railways, All India Services and persons in contributory schemes are handled elsewhere. The Explanation also brings back people with qualifying pre two thousand four training, transfers between schemes, casual labour regularised after being in service earlier, temporary appointees who retired before substantive confirmation, and NPS employees who exercised the option for invalid and family pension."
+ },
+ {
+  "key": "05_qualifying_service",
+  "file": "audio/05_qualifying_service_p1.mp3",
+  "text": "Your file can say thirty years of employment, but the rules count what the rules call qualifying service. Leave with salary can count. Suspension is tricky: it counts only if you are exonerated or receive only a minor penalty and the suspension is held wholly unjustified. Resignation is even trickier. If you are reinstated after dismissal or removal, your past service can count, but the gap and suspension do not count unless the reinstating authority expressly regularises them as duty or leave — the Department repeated this in its twenty sixth October two thousand twenty six order."
+ },
+ {
+  "key": "06_pension_formula",
+  "file": "audio/06_pension_formula_p1.mp3",
+  "text": "The headline formula is fifty percent of pay. Not last pay blindly: the rules choose the better of last drawn emoluments and the average over the ten month period, capped between nine thousand and one lakh twenty five thousand rupees a month. If you die during a penalty that only reduces pay temporarily, the fiction of the pay behind the penalty applies only if the pay would have been regained when the penalty expired. After eighty, an additional pension is added to both pension and the compassionate allowance, if any."
+ },
+ {
+  "key": "07_gratuity",
+  "file": "audio/07_gratuity_p1.mp3",
+  "text": "Retirement gratuity is a lump sum once you have five years of qualifying service: one quarter of emoluments for every completed six monthly period, up to sixteen and a half times pay — and as of January two thousand twenty four, capped at twenty five lakh rupees, not the older twenty lakh. Death gratuity has its own slab ladder, and the residuary benefit catches cases where an early retire dies within five years and the family has received much less than twelve times emoluments in total."
+ },
+ {
+  "key": "08_family_pension",
+  "file": "audio/08_family_pension_p1.mp3",
+  "text": "Family pension is not a casual monthly transfer. The ordinary rate is thirty percent of pay, the enhanced rate is fifty percent. If a serving employee dies, the enhanced rate runs for ten years; if a pensioner dies, it runs for seven years or till the age that would have been sixty seven had he lived, whichever is earlier. That age is fixed — it does not drift upward because your superannuation age was sixty five. If there is more than one wife, they share equally, and if one wife dies or is ineligible, her share passes to her child or children — it does not lapse. Dearness relief sits on top at the current sixty three percent."
+ },
+ {
+  "key": "09_procedure",
+  "file": "audio/09_procedure_p1.mp3",
+  "text": "The process is not a suggestion. One year before superannuation, the office starts verification. Six months before, you file Form six A. Four months before, the case goes to the Accounts Officer. Two months before, the pension payment order is issued. For a serving employee who dies, the family pension claim reaches the Head of Office and, once eligibility is satisfied, provisional family pension is drawn within fifteen days. If the department drags its feet for administrative reasons, interest can follow."
+ },
+ {
+  "key": "10_faq_closing",
+  "file": "audio/10_faq_closing_p1.mp3",
+  "text": "The fast answers: if you joined after the first of January two thousand four, you are usually not under these rules, subject to the Explanation. Under ten years, there is no pension, but a service gratuity can be due. A pensioner may commute up to forty percent for a lump sum; restoration comes after fifteen years, and dearness relief continues on the unreduced basic pension. For a missing servant, the family pension clock anchors to the police report. And when the time comes, the three receipts that save pension lives are your verified service book, Form six A acknowledgement and the No Demand Certificate."
+ },
+ {
+  "key": "11_ch1_definition",
+  "file": "audio/11_ch1_definition_p1.mp3",
+  "text": "Chapter one looks thin, but it sets the vocabulary every later rule uses. Rule two is the gate: appointed on or before thirty-one December two thousand three, subject to exclusions and the explanations for NPS-option, invalidation, family pension, training service and casual labour regularised later. The definitions of family, emoluments and qualifying service are not decoration — the family definition decides who can draw family pension, and the emoluments definition decides everything downstream."
+ },
+ {
+  "key": "12_ch2_conduct",
+  "file": "audio/12_ch2_conduct_p1.mp3",
+  "text": "The tempting myth is that pension is a vested right nothing can touch. Not so. For grave misconduct, a pecuniary loss, or a conviction, pension and gratuity can be withheld or reduced — but only after following procedure, giving the retiree a hearing, and recording reasons. Rule eight is the painful one: if proceedings are pending at retirement, you get provisional pension only, and gratuity stays frozen until the case ends. And once your pension is authorised after final assessment, Rule sixty-six sub rule two says it shall not be revised to your disadvantage — not even for a clerical error found more than two years later, unless DoPPW concurs, as reiterated in the thirtieth October two thousand twenty five office memorandum."
+ },
+ {
+  "key": "13_ch3_counting",
+  "file": "audio/13_ch3_counting_p1.mp3",
+  "text": "Counting service is rarely about counting years on a calendar. Probation normally counts. Extraordinary leave and interrupted service need specific provision, gap condonation, or a deemed regularisation. Suspension can count only if you are wholly exonerated or given an only minor penalty with suspension held wholly unjustified. Authorised foreign service and deputation to specified institutions can also count. Do not wait until six months before retirement — the service verification certificate under Rule twenty six should be settled around eighteen years of service, and Rule thirty makes the verified count effectively final."
+ },
+ {
+  "key": "14_suspension_resign",
+  "file": "audio/14_suspension_resign_p1.mp3",
+  "text": "Two forfeiture traps. First, resignation: if you resign, your past service ordinarily dies with the resignation. Second, dismissal or removal: past service is forfeited, but if you are reinstated and the reinstating order is silent, the gap and suspension periods are not duty or leave — the Department of Personnel repeated that on twenty sixth October two thousand twenty six. Plain words: always ask the reinstating authority to expressly regularise those periods in writing."
+ },
+ {
+  "key": "15_ch4_emoluments",
+  "file": "audio/15_ch4_emoluments_p1.mp3",
+  "text": "Emoluments are narrower than what hits your bank. Basic pay plus the non-practising allowance for the medical stream — that is it. Grade pay, DA, HRA and ad hoc allowances do not count. Average emoluments mean the average of the last ten months before retirement, and if your basic pay rose in that window the rules let the formula pick the higher of last emoluments and the ten-month average. Remember the penalty fiction: if a pay-reduction penalty runs at retirement and would have expired naturally, the rules read the pay before the penalty into the pension formula — but only if you would have regained it."
+ },
+ {
+  "key": "16_ch5_superannuation",
+  "file": "audio/16_ch5_superannuation_p1.mp3",
+  "text": "Chapter five answers the when. Superannuation is mechanical: the service rule sets the age. Voluntary retirement after twenty years balances the employee’s option against the Government’s notice rule. Invalidation is different — it recognises that permanent disability from dutiful service is not an exit to be punished, and the rates are favourable. Absorption in a statutory body or PSU generally means your pension liability transfers to the new employer; the porting paperwork and pension papers live there now, not in your parent cadre."
+ },
+ {
+  "key": "17_invalid_family_election",
+  "file": "audio/17_invalid_family_election_p1.mp3",
+  "text": "Here is the part most NPS appointees never read. Rule two, sub-rule five, does not give NPS employees the general pension benefit. But it does carry two: where a Government servant appointed after the first of January two thousand four is invalidated out of service, or dies in service, the benefits of Invalid Pension under Rule thirty nine and Family Pension under Rule fifty are payable to them or their family — if the Government servant had exercised the option under Rule ten of the CCS Implementation of National Pension System Rules, twenty twenty one, or if the default option is for benefits under these rules. That option on file is everything. Silence of the record usually means default — verify it before you assume."
+ },
+ {
+  "key": "18_pension_types",
+  "file": "audio/18_pension_types_p1.mp3",
+  "text": "Not every retirement ends in ordinary superannuation. A voluntary retirement five years early changes emoluments, commutation terms and sometimes gratuity eligibility. Death or disablement in the course of duty can open the Extraordinary Pension door — specified percentages of pay, separate from the fifty percent formula. A compassionate allowance exists for exceptional hardship where dismissal would otherwise leave the family destitute, but it is a discretionary, case-by-case grant — cite the hardship, not a right."
+ },
+ {
+  "key": "19_gratuity_formula",
+  "file": "audio/19_gratuity_formula_p1.mp3",
+  "text": "Retirement gratuity asks two questions: how many completed six-month slabs do you have, and how much pay. Each slab gives you a quarter of emoluments, capped at sixteen and a half times pay. From January first two thousand twenty four, the rupee ceiling moved to twenty five lakh. If your emoluments crossed forty-five thousand around the cap, you were hitting it anyway; below that, the cap may or may not bind. Do the multiplication on the emoluments actually admissible at retirement — not the CTC, not the notional pay."
+ },
+ {
+  "key": "20_death_gratuity",
+  "file": "audio/20_death_gratuity_p1.mp3",
+  "text": "If death comes early, gratuity is not nil. Under one year: two times emoluments. Between one and five: six times. Five to eleven: twelve times. Eleven to twenty: twenty times. Beyond twenty years you get half a month per completed six-month period, capped at thirty-three times. The same twenty five lakh cap applies. The slab is chosen by the length of service held at the date of death — partial slabs are completed ones only."
+ },
+ {
+  "key": "21_residuary_gratuity",
+  "file": "audio/21_residuary_gratuity_p1.mp3",
+  "text": "Residuary gratuity protects the family of someone who retires and dies soon after. If, within five years of retirement, the sums the servant actually received — gratuity, pension, plus the retirement gratuity admissible and the commuted value of any part of the pension — add up to less than twelve times emoluments, the Government grants the shortfall as a residuary gratuity to the family, paid in the same manner as death gratuity. It is a formula, not a favour. If you suspect this applies, the dependants should make the claim with the retirement order, the PPO and proof of amounts received."
+ },
+ {
+  "key": "22_family_priority",
+  "file": "audio/22_family_priority_p1.mp3",
+  "text": "Form three nomination is the gratuity parking ticket. It can be freshed any time. Without it, the gratuity does not evaporate — the rules split it among the family, spouse taking an equal share with each child, mother and father counting equally with children too in the residual class. Do not confuse the gratuity nomination in Form three with the family pension nomination, the common Nomination Form A, which is now optional with Form six A but still required for subsequent changes. And nomination is not ownership — the nominee receives, but tradition and succession law decide what happens next."
+ },
+ {
+  "key": "23_family_basics",
+  "file": "audio/23_family_basics_p1.mp3",
+  "text": "Family pension is not a single fixed amount. There is an ordinary rate, thirty percent of pay, subject to nine thousand minimum and seventy-five thousand maximum. The enhanced rate is fifty percent — minimum nine thousand, maximum one lakh twenty-five thousand. Death in service gets enhanced for ten years. Where a pensioner dies, it is seven years or until the notional age of sixty-seven, whichever is earlier — and that sixty-seven is fixed, it does not rise with a higher superannuation age, as the Department reiterated on twenty-ninth October two thousand twenty six. If death is after retirement, enhanced family pension cannot exceed the pension authorised on retirement. And DR applies on the full family pension at sixty-three percent from July first two thousand twenty six."
+ },
+ {
+  "key": "24_family_priority_order",
+  "file": "audio/24_family_priority_order_p1.mp3",
+  "text": "The payment order runs spouse first, then children, then dependent parents, then disabled siblings. But two widows are not a zero-sum fight: Rule fifty sub-rule eight says more than one wife share family pension equally, and if one wife dies or becomes ineligible, her share passes to her child or children. A child born from a deceased or divorced wife takes that mother's notional share — not as a special claim, but by the same arithmetic. Twin children draw in equal shares, and each loses eligibility on the same triggers as any child: twenty-five years, marriage, or earning a livelihood."
+ },
+ {
+  "key": "25_enhanced_family_pension",
+  "file": "audio/25_enhanced_family_pension_p1.mp3",
+  "text": "If a servant dies in service, the family gets enhanced family pension — fifty percent of pay, capped at one lakh twenty five thousand — for ten years from the day after death. If a pensioner dies, it runs seven years or until the sixtieth seventh year of the pensioner's actual or notional age, whichever is earlier — and sixty seven is fixed; it will not rise with a higher retirement age. The enhanced amount also cannot exceed the pension authorised on retirement, and commuting part of the pension does not cut it — even if death comes within fifteen years of the commutation. If death falls during a pay-reduction penalty that would have expired with restoration, the family pension is worked out on the notional pay. Dearness relief rides on top as usual."
+ },
+ {
+  "key": "26_missing_person",
+  "file": "audio/26_missing_person_p1.mp3",
+  "text": "For a missing servant, the family pension pipeline begins with the police, not the pay office. Rule fifty-one pays family pension — including enhanced — from the latest of three dates: the end of sanctioned leave, the date pay and allowances were last paid, or the date the police report was lodged. But actual payment is barred for six months from the report — Rule fifty-one sub-rule eight clause a. The claim goes in Form ten with a police copy report, a later untraced report, a Format eight indemnity bond and a Format nine bank undertaking. The retirement gratuity is payable as per normal rules; the difference to death gratuity waits for seven years or proof of death, and must then be paid within three months. Cases under fraud or embezzlement investigation are excluded."
+ },
+ {
+  "key": "27_commutation",
+  "file": "audio/27_commutation_p1.mp3",
+  "text": "You may commute up to forty percent of your pension today for a lump sum. The factor table pegs your age — younger means more years of pension surrendered per rupee. Dearness relief keeps flowing on the unreduced basic pension, so commutation does not erode your DR. Restoration comes after fifteen years from the date the commutation was drawn. One new wrinkle from the two thousand twenty four amendment: if the family filed Form six A on your behalf because you could not, your commutation is locked until you file your own application — a subtle but real bar."
+ },
+ {
+  "key": "28_ndr_and_dues",
+  "file": "audio/28_ndr_and_dues_p1.mp3",
+  "text": "The pension paperwork is not only about service in the post. Government accommodation has its own clock: around one year before retirement the office seeks particulars, and some eight months before, the Directorate of Estates issues the No Demand Certificate. Without it, the case does not authorise payments cleanly. Dues — advances, telephone, licence fee, outstanding loans — must be zeroed or accounted. Rule sixty then gives the Head of Office two months to push the case to the Accounts Officer. If the case stalls and you retire without dues cleared, expect a deduction order — contest it within the appeal window."
+ },
+ {
+  "key": "29_form6a_deepdive",
+  "file": "audio/29_form6a_deepdive_p1.mp3",
+  "text": "Form six A is the single pension application — nine forms and formats were merged into it: Form three nomination, Form four family pension intimation, Form six and Form eight family pension and commutation undertakings, Form A, Formats one and nine, the F M A intimation, and the zero-option form. It went live on Bhavishya and e-HRMS on fifteenth October two thousand twenty four, even though the gazette amendment itself carried a hundred and twenty day commencement clause. Six months before superannuation, you file it. If you are a superannuation case on e-HRMS, you file there; everyone else uses Bhavishya. Fill it once, carefully."
+ },
+ {
+  "key": "30_accounts_ppons",
+  "file": "audio/30_accounts_ppons_p1.mp3",
+  "text": "The relay line runs like a timed baton pass. Head of Office sends your file to the Accounts Officer four months out, and the pension case should arrive within two months of the office completing its papers. The Accounts Officer then performs the checks and issues the PPO two months before retirement. On receipt, the Accounts Officer forwards the PPO and Form six A undertaking to CPAO within two months, and CPAO has twenty one days to issue the Special Seal Authority and ship it to the pension disbursing authority. If disciplinary proceedings were pending and now conclude, a fresh PPO issues under Rule sixty three sub rule five with Form seven A."
+ },
+ {
+  "key": "31_death_claims",
+  "file": "audio/31_death_claims_p1.mp3",
+  "text": "For a serving officer who dies, the file moves fast by design. Rule seventy-one puts the onus on the Head of Office: on intimation of death, promptly examine entitlement to family pension and death gratuity, ascertain the nominated or eligible recipients, and approach the family with the prescribed claim forms — Formats eleven and twelve, with claims in Form nine for gratuity and Form ten for family pension. Rule seventy-five sub-rule one says provisional family pension must be drawn within fifteen days of the claim reaching the office, unless eligibility is disputed. The twenty-ninth October two thousand twenty six memorandum reiterates that norm. File fast, keep the death certificate, the last PPO and bank details ready — every day of delay is a day the family waits for money that is theirs."
+ },
+ {
+  "key": "32_appeals_review",
+  "file": "audio/32_appeals_review_p1.mp3",
+  "text": "Once your pension is authorised after final assessment, Rule sixty-six sub-rule two protects you: it shall not be revised to your disadvantage — the only door is a clerical error found later. If that error surfaces after two years from authorisation, no adverse revision can be ordered without the concurrence of the Department of Pension and Pensioners' Welfare — as reiterated on the thirtieth of October two thousand twenty five, recalling their earlier memorandum of October 2024. Whether something is truly a clerical error is for your administrative ministry to decide, and if excess was paid without misrepresentation on your side, waiver must be considered before recovery. Judicial review is separate: a writ court can always examine arbitrariness or perversity. Contest on the record — the PPO, your service book, the orders you relied on."
+ },
+ {
+  "key": "33_osm_dr_other_benefits",
+  "file": "audio/33_osm_dr_other_benefits_p1.mp3",
+  "text": "Two live numbers. Dearness relief stands at sixty-three percent of basic pension, including additional pension, effective first July two thousand twenty six, with the usual round-up to the next full rupee — that is the fourth of November two thousand twenty six memorandum. The additional pension ladder kicks in at eighty: twenty percent more at eighty, thirty at eighty five, forty at ninety, fifty at ninety five, hundred percent at a hundred — under Rule forty-four sub-rule six — and the same percentages apply to family pension under Rule fifty sub-rule three, payable from the first day of the month in which it falls due. And keep your eye on the eighth Central Pay Commission, constituted third November two thousand twenty five, terms of reference approved twenty eighth October two thousand twenty five, with a report expected around May two thousand twenty seven."
+ },
+ {
+  "key": "34_common_myths",
+  "file": "audio/34_common_myths_p1.mp3",
+  "text": "Five mix-ups that cost people money. One: provisional pension while proceedings pend is not the same as the final pension — gratuity stays frozen until the case concludes. Two: if no family member is eligible for family pension but the deceased named a gratuity nominee on Form six A, that nominee may claim in Form six A in place of Form ten. Three: the gratuity nomination inside Form six A is not the Common Nomination Form A — Form A is only for nominations made after retirement or later changes, as the Department clarified on eleventh September twenty twenty four. Four: retirement gratuity uses the quarter-month slab ladder up to sixteen and a half times pay; death gratuity uses a different slab ladder from two to thirty three times. Five: for a missing person, family pension starts from the latest of the leave-end, pay-end, or police-report date — not from when you file Form ten."
+ }
+]
