@@ -113,3 +113,4 @@ eval/orchestration/results-child-failure/
 media/__pycache__/
 media/segments/
 *.mp4
+media/chk_*.png

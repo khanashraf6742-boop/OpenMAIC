@@ -115,8 +115,19 @@ def cmd_audio(only: list[int] | None = None):
         for c in group[1:]:
             ins += ["-i", os.path.join(AUDIO, c["file"])]
         n = len(group)
-        filt = [f"[{k}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=mono[a{k}]"
-                for k in range(n)]
+        # pace normalisation: bring every clip to one natural speaking rate
+        # (the TTS engine drifts between 1000 and 1750 chars/min)
+        target = 1040.0
+        filt = []
+        for k, c in enumerate(group):
+            d = max(0.1, audio_dur(os.path.join(AUDIO, c["file"])))
+            rate = len(c["text"]) / (d / 60.0)
+            tm = min(0.86, max(0.62, target / rate))   # slow the fast clips, nudge the slow ones
+            chain = "aresample=48000,aformat=sample_fmts=fltp:channel_layouts=mono"
+            while tm < 0.5:                              # atempo only accepts 0.5 - 2.0
+                chain += ",atempo=0.5"
+                tm /= 0.5
+            filt.append(f"[{k}:a]{chain},atempo={round(tm, 4)}[a{k}]")
         if n == 1:
             filt.append("[a0]anull[join]")
         else:

@@ -207,6 +207,12 @@ def layout(scene: dict) -> list[Stroke]:
         if bottom <= H - 165:
             break
     scale, strokes, bottom = chosen
+    # never let content run into the progress bar at the foot of the board
+    if bottom > H - 120:
+        for st in strokes:
+            x0, y0, x1, y1 = st.box
+            st.box = (x0, y0 - min(70, bottom - (H - 120)), x1, y1 - min(70, bottom - (H - 120)))
+        bottom -= min(70, bottom - (H - 120))
     shift = max(0.0, min((H - 175 - bottom) * 0.5, 150))
     if shift > 0.5:
         for st in strokes:

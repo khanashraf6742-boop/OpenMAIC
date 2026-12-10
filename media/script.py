@@ -305,7 +305,6 @@ SCENES = [
             {"kind": "n", "text": "Note 1 - Group D is ordinarily exempt. Note 2 - items under Rs 10,000 may be lumped; clothes, utensils, crockery, books excluded. Note 3 - no fresh return on another appointment."},
             {"kind": "k", "text": "18(1)(ii) Group A and Group B - an ANNUAL return of immovable property, in the prescribed form, in his name, a family member's name or any other person's name."},
             {"kind": "n", "text": "The annual return covers immovable property only. Group C and D do not file it unless directed."},
-            {"kind": "c", "text": "First return within 3 months; AIPR as on 31 December filed by 31 JANUARY; Group A returns public by 31 March."},
             {"kind": "b", "text": "The return is a secret document - Rule 11 applies. The Lokpal return is in addition to, not in substitution for, the Rule 18 return."},
         ],
     },
@@ -346,10 +345,10 @@ SCENES = [
         "icon": "check",
         "fig": {"id": "FLOW_MARRIAGE", "type": "flow"},
         "blocks": [
-            {"kind": "k", "text": "21(1)-(2) No marriage with a person having a spouse living; no marriage by a servant who already has one. Proviso - only with Central Government permission, and only if the personal law allows AND there are other grounds."},
+            {"kind": "k", "text": "21(1)-(2) Bigamy barred on both sides; the proviso needs the personal law AND other grounds AND permission."},
             {"kind": "k", "text": "21(3) A marriage with a non-Indian national must be intimated FORTHWITH. GID - the bar binds a woman servant equally."},
-            {"kind": "b", "text": "Rule 22 - (a) abide by the law where he is; (b) not be under such influence on duty; (bb) not consume in a public place; (c) not appear in public intoxicated; (d) not use to excess."},
-            {"kind": "c", "text": "22-A - no servant shall employ a child below FOURTEEN years. A conduct rule and a criminal offence at once."},
+            {"kind": "b", "text": "Rule 22 - (a) abide by the local law; (b) not be under such influence on duty; (bb) not consume in a public place; (c) not appear in public intoxicated; (d) not use to excess."},
+            {"kind": "c", "text": "22-A - no servant shall employ a child below FOURTEEN years - a conduct rule and a crime at once."},
         ],
     },
     # ------------------------------------------------------------------ 23
