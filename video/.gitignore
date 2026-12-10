@@ -1,5 +1,4 @@
-# Generated media — regenerate via make_audio_plan.py + TTS + render_slides.py + assemble.py
-audio/
+# Generated media — frames/ and *.mp4 are build artifacts (rebuilt each session); audio/ is COMMITTED because narration TTS is a one-shot expensive artifact
 frames/
 tmp/
 *.mp4
