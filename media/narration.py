@@ -786,12 +786,12 @@ NARRATION = [
         "\n\n"
         "So the summary is short. Sanction before the act, intimation within the time, disclaimer on the "
         "publication, previous knowledge for property, and the return in by the thirty first of January. These "
-        "rules are not a trap for the honest officer, they are the fence that keeps him safe. Thank you for "
-        "watching, and do read the rule, not only the summary."
+        "rules are not a trap for the honest officer, they are the fence that keeps him safe. Now, before we "
+        "close, the orders behind this film."
     ),
     # 26
     (
-        "Before we close, the orders behind this film, and the way to use it."
+        "The way to use it."
         "\n\n"
         "Read the Conduct Rules with the CCS Classification, Control and Appeal Rules of 1965. The conduct rule "
         "tells you what you must not do; the CCA Rules tell you what happens if you do it, and they are the rules "

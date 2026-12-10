@@ -27,7 +27,7 @@ TABLE_ROADMAP = {
         ["23 - 25", "Interpretation, relaxation, delegation, repeal", "23 - the escape hatch"],
         ["FAQs", "The questions officers actually ask", "24 to 25 - gifts, family, media, property, loans"],
     ],
-    "notes": ["Fifty six minutes, one rule at a time. Every figure on these boards is the current one, with the order that fixed it."],
+    "notes": ["Fifty nine minutes, one rule at a time. Every figure on these boards is the current one, with the order that fixed it."],
 }
 
 

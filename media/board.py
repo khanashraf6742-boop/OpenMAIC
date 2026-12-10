@@ -436,7 +436,7 @@ def render_scene(scene: dict, audio: str, audio_dur: float, out_path: str,
     cmd = [ffmpeg_bin(), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
            "-i", audio,
-           "-c:v", "libx264", "-preset", "medium", "-crf", str(crf), "-tune", "animation",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-tune", "animation",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-shortest",
            out_path]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)

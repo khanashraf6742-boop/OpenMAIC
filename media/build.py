@@ -184,7 +184,7 @@ def cmd_scenes(only: list[int] | None = None):
                        "Sources and closing" if i == len(SCENES) - 1 else
                        f"Part {i} of {len(SCENES) - 2}"),
              "chapter": s.get("chapter", 0), "chapters": 9},
-            fps=25, crf=24)
+            fps=25, crf=22)
         print(f"segment {i}: {n / 60:.2f} min, {strokes} strokes -> {seg}")
 
 

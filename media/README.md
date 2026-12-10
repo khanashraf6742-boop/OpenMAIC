@@ -1,7 +1,18 @@
 # CCS (Conduct) Rules, 1964 — whiteboard explainer (long edition)
 
 Final film: `../CCS_Conduct_Rules_1964_Whiteboard_Explainer.mp4`
-55:44, 1920x1080, 15 fps, H.264 (crf 30) + AAC 112 kbps mono, ~81 MB.
+59:02, 1920x1080, 25 fps, H.264 (crf 22, veryfast, tune=animation) + AAC 128 kbps 48 kHz mono,
+~190 MB, with 27 chapter markers and a switchable English subtitle track embedded.
+
+Companion files:
+
+| File | What it is |
+| --- | --- |
+| `CCS_Conduct_Rules_1964.srt` | 928 subtitle cues, timed from the built audio tracks |
+| `CCS_Conduct_Rules_1964.chapters.txt` | 27 chapter marks in YouTube description format |
+| `CCS_Conduct_Rules_1964_Quick_Reference.png` | one-page card: gift limits, property dates, prescribed authority |
+
+The film opens on a roadmap board and closes on a sources board naming every G.S.R. it relies on.
 
 Every board that reads better as a picture carries a hand-drawn figure in the same
 ink palette, and the voice-over talks the viewer through it (rows, columns, branches,
@@ -9,10 +20,12 @@ dates) instead of repeating the boxes as prose:
 
 ## What it covers
 
-25 boards, in rule order, with the DoPT orders that fix the current figures and dates:
+27 boards: a roadmap, the 25 rule boards, and a closing sources board, with the DoPT orders that fix
+the current figures and dates:
 
 | Board | Content | Figure |
 | --- | --- | --- |
+| 0 | Roadmap - what the film covers, part by part | table: part, what it settles, which boards |
 | 1 | Rule 1 — title, commencement, application, three provisos | decision tree: does the rulebook reach you, and is this rule switched off for your post |
 | 2 | Rule 2 — definitions (Government, Government servant, member of family) + GIDs | — |
 | 3 | Rule 3 — integrity, devotion, duty, unbecoming conduct, Explanations I–II | — |
@@ -38,6 +51,7 @@ dates) instead of repeating the boxes as prose:
 | 23 | Rules 23–25 — interpretation, delegation, repeal | — |
 | 24 | FAQs — gifts, family employment, media, politics | — |
 | 25 | FAQs — property, loans, evidence, information, closing | — |
+| 26 | Sources — CCA Rules, statutes, the four amending orders, method note | — |
 
 Money limits quoted are the current ones: gifts reportable above Rs 25,000 / 15,000 / 7,500 / 2,000
 by group (2014) and sanctionable above Rs 5,000 (A/B) and Rs 2,000 (C/D) (2019); movable property
@@ -72,3 +86,16 @@ minute) and pulled toward one natural rate with `atempo`, because the TTS engine
 - `board.py` — renderer: paper texture, Kalam/Caveat handwriting, progressive ink strokes, marker washes, auto-fit type scale; figures are placed in the content column and revealed layer by layer
 - `build.py` — chunker, audio stitching with loudness normalisation, segment rendering, assembly
 - `fonts/` — Kalam Regular/Bold, Caveat variable (SIL OFL)
+
+## Publishing
+
+```bash
+python publish.py chapters   # 27 chapters, YouTube-description format
+python publish.py srt        # subtitle cues from the real audio timings
+python publish.py card       # the one-page quick-reference PNG
+python publish.py mux        # embeds chapters + metadata + soft subtitles into the mp4
+```
+
+`publish.py` reads `audio/durations.json` and re-derives each clip's played length through the
+same pace factor the audio step applies, so the cues stay in sync after a re-voice without
+needing the render to be redone first.
