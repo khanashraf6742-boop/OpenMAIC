@@ -188,13 +188,15 @@ def title_block(d, slide, idx):
     brush_underline(d, 66, min(66 + d.textlength(lines[0], font=tf) + 30, 1050), yline, seed=idx*7+1)
     return yline + 18
 
+def rail_metrics(total):
+    if total > 55:
+        gap = 3
+        seg_w = max(6, min(20, (1560 + gap) // total - gap))
+        return seg_w, gap, 8
+    return 20, 4, 9
+
 def progress_rail(d, idx, total):
-    if total > 80:
-        seg_w, gap, seg_h = 10, 3, 8
-    elif total > 55:
-        seg_w, gap, seg_h = 14, 3, 9
-    else:
-        seg_w, gap, seg_h = 20, 4, 9
+    seg_w, gap, seg_h = rail_metrics(total)
     total_w = total * (seg_w + gap) - gap
     x0 = W - 66 - total_w
     y = H - 52
@@ -228,9 +230,7 @@ def footer(d, total=0):
     f = F_SMALL(17)
     txt = "CCS (Pension) Rules 2021  ·  whiteboard explainer  ·  not legal advice — verify before acting"
     # keep clear of the progress rail on the right
-    if total > 80: seg_w, gap = 10, 3
-    elif total > 55: seg_w, gap = 14, 3
-    else: seg_w, gap = 20, 4
+    seg_w, gap, _ = rail_metrics(total) if total else (20, 4, 9)
     rail_x = W - 66 - (total * (seg_w + gap) - gap) if total else W - 66
     while d.textlength(txt, font=f) > rail_x - 80 and len(txt) > 20:
         txt = txt[:-1]
