@@ -9,3 +9,13 @@
 - Known open item: G.S.R. 410(E)'s 120-day commencement clause vs the 15.10.2024 live date in O.M. 15.10.2024 — flagged in slides 01/29/34 narration; check for a corrigendum before relying on the exact Form 6-A effective date.
 - TTS track: voice-00 (Indian English) via generated speech; no singing or background music by design.
 - Generated media (audio/, frames/, *.mp4) is git-ignored; regenerate locally.
+
+## 2-hour extension programme (in progress, Dec 2026)
+- Goal: extend the 21-min overview into a ~2-hour, rule-by-rule whiteboard masterclass, no duplicated content, time proportional to density, tables/flowcharts/SVG wherever needed.
+- Architecture: single pipeline globbed across `script_*.json` (a,b = existing 34 overview slides; c = Part 1, Rules 1-10; d = Part 2, Rules 11-30; later e..i = Parts 3-9).
+- Renderer: new `type=table` (auto-shrink, zebra, col_fracs), `type=flowchart` (numbered nodes/arrows), `type=compare` (two-panel), footer clears the progress rail, rail auto-shrinks >55/80 slides.
+- Part 1 done (script_c.json, 15 slides): Gazette G.S.R. 868(E), Rule 2 application (a-h + Explanation 1-6), Rule 3 definitions, Rule 4 transfer-in, Rules 5-6 claims/double pension, Rule 7 good conduct, Rule 8 withholding + provisional flow, Rule 9 commercial employment, Rule 10 foreign Government, Form/Format field guides (Forms 1-10, Formats 1-12).
+- Part 2 done (script_d.json, 18 slides): Rules 11-30 — commencement, conditions, State-Govt/autonomous cut-off, casual labour 50%, probation/apprentice, contract, re-employment & military refunds, leave EOL table, training, suspension, forfeiture table (24-26), interruption/condonation flowchart, UN option, Rule 30 verification flowchart.
+- Audio: voice-00; only 10 TTS clips per turn — c01-c10 generated; c11-c14 and d01-d18 PENDING; the pre-existing 34 overview clips were LOST in a sandbox rebuild and must be regenerated before the next full build (audio/ is git-ignored).
+- Source of truth: official Gazette PDF (pensionersportal.gov.in) fetched in 19 chunks; WARNING: the PDF stops at Rule 50(5)(a) — Rules 50(6)-87 text comes from verified reproductions/O.Ms; see video/source/SOURCE_NOTES.md for the citation map.
+- Next: regenerate remaining clips (c11-c14, d01-d18, all 34 overview clips) → author Part 3 (Rules 31-32, emoluments) and Part 4 (Rules 33-43, pension classes incl. absorption comparisons) → full rebuild → keep PR #1 updated; do NOT claim completion until ~2h runtime is verified by ffprobe.
