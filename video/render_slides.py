@@ -227,14 +227,18 @@ def callout_note(d, text2, label):
 
 def footer(d, total=0):
     d.line([(64, H - 96), (W - 64, H - 96)], fill=(210, 207, 197), width=2)
-    f = F_SMALL(17)
-    txt = "CCS (Pension) Rules 2021  ·  whiteboard explainer  ·  not legal advice — verify before acting"
-    # keep clear of the progress rail on the right
     seg_w, gap, _ = rail_metrics(total) if total else (20, 4, 9)
     rail_x = W - 66 - (total * (seg_w + gap) - gap) if total else W - 66
-    while d.textlength(txt, font=f) > rail_x - 80 and len(txt) > 20:
-        txt = txt[:-1]
-    d.text((66, H - 57), txt, font=f, fill=GRAY)
+    max_w = rail_x - 90
+    size = 17
+    while size > 11:
+        f = F_SMALL(size)
+        if d.textlength("not legal advice — verify before acting", font=f) <= max_w:
+            break
+        size -= 1
+    f = F_SMALL(size)
+    d.text((66, H - 84), "CCS (Pension) Rules 2021  ·  whiteboard explainer", font=f, fill=GRAY)
+    d.text((66, H - 61), "not legal advice — verify before acting", font=f, fill=GRAY)
 
 def hero_slide(slide, idx, total):
     im = Image.new("RGB", (W, H), PAPER)
@@ -272,6 +276,12 @@ def hero_slide(slide, idx, total):
         d.rounded_rectangle([x, cy, x + wdt, cy + 56], radius=28, fill=fl, outline=(190, 186, 170), width=2)
         d.text((x + 27, cy + 14), c, font=cf, fill=INK)
         x += wdt + 20
+    # currency ribbon — the film ages; say so up front
+    cur = "CURRENT AS OF DEC 2026  ·  DR MOVES EVERY JANUARY & JULY  ·  RE-CHECK DoPPW ORDERS BEFORE ACTING"
+    cur_f = F_SMALL(20)
+    cw = d.textlength(cur, font=cur_f)
+    d.rounded_rectangle([(W - cw)/2 - 22, cy + 92, (W + cw)/2 + 22, cy + 140], radius=8, fill=(250, 248, 240), outline=(178, 60, 50), width=2)
+    d.text(((W - cw)/2, cy + 106), cur, font=cur_f, fill=(178, 60, 50))
     # faint ampersand-styled corner ornaments (kept clear of text)
     d.ellipse([120, H - 260, 210, H - 170], outline=(178, 60, 50), width=5)
     d.line([(131, H - 215), (199, H - 215)], fill=(178, 60, 50), width=4)
