@@ -56,19 +56,21 @@ FLOW_RULE1 = {
 
 TABLE_GIFT = {
     "type": "table",
-    "cols": [1.25, 1, 1, 1.35],
+    "cols": [1.45, 0.85, 0.85, 0.95],
     "head": ["Gift limit (Rs)", "Group A", "Group B", "Group C / D"],
     "rows": [
-        ["REPORT above - G.S.R. 149(E), 04.03.2014",
-         "25,000", "15,000", "7,500 for C, 2,000 for D"],
-        ["SANCTION above - G.S.R. 531(E), 29.07.2019",
-         "5,000", "5,000", "2,000"],
+        ["REPORT above, from a near relative or personal friend - 13(2), G.S.R. 04.03.2014",
+         "25,000", "15,000", "7,500 for C; no figure for D"],
+        ["SANCTION above, in any other case - 13(3)",
+         "1,500", "1,500", "500"],
+        ["From a foreign dignitary, one occasion - 13(4)",
+         "1,000 retainable", "1,000", "1,000"],
         ["From a person having official dealings",
          "NIL - barred", "NIL - barred", "NIL - barred"],
-        ["From a foreign mission, firm or contractor",
+        ["From a foreign firm contracting with the Government - 13(5)",
          "NIL - barred", "NIL - barred", "NIL - barred"],
     ],
-    "notes": ["Old books say 2,500 / 1,000 / 500 / 175 rupees. Those figures died in 2014 - do not quote them."],
+    "notes": ["13(2) covers only near relatives and personal friends with no official dealings; 13(3) covers every other case, and there the ceiling is 1,500 or 500, not 25,000."],
 }
 
 TABLE_GIFT_VS_TESTIMONIAL = {
@@ -81,7 +83,7 @@ TABLE_GIFT_VS_TESTIMONIAL = {
          "Cash, kind, or free transport from abroad to India and back",
          "A ceremonial address, written testimonial, resolution of thanks or a purse"),
         ("Threshold",
-         "Rs 5,000 generally; Rs 2,000 for C and D",
+         "Two ladders - 25,000 / 15,000 / 7,500 to report, 1,500 or 500 to need sanction",
          "The prescribed limit, and never a recognition of official duty"),
         ("Permission",
          "Sanction of the Government above the limit; sanction ALWAYS if the giver deals with your office",
@@ -219,4 +221,107 @@ FLOW_MARRIAGE = {
         {"a": "q3", "b": "no2", "side": "h", "label": "NO"},
         {"a": "q3", "b": "yes", "side": "v", "label": "YES"},
     ],
+}
+
+TABLE_PERIODS = {
+    "type": "table",
+    "cols": [0.62, 1.75, 1.15],
+    "head": ["Time", "What it applies to", "Rule"],
+    "rows": [
+        ["3 months", "First return of assets and liabilities after joining; also how long you wait for sanction under Rule 19 before assuming it", "18(1)(i); 19(1) proviso"],
+        ["1 month", "Movable property transaction above two months' basic pay; report of an elective-office activity under 15(2)(d)/(e); applying for gift sanction after unavoidable delay; taking part in a trade with a family member", "18(3); 15(2); 13(3 GID); 15(3 GID)"],
+        ["31 December", "The date on which your holding of immovable property is frozen for the annual return", "18(1)(ii)"],
+        ["31 January", "The annual immovable property return must be in by this date - the enforced deadline", "18(1)(ii) + GID (23)"],
+        ["31 March", "Group A returns are placed in the public domain", "AIPR transparency"],
+        ["Forthwith", "Insolvency or a legal proceeding for debt; a marriage to a non-Indian national; a posting that puts you in breach of 16(2) or 16(4)", "17; 21(3); 16(4)(ii)"],
+        ["Previous", "Anything the rule says 'without previous sanction' or 'previous knowledge' - it cannot be cured afterwards", "4, 5, 8, 10, 12, 13(3), 14, 15(1), 18(2), 18-A, 19(1)"],
+        ["Any time", "A full statement of property, and the means and source of acquisition, can be called for at will", "18(4)"],
+    ],
+    "notes": ["Only four things may be done first and reported afterwards - a delayed gift, an urgent family employment, and the two property reports."],
+}
+
+TABLE_SANCTION_KIND = {
+    "type": "table",
+    "cols": [1.35, 1.0, 1.25],
+    "head": ["Instrument", "What the rule asks", "Where it appears"],
+    "rows": [
+        ["PREVIOUS SANCTION", "Ask before you act - the act without it is the misconduct", "4(1); 5 note; 7; 8(1); 10(1); 12; 13(3); 14; 15(1); 15(4); 18(2) proviso; 18(3) proviso; 18-A; 19(1)"],
+        ["PREVIOUS KNOWLEDGE", "Tell them before you act, but you do not need permission", "18(2) and 18(3), for immovable and movable property"],
+        ["SANCTION", "Permission, but a lower limit may still let you accept within the ceiling", "13(3) gifts; 4(1) family employment"],
+        ["REPORT", "Act first, then inform - usually within a stated period", "13(2); 15(3); 16(4)(ii); 17; 18(1); 18(3); 21(3)"],
+        ["INTIMATION", "A near-report, usually 'forthwith' or 'as soon as he becomes aware'", "4(2)(ii); 21(3)"],
+        ["REFERENCE", "Do not decide it yourself - put the matter up to your superior", "4(3) matters and contracts touching a family member"],
+        ["DELEGATION", "Only the authority named may exercise the power, and 23 and 24 cannot be given away", "24"],
+    ],
+    "notes": ["Read the sub-rule for the instrument, then read the proviso - the proviso is where knowledge is raised to sanction."],
+}
+
+TABLE_13_VS_14 = {
+    "type": "compare",
+    "aspect": "",
+    "left": "Rule 13 - a GIFT",
+    "right": "Rule 14 - an HONOUR",
+    "rows": [
+        ("What is caught",
+         "Accepting any gift, or letting family or anyone acting for you accept one",
+         "Receiving a complimentary or valedictory address, accepting a testimonial, or attending a meeting or entertainment in your honour"),
+        ("The tests",
+         "Who gave it - a near relative or personal friend with no official dealings is outside; a person with official dealings is barred outright",
+         "Is it substantially private and informal, or simple and inexpensive?"),
+        ("The money",
+         "Rupee ceilings by group for reporting (13(2)) and for sanction (13(3))",
+         "No rupee ceiling - the character of the function decides it"),
+        ("Permission",
+         "Sanction above the 13(3) limit, and always if the giver deals with your office",
+         "Previous sanction for anything outside the two provisos"),
+        ("The hidden bar",
+         "Nothing at all from a foreign firm contracting with, or dealing with, the Government (13(5))",
+         "Pressure to subscribe to a private farewell is forbidden; collecting from Class III/IV staff for a senior is forbidden absolutely"),
+    ],
+    "notes": ["Same question for both - would a reasonable person read this as a reward for your official position?"],
+}
+
+TABLE_VINDICATION = {
+    "type": "compare",
+    "aspect": "",
+    "left": "Official act - Rule 19(1)",
+    "right": "Private act - Rule 19(2)",
+    "rows": [
+        ("Criticism of what",
+         "An act done in your official capacity that has drawn adverse criticism or a defamatory attack",
+         "Your private character, or an act done in a private capacity"),
+        ("Court or press",
+         "Not without the previous sanction of the Government",
+         "No sanction needed at all"),
+        ("If you go ahead",
+         "You must first apply; if no reply comes within three months you may assume permission",
+         "You may act at once"),
+        ("Duty afterwards",
+         "Nothing further, once sanctioned",
+         "You must submit a report of the action to the prescribed authority"),
+        ("The trap",
+         "A writ or a press conference about a transfer order is an official act, not a private grievance",
+         "A private dispute that is really about your posting will be read as an official act"),
+    ],
+    "notes": ["Read with Rule 20 - you may vindicate in court or the press, but you may never lobby a superior authority through outside influence."],
+}
+
+TABLE_FEE_OR_NOT = {
+    "type": "table",
+    "cols": [1.3, 0.72, 1.35],
+    "head": ["Activity", "Need sanction?", "Under which provision"],
+    "rows": [
+        ["Honorary social or charitable work", "No", "15(2)(a)"],
+        ["Occasional literary, artistic or scientific work", "No", "15(2)(b)"],
+        ["Sport as an amateur", "No", "15(2)(c)"],
+        ["Office in a literary, scientific or charitable society or club", "No, but report within one month and duties must not suffer", "15(2)(d)"],
+        ["Office in a co-operative society for Government servants", "No, but report within one month", "15(2)(e)"],
+        ["Holding an ELECTIVE office in any body", "Yes", "15(1)(c)"],
+        ["Canvassing for a candidate for an elective office", "Yes", "15(1)(c)"],
+        ["Canvassing for the insurance or commission agency of a family member", "Yes", "15(1)(d)"],
+        ["A sponsored media programme, or one privately produced", "Yes", "15(1)(f)"],
+        ["A fee for a book, a lecture or any private work", "Yes - sanction of the prescribed authority", "15(4)"],
+        ["Taking a fee for work done in an official capacity", "Never - it is a fee for official duty", "15(4)"],
+    ],
+    "notes": ["The dividing line is an ELECTIVE office and a FEE. Sitting on a society's committee is free; standing for its chairmanship is not."],
 }

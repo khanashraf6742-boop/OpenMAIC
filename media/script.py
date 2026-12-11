@@ -12,8 +12,12 @@ The spoken words live in narration.py, indexed by the same position. Board text 
 kept tight so it stays legible; the detail is carried by the narration.
 """
 
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
 SCENES = [
-    # -- 0 - title and roadmap
+    # -- 0
 {'chapter': 0,
  'title': 'The Conduct Rules, 1964 - what this film covers',
  'icon': 'doc',
@@ -275,26 +279,34 @@ SCENES = [
  'title': 'Rule 10 - evidence before committees, Rule 11 - official information',
  'icon': 'doc',
  'blocks': [{'kind': 'k',
-             'text': '10(1) Save as provided in sub-rule (3), no servant shall, without previous sanction, give '
-                     'evidence in connection with any enquiry conducted by any person, committee or authority.'},
+             'text': '10(1) Save as provided in sub-rule (3), no servant shall, without previous sanction of the '
+                     'Government, give evidence in connection with any enquiry conducted by any person, committee or '
+                     'authority.'},
             {'kind': 'k',
-             'text': '10(2) A servant giving such evidence shall not criticise the policy or any action of the '
-                     'Central Government or of a State Government.'},
+             'text': '10(2) Once sanction is given, the servant giving evidence shall not criticise the policy or '
+                     'any action of the Central Government or of a State Government.'},
             {'kind': 'k',
-             'text': '10(3) Not applicable to - evidence before an authority appointed by the Government, Parliament '
-                     'or a State Legislature; evidence in a judicial enquiry; or evidence at a departmental enquiry '
-                     'ordered by a subordinate authority.'},
+             'text': '10(3) The rule does not apply to - evidence before an authority appointed by the Government, '
+                     'by Parliament or by a State Legislature; evidence in a judicial enquiry; or evidence at a '
+                     'departmental enquiry ordered by authorities SUBORDINATE to the Government.'},
+            {'kind': 'n',
+             'text': 'Read 10(3)(c) closely - it saves an enquiry ordered by a subordinate authority. An enquiry the '
+                     "Government itself orders needs no sanction either, because 10(1) speaks of the Government's "
+                     'own sanction.'},
             {'kind': 'k',
              'text': '11 Every servant shall, in the performance of his duties in good faith, communicate '
                      'information to a person in accordance with the Right to Information Act, 2005 and the rules '
-                     'made thereunder.'},
-            {'kind': 'n', 'text': 'Drafted as a DUTY to communicate, not merely a liberty.'},
+                     'made under it.'},
+            {'kind': 'n',
+             'text': 'Drafted as a DUTY to communicate, not a mere liberty - the RTI Act turned information-sharing '
+                     'into an obligation.'},
             {'kind': 'k',
              'text': '11 proviso - no servant shall, except under a general or special order of the Government, or '
-                     'in good faith in the performance of his duties, communicate, directly or indirectly, any '
-                     'official document or classified information to a person not authorised to receive it.'},
+                     'in good faith in the performance of the duties assigned to him, communicate directly or '
+                     'indirectly any official document or any part of it, or classified information, to a person not '
+                     'authorised to receive it.'},
             {'kind': 'c',
-             'text': "'Directly or indirectly' catches the forwarded copy; 'any part' catches the extract; 'not "
+             'text': "'Any part of it' catches the extract, 'indirectly' catches the forwarded copy, and 'not "
                      "authorised' is the test."}]},
     # -- 11
 {'chapter': 3,
@@ -367,27 +379,29 @@ SCENES = [
                      'acceptance.'}]},
     # -- 14
 {'chapter': 4,
- 'title': '13-A dowry, and Rule 14 - felicitations and testimonials',
+ 'title': '13-A dowry, and Rule 14 - demonstrations, addresses and testimonials',
  'icon': 'gift',
- 'fig': {'id': 'TABLE_GIFT_VS_TESTIMONIAL', 'type': 'compare'},
+ 'fig': {'id': 'TABLE_13_VS_14', 'type': 'compare'},
  'blocks': [{'kind': 'k',
-             'text': '13-A No servant shall give or take, or abet the giving or taking of, dowry - directly or '
-                     'indirectly - in connection with his own marriage or that of a family member.'},
+             'text': '13-A Two limbs - (i) no servant shall give or take or abet the giving or taking of dowry; (ii) '
+                     'no servant shall demand, directly or indirectly, dowry from the parent or guardian of a bride '
+                     'or bridegroom.'},
             {'kind': 'n',
-             'text': "'Abet' and 'indirectly' are the operative words. Read with the Dowry Prohibition Act, 1961 - "
-                     'imprisonment and fine.'},
+             'text': "Explanation - 'dowry' has the meaning in the Dowry Prohibition Act, 1961. The demand limb is "
+                     'separate: asking is an offence even if nothing is paid.'},
             {'kind': 'k',
-             'text': '14(1) No gift or present beyond the prescribed limit; 14(2) no complement or testimonial which '
-                     'is, or appears to be, a recognition of official duty, except with previous sanction.'},
+             'text': '14 Without previous sanction, no servant shall receive any complimentary or valedictory '
+                     'address, accept any testimonial, or attend any meeting or entertainment held in his honour or '
+                     'in the honour of any other Government servant.'},
             {'kind': 'n',
-             'text': 'Provisos - social gifts from a friend or relative within the limit; honorary service; gifts of '
-                     'a purely sentimental nature; and wedding, birthday or festival gifts of reasonable value.'},
+             'text': 'Provisos - a farewell entertainment substantially private and informal on retirement, transfer '
+                     'or quitting service; and simple, inexpensive entertainments arranged by public bodies or '
+                     'institutions.'},
             {'kind': 'b',
-             'text': "Explanation - 'complement' includes a ceremonial address, a written testimonial, a resolution "
-                     'of thanks, a grant of a purse or fund, and any similar gesture.'},
-            {'kind': 'c',
-             'text': 'GID - an address at retirement needs previous sanction. The office goes, the plaque may follow '
-                     'with sanction, the money may not.'}]},
+             'text': 'NOTE to Rule 14 - pressure on any servant to subscribe to a private farewell is forbidden, and '
+                     'collecting subscriptions from Class III or IV employees for an entertainment for anyone above '
+                     'them is forbidden absolutely.'},
+            {'kind': 'c', 'text': 'The office goes, the plaque needs sanction, the purse is not yours to take.'}]},
     # -- 15
 {'chapter': 6,
  'title': 'Rule 15(1) and 15(2) - private trade, and permitted activities',
@@ -416,30 +430,29 @@ SCENES = [
                      'dealings with you, and not as a director.'}]},
     # -- 16
 {'chapter': 6,
- 'title': '15(3) family in business, 15(4) fees, 15-A accommodation',
+ 'title': '15(3) family in business, 15(4) fees, and 15-A accommodation',
  'icon': 'house',
+ 'fig': {'id': 'TABLE_FEE_OR_NOT', 'type': 'table'},
  'blocks': [{'kind': 'k',
-             'text': '15(3) No servant shall, without previous sanction, engage in any trade, business or employment '
-                     'with a family member or other person, or permit a family member to do so, if it is -'},
-            {'kind': 'b',
-             'text': 'carried on with his help or association; OR with the help of a near relative; OR by a family '
-                     'member in a firm in which he is a partner or director.'},
-            {'kind': 'n', 'text': 'Four situations, four separate permissions. The last one is the one people miss.'},
-            {'kind': 'k',
-             'text': '15(4) No servant shall, without previous sanction, accept any fee or remuneration for any work '
-                     'other than his official duties.'},
+             'text': '15(3) Every servant shall REPORT to the Government if any member of his family is engaged in a '
+                     'trade or business, or owns or manages an insurance agency or a commission agency.'},
             {'kind': 'n',
-             'text': 'Proviso saves - a fee for a literary, artistic or scientific work published with sanction; a '
-                     'fee for a lecture in a recognised institution or training course; and a fee for purely '
-                     'professional work on the prescribed conditions.'},
-            {'kind': 'b', 'text': 'Sanction first, work later, fee last - and an honorarium is a fee.'},
+             'text': 'This is a reporting duty, not a prohibition - and it is the one people forget, because it asks '
+                     'for a report and not for permission.'},
             {'kind': 'k',
-             'text': '15-A No servant shall, without previous sanction, sublet or part with possession of Government '
-                     'accommodation, use it for another purpose, or keep any part of it for an unconnected purpose.'},
+             'text': '15(4) No servant may accept any fee for work done for any private or public body or any '
+                     'private person without the sanction of the prescribed authority, unless a general or special '
+                     'order allows it.'},
             {'kind': 'n',
-             'text': 'Proviso - a family member and a guest of short duration are not a breach. Keeping a guest must '
-                     'be intimated to the prescribed authority.'},
-            {'kind': 'c', 'text': 'The allotment is personal. On transfer the residence goes back with intimation.'}]},
+             'text': "Explanation - 'fee' has the meaning in Fundamental Rule 9(6-A). An honorarium, a sitting fee "
+                     'and a consultancy payment are all fees.'},
+            {'kind': 'k',
+             'text': '15-A(1) No servant shall sublet, lease or otherwise allow any other person to occupy '
+                     'Government accommodation allotted to him. (2) After cancellation of the allotment he shall '
+                     'vacate within the time-limit fixed by the allotting authority.'},
+            {'kind': 'c',
+             'text': 'Two separate defaults under 15-A - letting someone else in, and staying on after the allotment '
+                     'dies.'}]},
     # -- 17
 {'chapter': 7,
  'title': 'Rule 16(1) and 16(2) - speculation and investments',
@@ -540,29 +553,27 @@ SCENES = [
                      'and for any transaction with a foreigner or foreign concern for it.'}]},
     # -- 21
 {'chapter': 8,
- 'title': 'Rules 19 and 20 - vindication of acts, and outside influence',
+ 'title': 'Rule 19 - vindication, and Rule 20 - outside influence',
  'icon': 'scale',
+ 'fig': {'id': 'TABLE_VINDICATION', 'type': 'compare'},
  'blocks': [{'kind': 'k',
-             'text': '19(1) No recourse to any Court or the press to vindicate an OFFICIAL act that has drawn '
-                     'adverse criticism or a defamatory attack - without previous sanction.'},
+             'text': '19(1) No servant shall, without the previous sanction of the Government, have recourse to any '
+                     'Court or to the press to vindicate an OFFICIAL act which has been the subject of adverse '
+                     'criticism or a defamatory attack.'},
             {'kind': 'n',
-             'text': 'Proviso - if no sanction is received within THREE MONTHS from the date of receipt of the '
-                     'request, the servant may assume that permission has been granted.'},
-            {'kind': 'b',
-             'text': 'Recourse covers a suit, a writ, a complaint, a press conference, an interview, an open letter '
-                     'and a social media post.'},
+             'text': 'Proviso - if no sanction is received within THREE MONTHS from the date the Government received '
+                     'the request, he may assume permission was granted.'},
             {'kind': 'k',
-             'text': '19(2) The rule does not bar vindication of PRIVATE character or a PRIVATE act - but a report '
-                     'of the action taken must go to the prescribed authority.'},
-            {'kind': 'h', 'text': 'Rule 20 - canvassing of outside influence'},
-            {'kind': 'c',
-             'text': "'No servant shall bring or attempt to bring any political or other outside influence to bear "
-                     'upon any superior authority to further his interests in respect of matters pertaining to his '
-                     "service.'"},
+             'text': '19(2) Nothing in the rule bars vindication of his PRIVATE character or an act done in a '
+                     'private capacity - but he must submit a report of that action to the prescribed authority.'},
+            {'kind': 'k',
+             'text': '20 No servant shall bring, or attempt to bring, any political or other outside influence to '
+                     'bear upon any superior authority to further his interests in respect of matters pertaining to '
+                     'his service under the Government.'},
             {'kind': 'b',
              'text': 'GIDs - no canvassing for out-of-turn allotment of accommodation through an MP or a politician; '
                      'no notice is to be taken of a service representation submitted by a relative.'},
-            {'kind': 'b',
+            {'kind': 'c',
              'text': 'The lawful route is the only route - representation in writing, through the controlling '
                      'officer, on the file.'}]},
     # -- 22
@@ -587,42 +598,51 @@ SCENES = [
  'title': 'Rules 23 to 25 - interpretation, delegation, repeal',
  'icon': 'doc',
  'blocks': [{'kind': 'k',
-             'text': '23 Interpretation - any question on the interpretation of these rules goes to the Government, '
-                     'whose decision is FINAL; and where a rule causes UNDUE HARDSHIP the Central Government may, by '
-                     'reasoned order, relax it.'},
+             'text': '23 Any question on the interpretation of these rules goes to the Government, whose decision is '
+                     'final. The same rule carries the relieving power: where a rule causes UNDUE HARDSHIP the '
+                     'Central Government may, by order, relax or dispense with it for a just and equitable result.'},
             {'kind': 'k',
-             'text': '24 Delegation - the Government may direct that any power exercisable by it or by a Head of '
-                     'Department be exercised by a specified officer. Two powers cannot be delegated - Rule 23, and '
-                     'the power to delegate itself.'},
-            {'kind': 'k', 'text': '25 Repeal - earlier corresponding rules are repealed, with two savings.'},
-            {'kind': 'b',
-             'text': 'First proviso - an order made or action taken under a repealed rule is deemed made under these '
-                     'rules; second proviso - a contravention of a repealed rule is punishable under these rules.'},
+             'text': '24 The Government may, by general or special order, direct that any power exercisable by it or '
+                     'by a Head of Department be exercised by a specified officer, subject to conditions - EXCEPT '
+                     'the powers under Rule 23 and Rule 24 itself.'},
+            {'kind': 'n',
+             'text': 'So the relaxation power and the power to delegate can never be handed down. Everything else '
+                     'can, and often is.'},
+            {'kind': 'k',
+             'text': '25 Corresponding rules in force before commencement are repealed. First proviso - anything '
+                     'done under a repealed rule is deemed done under these rules. Second proviso - the repeal does '
+                     'not affect the previous operation of those rules, and a contravention of them is punishable as '
+                     'a contravention of these rules.'},
             {'kind': 'c', 'text': 'The rulebook - Rules 1 to 25, with 3-A, 3-B, 3-C, 13-A, 15-A, 18-A and 22-A.'}]},
     # -- 24
 {'chapter': 8,
  'title': 'FAQs - gifts, family, media and politics',
- 'icon': 'star',
+ 'icon': 'q',
  'blocks': [{'kind': 'q', 'text': 'A contractor of my office sends a Diwali gift. May I keep it?'},
             {'kind': 'b',
-             'text': 'No - Rule 13(1)(b) bars a gift of ANY value from a person having official dealings with you. '
-                     'Return it and record the return.'},
+             'text': 'Rule 13(1) bars accepting a gift at all; the Explanation takes in free transport, boarding, '
+                     'lodging or any pecuniary advantage from a person having official dealings with you. Return it '
+                     'through the Toshakhana route and record the return.'},
             {'kind': 'q', 'text': 'My brother abroad sends me a gift. Is that a problem?'},
             {'kind': 'b',
-             'text': 'A near relative is outside the bar, but report it above the prescribed limit (13(2)) and check '
-                     'the FCRA position (13(4)).'},
+             'text': 'A near relative falls outside the Explanation, so Rule 13 is not attracted - but report it if '
+                     'it crosses your group limit under 13(2), and check FEMA and the FCRA rather than the Conduct '
+                     'Rules for the foreign exchange question.'},
             {'kind': 'q', 'text': 'My spouse has been offered a job by a firm that supplies my office.'},
             {'kind': 'b',
-             'text': 'Intimate the prescribed authority at once (4(2)(ii)); Group A officers need previous sanction '
-                     '(4(2)(i)); refer the files up (4(3)).'},
+             'text': 'Intimate the prescribed authority as soon as you become aware, and say whether you have '
+                     'official dealings with that firm (4(2)(ii)). You need previous sanction under 4(1); the '
+                     'employment may be accepted provisionally only where it cannot await permission.'},
             {'kind': 'q', 'text': 'Can I write a book, or run a YouTube channel?'},
             {'kind': 'b',
-             'text': 'A book is possible - Rule 8(2) protects bona fide official publication, 8(3) needs the '
-                     'disclaimer, 15(4) governs the fee. A channel you own and manage falls under Rule 8(1).'},
+             'text': 'A book is possible - 8(2) protects a bona fide publication in the discharge of official '
+                     'duties, 8(3) requires the disclaimer, 15(4) governs the fee. A newspaper, periodical or '
+                     'electronic media outlet you own or manage needs previous sanction under 8(1).'},
             {'kind': 'q', 'text': 'Can I join a party, campaign, strike or sit on a dharna?'},
             {'kind': 'b',
-             'text': 'No - Rule 5(1) and 5(4) bar politics and canvassing, the Explanation bars an electoral symbol, '
-                     'and Rule 7 bars any form of strike.'}]},
+             'text': 'No - 5(1) bars party membership and political activity, 5(4) bars canvassing and taking part '
+                     'in an election, its Explanation bars any electoral symbol, and 7(ii) bars any form of strike, '
+                     'coercion or physical duress.'}]},
     # -- 25
 {'chapter': 8,
  'title': 'FAQs - property, loans, evidence, information, and the closing',
@@ -646,7 +666,7 @@ SCENES = [
             {'kind': 'c',
              'text': 'Sanction before the act; intimation within the time; disclaimer on the publication; previous '
                      'knowledge for property; return in by 31 January.'}]},
-    # -- 26 - sources and closing
+    # -- 26
 {'chapter': 0,
  'title': 'The orders behind this film, and how to use it',
  'icon': 'scale',
@@ -668,4 +688,30 @@ SCENES = [
             {'kind': 'c',
              'text': 'This is a teaching film, not a legal opinion. For a live case, read the rule, then the latest '
                      'DoPT order, then ask your vigilance section.'}]},
+    # -- 27
+{'chapter': 8,
+ 'title': 'Every time-limit in the rulebook, in one table',
+ 'icon': 'clock',
+ 'fig': {'id': 'TABLE_PERIODS', 'type': 'table'},
+ 'blocks': [{'kind': 'n',
+             'text': "Where a rule says 'without previous sanction', a late request is worthless - the GID of "
+                     '26.06.1961 says ex post facto sanction is to be severely discouraged.'},
+            {'kind': 'b',
+             'text': 'Only four things in this rulebook can be done and reported afterwards: a gift accepted on '
+                     'unavoidable delay (13(3)), a family employment that cannot await permission (4(1) proviso), '
+                     'and the two Rule 18 reports.'}]},
+    # -- 28
+{'chapter': 8,
+ 'title': 'Sanction, knowledge or report - which one does the rule ask for?',
+ 'icon': 'scale',
+ 'fig': {'id': 'TABLE_SANCTION_KIND', 'type': 'table'},
+ 'blocks': [{'kind': 'b',
+             'text': 'The commonest charge-sheet defect is the wrong instrument - a sanction where the rule wanted '
+                     'only knowledge, or a report where it wanted prior sanction.'},
+            {'kind': 'n',
+             'text': 'Knowledge is the lowest bar and never cures a conflict of interest: the proviso to 18(2) and '
+                     'to 18(3) raises it to sanction the moment the other party has official dealings with you.'},
+            {'kind': 'c',
+             'text': 'Read the sub-rule for the instrument, then the proviso - the proviso is where the standard is '
+                     'raised.'}]},
 ]
