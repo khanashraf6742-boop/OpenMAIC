@@ -4,16 +4,46 @@
   "kicker": "Chapters X-XIII · Procedure",
   "title": "Rules 53-87 — The File's Journey, Mapped",
   "type": "table",
-  "columns": ["Chapter", "Rules", "Theme"],
-  "col_fracs": [0.14, 0.12, 0.74],
-  "rows": [
-   ["X", "53-63", "Claim procedure — list of dues, Form 6-A filing, verification, forwarding, provisional pension, final PPO"],
-   ["XI", "64-70", "Payment rules — PDAs, banks/treasuries, currency in India, suspension & discontinuance"],
-   ["XII", "71-80", "Family pension claims — death in service & after retirement, missing persons, provisional FP, Form 9/10"],
-   ["XIII", "81-87", "Miscellaneous — reduction/withholding appeals, residuary application, transition provisions"],
-   ["G.S.R. 410(E)", "Rules 57-60, 80", "16.07.2024 amendment — single Form 6-A; filing timelines; commuted bar; Rule 80(5) proviso"]
+  "columns": [
+   "Chapter",
+   "Rules",
+   "Theme"
   ],
-  "sources": ["Rules 53-87, G.S.R. 868(E); G.S.R. 410(E), 16.07.2024; O.M. 15.10.2024; O.M. 31.10.2025"],
+  "col_fracs": [
+   0.14,
+   0.12,
+   0.74
+  ],
+  "rows": [
+   [
+    "X",
+    "53-63",
+    "Claim procedure — list of dues, Form 6-A filing, verification, forwarding, provisional pension, final PPO"
+   ],
+   [
+    "XI",
+    "64-70",
+    "Payment rules — PDAs, banks/treasuries, currency in India, suspension & discontinuance"
+   ],
+   [
+    "XII",
+    "71-80",
+    "Family pension claims — death in service & after retirement, missing persons, provisional FP, Form 9/10"
+   ],
+   [
+    "XIII",
+    "81-87",
+    "Miscellaneous — reduction/withholding appeals, residuary application, transition provisions"
+   ],
+   [
+    "G.S.R. 410(E)",
+    "Rules 57-60, 80",
+    "16.07.2024 amendment — single Form 6-A; filing timelines; commuted bar; Rule 80(5) proviso"
+   ]
+  ],
+  "sources": [
+   "Rules 53-87, G.S.R. 868(E); G.S.R. 410(E), 16.07.2024; O.M. 15.10.2024; O.M. 31.10.2025"
+  ],
   "narration": "The final stretch — chapters ten through thirteen — is the file's physical journey from retirement or death to money in hand. Chapter ten covers the claim — the list of dues, six-month filing, verification, provisional arrangements and the final pension payment order. Chapter eleven covers payment — where and how the money moves. Chapter twelve is the death and missing-persons claims block — family pension from day one, fifteen-day provisional target. Chapter thirteen is the miscellaneous drawer — appeals, reduction bar, transition. And riding on top sits the sixteenth July two thousand twenty four amendment, G S R four one zero E, which rewrote the front end of this chapter into one form — Form six A. Full verbatim text of Rules fifty three to eighty seven sits in the notification itself; where this film paraphrases, the notification governs."
  },
  {
@@ -21,20 +51,55 @@
   "kicker": "Form 6-A · Deep Dive",
   "title": "Form 6-A — The Nine-Forms-Into-One Machine",
   "type": "table",
-  "columns": ["Merged instrument", "Purpose absorbed"],
-  "col_fracs": [0.34, 0.66],
-  "rows": [
-   ["Form 3 (old)", "Nomination for gratuity — carried in the single form"],
-   ["Form 4 (old)", "Application for PPF/GPF benefits record"],
-   ["Form 6 / 6-A (old)", "Particulars of the claimant & family details"],
-   ["Form 8 (old)", "Form of application for pension — superannuation"],
-   ["Form A (old)", "Option for family pension / enhanced FP intimation"],
-   ["Format 1 (old)", "Undertaking re: publications — where applicable"],
-   ["Format 9 (old)", "Bank undertaking for missing-person cases"],
-   ["FMA / zero-option form", "Family member additions; zero-family intimation"],
-   ["New coverage", "Single integrated claim — superannuation, voluntary, compulsory, invalid, compassionate"]
+  "columns": [
+   "Merged instrument",
+   "Purpose absorbed"
   ],
-  "sources": ["G.S.R. 410(E), 16.07.2024; O.M. 11.09.2024; O.M. 15.10.2024 (Form 6-A live on Bhavishya 15.10.2024); Rule 57-58, G.S.R. 868(E)"],
+  "col_fracs": [
+   0.34,
+   0.66
+  ],
+  "rows": [
+   [
+    "Form 3 (old)",
+    "Nomination for gratuity — carried in the single form"
+   ],
+   [
+    "Form 4 (old)",
+    "Application for PPF/GPF benefits record"
+   ],
+   [
+    "Form 6 / 6-A (old)",
+    "Particulars of the claimant & family details"
+   ],
+   [
+    "Form 8 (old)",
+    "Form of application for pension — superannuation"
+   ],
+   [
+    "Form A (old)",
+    "Option for family pension / enhanced FP intimation"
+   ],
+   [
+    "Format 1 (old)",
+    "Undertaking re: publications — where applicable"
+   ],
+   [
+    "Format 9 (old)",
+    "Bank undertaking for missing-person cases"
+   ],
+   [
+    "FMA / zero-option form",
+    "Family member additions; zero-family intimation"
+   ],
+   [
+    "New coverage",
+    "Single integrated claim — superannuation, voluntary, compulsory, invalid, compassionate"
+   ]
+  ],
+  "sources": [
+   "G.S.R. 410(E), 16.07.2024; O.M. 11.09.2024; O.M. 15.10.2024 (Form 6-A live on Bhavishya 15.10.2024); Rule 57-58, G.S.R. 868(E)"
+  ],
   "narration": "Form six A is the flagship of the two thousand twenty four amendment — one integrated claim replacing nine instruments, from nomination to family particulars to bank undertaking to the zero-option branch. It lives in Bhavishya and e-HRMS since the fifteenth of October two thousand twenty four, per the Department's office memorandum — the retirement office will not accept paper filing for most cadres anymore. For superannuation, file six months before the date. For voluntary, compulsory, invalid and compassionate retirements — the moment the order issues. Two provisos matter: commutation is barred in the first three months from a voluntary retirement notice, and a corrigendum question hangs over the amendment's exact effective date — the gazette said one hundred and twenty days, the live deployment said immediately; neither has been formally clarified to my knowledge — treat the fifteenth of October two thousand twenty four as operational, and flag the discrepancy in your representation if a filing is refused on cutoff grounds."
  },
  {
@@ -50,7 +115,9 @@
    "Day after retirement — pension payable; commutation (if any) within its window",
    "Any dispute — 2-year bar on revision without DoPPW concurrence (Rule 66(2))"
   ],
-  "sources": ["Rules 53-63, 66(2), G.S.R. 868(E); Format 10; G.S.R. 410(E)"],
+  "sources": [
+   "Rules 53-63, 66(2), G.S.R. 868(E); Format 10; G.S.R. 410(E)"
+  ],
   "narration": "Follow one file down the pipe. Fifteen months out, your Head of Office opens the retiring list — Rule fifty four — an inventory of everyone leaving and every rupee due to them. Six months out, your Form six A goes in, with your service history, pay fixations and nomination already inside it. The office then assembles Format ten, the forwarding letter with the computation sheet — your pension, your gratuity, your commutation if any — and ships it to the Accounts Officer. The Accounts Officer checks and authorises, and the Pension Payment Order issues at least two months before your last day. The day after retirement, the money starts. And for two years afterwards, nobody can trim your pension without DoPPW's concurrence — that is Rule sixty six sub-rule two, your friend forever."
  },
  {
@@ -58,24 +125,86 @@
   "kicker": "Timelines · All of Them",
   "title": "Every Deadline in the Procedure Chapter",
   "type": "table",
-  "columns": ["Milestone", "Rule", "Deadline"],
-  "col_fracs": [0.42, 0.16, 0.42],
-  "rows": [
-   ["List of retiring servants + dues inventory", "54", "~15 months before superannuation"],
-   ["Form 6-A filed (superannuation)", "57", "6 months before the date of retirement"],
-   ["Form 6-A filed (other exits)", "58", "Immediately on approval/order"],
-   ["Service verification (Format 4)", "30", "~18 years & 5 years before superannuation"],
-   ["Forwarding to Accounts Officer", "59-60", "Well before retirement — PPO ≥ 2 months prior (Rule 63)"],
-   ["Provisional pension (no proceedings)", "62(1)", "Within 10 days of retirement"],
-   ["Provisional pension (proceedings pending)", "8(3)-(5)", "From day after retirement till final orders"],
-   ["Final pension/gratuity after proceedings", "8(3)", "Within 3 months of conclusion"],
-   ["Revision bar", "66(2)", "2 years — no reduction without DoPPW concurrence"],
-   ["Compassionate allowance decision", "41", "3 months (6 — pre-commencement)"],
-   ["Invalid pension sanction", "39(8)", "45 days from medical report"],
-   ["Voluntary retirement notice", "43", "3 months (silence = acceptance)"],
-   ["Provisional FP on death (missing too)", "75(1)", "15 days (O.M. 29.10.2026)"]
+  "columns": [
+   "Milestone",
+   "Rule",
+   "Deadline"
   ],
-  "sources": ["Rules as cited; O.M. 29.10.2026; O.M. 30.10.2025; G.S.R. 410(E), G.S.R. 868(E)"],
+  "col_fracs": [
+   0.42,
+   0.16,
+   0.42
+  ],
+  "rows": [
+   [
+    "List of retiring servants + dues inventory",
+    "54",
+    "~15 months before superannuation"
+   ],
+   [
+    "Form 6-A filed (superannuation)",
+    "57",
+    "6 months before the date of retirement"
+   ],
+   [
+    "Form 6-A filed (other exits)",
+    "58",
+    "Immediately on approval/order"
+   ],
+   [
+    "Service verification (Format 4)",
+    "30",
+    "~18 years & 5 years before superannuation"
+   ],
+   [
+    "Forwarding to Accounts Officer",
+    "59-60",
+    "Well before retirement — PPO ≥ 2 months prior (Rule 63)"
+   ],
+   [
+    "Provisional pension (no proceedings)",
+    "62(1)",
+    "Within 10 days of retirement"
+   ],
+   [
+    "Provisional pension (proceedings pending)",
+    "8(3)-(5)",
+    "From day after retirement till final orders"
+   ],
+   [
+    "Final pension/gratuity after proceedings",
+    "8(3)",
+    "Within 3 months of conclusion"
+   ],
+   [
+    "Revision bar",
+    "66(2)",
+    "2 years — no reduction without DoPPW concurrence"
+   ],
+   [
+    "Compassionate allowance decision",
+    "41",
+    "3 months (6 — pre-commencement)"
+   ],
+   [
+    "Invalid pension sanction",
+    "39(8)",
+    "45 days from medical report"
+   ],
+   [
+    "Voluntary retirement notice",
+    "43",
+    "3 months (silence = acceptance)"
+   ],
+   [
+    "Provisional FP on death (missing too)",
+    "75(1)",
+    "15 days (O.M. 29.10.2026)"
+   ]
+  ],
+  "sources": [
+   "Rules as cited; O.M. 29.10.2026; O.M. 30.10.2025; G.S.R. 410(E), G.S.R. 868(E)"
+  ],
   "narration": "The complete deadline sheet — print it, stick it on the inside of the cupboard. Fifteen months before, the list. Six months before, your Form six A. Non-superannuation exits — the day the order signs. Verification at eighteen years and at five years to go. Forwarding with Format ten whenever the file ripens, targeting PPO two months ahead of the date. Provisional pension within ten days when nothing is pending, and from day one when proceedings are; three months to wrap up after proceedings end. The two-year revision bar after the PPO. Three months for compassionate allowance; forty five days for invalid sanction; three months' voluntary retirement notice with silence as acceptance; fifteen days for the family's first cheque. Miss a deadline — nothing collapses, but everything reorders itself around the slowest one."
  },
  {
@@ -91,7 +220,9 @@
    "Provisional authorisation is for the pension — commutation and gratuity usually wait for the final PPO",
    "HOO must record WHICH regime applies — most pension files are sent back for exactly this line"
   ],
-  "sources": ["Rule 62(1); Rule 8(3)-(5), G.S.R. 868(E)"],
+  "sources": [
+   "Rule 62(1); Rule 8(3)-(5), G.S.R. 868(E)"
+  ],
   "narration": "Two provisional pipes, one common tap at the bank. Rule sixty two is the administrative delay pipe — your papers are clean, the Pension Payment Order is merely late, so provisional pension starts from the day after retirement and is reconciled later; no recovery even if the final number settles lower. Rule eight is the proceedings pipe — a charge sheet exists or is imminent, so the same provisional starts, but gratuity freezes entirely until the verdict lands. Merely being under investigation is not the proceedings pipe — the distinction is whether proceedings were instituted by retirement day. And every pension file that comes back from the Accounts Officer comes back for the same omission — nobody wrote down which provisional regime it is. Write it down."
  },
  {
@@ -107,7 +238,9 @@
    "Gratuity authority — usually a separate entry/annexure, not the monthly PPO",
    "PPO wrong? — representation to issuing authority within the 2-year window (Rule 66(2) applies after)"
   ],
-  "sources": ["Rule 63; Rule 66(2), G.S.R. 868(E)"],
+  "sources": [
+   "Rule 63; Rule 66(2), G.S.R. 868(E)"
+  ],
   "narration": "The Pension Payment Order is one envelope and four numbers — your basic pension, the commuted part if you sold it, the ordinary family pension for your spouse, and the enhanced window for the first seven or ten years of grief. It is signed by the Accounts Officer, not by your head of office, and it is typically dated to land at least two months before your last working day. It gets revised — notional fixations after court orders, restoration of the commuted forty percent after fifteen years, re-division of family pension when a child crosses twenty-five, post-retirement misconduct orders. And if it is wrong, speak within the two-year window — after that, only DoPPW's concurrence can bend it."
  },
  {
@@ -123,7 +256,9 @@
    "Appeals — Head of Department → DoPPW; grievances — CPGRAMS with 30-day service standards (O.M. 31.10.2025)",
    "Practical effect — your PPO, read carefully once, is your protection forever"
   ],
-  "sources": ["Rule 66(2), G.S.R. 868(E); O.M. 18.10.2024; O.M. 30.10.2025; O.M. 31.10.2025"],
+  "sources": [
+   "Rule 66(2), G.S.R. 868(E); O.M. 18.10.2024; O.M. 30.10.2025; O.M. 31.10.2025"
+  ],
   "narration": "Rule sixty six sub-rule two is the strongest sentence in the second half of this film: two years from the date your pension is authorised, no authority can reduce it or withdraw it without prior concurrence of the Department of Pension and Pensioners Welfare. The twenty twenty-four and twenty twenty-five office memoranda restate the bar twice — the founding idea being that a pensioner must not live under a permanent sword. Note what the bar does not block: upward revision — arrears and corrections in your favour always flow. And the narrow carve-outs — fraud, discovered misrepresentation, and court orders. Appeals climb from your Head of Department to DoPPW; grievances ride CPGRAMS on thirty-day service standards. Read your PPO once, carefully, in the first month."
  },
  {
@@ -140,7 +275,9 @@
    "Family pension requires a FRESH intimation (Form 10 process) — not automatic conversion",
    "Payment suspension appeals — to the issuing PDA / PAO with documentary proof"
   ],
-  "sources": ["Chapter XI, Rules 64-70; Rules 83-85 family, G.S.R. 868(E); CPGRAMS O.M. 31.10.2025"],
+  "sources": [
+   "Chapter XI, Rules 64-70; Rules 83-85 family, G.S.R. 868(E); CPGRAMS O.M. 31.10.2025"
+  ],
   "narration": "Chapter eleven is plumbing, and plumbing matters most when it bursts. Pension flows monthly through your Pension Disbursing Authority — bank, treasury, or post office — into the account your Form six A nominated. In India, in rupees. Outside India, the route runs through Indian missions and DoPPW's instructions with the Ministry of External Affairs — do not assume your foreign account receives it; arrange re-designation before you move. One unsigned document switches off everything — the life certificate, annual, physical or digital via Jeevan Pramaan; miss it and the tap closes without ceremony. On death, the bank discontinues automatically — from the day after. What does not happen automatically is family pension — that needs Form ten, the family's own claim, processed afresh. Suspension disputes go to the PDA with your proof."
  },
  {
@@ -156,7 +293,9 @@
    "Death gratuity — slab table (2/6/12/20/33 x emoluments; max 25 L from 01.01.2024) — released within months",
    "Enhanced family pension — 50% of pay for 10 years (service death); ordinary thereafter"
   ],
-  "sources": ["Rules 71-75, G.S.R. 868(E); O.M. 29.10.2026; Rule 45(1)(b)"],
+  "sources": [
+   "Rules 71-75, G.S.R. 868(E); O.M. 29.10.2026; Rule 45(1)(b)"
+  ],
   "narration": "When an officer dies in harness, the office — not the grieving family — starts the paperwork. Rule seventy one puts the duty on the Head of Office: within days, Format eleven and Format twelve go to the family with blank Form ten and Form nine. The family returns them with the death certificate, and the file moves through the same Format ten forwarding machinery, but on a war footing — provisional family pension inside fifteen days, by Rule seventy five sub-rule one and the twenty twenty six office memorandum — six-monthly verification later, money first. The gratuity rides the slab table — two, six, twelve, twenty, thirty-three times emoluments, capped at twenty five lakh. And enhanced fifty percent family pension runs ten years from death for the family — regardless of anything else in the service book."
  },
  {
@@ -172,7 +311,9 @@
    "Format 10 forwarding + calculation sheet — same pipeline as retirement claims",
    "FP begins day after death; gratuity to the family in equal shares / nomination rules as usual"
   ],
-  "sources": ["Rule 72; Rule 80; Rule 47(3); Rule 50(2)(a)(iii), G.S.R. 868(E)"],
+  "sources": [
+   "Rule 72; Rule 80; Rule 47(3); Rule 50(2)(a)(iii), G.S.R. 868(E)"
+  ],
   "narration": "Death after retirement runs a parallel track. The pension simply stops; the family does not inherit it. What they claim is fresh: Form ten for family pension, riding on the dead pensioner's PPO, the death certificate, and the bank intimation. The enhanced fifty percent window here is shorter than service death — seven years, or until the date he would have turned sixty seven, whichever ends first, and it can never exceed the pension he was receiving, including its commuted part for this comparison. If he died before the retirement gratuity was paid, Form nine opens that claim too — equal shares, nomination rules, everything as we saw in Chapter seven. File both forms together; every office prefers a complete file."
  },
  {
@@ -187,7 +328,9 @@
    "Nomination must still be subsisting & valid (Rule 46) — fresh nomination if acquired family rules invalidated the old one",
    "Office must process — refusal on technical grounds invites CPGRAMS escalation"
   ],
-  "sources": ["Rule 80(5) proviso; G.S.R. 410(E), 16.07.2024, G.S.R. 868(E)"],
+  "sources": [
+   "Rule 80(5) proviso; G.S.R. 410(E), 16.07.2024, G.S.R. 868(E)"
+  ],
   "narration": "A surgical fix in the twenty twenty four amendment. Before G S R four one zero E, if a pensioner died leaving no family member eligible for family pension, the gratuity claim could be left legally stranded — the office demanded Form ten, the family couldn't produce it, the money waited. The proviso to Rule eighty sub-rule five now says: where no eligible family member exists, the nominee may file Form six A instead of Form ten, and the gratuity claim proceeds. The nomination must be alive and valid under Rule forty six — the family-acquisition invalidation rules apply. This is precisely the kind of orphan case that fills tribunal dockets; one paragraph fixed it."
  },
  {
@@ -203,7 +346,9 @@
    "G.S.R. 410(E) transition — old-form filings before 15.10.2024 processed under 1972 forms",
    "Exact clause text for Rules 81-87 is in the notification — offices should keep the gazette copy on record"
   ],
-  "sources": ["Chapter XIII, Rules 81-87, G.S.R. 868(E); G.S.R. 410(E) transitional provisions"],
+  "sources": [
+   "Chapter XIII, Rules 81-87, G.S.R. 868(E); G.S.R. 410(E) transitional provisions"
+  ],
   "narration": "The miscellaneous drawer — chapter thirteen — is short and statutory. Currency, PDA delegation, treasury-rule savings, and the residuary clause that keeps the nineteen seventy two transition humming until every office has absorbed the new set. Nothing in it carries a personal financial decision for you; everything in it tells the office how to keep the lights on. The only clause anyone ever cites is the residuary — when a case has no answer anywhere else in the book, the Government adapts the correspondent nineteen seventy two provision — and when that too runs dry, the Department writes an office memorandum and the world adjusts."
  },
  {
@@ -219,7 +364,9 @@
    "Step 5 — CAT / High Court — pension disputes are service matters; limitation runs from rejection",
    "Parallel — 2-year revision bar (Rule 66(2)) shields YOU from downward drift; upward arrears always payable"
   ],
-  "sources": ["Rule 66(2); O.M. 18.10.2024; O.M. 30.10.2025; O.M. 31.10.2025; Rule 7(7) appeal to President"],
+  "sources": [
+   "Rule 66(2); O.M. 18.10.2024; O.M. 30.10.2025; O.M. 31.10.2025; Rule 7(7) appeal to President"
+  ],
   "narration": "When the pension is wrong, escalate in order. Represent to your Head of Office with the PPO and the service book — most errors die here. Failing that, the Head of Department. Failing that, the Department of Pension and Pensioners Welfare, routed through your parent ministry. In parallel, register a CPGRAMS grievance — the thirty-first of October two thousand twenty five memorandum sets thirty days as the service standard for every pension-related grievance, and the twenty-sixth of October twenty twenty six restored those timelines where they had slipped. Beyond DoPPW lies the Central Administrative Tribunal and the High Court — pension disputes are service matters, and limitation runs against you from the moment of rejection. Rule sixty six sub-rule two is your floor the whole way up — they cannot quietly reduce it after two years, but you must still climb the ladder yourself."
  },
  {
@@ -227,25 +374,91 @@
   "kicker": "DoPPW Orders · 2023-2026",
   "title": "The DoPPW Paper Trail — Every Order That Matters",
   "type": "table",
-  "columns": ["Date", "Instrument / O.M.", "Effect"],
-  "col_fracs": [0.16, 0.34, 0.50],
-  "rows": [
-   ["09.03.2023", "O.M. — family pension sharing", "Multiple widows — equal shares; Rule 50(8)(a)"],
-   ["28.02.2002", "SVRS O.M.", "Scheme for voluntary retirement — Rule 34(1)(b)"],
-   ["30.05.2024", "O.M. — gratuity ceiling", "Rs 25,00,000 w.e.f. 01.01.2024"],
-   ["16.07.2024", "G.S.R. 410(E)", "Form 6-A regime; Rule 57-58 timelines; Rule 80(5) proviso; commutation bar"],
-   ["11.09.2024", "O.M. — clarification", "Form A stands merged; not to be demanded separately with 6-A"],
-   ["15.10.2024", "O.M. — Form 6-A live", "Bhavishya/e-HRMS deployment"],
-   ["18.10.2024", "O.M. — revision bar", "No adverse revision after 2 yrs without DoPPW concurrence (Rule 66(2))"],
-   ["30.10.2025", "O.M. — restatement", "Revision bar restated; DR computation guidance"],
-   ["31.10.2025", "O.M. — grievance timelines", "30-day disposal standard; restated 26.10.2026"],
-   ["28.10.2025", "8th CPC Terms of Reference", "Constituted 03.11.2025; report ~May 2027 — will reset pay, DR, ceilings"],
-   ["26.10.2026", "O.M. — Rule 25", "Reinstatement — past service revives; Order 26.10.2026 reiterates Rule 25(2)"],
-   ["29.10.2026", "O.M. — FP quantum", "Enhanced FP till age 67 (retired death); death/disappearance grant restated; 15-day provisional FP"],
-   ["04.11.2026", "O.M. 42/02/2024-P&PW(D)/E-9475", "DR 63% w.e.f. 01.07.2026; related additional-pension relief"],
-   ["38/10(03)/2025-P&PW(A)", "O.M. — additional pension", "From 1st of month due; FP also covered; Rule 66(2) restated"]
+  "columns": [
+   "Date",
+   "Instrument / O.M.",
+   "Effect"
   ],
-  "sources": ["DoPPW O.Ms as listed; all entries re-verified Dec 2026 — re-verify before acting"],
+  "col_fracs": [
+   0.16,
+   0.34,
+   0.5
+  ],
+  "rows": [
+   [
+    "09.03.2023",
+    "O.M. — family pension sharing",
+    "Multiple widows — equal shares; Rule 50(8)(a)"
+   ],
+   [
+    "28.02.2002",
+    "SVRS O.M.",
+    "Scheme for voluntary retirement — Rule 34(1)(b)"
+   ],
+   [
+    "30.05.2024",
+    "O.M. — gratuity ceiling",
+    "Rs 25,00,000 w.e.f. 01.01.2024"
+   ],
+   [
+    "16.07.2024",
+    "G.S.R. 410(E)",
+    "Form 6-A regime; Rule 57-58 timelines; Rule 80(5) proviso; commutation bar"
+   ],
+   [
+    "11.09.2024",
+    "O.M. — clarification",
+    "Form A stands merged; not to be demanded separately with 6-A"
+   ],
+   [
+    "15.10.2024",
+    "O.M. — Form 6-A live",
+    "Bhavishya/e-HRMS deployment"
+   ],
+   [
+    "18.10.2024",
+    "O.M. — revision bar",
+    "No adverse revision after 2 yrs without DoPPW concurrence (Rule 66(2))"
+   ],
+   [
+    "30.10.2025",
+    "O.M. — restatement",
+    "Revision bar restated; DR computation guidance"
+   ],
+   [
+    "31.10.2025",
+    "O.M. — grievance timelines",
+    "30-day disposal standard; restated 26.10.2026"
+   ],
+   [
+    "28.10.2025",
+    "8th CPC Terms of Reference",
+    "Constituted 03.11.2025; report ~May 2027 — will reset pay, DR, ceilings"
+   ],
+   [
+    "26.10.2026",
+    "O.M. — Rule 25",
+    "Reinstatement — past service revives; Order 26.10.2026 reiterates Rule 25(2)"
+   ],
+   [
+    "29.10.2026",
+    "O.M. — FP quantum",
+    "Enhanced FP till age 67 (retired death); death/disappearance grant restated; 15-day provisional FP"
+   ],
+   [
+    "04.11.2026",
+    "O.M. 42/02/2024-P&PW(D)/E-9475",
+    "DR 63% w.e.f. 01.07.2026; related additional-pension relief"
+   ],
+   [
+    "38/10(03)/2025-P&PW(A)",
+    "O.M. — additional pension",
+    "From 1st of month due; FP also covered; Rule 66(2) restated"
+   ]
+  ],
+  "sources": [
+   "DoPPW O.Ms as listed; all entries re-verified Dec 2026 — re-verify before acting"
+  ],
   "narration": "The paper trail in one frame. Every row is a live instrument; each one is cited in these slides only after checking the office memorandum's own text. The two thousand twenty-four arc — five sixteen and July sixteenth, and the October live deployment. The two thousand twenty-five arc — reduction bar restated, grievance timelines, and the eighth Pay Commission's terms of reference on the twenty-eighth of October. The two thousand twenty-six arc — Rule twenty five reinstatement reaffirmed in October, family pension quantum and the fifteen-day provisional rule reaffirmed on the twenty-ninth, and dearness relief at sixty three percent from the first of July, on the fourth of November. Do not litigate on this slide — open the gazette and the O.M. against it before you rely."
  },
  {
@@ -262,7 +475,9 @@
    "Effective date ambiguity — gazette text: 120 days of publication; O.M. 15.10.2024: live on Bhavishya — corrigendum status UNVERIFIED",
    "Old forms filed before the live date continue under 1972 procedure"
   ],
-  "sources": ["G.S.R. 410(E), 16.07.2024; O.M. 11.09.2024; O.M. 15.10.2024; Rule 57-58, 80(5); Rule 43 proviso, G.S.R. 868(E)"],
+  "sources": [
+   "G.S.R. 410(E), 16.07.2024; O.M. 11.09.2024; O.M. 15.10.2024; Rule 57-58, 80(5); Rule 43 proviso, G.S.R. 868(E)"
+  ],
   "narration": "One gazette, six consequences. Form six A swallowed nine forms and formats into a single integrated application. Rule fifty seven fixed the six-month filing for superannuation and immediate filing for everyone else; Rule fifty eight made clear that non-superannuation cases cannot wait for a six-month runway. The Rule eighty sub-rule five proviso rescued gratuity claims with no living family. The commutation stay of three months from a voluntary retirement notice was codified. And one genuine ambiguity sits in the file — the gazette speaks of a one-hundred-and-twenty-day commencement while the operative office memorandum set the fifteenth of October two thousand twenty four as the live date on Bhavishya; no corrigendum has been verified as of this recording. If your filing is rejected on commencement grounds, that is a DoPPW representation with a sixty-day fuse."
  },
  {
@@ -270,59 +485,71 @@
   "kicker": "Master Recap",
   "title": "One Page — The Whole Notification at a Glance",
   "type": "table",
-  "columns": ["Stage", "Instrument", "Clock"],
-  "col_fracs": [0.30, 0.42, 0.28],
-  "rows": [
-   ["Appointment", "Form 3 nomination (Form 6-A after 2024)", "Day 1"],
-   ["Service years", "Service book; verification at 18 & 5-to-go (Format 4)", "Twice"],
-   ["~Retirement notice", "List of dues; Form 6-A filed (Rule 57)", "T − 15 / T − 6 months"],
-   ["Retirement", "PPO ≥ 2 months early (Rule 63); provisional if delayed (Rule 62)", "T − 2 months / T + 10 days"],
-   ["Pension starts", "50% formula; min 9,000 / max 1,25,000 (Rule 44)", "Day after retirement"],
-   ["Gratuity", "RG = 1/4 x 6-month blocks; ceiling 25 L (Rule 45)", "With first payment"],
-   ["Age 80+", "Additional pension ladder from 1st of month (Rule 44(6))", "Monthly"],
-   ["Death", "Family FP day after; Form 10/9; provisional ≤ 15 days (Rule 75(1))", "15 days on claim"],
-   ["Missing person", "6-month bar; Formats 8-9; Form 10/9 (Rule 51)", "Provisional pending certificate"],
-   ["Forever", "DR on pension & FP each Jan/July (Rule 52 — 63% from 01.07.2026)", "Half-yearly"]
+  "columns": [
+   "Stage",
+   "Instrument",
+   "Clock"
   ],
-  "sources": ["Rules 44-52, 75(1); G.S.R. 410(E); O.M. 04.11.2026, G.S.R. 868(E)"],
+  "col_fracs": [
+   0.3,
+   0.42,
+   0.28
+  ],
+  "rows": [
+   [
+    "Appointment",
+    "Form 3 nomination (Form 6-A after 2024)",
+    "Day 1"
+   ],
+   [
+    "Service years",
+    "Service book; verification at 18 & 5-to-go (Format 4)",
+    "Twice"
+   ],
+   [
+    "~Retirement notice",
+    "List of dues; Form 6-A filed (Rule 57)",
+    "T − 15 / T − 6 months"
+   ],
+   [
+    "Retirement",
+    "PPO ≥ 2 months early (Rule 63); provisional if delayed (Rule 62)",
+    "T − 2 months / T + 10 days"
+   ],
+   [
+    "Pension starts",
+    "50% formula; min 9,000 / max 1,25,000 (Rule 44)",
+    "Day after retirement"
+   ],
+   [
+    "Gratuity",
+    "RG = 1/4 x 6-month blocks; ceiling 25 L (Rule 45)",
+    "With first payment"
+   ],
+   [
+    "Age 80+",
+    "Additional pension ladder from 1st of month (Rule 44(6))",
+    "Monthly"
+   ],
+   [
+    "Death",
+    "Family FP day after; Form 10/9; provisional ≤ 15 days (Rule 75(1))",
+    "15 days on claim"
+   ],
+   [
+    "Missing person",
+    "6-month bar; Formats 8-9; Form 10/9 (Rule 51)",
+    "Provisional pending certificate"
+   ],
+   [
+    "Forever",
+    "DR on pension & FP each Jan/July (Rule 52 — 63% from 01.07.2026)",
+    "Half-yearly"
+   ]
+  ],
+  "sources": [
+   "Rules 44-52, 75(1); G.S.R. 410(E); O.M. 04.11.2026, G.S.R. 868(E)"
+  ],
   "narration": "The master recap — pin this one page and you carry the whole book. Appointment: file the nomination. Career: respect the two verifications. Notice: dues list at fifteen months, Form six A at six. Retirement: PPO before the day, or provisional within ten days after. The pension itself: fifty percent, banded. The gratuity: a quarter per block, capped. Eighty: the ladder. Death: day-after family pension, provisional in fifteen days. The missing: the long provisional runway on two bonds. And fifty two, every July and January forever, at sixty three percent and rising with the index — until the eighth Pay Commission rewrites it all. One page. That is the notification."
- },
- {
-  "key": "i17_myths_two",
-  "kicker": "Myths · Round 2",
-  "title": "Ten More Mix-Ups That Cost People Money",
-  "type": "table",
-  "columns": ["Myth", "Reality"],
-  "col_fracs": [0.38, 0.62],
-  "rows": [
-   ["‘DR stops on the commuted portion’", "DR pays on FULL pension incl. commuted 40% (Rule 52)"],
-   ["‘Family pension starts the month after death’", "From the DATE AFTER death — no gap day (Rule 50(1))"],
-   ["‘Re-married widow loses FP’", "Widow keeps FP; a remarried widowed DAUGHTER's share ceases"],
-   ["‘GRATUITY max is 16.5 months’", "20 x for 11-20 slab; 33 x top slab; ALL capped Rs 25 L (Rule 45)"],
-   ["‘Missing case needs a death certificate’", "No — provisional FP on Format 8/9 + 6-month bar; final on certificate later (Rule 51)"],
-   ["‘I can file Form 6-A any time before retirement’", "6 months BEFORE for superannuation — others immediate (Rule 57-58)"],
-   ["‘Two pensions allowed if from different employers’", "One service, one pension — Rule 6; transfers count once"],
-   ["‘Voluntary retirement silence = rejection’", "Silence = ACCEPTANCE at expiry of 3 months (Rule 43(6))"],
-   ["‘Suspension kills my count’", "Only if unexonerated + order declares otherwise (Rule 23)"],
-   ["‘No nomination — gratuity goes to court’", "Rule 47(1)(b): equal shares to eligible family — no court needed"]
-  ],
-  "sources": ["Rules 6, 23, 43(6), 45, 47(1)(b), 50(1), 52; Rule 30; G.S.R. 868(E)"],
-  "narration": "Ten more myths, ten corrections. Dearness relief does not stop on the commuted part. Family pension starts the day after death. Widows keep their pension after remarriage — it is the widowed daughter whose share ends. The gratuity slabs run to thirty-three times, always capped at twenty-five lakh. The missing file needs no certificate to start — just the bar and two bonds. Form six A has a six-month fuse and a zero-fuse — know which is yours. One service, one pension. Silence from the appointing authority is acceptance at day ninety-one. Suspension kills your count only when the order says so. And no nomination does not mean court — it means equal shares to the family the Explanation defines."
- },
- {
-  "key": "i18_closing",
-  "kicker": "Closing",
-  "title": "What This Film Is — and What It Is Not",
-  "type": "bullets",
-  "bullets": [
-   "Every rule number cited was read from G.S.R. 868(E) or the cited O.M. — verify against the gazette before acting",
-   "Where the film simplifies (rounded figures, merged steps), the notification text governs",
-   "Not legal advice — individual cases need qualified advice; disputes belong to your HOO/DoPPW/CAT",
-   "G.S.R. 410(E) effective-date ambiguity persists — check for a corrigendum before filing decisions",
-   "8th Central Pay Commission — report ~May 2027; ceilings and rates will change",
-   "Keep in touch — review this film after each January/July DR release"
-  ],
-  "sources": ["G.S.R. 868(E); G.S.R. 410(E); O.M. 04.11.2026; 8th CPC ToR 28.10.2025"],
-  "narration": "Before you act on anything you have heard: this is an explanation, not a brief — every number traced to the gazette or the orders cited against it, and every simplification flagged where it occurred; the notification text governs, not my paraphrase. Not legal advice — your case, your facts, your counsel. Two live uncertainties to carry: the effective-date ambiguity around G S R four one zero E, and the eighth Central Pay Commission, due around May two thousand twenty seven, which will re-price this entire film. Re-watch after January and July of every year, when dearness relief moves. The rules belong to you now — the filing cabinet is still yours to open."
  }
 ]
