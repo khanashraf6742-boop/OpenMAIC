@@ -24,6 +24,8 @@ kept tight so it stays legible; the detail is carried by the narration.
 
 """Board content for the CCS (Conduct) Rules 1964 explainer."""
 
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
 SCENES = [
     # -- 0
 {'chapter': 0,
@@ -680,6 +682,21 @@ SCENES = [
              'text': 'Sanction before the act; intimation within the time; disclaimer on the publication; previous '
                      'knowledge for property; return in by 31 January.'}]},
     # -- 26
+{'chapter': 8,
+ 'title': 'Every time-limit in the rulebook, in one table',
+ 'icon': 'clock',
+ 'fig': {'id': 'TABLE_PERIODS', 'type': 'table'},
+ 'blocks': [{'kind': 'n',
+             'text': "Where a rule says 'without previous sanction', a late request is worthless - the GID of "
+                     '26.06.1961 says ex post facto sanction is to be severely discouraged.'},
+            {'kind': 'b',
+             'text': 'Only four things in this rulebook can be done and reported afterwards: a gift accepted on '
+                     'unavoidable delay (13(3)), a family employment that cannot await permission (4(1) proviso), '
+                     'and the two Rule 18 reports.'},
+            {'kind': 'c',
+             'text': 'And the instrument differs rule by rule - sanction, knowledge, report, intimation, reference. '
+                     'The companion sheet sets all seven side by side.'}]},
+    # -- 27
 {'chapter': 0,
  'title': 'The orders behind this film, and how to use it',
  'icon': 'scale',
@@ -701,19 +718,4 @@ SCENES = [
             {'kind': 'c',
              'text': 'This is a teaching film, not a legal opinion. For a live case, read the rule, then the latest '
                      'DoPT order, then ask your vigilance section.'}]},
-    # -- 27
-{'chapter': 8,
- 'title': 'Every time-limit in the rulebook, in one table',
- 'icon': 'clock',
- 'fig': {'id': 'TABLE_PERIODS', 'type': 'table'},
- 'blocks': [{'kind': 'n',
-             'text': "Where a rule says 'without previous sanction', a late request is worthless - the GID of "
-                     '26.06.1961 says ex post facto sanction is to be severely discouraged.'},
-            {'kind': 'b',
-             'text': 'Only four things in this rulebook can be done and reported afterwards: a gift accepted on '
-                     'unavoidable delay (13(3)), a family employment that cannot await permission (4(1) proviso), '
-                     'and the two Rule 18 reports.'},
-            {'kind': 'c',
-             'text': 'And the instrument differs rule by rule - sanction, knowledge, report, intimation, reference. '
-                     'The companion sheet sets all seven side by side.'}]},
 ]
