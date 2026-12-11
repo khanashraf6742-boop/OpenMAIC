@@ -170,7 +170,7 @@ def cmd_mux():
         f.write("title=CCS (Conduct) Rules, 1964 - the complete whiteboard explainer\n")
         f.write("artist=Whiteboard explainer\n")
         f.write("comment=Rules 1 to 25 with 3-A, 3-B, 3-C, 13-A, 15-A, 18-A and 22-A, "
-                "read with the DoPT orders current to 2019\n")
+                "read with the DoPT orders current to 2019, and the Conduct Rules as amended to date\n")
         for st, en, title in zip(starts, starts[1:] + [total], titles):
             f.write("\n[CHAPTER]\nTIMEBASE=1/1000\n")
             f.write(f"START={int(st * 1000)}\nEND={int(en * 1000)}\n")
@@ -242,7 +242,7 @@ def cmd_card():
     fnote = font("k", 44)
     notes = [
         "Two months' basic pay - G.S.R. 370(E), 09.05.2011.  Gift reporting - G.S.R. 149(E), 04.03.2014.",
-        "Gift sanction - G.S.R. 531(E), 29.07.2019.  Rule 3-C - G.S.R. 823(E), 19.11.2014.",
+        "Gift sanction - 13(3), unchanged.  Rule 3-C - G.S.R. 823(E), 19.11.2014.",
         "Read with the CCA Rules, 1965 for procedure and penalty. A teaching aid, not a legal opinion.",
     ]
     for n in notes:

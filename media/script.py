@@ -18,6 +18,12 @@ kept tight so it stays legible; the detail is carried by the narration.
 
 """Board content for the CCS (Conduct) Rules 1964 explainer."""
 
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
 SCENES = [
     # -- 0
 {'chapter': 0,
@@ -28,8 +34,8 @@ SCENES = [
              'text': 'Every rule that is still alive, sub-rule by sub-rule, with the DoPT orders that actually '
                      'decide cases.'},
             {'kind': 'b',
-             'text': 'The figures and dates are the current ones: gifts 2014 and 2019, property 2011, harassment '
-                     '2014.'},
+             'text': 'The figures and dates are the current ones: gifts 2014, property 2011, harassment 2014 - each '
+                     'with the amending notification named on the board.'},
             {'kind': 'c', 'text': 'Pause at any board. The rulebook is short; the orders around it are not.'}]},
     # -- 1
 {'chapter': 0,
@@ -337,48 +343,51 @@ SCENES = [
              'text': 'Keep it in writing - sanction on file, no official stationery, no office group. A collection '
                      'on a mobile phone arrives in the charge sheet as a screenshot.'}]},
     # -- 12
-{'chapter': 4,
- 'title': 'Rule 13(1) - gifts, the definition and the three limbs',
+{'chapter': 5,
+ 'title': 'Rule 13(1) - the bar, and what counts as a gift',
  'icon': 'gift',
  'blocks': [{'kind': 'k',
-             'text': "13(1)(a) 'Gift' includes the free transport of a Government servant from any foreign country "
-                     'to India and back.'},
+             'text': '13(1) Save as provided in these rules, no Government servant shall accept, or permit any '
+                     'member of his family or any other person acting on his behalf to accept, any gift.'},
             {'kind': 'n',
-             'text': 'Sponsored travel used to be passed off as hospitality - a free air ticket home is a gift.'},
+             'text': 'No figure here at all. 13(1) is an absolute bar subject to the rest of the rule - the numbers '
+                     'only authorise an exception, and only for the giver the exception names.'},
             {'kind': 'k',
-             'text': '13(1)(b) No servant shall accept, or permit a family member or any other person on his behalf '
-                     'to accept, any gift -'},
+             'text': "Explanation - 'gift' includes free transport, boarding, lodging or other service, or any other "
+                     'pecuniary advantage, when provided by any person other than a near relative or a personal '
+                     'friend having no official dealings with the servant.'},
             {'kind': 'b',
-             'text': 'from a person other than a near relative, without sanction and without consideration, of a '
-                     'value exceeding Rs 5,000 in cash or kind; OR'},
-            {'kind': 'b',
-             'text': 'of any consideration whatsoever, if the person giving it has official dealings with him; OR'},
-            {'kind': 'b',
-             'text': 'if the gift is, or appears to be, a consideration for, or a reward for, the exercise of '
-                     'official influence.'},
+             'text': 'So a free air ticket is a gift, and so is a hotel bill paid quietly, a sponsored trip, and any '
+                     'advantage that can be valued - not just cash in an envelope.'},
             {'kind': 'n',
-             'text': 'Explanation - a gift of reasonable value from a personal friend or near relative, on an '
-                     'anniversary, birthday or festival, is treated as within the limits.'},
+             'text': 'NOTE (1) - a casual meal, a lift or other social hospitality is not a gift. NOTE (2) - a '
+                     'servant shall avoid accepting lavish or frequent hospitality from any individual, firm or '
+                     'organisation having official dealings with him.'},
             {'kind': 'c',
-             'text': 'Above Rs 5,000 needs sanction whatever the occasion. Any size needs sanction if the giver '
-                     'deals with your office.'}]},
+             'text': 'Notes save the informal lunch and condemn the standing arrangement. The rule looks at value '
+                     'and frequency, not at the label.'}]},
     # -- 13
-{'chapter': 4,
+{'chapter': 5,
  'title': '13(2) to 13(5) - the gift limits that are actually in force',
- 'icon': 'coin',
+ 'icon': 'gift',
  'fig': {'id': 'TABLE_GIFT', 'type': 'table'},
  'blocks': [{'kind': 'k',
-             'text': '13(2) Duty to REPORT beyond the limit; 13(3) no acceptance beyond the SANCTION limit without '
-                     'the sanction of the Government.'},
+             'text': '13(2) On a wedding, anniversary, funeral or religious function, a gift may be accepted from a '
+                     'near relative or a personal friend having no official dealings - but it must be REPORTED above '
+                     '25,000 (A), 15,000 (B) or 7,500 (C).'},
             {'kind': 'k',
-             'text': '13(4) Foreign gifts - FCRA, 2010 applies; beyond the prescribed value the gift goes to the '
-                     'Consolidated Fund unless sanctioned.'},
+             'text': '13(3) In any other case, no gift may be accepted above 1,500 for a Group A or B post, or 500 '
+                     'for a Group C or D post, without the sanction of the Government.'},
             {'kind': 'k',
-             'text': '13(5) No gift at all from a foreign mission, foreign firm or foreign contractor having '
-                     'official dealings with the Government.'},
+             'text': '13(4) A member of an Indian delegation may receive and retain a gift from a foreign dignitary '
+                     'if its market value on one occasion does not exceed 1,000. Beyond that, the Toshakhana '
+                     'instructions govern disposal.'},
+            {'kind': 'k',
+             'text': '13(5) No gift at all from a foreign firm which is contracting with the Government of India, or '
+                     'with which the servant had, has or is likely to have official dealings.'},
             {'kind': 'c',
-             'text': 'Sanction before acceptance; where delay is unavoidable, apply within ONE MONTH of '
-                     'acceptance.'}]},
+             'text': 'Two ladders, not one ceiling - 13(2) is a reporting ladder, 13(3) a sanction ladder. Neither '
+                     'authorises what the Explanation bars.'}]},
     # -- 14
 {'chapter': 4,
  'title': '13-A dowry, and Rule 14 - public demonstrations in honour',
@@ -684,8 +693,8 @@ SCENES = [
             {'kind': 'h', 'text': 'The amending orders quoted on these boards'},
             {'kind': 'b',
              'text': "G.S.R. 370(E), 09.05.2011 - two months' basic pay for movable property. G.S.R. 149(E), "
-                     '04.03.2014 - gift reporting limits. G.S.R. 823(E), 19.11.2014 - Rule 3-C substituted. G.S.R. '
-                     '531(E), 29.07.2019 - gift sanction limits.'},
+                     '04.03.2014 - gift reporting limits, 25,000 / 15,000 / 7,500. G.S.R. 823(E), 19.11.2014 - Rule '
+                     '3-C substituted in full. Gift sanction limits stand unamended at 1,500 and 500.'},
             {'kind': 'n',
              'text': 'Rule numbers, sub-rules and provisos are quoted as they stand in the consolidated text; where '
                      'an order has superseded a figure, the order is named on the board.'},
@@ -703,19 +712,8 @@ SCENES = [
             {'kind': 'b',
              'text': 'Only four things in this rulebook can be done and reported afterwards: a gift accepted on '
                      'unavoidable delay (13(3)), a family employment that cannot await permission (4(1) proviso), '
-                     'and the two Rule 18 reports.'}]},
-    # -- 28
-{'chapter': 8,
- 'title': 'Sanction, knowledge or report - which one does the rule ask for?',
- 'icon': 'scale',
- 'fig': {'id': 'TABLE_SANCTION_KIND', 'type': 'table'},
- 'blocks': [{'kind': 'b',
-             'text': 'The commonest charge-sheet defect is the wrong instrument - a sanction where the rule wanted '
-                     'only knowledge, or a report where it wanted prior sanction.'},
-            {'kind': 'n',
-             'text': 'Knowledge is the lowest bar and never cures a conflict of interest: the proviso to 18(2) and '
-                     'to 18(3) raises it to sanction the moment the other party has official dealings with you.'},
+                     'and the two Rule 18 reports.'},
             {'kind': 'c',
-             'text': 'Read the sub-rule for the instrument, then the proviso - the proviso is where the standard is '
-                     'raised.'}]},
+             'text': 'And the instrument differs rule by rule - sanction, knowledge, report, intimation, reference. '
+                     'The companion sheet sets all seven side by side.'}]},
 ]

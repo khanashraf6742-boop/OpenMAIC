@@ -20,7 +20,7 @@ TABLE_ROADMAP = {
         ["3 - 4", "The general code - integrity, duty, courtesy, harassment", "3 to 4 - the rules a charge sheet most often cites"],
         ["5 - 12", "Politics, associations, strikes, the press, criticism, evidence, information, collections",
          "5 to 11 - the neutrality rules"],
-        ["13 - 14", "Gifts, dowry, testimonials - the money figures", "12 to 14 - the limits that changed in 2014 and 2019"],
+        ["13 - 14", "Gifts, the two ladders, dowry, testimonials", "12 to 14 - the limits substituted in 2014"],
         ["15 - 17", "Private trade, fees, accommodation, speculation, loans", "15 to 18 - what you may do with your own money"],
         ["18", "Property returns - the dates that are enforced", "19 to 20 - 31 December, 31 January, 31 March"],
         ["19 - 22", "Lawsuits, outside influence, marriage, intoxicants, child labour", "21 to 22"],
