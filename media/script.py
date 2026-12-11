@@ -16,6 +16,8 @@ kept tight so it stays legible; the detail is carried by the narration.
 
 """Board content for the CCS (Conduct) Rules 1964 explainer."""
 
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
 SCENES = [
     # -- 0
 {'chapter': 0,
@@ -379,28 +381,30 @@ SCENES = [
                      'acceptance.'}]},
     # -- 14
 {'chapter': 4,
- 'title': '13-A dowry, and Rule 14 - demonstrations, addresses and testimonials',
+ 'title': '13-A dowry, and Rule 14 - public demonstrations in honour',
  'icon': 'gift',
  'fig': {'id': 'TABLE_13_VS_14', 'type': 'compare'},
  'blocks': [{'kind': 'k',
              'text': '13-A Two limbs - (i) no servant shall give or take or abet the giving or taking of dowry; (ii) '
-                     'no servant shall demand, directly or indirectly, dowry from the parent or guardian of a bride '
-                     'or bridegroom.'},
+                     'no servant shall demand, directly or indirectly, from the parent or guardian of a bride or '
+                     'bridegroom, any dowry.'},
             {'kind': 'n',
-             'text': "Explanation - 'dowry' has the meaning in the Dowry Prohibition Act, 1961. The demand limb is "
-                     'separate: asking is an offence even if nothing is paid.'},
+             'text': "Explanation - 'dowry' has the same meaning as in the Dowry Prohibition Act, 1961. The demand "
+                     'limb stands alone: asking is misconduct even if nothing is paid.'},
             {'kind': 'k',
-             'text': '14 Without previous sanction, no servant shall receive any complimentary or valedictory '
-                     'address, accept any testimonial, or attend any meeting or entertainment held in his honour or '
-                     'in the honour of any other Government servant.'},
+             'text': '14 No servant shall, except with the previous sanction of the Government, receive any '
+                     'complimentary or valedictory address, accept any testimonial, or attend any meeting or '
+                     'entertainment held in his honour or in the honour of any other Government servant.'},
             {'kind': 'n',
-             'text': 'Provisos - a farewell entertainment substantially private and informal on retirement, transfer '
-                     'or quitting service; and simple, inexpensive entertainments arranged by public bodies or '
+             'text': "The heading is 'Public demonstrations in honour of Government servants'. Provisos - (i) a "
+                     'farewell entertainment substantially private and informal, on retirement, transfer or recent '
+                     'quitting of service; (ii) simple and inexpensive entertainments arranged by public bodies or '
                      'institutions.'},
             {'kind': 'b',
-             'text': 'NOTE to Rule 14 - pressure on any servant to subscribe to a private farewell is forbidden, and '
-                     'collecting subscriptions from Class III or IV employees for an entertainment for anyone above '
-                     'them is forbidden absolutely.'},
+             'text': 'NOTE - pressure or influence of any sort to induce a servant to subscribe towards a '
+                     'substantially private farewell is forbidden; and collecting subscriptions from Class III or IV '
+                     'employees, under any circumstances, for the entertainment of a servant not belonging to Class '
+                     'III or IV is forbidden.'},
             {'kind': 'c', 'text': 'The office goes, the plaque needs sanction, the purse is not yours to take.'}]},
     # -- 15
 {'chapter': 6,
