@@ -26,6 +26,10 @@ kept tight so it stays legible; the detail is carried by the narration.
 
 """Board content for the CCS (Conduct) Rules 1964 explainer."""
 
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
 SCENES = [
     # -- 0
 {'chapter': 0,
@@ -61,62 +65,65 @@ SCENES = [
              'text': 'Third proviso - the rules still apply to a person temporarily transferred to an excluded '
                      'service.'}]},
     # -- 2
-{'chapter': 0,
- 'title': 'Rule 2 - the definitions that decide cases',
- 'icon': 'id',
- 'blocks': [{'kind': 'k',
-             'text': "(a) 'Government' - the Central Government. Every sanction, order or report runs to the "
-                     'competent ministry through the prescribed authority.'},
-            {'kind': 'k',
-             'text': "(b) 'Government servant' - includes a person whose services are placed at the disposal of a "
-                     'company, corporation, local authority or other organisation by the Central Government.'},
-            {'kind': 'n',
-             'text': 'Permanent, temporary, probation, ad hoc, contract or transfer - the test is the post, not the '
-                     'tenure.'},
-            {'kind': 'k',
-             'text': "(c) 'Member of family' - spouse, sons, daughters, step-children, father, mother, step-mother, "
-                     'brother, sister, step-sister, and any near relation RESIDING WITH and WHOLLY DEPENDENT on '
-                     'him.'},
-            {'kind': 'n',
-             'text': 'Two limbs for the last class - residence AND total dependence. Spouse and children are family '
-                     'even if not dependent.'},
-            {'kind': 'b',
-             'text': 'The prescribed authority is defined in Rule 18, Explanation I(2) - Government for A, Head of '
-                     'Department for B, Head of Office for C and D.'},
-            {'kind': 'h', 'text': 'Government of India decisions'},
-            {'kind': 'b',
-             'text': 'An honorary worker holding a civil post, such as an honorary magistrate, is covered.'},
-            {'kind': 'b', 'text': 'The rules do not apply to P&T extra-departmental agents, now Gramin Dak Sevaks.'},
-            {'kind': 'c',
-             'text': 'A person who has resigned is no longer subject to the restraints on post-retirement conduct.'}]},
-    # -- 3
 {'chapter': 1,
- 'title': 'Rule 3 - integrity, devotion to duty, unbecoming conduct',
- 'icon': 'scale',
+ 'title': 'Rule 2 - the definitions that decide cases',
+ 'icon': 'doc',
  'blocks': [{'kind': 'k',
-             'text': '3(1) Every servant shall at all times - (i) maintain absolute integrity; (ii) maintain '
-                     'devotion to duty; (iii) do nothing unbecoming of a Government servant.'},
-            {'kind': 'k',
-             'text': '3(2)(i) An officer in a supervisory post shall take all possible steps to ensure the integrity '
-                     'and devotion to duty of the servants under his control.'},
-            {'kind': 'k',
-             'text': '3(2)(ii) No servant shall act otherwise than in his best judgment, except when acting under '
-                     'the direction of his official superior.'},
-            {'kind': 'k',
-             'text': '3(2)(iii)-(iv) Such direction shall ordinarily be in writing; an oral direction must be '
-                     'confirmed in writing by the superior, and sought in writing by the subordinate.'},
+             'text': "2(a) 'The Government' means the Central Government. 2(b) 'Government servant' means any person "
+                     'appointed by Government to any civil service or post in connection with the affairs of the '
+                     'Union, and includes a civilian in a Defence Service.'},
             {'kind': 'n',
-             'text': 'Explanation I - habitual failure to do a task in time and with the expected quality is deemed '
-                     'lack of devotion to duty.'},
-            {'kind': 'n',
-             'text': 'Explanation II - clause (ii) does not let a servant evade responsibility by seeking '
-                     'instructions that are not necessary.'},
-            {'kind': 'c',
-             'text': 'Written confirmation is your defence. If you asked and the superior never confirmed it, the '
-                     'file protects you.'},
+             'text': 'Explanation to 2(b) - a servant whose services are placed at the disposal of a company, '
+                     'corporation, organisation or local authority is still a Government servant, even though his '
+                     'salary comes from outside the Consolidated Fund of India. Deputation does not take you out.'},
+            {'kind': 'k',
+             'text': "2(c) 'Members of family' means - (i) the wife or husband, whether residing with him or not, "
+                     'but NOT one separated by a decree or order of a competent court; (ii) son, daughter, step-son '
+                     'or step-daughter WHOLLY DEPENDENT on him, but not a child no longer dependent or whose custody '
+                     'he has lost by law; (iii) any other person related by blood or marriage to him or to his '
+                     'spouse, and wholly dependent on him.'},
             {'kind': 'b',
-             'text': 'GIDs - do not refer matters within your own competence; failure to check a document before '
-                     'signing is a breach; indecision on a file is itself answerable.'}]},
+             'text': "Residence is NOT a test anywhere in Rule 2. The words that do the work are 'wholly dependent' "
+                     '- and they attach to the children and to the other relatives, never to the spouse.'},
+            {'kind': 'n',
+             'text': "A DoPT OM of 20.07.2016 widens 'members of family' for Rule 4(1) and 4(3) only - spouse, "
+                     'children, parents, brothers, sisters and their relations by blood or marriage, whether '
+                     'dependent or not.'},
+            {'kind': 'c',
+             'text': "Read the definition into every rule that uses the words 'member of his family' - and use a "
+                     'special definition only where a rule gives you one.'}]},
+    # -- 3
+{'chapter': 2,
+ 'title': 'Rule 3 - integrity, duty, and the 2014 code of ethics',
+ 'icon': 'scale',
+ 'fig': {'id': 'TABLE_RULE3', 'type': 'table'},
+ 'blocks': [{'kind': 'k',
+             'text': '3(1)(i)-(iii) Every servant shall at all times maintain absolute integrity, maintain devotion '
+                     'to duty, and do nothing unbecoming of a Government servant.'},
+            {'kind': 'k',
+             'text': '3(1)(iv)-(xxi) Eighteen further clauses were inserted by G.S.R. 845(E), 27.11.2014 - the '
+                     'supremacy of the Constitution and democratic values; sovereignty and integrity of India; high '
+                     'ethical standards; POLITICAL NEUTRALITY; merit, fairness and impartiality; accountability and '
+                     'transparency; responsiveness to the public, particularly the weaker sections; courtesy to the '
+                     'public; decisions solely in the public interest and economical use of public resources; '
+                     'declaration of private interests; no financial or other obligation that may influence him; no '
+                     'misuse of position for gain; decisions on merit alone; no discrimination; nothing contrary to '
+                     'law; discipline and obedience to lawful orders; confidentiality; and professionalism.'},
+            {'kind': 'k',
+             'text': '3(2)(i) A servant in a supervisory post shall take all possible steps to ensure the integrity '
+                     'and devotion to duty of those under his control. 3(2)(ii) He shall act in his best judgment '
+                     'except when acting under the direction of his official superior.'},
+            {'kind': 'k',
+             'text': "3(2)(iii)-(iv) The superior's direction shall ordinarily be in writing; a servant who receives "
+                     'an oral direction shall seek written confirmation as early as possible, and the superior shall '
+                     'give it.'},
+            {'kind': 'n',
+             'text': 'Explanation I - habitual failure to do the assigned task in time and to the expected quality '
+                     'is deemed a lack of devotion to duty. Explanation II - clause (ii) does not let a servant '
+                     'evade responsibility by seeking instructions that are not necessary.'},
+            {'kind': 'c',
+             'text': 'The 2014 clauses are the ones a charge sheet now quotes - political neutrality, conflict of '
+                     'interest, misuse of position for gain.'}]},
     # -- 4
 {'chapter': 1,
  'title': '3-A courtesy, 3-B policies, 3-C sexual harassment',
@@ -181,29 +188,35 @@ SCENES = [
              'text': 'No dishonesty is needed, only the interest - a tender in your department, a firm where a '
                      'relative is a partner, a sanction signed without noticing it.'}]},
     # -- 6
-{'chapter': 2,
+{'chapter': 4,
  'title': 'Rule 5 - taking part in politics and elections',
- 'icon': 'ban',
- 'fig': {'id': 'TABLE_ELECTION', 'type': 'compare'},
+ 'icon': 'flag',
  'blocks': [{'kind': 'k',
-             'text': '5(1) No servant shall be a member of, or otherwise associated with, any political party or '
-                     'organisation which takes part in politics; nor assist any political movement or activity.'},
+             'text': '5(1) No servant shall be a member of, or be otherwise associated with, any political party or '
+                     'any organisation which takes part in politics; nor take part in, subscribe in aid of, or '
+                     'assist in any other manner, any political movement or activity.'},
+            {'kind': 'n',
+             'text': 'Five verbs, not one - member, associated, take part, subscribe in aid, assist. A donation and '
+                     'a rally are caught by different verbs, and neither needs you to hold a card.'},
             {'kind': 'k',
-             'text': '5(2) Every servant shall endeavour to prevent any family member from assisting a movement '
-                     'subversive of the Government as by law established - and report to the Government if unable to '
-                     'prevent it.'},
+             'text': '5(2) Every servant shall endeavour to prevent any member of his family from taking part in, '
+                     'subscribing in aid of, or assisting any movement or activity which is, or tends directly or '
+                     'indirectly to be, subversive of the Government as by law established - and if he cannot '
+                     'prevent it, he shall REPORT to the Government.'},
             {'kind': 'k',
-             'text': '5(3) Whether a party is political, an organisation takes part in politics, or a movement is '
-                     'subversive - the decision of the Government is FINAL.'},
+             'text': '5(3) Whether a party is a political party, whether an organisation takes part in politics, or '
+                     'whether a movement falls within 5(2) - the decision of the Government is FINAL.'},
             {'kind': 'k',
-             'text': '5(4) No servant shall canvass, interfere with, or use his influence in connection with, or '
-                     'take part in, an election to any legislature or local authority.'},
+             'text': '5(4) No servant shall canvass, or otherwise interfere with, or use his influence in connection '
+                     'with, or take part in any election to a legislature or local authority.'},
+            {'kind': 'n',
+             'text': 'The two provisos are the whole practical answer. (i) A servant qualified to vote may vote, but '
+                     'shall give no indication of the manner in which he proposes to vote or has voted. (ii) He does '
+                     'not contravene 5(4) merely by assisting in the conduct of an election in the due performance '
+                     'of a duty imposed on him by law.'},
             {'kind': 'c',
-             'text': 'Explanation - the display on his person, vehicle or residence of any electoral symbol is '
-                     'deemed to be use of influence in connection with an election.'},
-            {'kind': 'b',
-             'text': 'GIDs - enrolment as a voter and signing a nomination as proposer or seconder are permitted; '
-                     'canvassing and processions in support of a candidate are not.'}]},
+             'text': 'Explanation - the display of any electoral symbol on his person, vehicle or residence is '
+                     "deemed to be 'using his influence' in connection with an election."}]},
     # -- 7
 {'chapter': 2,
  'title': 'Rule 6 - associations, and Rule 7 - demonstrations and strikes',
@@ -323,24 +336,21 @@ SCENES = [
  'title': 'Rule 12 - subscriptions and collections',
  'icon': 'coin',
  'blocks': [{'kind': 'k',
-             'text': '12 No servant shall, without previous sanction of the Government or the prescribed authority, '
-                     'ask for or accept contributions to, or otherwise associate himself with the raising of, any '
-                     'funds or collections, in cash or in kind.'},
-            {'kind': 'b',
-             'text': 'The collection must support an application, representation, petition or memorandum to the '
-                     'Government, a local authority, or any other authority or body constituted by statute or '
-                     'otherwise.'},
+             'text': '12 No servant shall, except with the previous sanction of the Government or of the prescribed '
+                     'authority, ask for or accept contributions to, or otherwise associate himself with the raising '
+                     'of, any funds or other collections in cash or in kind, in pursuance of any object whatsoever.'},
             {'kind': 'n',
-             'text': 'Qualifier - the representation must be one NOT authorised by these rules, and not covered by '
-                     'Rule 5(1).'},
+             'text': "'Any object whatsoever' is the widest phrase in the rulebook. There is no qualifying purpose - "
+                     'the rule does not ask what the money is for, only whether you may raise it.'},
+            {'kind': 'b',
+             'text': 'Two exceptions in practice, and neither is in the rule itself. GIDs of 1955 - a union may '
+                     'collect subscriptions among its own members for its welfare activities, but any approach to '
+                     'the public, direct or indirect, needs permission. And a contribution to the National Defence '
+                     'Fund is expressly permitted (OM of 01.11.1962).'},
             {'kind': 'b',
              'text': "'Ask for or accept' covers both arms of a collection; 'otherwise associate himself with the "
-                     "raising' covers the organiser, the treasurer and the man who circulates the list."},
-            {'kind': 'b',
-             'text': "'In cash or in kind' covers the free hall, the printing and the vehicle - not only money."},
-            {'kind': 'n',
-             'text': 'GIDs - a contribution to a recognised welfare fund, staff benevolent fund, relief fund or '
-                     'national fund is not a breach. Funding litigation or an agitation is.'},
+                     "raising' covers the organiser, the treasurer and the man who circulates the list. 'In cash or "
+                     "in kind' covers the free hall, the printing and the vehicle."},
             {'kind': 'c',
              'text': 'Keep it in writing - sanction on file, no official stationery, no office group. A collection '
                      'on a mobile phone arrives in the charge sheet as a screenshot.'}]},
@@ -469,56 +479,65 @@ SCENES = [
              'text': 'Two separate defaults under 15-A - letting someone else in, and staying on after the allotment '
                      'dies.'}]},
     # -- 17
-{'chapter': 7,
- 'title': 'Rule 16(1) and 16(2) - speculation and investments',
+{'chapter': 6,
+ 'title': 'Rule 16(1) to 16(3) - speculation, investment and the final word',
  'icon': 'coin',
- 'blocks': [{'kind': 'k', 'text': '16(1) No servant shall speculate in any stock, share or other investment.'},
+ 'blocks': [{'kind': 'k',
+             'text': '16(1) No servant shall speculate in any stock, share or other investment. Proviso - the '
+                     'sub-rule does not apply to occasional investments made through stock brokers or other persons '
+                     'duly authorised and licensed, or holding a certificate of registration under the relevant '
+                     'law.'},
             {'kind': 'n',
              'text': 'Explanation - frequent purchase or sale, or both, of shares, securities or other investments '
-                     'is DEEMED to be speculation. The test is frequency, not profit.'},
+                     'is DEEMED to be speculation. The test is frequency, not profit; a loss made often is still '
+                     'speculation.'},
             {'kind': 'k',
-             'text': '16(2) A servant may, without previous sanction, make a bona fide investment in a company, '
-                     'mutual fund, government security, small saving scheme or bank deposit - and buy or sell shares '
-                     'bona fide.'},
+             'text': '16(2) No servant shall make, or permit any family member or any person acting on his behalf to '
+                     'make, any investment which is LIKELY TO EMBARRASS OR INFLUENCE him in the discharge of his '
+                     'official duties.'},
             {'kind': 'b',
-             'text': 'Provided he is not in a position to influence the decisions of that company or firm, and has '
-                     'no official dealings with it.'},
-            {'kind': 'n',
-             'text': 'Three conditions - no speculation, no official dealings, no conflict of interest.'},
-            {'kind': 'b',
-             'text': 'GIDs - no investment in a company having official dealings with the servant; no lending or '
-                     'borrowing likely to embarrass him in the discharge of his duties.'},
-            {'kind': 'b', 'text': 'An investment in the name of a family member is still HIS investment.'},
+             'text': 'The rule then says what that means - any purchase of shares out of the quotas reserved for '
+                     'Directors of companies or their friends and associates is deemed to be such an investment. GID '
+                     "of 18.09.1976 - do not buy out of a director's quota at all."},
+            {'kind': 'k',
+             'text': '16(3) If any question arises whether a transaction falls under 16(1) or 16(2), the decision of '
+                     'the Government is FINAL.'},
             {'kind': 'c',
-             'text': 'Keep the date, the price, the quantity and the source of funds for every trade - that is what '
-                     'the vigilance officer asks for.'}]},
+             'text': '16(2) is a prohibition, not a permission. There is no general licence to invest - you are '
+                     'barred from any investment that could sway you, and the Government decides whether it could.'}]},
     # -- 18
-{'chapter': 7,
+{'chapter': 6,
  'title': '16(4) lending and borrowing, Rule 17 - insolvency',
  'icon': 'coin',
  'blocks': [{'kind': 'k',
-             'text': '16(4) No servant shall, without previous sanction, lend money at interest to any person, or '
-                     'borrow from any person, or permit a family member to do so, where the transaction -'},
+             'text': '16(4)(i) Save in the ordinary course of business with a bank or a public limited company, no '
+                     'servant shall - himself, through a family member, or through anyone acting for him - (a) lend, '
+                     'borrow or DEPOSIT money as principal or agent, to or from or with any person, firm or PRIVATE '
+                     'LIMITED COMPANY within the local limits of his authority, or with whom he is likely to have '
+                     'official dealings, or otherwise place himself under a pecuniary obligation to them; or (b) '
+                     'lend money to any person at interest, or in any manner whereby a return in money or in kind is '
+                     'charged or paid.'},
             {'kind': 'b',
-             'text': 'is likely to embarrass him in the discharge of his duties; OR to interfere with his '
-                     'independence and impartiality; OR to bring discredit to the Government.'},
+             'text': 'First proviso - a purely temporary loan of a SMALL amount, free of interest, to or from a '
+                     'relative or personal friend; a credit account with a bona fide tradesman; and an advance of '
+                     'pay to his private employee. Second proviso - nothing in the sub-rule applies to a transaction '
+                     'entered into with the previous sanction of the Government.'},
             {'kind': 'n',
-             'text': 'Three tests, each sufficient. A loan from a contractor, to a subordinate or from a subordinate '
-                     'falls squarely.'},
-            {'kind': 'n',
-             'text': 'Proviso saves - a loan from a bank, co-operative society or provident fund; an institutional '
-                     'loan for a house, vehicle or plot, declared; and an interest-free loan from a relative or '
-                     'friend, reported.'},
+             'text': '16(4)(ii) A servant appointed or transferred to a post which would involve him in a breach of '
+                     '16(2) or 16(4) shall FORTHWITH report the circumstances to the prescribed authority and then '
+                     'act on its orders.'},
             {'kind': 'k',
-             'text': '17 A servant shall, immediately after filing an insolvency petition or being adjudged '
-                     'insolvent, inform the prescribed authority of the petition and the circumstances leading to '
-                     'it.'},
+             'text': '17 A servant shall so manage his private affairs as to avoid habitual indebtedness or '
+                     'insolvency. If any legal proceeding is instituted against him for the recovery of a debt, or '
+                     'for adjudging him an insolvent, he shall forthwith report the full facts of that proceeding to '
+                     'the Government.'},
             {'kind': 'b',
-             'text': "Insolvency is a motive - the department wants the facts before the creditor's file arrives. "
-                     'Concealment is a separate breach.'},
+             'text': 'NOTE - the BURDEN OF PROOF is on the servant. To escape the rule he must show that the '
+                     'insolvency or indebtedness arose from circumstances he could not have foreseen with ordinary '
+                     'diligence or had no control over, and did not proceed from extravagant or dissipated habits.'},
             {'kind': 'c',
-             'text': 'Any transaction with a person having official dealings with you needs previous sanction, never '
-                     'post-facto intimation.'}]},
+             'text': "'Deposit' catches the private-company fixed deposit; 'pecuniary obligation' catches the "
+                     'friendly loan with no paper at all.'}]},
     # -- 19
 {'chapter': 8,
  'title': 'Rule 18(1) - returns of assets and liabilities',
@@ -546,26 +565,37 @@ SCENES = [
              'text': 'The return is a secret document - Rule 11 applies. The Lokpal return is in addition to, not in '
                      'substitution for, the Rule 18 return.'}]},
     # -- 20
-{'chapter': 8,
+{'chapter': 7,
  'title': '18(2) to 18(5), 18-A, and the prescribed authority',
  'icon': 'house',
- 'fig': {'id': 'TABLE_PRESCRIBED_AUTHORITY', 'type': 'table'},
  'blocks': [{'kind': 'k',
-             'text': '18(2) Acquire or dispose of immovable property by lease, mortgage, purchase, sale, gift or '
-                     'otherwise - only with the PREVIOUS KNOWLEDGE of the prescribed authority.'},
-            {'kind': 'n',
-             'text': 'Proviso - PREVIOUS SANCTION if the transaction is with a person having official dealings with '
-                     "you. 'Otherwise' covers exchange, relinquishment and partition."},
+             'text': '18(2) No servant shall, except with the previous KNOWLEDGE of the prescribed authority, '
+                     'acquire or dispose of any immovable property by lease, mortgage, purchase, sale, gift or '
+                     'otherwise - in his own name or in the name of a family member. Proviso - previous SANCTION, '
+                     'not knowledge, if the transaction is with a person having official dealings with him.'},
             {'kind': 'k',
-             'text': '18(3) A movable property transaction - report within ONE MONTH if the value exceeds TWO '
-                     "MONTHS' BASIC PAY (G.S.R. 370(E), 2011)."},
+             'text': "18(3) A transaction in movable property, in his name or a family member's, must be REPORTED "
+                     "within ONE MONTH if its value exceeds TWO MONTHS' BASIC PAY (G.S.R. 370(E), 09.05.2011). "
+                     'Proviso - previous SANCTION again if the other party has official dealings with him.'},
+            {'kind': 'n',
+             'text': "Explanation I to Rule 18 - 'movable property' includes jewellery; insurance policies whose "
+                     "annual premium exceeds two months' basic pay; shares, securities and debentures; all loans "
+                     'advanced or taken; motor cars, motor cycles, horses or other conveyance; and refrigerators, '
+                     'radios and television sets.'},
             {'kind': 'b',
-             'text': '18(4) The prescribed authority may call for a full statement of property at any time, '
-                     'including how and from where it was acquired. 18(5) Group C and D may be exempted except from '
-                     'sub-rule (4).'},
+             'text': '18(4) The Government or the prescribed authority may at any time require a full and complete '
+                     'statement of movable or immovable property held by him or on his behalf or by a family member '
+                     '- including the means by which, or the source from which, it was acquired. 18(5) Group C and D '
+                     'categories may be exempted from the rule EXCEPT sub-rule (4), and only with the concurrence of '
+                     'the Cabinet Secretariat (Department of Personnel).'},
+            {'kind': 'k',
+             'text': '18-A No servant shall, without the previous sanction of the Government, acquire or dispose of '
+                     'any immovable property outside India, or enter into any transaction with a foreigner or '
+                     'foreign concern for the acquisition or disposal of such property.'},
             {'kind': 'c',
-             'text': '18-A - PREVIOUS SANCTION for any acquisition or disposal of immovable property outside India, '
-                     'and for any transaction with a foreigner or foreign concern for it.'}]},
+             'text': 'Prescribed authority - the Government for Group A, Head of Department for B, Head of Office '
+                     'for C and D; and for a servant on foreign service or deputation, the parent cadre department '
+                     'or the Ministry he is borne on.'}]},
     # -- 21
 {'chapter': 8,
  'title': 'Rule 19 - vindication, and Rule 20 - outside influence',

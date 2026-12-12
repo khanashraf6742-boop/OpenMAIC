@@ -325,3 +325,31 @@ TABLE_FEE_OR_NOT = {
     ],
     "notes": ["The dividing line is an ELECTIVE office and a FEE. Sitting on a society's committee is free; standing for its chairmanship is not."],
 }
+
+
+TABLE_RULE3 = {
+    "type": "table",
+    "cols": [1.55, 0.62, 1.1],
+    "head": ["The code of ethics inserted in 2014", "Clause", "What it means in your file"],
+    "rows": [
+        ["Supremacy of the Constitution and democratic values", "(iv)", "You serve the Constitution, not a party"],
+        ["Sovereignty and integrity of India", "(v)", "Security of the State, public order, decency"],
+        ["High ethical standards and honesty", "(vi)", "The old integrity clause, restated"],
+        ["POLITICAL NEUTRALITY", "(vii)", "Rule 5 with a duty on top, not only a bar"],
+        ["Merit, fairness and impartiality", "(viii)", "No favouritism in discharge of duties"],
+        ["Accountability and transparency", "(ix)", "Record the reasons for what you decide"],
+        ["Responsiveness, especially to the weaker section", "(x)", "Rule 3-A is the penalty for ignoring it"],
+        ["Courtesy and good behaviour with the public", "(xi)", "Substantive now, not merely discourteous"],
+        ["Public interest and economical use of resources", "(xii)", "The audit objection as a conduct charge"],
+        ["Declare private interests and resolve conflicts", "(xiii)", "The same duty as Rule 4(3), made general"],
+        ["No financial obligation that may influence you", "(xiv)", "Covers the friendly loan with no paper"],
+        ["No misuse of position for gain", "(xv)", "Gain to himself, his family or his friends"],
+        ["Decisions on merit alone", "(xvi)", "The reason must be capable of being written down"],
+        ["Fairness, no discrimination, especially the poor", "(xvii)", "Binds official dealing with the public"],
+        ["Nothing contrary to law, rules or established practice", "(xviii)", "The residual catch-all clause"],
+        ["Discipline, and obedience to lawful orders", "(xix)", "Read with 3(2)(ii) - the lawful order"],
+        ["Confidentiality of official information", "(xx)", "Rule 11 restated as a duty"],
+        ["Professionalism and dedication", "(xxi)", "The habituation clause, with Explanation I"],
+    ],
+    "notes": ["G.S.R. 845(E), 27.11.2014, F.No.11013/6/2014-Estt.A - eighteen clauses inserted on a single day. Any book that lists only three has not been revised since 1964."],
+}
