@@ -308,6 +308,72 @@ def build_pages() -> list[Image.Image]:
            "protected, what instrument the rule names, and what the proviso adds. The proviso almost "
            "always raises the standard rather than lowering it.")
 
+    # ---- 7A. rule 3 code of ethics
+    p.heading("7A. Rule 3(1) - the eighteen clauses inserted on 27 November 2014")
+    p.para("G.S.R. 845(E), 27.11.2014, F.No.11013/6/2014-Estt.A. Almost every summary still prints Rule 3 as "
+           "three lines. It has been twenty-one clauses since 2014, and the added ones are what a modern "
+           "charge sheet cites.")
+    _rows = [
+        ("(iv)", "uphold the supremacy of the Constitution and democratic values"),
+        ("(v)", "defend the sovereignty and integrity of India, the security of the State, public order, decency and morality"),
+        ("(vi)", "maintain high ethical standards and honesty"),
+        ("(vii)", "maintain political neutrality"),
+        ("(viii)", "promote merit, fairness and impartiality in the discharge of duties"),
+        ("(ix)", "maintain accountability and transparency"),
+        ("(x)", "maintain responsiveness to the public, particularly to the weaker section"),
+        ("(xi)", "maintain courtesy and good behaviour with the public"),
+        ("(xii)", "take decisions solely in the public interest and use public resources efficiently, effectively and economically"),
+        ("(xiii)", "declare any private interests relating to public duties and resolve conflicts to protect the public interest"),
+        ("(xiv)", "not place himself under any financial or other obligation which may influence him in his official duties"),
+        ("(xv)", "not misuse his position, and not take decisions to derive financial or material benefit for himself, his family or his friends"),
+        ("(xvi)", "make choices, decisions and recommendations on merit alone"),
+        ("(xvii)", "act with fairness and impartiality and not discriminate, particularly against the poor and under-privileged"),
+        ("(xviii)", "refrain from doing anything contrary to any law, rules, regulations or established practices"),
+        ("(xix)", "maintain discipline and implement lawful orders duly communicated to him"),
+        ("(xx)", "maintain confidentiality as required by law, in particular on matters affecting sovereignty, security and strategic, scientific or economic interests"),
+        ("(xxi)", "perform his duties with the highest degree of professionalism and dedication"),
+    ]
+    p.grid(["Clause", "The duty it imposes (paraphrased - read the rule for the exact words)"],
+           [[c, t] for c, t in _rows], [0.22, 3.0], size=27)
+    p.note("Clauses (i) to (iii) are the 1964 originals - absolute integrity, devotion to duty, and nothing "
+           "unbecoming of a Government servant. Explanation I to the rule deems habitual late or poor-quality "
+           "work to be a lack of devotion to duty; Explanation II stops a servant evading responsibility by "
+           "seeking instructions that were not necessary.")
+
+    # ---- 7B. instruments that are not what they look like
+    p.heading("7B. Four provisions that are commonly mis-stated")
+    p.para("These are the traps. Each one is regularly printed, taught and quoted the wrong way round, "
+           "including in material that looks authoritative.")
+    p.grid(
+        ["Provision", "What it is usually said to be", "What it actually says"],
+        [
+            ["16(1) proviso + 16(2)", "A general permission to invest, subject to conditions",
+             "16(1) bars speculation but saves occasional investment through a licensed or registered broker. 16(2) is a further PROHIBITION - no investment likely to embarrass or influence you - and the director's quota is deemed to be one. There is no general licence to invest; a purchase is lawful only because it is neither speculation nor embarrassing."],
+            ["12", "A bar on collecting for an unauthorised representation",
+             "'...in pursuance of any object whatsoever.' There is no qualifying purpose in the rule at all. The permissions that exist are in the GIDs - union subscriptions among members, and the National Defence Fund - not in the rule."],
+            ["2(c)(iii)", "'Any near relation residing with and wholly dependent on him'",
+             "Residence is not a test anywhere in Rule 2. The operative words are 'wholly dependent', and they attach to dependent children and to other relatives - never to the spouse, who is family whether residing with him or not."],
+            ["17", "A duty to report insolvency",
+             "A duty to so manage private affairs as to avoid habitual indebtedness or insolvency, plus a duty to report a recovery or insolvency proceeding forthwith - and a NOTE placing the BURDEN OF PROOF on the servant to show the cause was unforeseeable and not extravagance."],
+        ], [0.65, 1.2, 2.5], size=26)
+    p.note("Rule 4 has one too: the proviso to 4(2)(i) is not a second proviso to 4(2)(ii). The exemption "
+           "from intimation sits INSIDE clause (ii) - no separate intimation is needed from a Group A officer "
+           "who has already obtained sanction or sent a report to the Government under clause (i).")
+
+    # ---- 7C. family and marriage
+    p.heading("7C. 'Members of family' - and Rule 21")
+    p.para("One definition governs a dozen rules, so it is worth knowing exactly.")
+    p.grid(
+        ["Limb", "Who is included", "The exception"],
+        [
+            ["2(c)(i)", "The wife or husband, whether residing with the servant or not", "A spouse separated by a decree or order of a competent court"],
+            ["2(c)(ii)", "Son, daughter, step-son or step-daughter", "Only if wholly dependent; not one no longer dependent, or whose custody he has lost by or under any law"],
+            ["2(c)(iii)", "Any other person related by blood or marriage to him or to his spouse", "Only if wholly dependent on him"],
+            ["Rule 4 only", "The 20.07.2016 DoPT widening: spouse, children, parents, brothers, sisters and their relations by blood or marriage, whether dependent or not", "Applies to Rule 4(1) and 4(3) only - not to the general definition"],
+            ["Rule 21(1)-(2)", "No servant may contract a marriage with a person having a spouse living, nor, having a spouse living, with any person", "Government may permit it if it is permissible under the personal law of both parties AND there are other grounds"],
+            ["Rule 21(3)", "A servant who marries a person other than an Indian national shall intimate the fact FORTHWITH", "No permission is needed - it is an intimation"],
+        ], [0.55, 1.6, 1.6], size=26)
+
     # ---- 8. closing
     p.heading("8. How to use this with the film")
     p.para("The film walks the rules in order, board by board, at about a minute a board. These tables "
