@@ -1,0 +1,304 @@
+[
+ {
+  "key": "d01_chapter3_map",
+  "kicker": "Chapter III · Qualifying Service",
+  "title": "Rules 11-30 — Every Counting Rule, One Map",
+  "type": "table",
+  "columns": ["Rule", "Theme", "The question it answers"],
+  "col_fracs": [0.10, 0.30, 0.60],
+  "rows": [
+   ["11", "When counting starts", "From which date does service count?"],
+   ["12", "Conditions of service", "Duties & pay must be Government-regulated"],
+   ["13", "State Govt service", "Pre-2004 State service counts"],
+   ["14", "Autonomous bodies", "Pre-2004 autonomous-body service; PSU excluded"],
+   ["15", "Casual labour", "50% of temporary-status service counts"],
+   ["16+17", "Probation & apprentice", "Probation counts; apprentice does not"],
+   ["18", "Contract service", "Counts if CPF refunded"],
+   ["19", "Re-employed civilian", "Refund incl. gratuity — counts again"],
+   ["20", "Militarytocivil", "Earlier military service — refund & count"],
+   ["21", "Leave", "Which leave periods count"],
+   ["22", "Training", "Training periods that count"],
+   ["23", "Suspension", "Counts only on vindication"],
+   ["24-26", "Dismissal / reinstatement / resignation", "When past service is lost — and saved"],
+   ["27-28", "Interruptions & condonation", "Breaks in service — automatic rescue"],
+   ["29", "UN / intl organisations", "Count via contributions — or not"],
+   ["30", "Verification", "Twice-in-a-career audit of your count"]
+  ],
+  "sources": ["Rules 11-30, G.S.R. 868(E), Chapter III"],
+  "narration": "Chapter three, Rules eleven through thirty — the counting house. Everything in your pension, your gratuity, your family pension, hangs off one question: how many completed six-monthly periods of qualifying service do you have? This map is the whole chapter. We will walk it rule by rule, because each one is a chance to lose or save years of credit. Eleven fixes the starting date. Twelve lays the conditions. Thirteen and fourteen rope in State Government and autonomous body service before the cut-off date — thirty-first December two thousand three. Fifteen to twenty-two decide whether specific slices — casual labour, probation, training, leave, contract, re-employment — count. Twenty-three to twenty-eight deal with what happens when service is suspended, lost, interrupted and rescued. Twenty-nine and thirty close the chapter — the UN option and the mandatory verification audits."
+ },
+ {
+  "key": "d02_rule11_commencement",
+  "kicker": "Rule 11 · Commencement",
+  "title": "When the Counter Starts — and the Age Bar",
+  "type": "bullets",
+  "bullets": [
+   "Rule 11(1): qualifying service counts from the date of your regular first appointment to a pensionable post",
+   "Temporary service before substantive appointment on/before 31.12.2003 — also counts (subject to conditions)",
+   "Rule 11: service before attaining 18 years does NOT count",
+   "Exception: Rule 20 military service may count regardless of age at entry",
+   "The day you die or retire is a completed working day (Rule 5(2)) — include it in the count",
+   "Counting is done in completed six-monthly periods, not days"
+  ],
+  "sources": ["Rule 11; Rule 5(2); Rule 44(7), G.S.R. 868(E)"],
+  "narration": "Rule eleven fixes the opening date of the count: from the date of your first appointment to a pensionable post. Temporary service before a substantive appointment also counts, provided the appointment itself was on or before the cut-off date. The age bar sits inside the same rule: service before eighteen does not count — with the single military exception in Rule twenty. And remember Rule five's fiction — the day of retirement or death is treated as a completed working day. Counting always happens in completed six-monthly blocks, never in loose months."
+ },
+ {
+  "key": "d03_rule12_conditions",
+  "kicker": "Rule 12 · Conditions",
+  "title": "Conditions the Whole Chapter Rests On",
+  "type": "bullets",
+  "bullets": [
+   "Rule 12(1): service must be paid from the Consolidated Fund of India, or a Local Fund administered by the Government",
+   "Rule 12(1)(b): duties and pay must be regulated by the Government",
+   "Service under a Government-owned or Government-controlled local fund qualifies; a purely private payroll never does",
+   "Rule 12 Explanation: ‘service’ = department, office or establishment set up by the Government",
+   "If you contribute to a CPF-like scheme for that period, it does not qualify as pensionable service",
+   "These conditions run through every later rule — break them and the period is dead"
+  ],
+  "sources": ["Rule 12 + Explanation, G.S.R. 868(E)"],
+  "narration": "Rule twelve is the load-bearing condition. For service to qualify, it must be paid from the Consolidated Fund of India or from a Local Fund that the Government administers — and your duties and pay must be regulated by the Government. Contributory schemes boot a period out of the count: if you subscribed to a contributory provident fund for those months, they are not pensionable months. The Explanation to the rule defines service as a department, office or establishment set up by the Government. Every other period in this chapter is measured against these two sentences; fail either and nothing else in the chapter can rescue it."
+ },
+ {
+  "key": "d04_rule13_state_govt",
+  "kicker": "Rule 13 · State Government Service",
+  "title": "State Government Service — The Cut-Off Rule",
+  "type": "bullets",
+  "bullets": [
+   "Service in a State Government on/before 31.12.2003 counts as qualifying service",
+   "The qualifying cut-off is the common date — 31.12.2003 — after which the NPS took over",
+   "State service on/after 01.01.2004 falls in the NPS stream, not this one",
+   "Absorption into State Government after deputation is governed by Rule 35 — including your option to count State service for a State-paid pension",
+   "Keep State service records — they travel with you on deputation or transfer"
+  ],
+  "sources": ["Rule 13; Rule 35, G.S.R. 868(E)"],
+  "narration": "Rule thirteen pulls State Government service into the Central pension count — but only up to the thirty-first of December two thousand three. After that date, new State appointments run through the NPS, not these rules. If you were deputed to or absorbed into a State Government mid-career, the absorption and the pension-sharing mechanics live in Rule thirty five, which we will cover in Chapter five — including your written option either to take Central benefits now, or to count your State service and let the State pay your pension. The takeaway today: State service before the cut-off date is countable, and it is your duty to prove it with transferred service records."
+ },
+ {
+  "key": "d05_rule14_autonomous",
+  "kicker": "Rule 14 · Autonomous Bodies",
+  "title": "Autonomous Body Service — Yes; PSU Service — Never",
+  "type": "bullets",
+  "bullets": [
+   "Service in an autonomous/statutory body (University grants, Prasar Bharati, regulatory bodies, etc.) on/before 31.12.2003 counts",
+   "Body must run a NON-contributory pension scheme for that period — otherwise it does not qualify",
+   "Option at discharge: lump sum per the Commutation of Pension Rules, 1981 table — in lieu of counting",
+   "Condition (c): the discharge lump sum must actually be accepted/paid for the option to close",
+   "Central Public Sector Undertaking service — never qualifying under this rule",
+   "PSU service counts only through the absorption/conversion routes — Rules 35-38"
+  ],
+  "sources": ["Rule 14, G.S.R. 868(E); Commutation of Pension Rules, 1981"],
+  "narration": "Rule fourteen splits the world into two. Autonomous and statutory bodies — a university grant commission, a regulator, a broadcasting corporation — their non-contributory pension service before the cut-off date can count here. But the scheme had to be non-contributory; contribute and the period is out. At discharge you may instead take a lump sum computed under the Commutation of Pension Rules nineteen eighty one, in which case the period adds nothing to your count. Condition c of the rule closes the loop — the lump sum must actually be paid and accepted. And notice what is missing: Public Sector Undertakings. PSU service is never qualifying under Rule fourteen. It can only come in through the absorption and conversion machinery of Rules thirty five to thirty eight, and we will spend a full segment on those."
+ },
+ {
+  "key": "d06_rule15_casual",
+  "kicker": "Rule 15 · Casual Labour",
+  "title": "Half Your Casual Labour Years Count",
+  "type": "bullets",
+  "bullets": [
+   "Casual labour with temporary status (Casual Labourers Scheme, 1993) regularised later — 50% of that service counts",
+   "The 50% applies only to temporary-status service rendered on/before 31.12.2003",
+   "Regular service after regularisation counts fully",
+   "Benefit flows only to those on/before-cut-off temporary status — later entrants are NPS",
+   "Get the 1993-temporary-status endorsement into your service book — no endorsement, no 50%"
+  ],
+  "sources": ["Rule 15; Rule 2 Explanation (4), G.S.R. 868(E)"],
+  "narration": "Rule fifteen is the long-overdue salute to casual labourers. If you worked as a casual labourer with temporary status conferred under the nineteen ninety three scheme, and you were regularised before the pension system changed, exactly half of that temporary-status service counts — and only the half up to the thirty-first of December two thousand three. Count it in your six-monthly blocks like everything else. Two practical notes: the temporary status endorsement must exist in your service book, and the benefit belongs to the pre-cut-off cohort alone. Regularisation later does not help."
+ },
+ {
+  "key": "d07_rule16_17_probation",
+  "kicker": "Rules 16-17 · Probation & Apprentice",
+  "title": "Probation Counts — Apprentice Does Not (One Exception)",
+  "type": "bullets",
+  "bullets": [
+   "Rule 16: probation period counts — provided it is followed by confirmation",
+   "If confirmation never happens, the probation period usually counts as service for leave/pay — not for pension",
+   "Rule 17: apprentice service NEVER counts",
+   "One exception: Subordinate Accounts Service trainees (Accounts/Audit/Postal/Defence accounts streams)",
+   "Rule 17: the exception exists because their training IS the protected cadre entry",
+   "Probationer who quits mid-probation — no count for pension"
+  ],
+  "sources": ["Rules 16-17, G.S.R. 868(E)"],
+  "narration": "Two short rules, two honest answers. Rule sixteen: your probation counts — but only if it ends in confirmation. Resign during probation, or never get confirmed, and the period earns nothing for pension. Rule seventeen: apprentice service never counts. It is training, not service. The lone exception carved into the rule is the Subordinate Accounts Service and similar accounts streams, where the trainee period is the entry into the cadre itself — there, it counts. If your appointment order mentions apprentice or trainee, check which of these two rules the office intends to apply; the labels on the order matter less than the confirmation that follows."
+ },
+ {
+  "key": "d08_rule18_contract",
+  "kicker": "Rule 18 · Contract Service",
+  "title": "Contract + CPF Refund = Countable",
+  "type": "bullets",
+  "bullets": [
+   "Contract service counts if the contract period is followed by CPF scheme membership",
+   "The Government (employer) contribution to the CPF must be refunded to the Government",
+   "Refund = employer share + interest; employee share is yours to keep",
+   "Count from the date the contract was regularised/absorbed into pensionable service",
+   "No refund, no count — the CPF account remains yours instead of converting"
+  ],
+  "sources": ["Rule 18, G.S.R. 868(E)"],
+  "narration": "Rule eighteen is the conversion rule for contract appointees. Serve on contract, become substantive, and the contract period can count — if, and only if, you refund the employer's contribution to the contributory provident fund, with interest, to the Government. Your own contributions in the CPF remain yours. If you keep the employer's share, the contract period stays out of the pension count. The refund is one payment; the choice is between it and the years it buys. Anyone converting a contract into regular service should demand the CPF statement before deciding."
+ },
+ {
+  "key": "d09_rule19_reemployed",
+  "kicker": "Rule 19 · Re-employment",
+  "title": "Re-Employed Pensioners — Refunding Your Way Back",
+  "type": "bullets",
+  "bullets": [
+   "Superannuation pensioner re-employed with fresh qualifying service can bring the past service into the new count",
+   "Price: refund Government CPF contribution + retirement/service gratuity you drew (incl. interest)",
+   "Refund ordinarily in <= 36 monthly instalments from pay",
+   "Capital value of the gratuity portion computed per Commutation of Pension Rules, 1981",
+   "After full refund, earlier service counts for the new pension in the usual way",
+   "Rule 6 still bars TWO pensions for the same service — this is credit-transfer, not duplication"
+  ],
+  "sources": ["Rule 19; Rule 6, G.S.R. 868(E)"],
+  "narration": "Rule nineteen serves the retired-and-returned. A superannuation pensioner taken back into service with fresh qualifying service may pull the earlier service into the new count — by refunding the Government's contribution to your contributory provident fund and the gratuity you drew, with interest. Payment goes by instalments — thirty-six monthly instalments from your pay, or in lump sum if you prefer, with the gratuity piece valued through the Commutation of Pension Rules nineteen eighty one. Refund complete, earlier service counts again in the ordinary way. Remember Rule six's ceiling — this is not a second pension for the same service; it is a merger of counts into one eventual entitlement."
+ },
+ {
+  "key": "d10_rule20_military",
+  "kicker": "Rule 20 · Military to Civil",
+  "title": "From Uniform to Office — Counting Both",
+  "type": "bullets",
+  "bullets": [
+   "Military service followed by civil appointment — earlier service counts on refund of pensionary benefits drawn",
+   "Refund: service/retirement gratuity + CPF contribution — <= 36 monthly instalments from pay",
+   "Explanations 1-3 to Rule 20 deal with reservist/territorial/ex-military retiree edge cases",
+   "Joined Armed Forces AFTER 31.12.2003 then took civil post — civil post is NPS; military pension stays payable",
+   "Option under the 1972 Rules honoured where already exercised",
+   "Deemed condonation of technical interruptions in militarytocivil transfer"
+  ],
+  "sources": ["Rule 20 + Explanations 1-3, G.S.R. 868(E)"],
+  "narration": "Rule twenty runs the rail-to-civil line. Serve in the Armed Forces, discharge, take a civil post in Government service — the earlier military service counts, if you refund the gratuity and the employer's provident fund contribution you drew, in thirty-six monthly instalments or in one go. The Explanations to the rule carry the awkward cases — reservists, re-engaged effectives, pre-appointed transferees. Two hard boundaries: if you joined the forces after the cut-off date, your civil post is NPS and the military pension continues separately; and options validly exercised under the nineteen seventy two rules stand. Technical gaps on transfer are deemed condoned — no fresh sanction needed."
+ },
+ {
+  "key": "d11_rule21_leave",
+  "kicker": "Rule 21 · Leave",
+  "title": "Which Leave Counts — and Which Doesn't",
+  "type": "table",
+  "columns": ["Leave type", "Counts?", "Condition"],
+  "col_fracs": [0.30, 0.14, 0.56],
+  "rows": [
+   ["Earned/EL with salary", "Yes", "Full count — pay is drawn"],
+   ["EOL on medical certificate", "Yes", "Medical certificate must be on record"],
+   ["EOL without medical — other grounds", "Conditional", "Only if appointing authority allows (civil commotion, higher studies, similar) AND recorded in service book"],
+   ["Special disability leave", "Yes", "Disability attributable to duty"],
+   ["EOL counts in the absence of service-book entry", "Does NOT count", "Entry must exist — make it before retirement"],
+   ["Extraordinary leave — private affairs, extended", "No", "Not pensionable service"]
+  ],
+  "sources": ["Rule 21, G.S.R. 868(E)"],
+  "narration": "Rule twenty one is the leave ledger. Earned leave with salary counts — simple. Extraordinary leave supported by a medical certificate counts. Other extraordinary leave — civil commotion, higher studies, exceptional grounds — counts only if the appointing authority permitted it and the permission is inside your service book; no entry, no count. And note the last row — open-ended extraordinary leave on private affairs does not add to the count at all. The administrative sin is procrastination: entries are supposed to be in the service book when the leave is sanctioned, not discovered missing at five-years-to-superannuation verification."
+ },
+ {
+  "key": "d12_rule22_training",
+  "kicker": "Rule 22 · Training",
+  "title": "Training Counts — If It Was Properly Bridged",
+  "type": "bullets",
+  "bullets": [
+   "Departmental training before regular appointment — counts where training is in a Group C post/cadre",
+   "Training in Group A/B — governed by the training orders; usually absorbed into initial pay on joining",
+   "Excess joining time / interruption between training-end and regular appointment — regularised as EOL and EOL counts",
+   "Rule 22(4): regularisation of the gap brings it into the count",
+   "Joining time interruption — counts (Rule 22)",
+   "Stipend-only ‘training’ with no pay linkage — usually not qualifying"
+  ],
+  "sources": ["Rule 22(1)-(4), G.S.R. 868(E)"],
+  "narration": "Rule twenty two handles the training pocket. Training attached to a Group C cadre — the accounts officer route, the postal assistant route — counts from day one. Training that sits inside Group A or B onboarding is usually folded into the initial pay order, and counts as part of the probation story instead. The dangerous corner is the gap: too much joining time between training and posting, or an interruption that the office regularises as extraordinary leave after the fact. Rule twenty two sub-rule four says that regularised EOL counts — the gap does not silently devour years. Joining time itself counts under the same rule. And a footnote nobody enjoys: stipend-only exposure with no pay linkage is not qualifying service."
+ },
+ {
+  "key": "d13_rule23_suspension",
+  "kicker": "Rule 23 · Suspension",
+  "title": "Suspension — Redeemed or Declared Otherwise",
+  "type": "bullets",
+  "bullets": [
+   "Suspension period counts if wholly exonerated, or only a minor penalty is imposed",
+   "AND the suspension was found wholly unjustified — both limbs are needed for automatic count",
+   "Otherwise — the count is as EXPRESSLY DECLARED in the reinstatement order",
+   "‘Wholly unjustified’ is recorded by the authority that passes the final order",
+   "Major penalty or dismissal — see Rules 24-26: past service forfeits or stands to the declared extent",
+   "Get the declaration in writing — ambiguity later becomes six-month blocks lost"
+  ],
+  "sources": ["Rule 23, G.S.R. 868(E)"],
+  "narration": "Rule twenty three is the suspension verdict rule. If the proceedings end in complete exoneration, or with a minor penalty only, and the suspension itself is found to have been wholly unjustified, the whole suspension period counts. Outside that, the period counts only to the extent the reinstatement order expressly declares — not a day more. The order has to say so in writing; ambiguity is not your friend. Suspension is the most litigated page in the qualification ledger, because the declaration, or its absence, is decided in the same file that decides your penalty. Ask for the declaration before the file closes."
+ },
+ {
+  "key": "d14_rules24_26_forfeit",
+  "kicker": "Rules 24-26 · Forfeiture",
+  "title": "When Past Service Is Forfeit — and When It Survives",
+  "type": "table",
+  "columns": ["Event", "Pension impact", "The escape hatch"],
+  "col_fracs": [0.22, 0.34, 0.44],
+  "rows": [
+   ["Dismissal (Rule 24)", "All past service forfeits — pension, gratuity, family pension", "None — but Rule 41 compassionate allowance (<= 2/3) is discretionary"],
+   ["Removal (Rule 24)", "Same forfeiture", "Same Rule 41 lever"],
+   ["Suspension (Rule 23)", "Counts if exonerated / minor penalty + wholly unjustified", "Otherwise as expressly declared"],
+   ["Reinstatement (Rule 25)", "Past service revives and counts; O.M. 26.10.2026 restates Rule 25(2)", "Order must say ‘the service will count’ — silence invites doubt"],
+   ["Resignation (Rule 26)", "Forfeits qualifying service already rendered", "Technical resignation to another qualifying post with proper permission — no forfeiture"],
+   ["Resignation (public interest)", "Forfeits", "Withdrawal in public interest — conditions (i)-(iv), max 90 days' absence, not for convenience"],
+   ["Resignation (Rule 35/36 cases)", "Forfeits", "Rule 26(8): absorption resignations NOT forfeited"]
+  ],
+  "sources": ["Rules 24-26, G.S.R. 868(E); O.M. 26.10.2026"],
+  "narration": "Rules twenty four to twenty six draw the forfeiture map. Dismissal or removal — twentieth century words, modern file — forfeit every six-monthly block you ever earned; the only grace note is Rule forty one's discretionary compassionate allowance, capped at two-thirds. Reinstated after dismissal or removal — Rule twenty five brings the past service back to life, and DoPPW's office memorandum of twenty-sixth October two thousand twenty six restates exactly that, at sub-rule two. Resignation normally forfeits — but not a technical resignation to take up another qualifying appointment with proper permission, not a withdrawal allowed in the public interest, and specifically not a resignation under Rules thirty five or thirty six for absorption. Dismissal kills; reinstatement resurrects; resignation usually stings but has three doors out."
+ },
+ {
+  "key": "d15_rules27_28_interruption",
+  "kicker": "Rules 27-28 · Breaks in Service",
+  "title": "Interruptions & the Automatic Condonation Shield",
+  "type": "flowchart",
+  "nodes": [
+   "A break in service occurs — joining time, leave, strike, dismissal, discharge",
+   "Is it one of the excepted interruptions? (joining time, unauthorised absence commuted to EOL, authorised leave, disapproved-but-condonable gaps)",
+   "If excepted — interruption does not forfeit; service before AND after counts",
+   "If not excepted — Rule 28: Government condones automatically UNLESS service book records otherwise, or it was dismissal / resignation / strike",
+   "Non-condonation only in rare, exceptional and grave cases — after hearing the Government servant",
+   "Effect: condonation restores both sides of the break; forfeiture kills the earlier count only"
+  ],
+  "sources": ["Rule 27(1)-(2); Rule 28, G.S.R. 868(E)"],
+  "narration": "Rule twenty seven says an interruption between two periods of qualifying service forfeits the earlier period — full stop, unless the case fits an exception: joining time counts; unauthorised absence that the office commutes into extraordinary leave counts; authorised leave counts; a discharge for want of work followed by reappointment counts; and war or civil commotion interruptions count. Rule twenty eight is the safety net — interruptions that are not excepted are condoned automatically, by default, without any file movement, unless your service book carries a contrary entry, or the interruption flowed from resignation, dismissal, removal or a strike. Refusal to condone requires exceptional and grave circumstances and a hearing — ex parte orders are not condonations. Treat breaks honestly: a service-book entry against you is a fight you then have to win on appeal."
+ },
+ {
+  "key": "d16_rule29_un",
+  "kicker": "Rule 29 · International Organisations",
+  "title": "UN & International Postings — The Opt-In Clause",
+  "type": "bullets",
+  "bullets": [
+   "Deputation/secondment to UN or other international organisations — you choose",
+   "Option (a): pay service contributions during the posting — the period counts fully",
+   "Option (b): don't count — no contributions, no credit",
+   "If contributions were already deducted and you decline to count — refund follows on request",
+   "Option is in writing, communicated to the lending authority — and is normally final",
+   "Without the option, you carry a NPS-like gap in an otherwise pensionable career"
+  ],
+  "sources": ["Rule 29, G.S.R. 868(E)"],
+  "narration": "Rule twenty nine is for the diplomats and the development economists. Posted to the United Nations or another international organisation, you choose: pay monthly service contributions to the Government of India during the posting, and the period counts as qualifying service — or opt out, contribute nothing, and gain nothing in the count. If contributions were deducted and you later decide not to count, you may ask for a refund. The option is exercised in writing to the lending authority. Sit on it, and your file will reach verification day carrying a silent gap in precisely the years everyone assumes were golden."
+ },
+ {
+  "key": "d17_rule30_verification",
+  "kicker": "Rule 30 · The Audits",
+  "title": "Twice in a Career — Your Service Gets Counted Out Loud",
+  "type": "flowchart",
+  "nodes": [
+   "Trigger 1 — around 18 years of service (or as notified): Head of Office initiates verification",
+   "Trigger 2 — 5 years before superannuation: fresh verification mandatory",
+   "Head of Office + Accounts Officer jointly verify qualifying service, leave, suspensions",
+   "Format 4 certificate signed — forwarded to Secretary (Pension/Accounts) by 31 January each year",
+   "Deficiencies flagged to the Government servant — 2-month window to object/rectify before finalisation",
+   "Verification treated as FINAL after that window — no re-open at retirement"
+  ],
+  "sources": ["Rule 30(1)-(3), G.S.R. 868(E); Format 4"],
+  "narration": "Rule thirty forces the two audits every pensionable career must pass. Around eighteen years of service, and again five years before superannuation, the Head of Office and the Accounts Officer jointly verify your qualifying service line by line — leave taken, suspensions regularised, training counted, breaks condoned. Format four is signed by both, and the result goes to the Secretary by thirty-first January. You are to be shown discrepancies and given a window — two months — to object or put in the missing papers. After that window, the verification is final. Final. That is the word that matters, and it is why nobody should read the verification letter with a shrug."
+ },
+ {
+  "key": "d18_handoff",
+  "kicker": "Handoff",
+  "title": "Chapter III Done — The Count Is the King",
+  "type": "bullets",
+  "bullets": [
+   "Qualifying service = completed six-monthly blocks of countable service (Rule 44(7))",
+   "Cut-off date to rule them all — 31.12.2003 (NPS boundary)",
+   "StateGovt/autonomous-body service pre-cut-off counts — PSU never (Rule 14)",
+   "Forfeiture rules (24-26) and rescue rules (27-28) decide the ending balance",
+   "Verification is final — fix discrepancies at 18 years and at 5-to-go (Rule 30)",
+   "Next — Chapter IV: Emoluments (Rule 31) & Average Emoluments (Rule 32) — the money side of the formula"
+  ],
+  "sources": ["Chapter III, G.S.R. 868(E)"],
+  "narration": "That closes the counting chapter. The three lessons to carry forward: service counts in completed six-monthly blocks; the thirty-first of December two thousand three is the boundary every later rule leans on; and the count you see at eighteen years and again at five-years-to-go is the count that survives to retirement — verification is final. With the years settled, we can now put money on the table. Chapter four defines emoluments in Rule thirty one and the ten-month average in Rule thirty two — the two numbers that the fifty percent formula, the gratuity ceiling and the family pension all multiply."
+ }
+]

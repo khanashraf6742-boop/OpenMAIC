@@ -1,0 +1,8034 @@
+1
+00:00:00,400 --> 00:00:05,471
+Welcome. This is a whiteboard explainer of
+the Central Civil Services Pension Rules,
+
+2
+00:00:05,471 --> 00:00:10,483
+2021: what they cover, how qualifying
+service is measured, how pension and
+gratuity
+
+3
+00:00:10,483 --> 00:00:15,256
+are calculated, who gets family pension,
+and the deadlines that keep retirement
+
+4
+00:00:15,256 --> 00:00:19,851
+moving. The official text and the later
+DoPPW orders are the authority. This
+
+5
+00:00:19,851 --> 00:00:24,564
+recording is educational, not a case
+specific legal opinion. Keep that in mind
+
+6
+00:00:24,564 --> 00:00:25,280
+throughout.
+
+7
+00:00:26,880 --> 00:00:32,032
+The rules are not just a pension table.
+They start with coverage, then define what
+
+8
+00:00:32,032 --> 00:00:37,060
+counts as qualifying service, how pay is
+measured, how long your family benefits
+
+9
+00:00:37,060 --> 00:00:42,336
+run, and the exact forms and timelines
+officers must follow. If you joined under
+the
+
+10
+00:00:42,336 --> 00:00:47,116
+newer National Pension System or the
+Unified Pension Scheme, parts will look
+
+11
+00:00:47,116 --> 00:00:52,205
+different; this explainer is for the
+defined benefit framework of the CCS
+Pension
+
+12
+00:00:52,205 --> 00:00:52,640
+Rules.
+
+13
+00:00:54,240 --> 00:00:58,820
+Think of the rules as a factory line.
+Chapter one says whether you are in the
+
+14
+00:00:58,820 --> 00:01:03,693
+factory. Chapter two asks whether
+proceedings or post retirement conduct can
+touch
+
+15
+00:01:03,693 --> 00:01:08,507
+your pension. Chapter three measures
+qualifying service. Chapter four prices
+that
+
+16
+00:01:08,507 --> 00:01:13,439
+service. Chapters five to seven create
+pension and gratuity. Chapter eight and
+nine
+
+17
+00:01:13,439 --> 00:01:17,843
+are for family pension and dearness
+relief. The remaining chapters run the
+
+18
+00:01:17,843 --> 00:01:22,833
+machinery: lists, verification, Form six
+A, forwarding to the Accounts Officer,
+PPO,
+
+19
+00:01:22,833 --> 00:01:24,360
+death claims and appeals.
+
+20
+00:01:25,960 --> 00:01:30,691
+The date line is the thirtieth first of
+December two thousand three. If you were
+
+21
+00:01:30,691 --> 00:01:35,363
+appointed substantively before that, you
+are usually in. The exclusions matter:
+
+22
+00:01:35,363 --> 00:01:39,860
+Railways, All India Services and persons
+in contributory schemes are handled
+
+23
+00:01:39,860 --> 00:01:44,765
+elsewhere. The Explanation also brings
+back people with qualifying pre two
+thousand
+
+24
+00:01:44,765 --> 00:01:49,613
+four training, transfers between schemes,
+casual labour regularised after being in
+
+25
+00:01:49,613 --> 00:01:54,460
+service earlier, temporary appointees who
+retired before substantive confirmation,
+
+26
+00:01:54,460 --> 00:01:58,840
+and NPS employees who exercised the option
+for invalid and family pension.
+
+27
+00:02:00,440 --> 00:02:05,154
+Your file can say thirty years of
+employment, but the rules count what the
+rules
+
+28
+00:02:05,154 --> 00:02:09,752
+call qualifying service. Leave with salary
+can count. Suspension is tricky: it
+
+29
+00:02:09,752 --> 00:02:14,699
+counts only if you are exonerated or
+receive only a minor penalty and the
+suspension
+
+30
+00:02:14,699 --> 00:02:19,355
+is held wholly unjustified. Resignation is
+even trickier. If you are reinstated
+
+31
+00:02:19,355 --> 00:02:24,244
+after dismissal or removal, your past
+service can count, but the gap and
+suspension
+
+32
+00:02:24,244 --> 00:02:29,133
+do not count unless the reinstating
+authority expressly regularises them as
+duty or
+
+33
+00:02:29,133 --> 00:02:34,080
+leave — the Department repeated this in
+its twenty sixth October two thousand
+twenty
+
+34
+00:02:34,080 --> 00:02:34,720
+six order.
+
+35
+00:02:36,320 --> 00:02:41,190
+The headline formula is fifty percent of
+pay. Not last pay blindly: the rules
+choose
+
+36
+00:02:41,190 --> 00:02:45,716
+the better of last drawn emoluments and
+the average over the ten month period,
+
+37
+00:02:45,716 --> 00:02:50,415
+capped between nine thousand and one lakh
+twenty five thousand rupees a month. If
+
+38
+00:02:50,415 --> 00:02:55,170
+you die during a penalty that only reduces
+pay temporarily, the fiction of the pay
+
+39
+00:02:55,170 --> 00:03:00,040
+behind the penalty applies only if the pay
+would have been regained when the penalty
+
+40
+00:03:00,040 --> 00:03:04,509
+expired. After eighty, an additional
+pension is added to both pension and the
+
+41
+00:03:04,509 --> 00:03:06,400
+compassionate allowance, if any.
+
+42
+00:03:08,000 --> 00:03:12,504
+Retirement gratuity is a lump sum once you
+have five years of qualifying service:
+
+43
+00:03:12,504 --> 00:03:17,118
+one quarter of emoluments for every
+completed six monthly period, up to
+sixteen and
+
+44
+00:03:17,118 --> 00:03:21,787
+a half times pay — and as of January two
+thousand twenty four, capped at twenty
+five
+
+45
+00:03:21,787 --> 00:03:26,401
+lakh rupees, not the older twenty lakh.
+Death gratuity has its own slab ladder,
+and
+
+46
+00:03:26,401 --> 00:03:31,070
+the residuary benefit catches cases where
+an early retire dies within five years and
+
+47
+00:03:31,070 --> 00:03:35,080
+the family has received much less than
+twelve times emoluments in total.
+
+48
+00:03:36,680 --> 00:03:41,374
+Family pension is not a casual monthly
+transfer. The ordinary rate is thirty
+percent
+
+49
+00:03:41,374 --> 00:03:46,067
+of pay, the enhanced rate is fifty
+percent. If a serving employee dies, the
+enhanced
+
+50
+00:03:46,067 --> 00:03:50,595
+rate runs for ten years; if a pensioner
+dies, it runs for seven years or till the
+
+51
+00:03:50,595 --> 00:03:55,289
+age that would have been sixty seven had
+he lived, whichever is earlier. That age
+is
+
+52
+00:03:55,289 --> 00:03:59,928
+fixed — it does not drift upward because
+your superannuation age was sixty five. If
+
+53
+00:03:59,928 --> 00:04:04,124
+there is more than one wife, they share
+equally, and if one wife dies or is
+
+54
+00:04:04,124 --> 00:04:08,763
+ineligible, her share passes to her child
+or children — it does not lapse. Dearness
+
+55
+00:04:08,763 --> 00:04:11,800
+relief sits on top at the current sixty
+three percent.
+
+56
+00:04:13,400 --> 00:04:18,166
+The process is not a suggestion. One year
+before superannuation, the office starts
+
+57
+00:04:18,166 --> 00:04:22,932
+verification. Six months before, you file
+Form six A. Four months before, the case
+
+58
+00:04:22,932 --> 00:04:27,411
+goes to the Accounts Officer. Two months
+before, the pension payment order is
+
+59
+00:04:27,411 --> 00:04:32,177
+issued. For a serving employee who dies,
+the family pension claim reaches the Head
+
+60
+00:04:32,177 --> 00:04:36,886
+of Office and, once eligibility is
+satisfied, provisional family pension is
+drawn
+
+61
+00:04:36,886 --> 00:04:41,594
+within fifteen days. If the department
+drags its feet for administrative reasons,
+
+62
+00:04:41,594 --> 00:04:42,800
+interest can follow.
+
+63
+00:04:44,400 --> 00:04:49,173
+The fast answers: if you joined after the
+first of January two thousand four, you
+
+64
+00:04:49,173 --> 00:04:53,830
+are usually not under these rules, subject
+to the Explanation. Under ten years,
+
+65
+00:04:53,830 --> 00:04:58,662
+there is no pension, but a service
+gratuity can be due. A pensioner may
+commute up
+
+66
+00:04:58,662 --> 00:05:03,610
+to forty percent for a lump sum;
+restoration comes after fifteen years, and
+dearness
+
+67
+00:05:03,610 --> 00:05:08,441
+relief continues on the unreduced basic
+pension. For a missing servant, the family
+
+68
+00:05:08,441 --> 00:05:13,040
+pension clock anchors to the police
+report. And when the time comes, the three
+
+69
+00:05:13,040 --> 00:05:17,464
+receipts that save pension lives are your
+verified service book, Form six A
+
+70
+00:05:17,464 --> 00:05:20,200
+acknowledgement and the No Demand
+Certificate.
+
+71
+00:05:21,800 --> 00:05:26,879
+Chapter one looks thin, but it sets the
+vocabulary every later rule uses. Rule two
+
+72
+00:05:26,879 --> 00:05:32,019
+is the gate: appointed on or before
+thirty-one December two thousand three,
+subject
+
+73
+00:05:32,019 --> 00:05:36,975
+to exclusions and the explanations for
+NPS-option, invalidation, family pension,
+
+74
+00:05:36,975 --> 00:05:41,932
+training service and casual labour
+regularised later. The definitions of
+family,
+
+75
+00:05:41,932 --> 00:05:47,133
+emoluments and qualifying service are not
+decoration — the family definition decides
+
+76
+00:05:47,133 --> 00:05:51,906
+who can draw family pension, and the
+emoluments definition decides everything
+
+77
+00:05:51,906 --> 00:05:52,640
+downstream.
+
+78
+00:05:54,240 --> 00:05:58,749
+The tempting myth is that pension is a
+vested right nothing can touch. Not so.
+For
+
+79
+00:05:58,749 --> 00:06:03,150
+grave misconduct, a pecuniary loss, or a
+conviction, pension and gratuity can be
+
+80
+00:06:03,150 --> 00:06:07,442
+withheld or reduced — but only after
+following procedure, giving the retiree a
+
+81
+00:06:07,442 --> 00:06:11,897
+hearing, and recording reasons. Rule eight
+is the painful one: if proceedings are
+
+82
+00:06:11,897 --> 00:06:16,406
+pending at retirement, you get provisional
+pension only, and gratuity stays frozen
+
+83
+00:06:16,406 --> 00:06:20,807
+until the case ends. And once your pension
+is authorised after final assessment,
+
+84
+00:06:20,807 --> 00:06:25,370
+Rule sixty-six sub rule two says it shall
+not be revised to your disadvantage — not
+
+85
+00:06:25,370 --> 00:06:29,934
+even for a clerical error found more than
+two years later, unless DoPPW concurs, as
+
+86
+00:06:29,934 --> 00:06:34,280
+reiterated in the thirtieth October two
+thousand twenty five office memorandum.
+
+87
+00:06:35,880 --> 00:06:40,601
+Counting service is rarely about counting
+years on a calendar. Probation normally
+
+88
+00:06:40,601 --> 00:06:45,265
+counts. Extraordinary leave and
+interrupted service need specific
+provision, gap
+
+89
+00:06:45,265 --> 00:06:50,159
+condonation, or a deemed regularisation.
+Suspension can count only if you are
+wholly
+
+90
+00:06:50,159 --> 00:06:54,937
+exonerated or given an only minor penalty
+with suspension held wholly unjustified.
+
+91
+00:06:54,937 --> 00:06:59,774
+Authorised foreign service and deputation
+to specified institutions can also count.
+
+92
+00:06:59,774 --> 00:07:04,034
+Do not wait until six months before
+retirement — the service verification
+
+93
+00:07:04,034 --> 00:07:08,467
+certificate under Rule twenty six should
+be settled around eighteen years of
+
+94
+00:07:08,467 --> 00:07:12,440
+service, and Rule thirty makes the
+verified count effectively final.
+
+95
+00:07:14,040 --> 00:07:18,706
+Two forfeiture traps. First, resignation:
+if you resign, your past service
+
+96
+00:07:18,706 --> 00:07:23,932
+ordinarily dies with the resignation.
+Second, dismissal or removal: past service
+is
+
+97
+00:07:23,932 --> 00:07:29,033
+forfeited, but if you are reinstated and
+the reinstating order is silent, the gap
+
+98
+00:07:29,033 --> 00:07:34,259
+and suspension periods are not duty or
+leave — the Department of Personnel
+repeated
+
+99
+00:07:34,259 --> 00:07:39,361
+that on twenty sixth October two thousand
+twenty six. Plain words: always ask the
+
+100
+00:07:39,361 --> 00:07:43,840
+reinstating authority to expressly
+regularise those periods in writing.
+
+101
+00:07:45,440 --> 00:07:50,313
+Emoluments are narrower than what hits
+your bank. Basic pay plus the
+non-practising
+
+102
+00:07:50,313 --> 00:07:54,780
+allowance for the medical stream — that is
+it. Grade pay, DA, HRA and ad hoc
+
+103
+00:07:54,780 --> 00:07:59,652
+allowances do not count. Average
+emoluments mean the average of the last
+ten months
+
+104
+00:07:59,652 --> 00:08:04,235
+before retirement, and if your basic pay
+rose in that window the rules let the
+
+105
+00:08:04,235 --> 00:08:09,050
+formula pick the higher of last emoluments
+and the ten-month average. Remember the
+
+106
+00:08:09,050 --> 00:08:13,575
+penalty fiction: if a pay-reduction
+penalty runs at retirement and would have
+
+107
+00:08:13,575 --> 00:08:18,100
+expired naturally, the rules read the pay
+before the penalty into the pension
+
+108
+00:08:18,100 --> 00:08:20,1000
+formula — but only if you would have
+regained it.
+
+109
+00:08:22,600 --> 00:08:27,396
+Chapter five answers the when.
+Superannuation is mechanical: the service
+rule sets
+
+110
+00:08:27,396 --> 00:08:32,019
+the age. Voluntary retirement after twenty
+years balances the employee’s option
+
+111
+00:08:32,019 --> 00:08:36,931
+against the Government’s notice rule.
+Invalidation is different — it recognises
+that
+
+112
+00:08:36,931 --> 00:08:41,612
+permanent disability from dutiful service
+is not an exit to be punished, and the
+
+113
+00:08:41,612 --> 00:08:46,292
+rates are favourable. Absorption in a
+statutory body or PSU generally means your
+
+114
+00:08:46,292 --> 00:08:51,088
+pension liability transfers to the new
+employer; the porting paperwork and
+pension
+
+115
+00:08:51,088 --> 00:08:53,920
+papers live there now, not in your parent
+cadre.
+
+116
+00:08:55,520 --> 00:09:00,316
+Here is the part most NPS appointees never
+read. Rule two, sub-rule five, does not
+
+117
+00:09:00,316 --> 00:09:04,881
+give NPS employees the general pension
+benefit. But it does carry two: where a
+
+118
+00:09:04,881 --> 00:09:09,330
+Government servant appointed after the
+first of January two thousand four is
+
+119
+00:09:09,330 --> 00:09:13,953
+invalidated out of service, or dies in
+service, the benefits of Invalid Pension
+
+120
+00:09:13,953 --> 00:09:18,691
+under Rule thirty nine and Family Pension
+under Rule fifty are payable to them or
+
+121
+00:09:18,691 --> 00:09:23,545
+their family — if the Government servant
+had exercised the option under Rule ten of
+
+122
+00:09:23,545 --> 00:09:28,283
+the CCS Implementation of National Pension
+System Rules, twenty twenty one, or if
+
+123
+00:09:28,283 --> 00:09:32,733
+the default option is for benefits under
+these rules. That option on file is
+
+124
+00:09:32,733 --> 00:09:37,298
+everything. Silence of the record usually
+means default — verify it before you
+
+125
+00:09:37,298 --> 00:09:37,760
+assume.
+
+126
+00:09:39,360 --> 00:09:44,305
+Not every retirement ends in ordinary
+superannuation. A voluntary retirement
+five
+
+127
+00:09:44,305 --> 00:09:48,708
+years early changes emoluments,
+commutation terms and sometimes gratuity
+
+128
+00:09:48,708 --> 00:09:53,713
+eligibility. Death or disablement in the
+course of duty can open the Extraordinary
+
+129
+00:09:53,713 --> 00:09:58,357
+Pension door — specified percentages of
+pay, separate from the fifty percent
+
+130
+00:09:58,357 --> 00:10:03,362
+formula. A compassionate allowance exists
+for exceptional hardship where dismissal
+
+131
+00:10:03,362 --> 00:10:08,428
+would otherwise leave the family
+destitute, but it is a discretionary,
+case-by-case
+
+132
+00:10:08,428 --> 00:10:10,840
+grant — cite the hardship, not a right.
+
+133
+00:10:12,440 --> 00:10:17,235
+Retirement gratuity asks two questions:
+how many completed six-month slabs do you
+
+134
+00:10:17,235 --> 00:10:21,854
+have, and how much pay. Each slab gives
+you a quarter of emoluments, capped at
+
+135
+00:10:21,854 --> 00:10:26,824
+sixteen and a half times pay. From January
+first two thousand twenty four, the rupee
+
+136
+00:10:26,824 --> 00:10:31,619
+ceiling moved to twenty five lakh. If your
+emoluments crossed forty-five thousand
+
+137
+00:10:31,619 --> 00:10:36,589
+around the cap, you were hitting it
+anyway; below that, the cap may or may not
+bind.
+
+138
+00:10:36,589 --> 00:10:41,501
+Do the multiplication on the emoluments
+actually admissible at retirement — not
+the
+
+139
+00:10:41,501 --> 00:10:43,080
+CTC, not the notional pay.
+
+140
+00:10:44,680 --> 00:10:49,959
+If death comes early, gratuity is not nil.
+Under one year: two times emoluments.
+
+141
+00:10:49,959 --> 00:10:55,238
+Between one and five: six times. Five to
+eleven: twelve times. Eleven to twenty:
+
+142
+00:10:55,238 --> 00:11:00,387
+twenty times. Beyond twenty years you get
+half a month per completed six-month
+
+143
+00:11:00,387 --> 00:11:05,666
+period, capped at thirty-three times. The
+same twenty five lakh cap applies. The
+
+144
+00:11:05,666 --> 00:11:11,011
+slab is chosen by the length of service
+held at the date of death — partial slabs
+
+145
+00:11:11,011 --> 00:11:12,640
+are completed ones only.
+
+146
+00:11:14,240 --> 00:11:19,259
+Residuary gratuity protects the family of
+someone who retires and dies soon after.
+
+147
+00:11:19,259 --> 00:11:23,975
+If, within five years of retirement, the
+sums the servant actually received —
+
+148
+00:11:23,975 --> 00:11:29,115
+gratuity, pension, plus the retirement
+gratuity admissible and the commuted value
+of
+
+149
+00:11:29,115 --> 00:11:33,650
+any part of the pension — add up to less
+than twelve times emoluments, the
+
+150
+00:11:33,650 --> 00:11:38,669
+Government grants the shortfall as a
+residuary gratuity to the family, paid in
+the
+
+151
+00:11:38,669 --> 00:11:43,628
+same manner as death gratuity. It is a
+formula, not a favour. If you suspect this
+
+152
+00:11:43,628 --> 00:11:48,767
+applies, the dependants should make the
+claim with the retirement order, the PPO
+and
+
+153
+00:11:48,767 --> 00:11:50,400
+proof of amounts received.
+
+154
+00:11:52,000 --> 00:11:56,669
+Form three nomination is the gratuity
+parking ticket. It can be freshed any
+time.
+
+155
+00:11:56,669 --> 00:12:01,396
+Without it, the gratuity does not
+evaporate — the rules split it among the
+family,
+
+156
+00:12:01,396 --> 00:12:06,008
+spouse taking an equal share with each
+child, mother and father counting equally
+
+157
+00:12:06,008 --> 00:12:10,734
+with children too in the residual class.
+Do not confuse the gratuity nomination in
+
+158
+00:12:10,734 --> 00:12:15,461
+Form three with the family pension
+nomination, the common Nomination Form A,
+which
+
+159
+00:12:15,461 --> 00:12:19,959
+is now optional with Form six A but still
+required for subsequent changes. And
+
+160
+00:12:19,959 --> 00:12:24,799
+nomination is not ownership — the nominee
+receives, but tradition and succession law
+
+161
+00:12:24,799 --> 00:12:26,280
+decide what happens next.
+
+162
+00:12:27,880 --> 00:12:32,144
+Family pension is not a single fixed
+amount. There is an ordinary rate, thirty
+
+163
+00:12:32,144 --> 00:12:36,678
+percent of pay, subject to nine thousand
+minimum and seventy-five thousand maximum.
+
+164
+00:12:36,678 --> 00:12:40,835
+The enhanced rate is fifty percent —
+minimum nine thousand, maximum one lakh
+
+165
+00:12:40,835 --> 00:12:44,937
+twenty-five thousand. Death in service
+gets enhanced for ten years. Where a
+
+166
+00:12:44,937 --> 00:12:49,039
+pensioner dies, it is seven years or until
+the notional age of sixty-seven,
+
+167
+00:12:49,039 --> 00:12:53,627
+whichever is earlier — and that
+sixty-seven is fixed, it does not rise
+with a higher
+
+168
+00:12:53,627 --> 00:12:57,783
+superannuation age, as the Department
+reiterated on twenty-ninth October two
+
+169
+00:12:57,783 --> 00:13:02,209
+thousand twenty six. If death is after
+retirement, enhanced family pension cannot
+
+170
+00:13:02,209 --> 00:13:06,474
+exceed the pension authorised on
+retirement. And DR applies on the full
+family
+
+171
+00:13:06,474 --> 00:13:10,360
+pension at sixty-three percent from July
+first two thousand twenty six.
+
+172
+00:13:11,960 --> 00:13:17,030
+The payment order runs spouse first, then
+children, then dependent parents, then
+
+173
+00:13:17,030 --> 00:13:22,037
+disabled siblings. But two widows are not
+a zero-sum fight: Rule fifty sub-rule
+
+174
+00:13:22,037 --> 00:13:27,294
+eight says more than one wife share family
+pension equally, and if one wife dies or
+
+175
+00:13:27,294 --> 00:13:32,489
+becomes ineligible, her share passes to
+her child or children. A child born from a
+
+176
+00:13:32,489 --> 00:13:37,496
+deceased or divorced wife takes that
+mother's notional share — not as a special
+
+177
+00:13:37,496 --> 00:13:42,503
+claim, but by the same arithmetic. Twin
+children draw in equal shares, and each
+
+178
+00:13:42,503 --> 00:13:47,823
+loses eligibility on the same triggers as
+any child: twenty-five years, marriage, or
+
+179
+00:13:47,823 --> 00:13:49,200
+earning a livelihood.
+
+180
+00:13:50,800 --> 00:13:55,005
+If a servant dies in service, the family
+gets enhanced family pension — fifty
+
+181
+00:13:55,005 --> 00:13:59,587
+percent of pay, capped at one lakh twenty
+five thousand — for ten years from the day
+
+182
+00:13:59,587 --> 00:14:04,116
+after death. If a pensioner dies, it runs
+seven years or until the sixtieth seventh
+
+183
+00:14:04,116 --> 00:14:08,483
+year of the pensioner's actual or notional
+age, whichever is earlier — and sixty
+
+184
+00:14:08,483 --> 00:14:12,957
+seven is fixed; it will not rise with a
+higher retirement age. The enhanced amount
+
+185
+00:14:12,957 --> 00:14:17,432
+also cannot exceed the pension authorised
+on retirement, and commuting part of the
+
+186
+00:14:17,432 --> 00:14:21,421
+pension does not cut it — even if death
+comes within fifteen years of the
+
+187
+00:14:21,421 --> 00:14:25,896
+commutation. If death falls during a
+pay-reduction penalty that would have
+expired
+
+188
+00:14:25,896 --> 00:14:30,263
+with restoration, the family pension is
+worked out on the notional pay. Dearness
+
+189
+00:14:30,263 --> 00:14:31,880
+relief rides on top as usual.
+
+190
+00:14:33,480 --> 00:14:38,311
+For a missing servant, the family pension
+pipeline begins with the police, not the
+
+191
+00:14:38,311 --> 00:14:42,910
+pay office. Rule fifty-one pays family
+pension — including enhanced — from the
+
+192
+00:14:42,910 --> 00:14:47,858
+latest of three dates: the end of
+sanctioned leave, the date pay and
+allowances were
+
+193
+00:14:47,858 --> 00:14:52,631
+last paid, or the date the police report
+was lodged. But actual payment is barred
+
+194
+00:14:52,631 --> 00:14:57,462
+for six months from the report — Rule
+fifty-one sub-rule eight clause a. The
+claim
+
+195
+00:14:57,462 --> 00:15:02,352
+goes in Form ten with a police copy
+report, a later untraced report, a Format
+eight
+
+196
+00:15:02,352 --> 00:15:06,892
+indemnity bond and a Format nine bank
+undertaking. The retirement gratuity is
+
+197
+00:15:06,892 --> 00:15:11,782
+payable as per normal rules; the
+difference to death gratuity waits for
+seven years
+
+198
+00:15:11,782 --> 00:15:16,613
+or proof of death, and must then be paid
+within three months. Cases under fraud or
+
+199
+00:15:16,613 --> 00:15:19,000
+embezzlement investigation are excluded.
+
+200
+00:15:20,600 --> 00:15:25,483
+You may commute up to forty percent of
+your pension today for a lump sum. The
+factor
+
+201
+00:15:25,483 --> 00:15:30,136
+table pegs your age — younger means more
+years of pension surrendered per rupee.
+
+202
+00:15:30,136 --> 00:15:34,847
+Dearness relief keeps flowing on the
+unreduced basic pension, so commutation
+does
+
+203
+00:15:34,847 --> 00:15:39,155
+not erode your DR. Restoration comes after
+fifteen years from the date the
+
+204
+00:15:39,155 --> 00:15:43,981
+commutation was drawn. One new wrinkle
+from the two thousand twenty four
+amendment:
+
+205
+00:15:43,981 --> 00:15:48,232
+if the family filed Form six A on your
+behalf because you could not, your
+
+206
+00:15:48,232 --> 00:15:53,000
+commutation is locked until you file your
+own application — a subtle but real bar.
+
+207
+00:15:54,600 --> 00:15:58,522
+The pension paperwork is not only about
+service in the post. Government
+
+208
+00:15:58,522 --> 00:16:03,097
+accommodation has its own clock: around
+one year before retirement the office
+seeks
+
+209
+00:16:03,097 --> 00:16:07,673
+particulars, and some eight months before,
+the Directorate of Estates issues the No
+
+210
+00:16:07,673 --> 00:16:12,303
+Demand Certificate. Without it, the case
+does not authorise payments cleanly. Dues
+—
+
+211
+00:16:12,303 --> 00:16:16,824
+advances, telephone, licence fee,
+outstanding loans — must be zeroed or
+accounted.
+
+212
+00:16:16,824 --> 00:16:21,453
+Rule sixty then gives the Head of Office
+two months to push the case to the
+Accounts
+
+213
+00:16:21,453 --> 00:16:26,029
+Officer. If the case stalls and you retire
+without dues cleared, expect a deduction
+
+214
+00:16:26,029 --> 00:16:28,480
+order — contest it within the appeal
+window.
+
+215
+00:16:30,080 --> 00:16:35,028
+Form six A is the single pension
+application — nine forms and formats were
+merged
+
+216
+00:16:35,028 --> 00:16:39,976
+into it: Form three nomination, Form four
+family pension intimation, Form six and
+
+217
+00:16:39,976 --> 00:16:44,804
+Form eight family pension and commutation
+undertakings, Form A, Formats one and
+
+218
+00:16:44,804 --> 00:16:49,873
+nine, the F M A intimation, and the
+zero-option form. It went live on
+Bhavishya and
+
+219
+00:16:49,873 --> 00:16:54,580
+e-HRMS on fifteenth October two thousand
+twenty four, even though the gazette
+
+220
+00:16:54,580 --> 00:16:59,528
+amendment itself carried a hundred and
+twenty day commencement clause. Six months
+
+221
+00:16:59,528 --> 00:17:04,597
+before superannuation, you file it. If you
+are a superannuation case on e-HRMS, you
+
+222
+00:17:04,597 --> 00:17:08,640
+file there; everyone else uses Bhavishya.
+Fill it once, carefully.
+
+223
+00:17:10,240 --> 00:17:14,824
+The relay line runs like a timed baton
+pass. Head of Office sends your file to
+the
+
+224
+00:17:14,824 --> 00:17:19,242
+Accounts Officer four months out, and the
+pension case should arrive within two
+
+225
+00:17:19,242 --> 00:17:23,826
+months of the office completing its
+papers. The Accounts Officer then performs
+the
+
+226
+00:17:23,826 --> 00:17:28,300
+checks and issues the PPO two months
+before retirement. On receipt, the
+Accounts
+
+227
+00:17:28,300 --> 00:17:32,884
+Officer forwards the PPO and Form six A
+undertaking to CPAO within two months, and
+
+228
+00:17:32,884 --> 00:17:37,302
+CPAO has twenty one days to issue the
+Special Seal Authority and ship it to the
+
+229
+00:17:37,302 --> 00:17:41,666
+pension disbursing authority. If
+disciplinary proceedings were pending and
+now
+
+230
+00:17:41,666 --> 00:17:46,360
+conclude, a fresh PPO issues under Rule
+sixty three sub rule five with Form seven
+A.
+
+231
+00:17:47,960 --> 00:17:52,961
+For a serving officer who dies, the file
+moves fast by design. Rule seventy-one
+puts
+
+232
+00:17:52,961 --> 00:17:57,961
+the onus on the Head of Office: on
+intimation of death, promptly examine
+entitlement
+
+233
+00:17:57,961 --> 00:18:02,315
+to family pension and death gratuity,
+ascertain the nominated or eligible
+
+234
+00:18:02,315 --> 00:18:07,316
+recipients, and approach the family with
+the prescribed claim forms — Formats
+eleven
+
+235
+00:18:07,316 --> 00:18:12,199
+and twelve, with claims in Form nine for
+gratuity and Form ten for family pension.
+
+236
+00:18:12,199 --> 00:18:17,141
+Rule seventy-five sub-rule one says
+provisional family pension must be drawn
+within
+
+237
+00:18:17,141 --> 00:18:22,024
+fifteen days of the claim reaching the
+office, unless eligibility is disputed.
+The
+
+238
+00:18:22,024 --> 00:18:26,907
+twenty-ninth October two thousand twenty
+six memorandum reiterates that norm. File
+
+239
+00:18:26,907 --> 00:18:31,908
+fast, keep the death certificate, the last
+PPO and bank details ready — every day of
+
+240
+00:18:31,908 --> 00:18:35,320
+delay is a day the family waits for money
+that is theirs.
+
+241
+00:18:36,920 --> 00:18:41,861
+Once your pension is authorised after
+final assessment, Rule sixty-six sub-rule
+two
+
+242
+00:18:41,861 --> 00:18:46,567
+protects you: it shall not be revised to
+your disadvantage — the only door is a
+
+243
+00:18:46,567 --> 00:18:50,802
+clerical error found later. If that error
+surfaces after two years from
+
+244
+00:18:50,802 --> 00:18:55,567
+authorisation, no adverse revision can be
+ordered without the concurrence of the
+
+245
+00:18:55,567 --> 00:19:00,391
+Department of Pension and Pensioners'
+Welfare — as reiterated on the thirtieth
+of
+
+246
+00:19:00,391 --> 00:19:05,096
+October two thousand twenty five,
+recalling their earlier memorandum of
+October
+
+247
+00:19:05,096 --> 00:19:09,626
+2024. Whether something is truly a
+clerical error is for your administrative
+
+248
+00:19:09,626 --> 00:19:14,508
+ministry to decide, and if excess was paid
+without misrepresentation on your side,
+
+249
+00:19:14,508 --> 00:19:19,508
+waiver must be considered before recovery.
+Judicial review is separate: a writ court
+
+250
+00:19:19,508 --> 00:19:24,273
+can always examine arbitrariness or
+perversity. Contest on the record — the
+PPO,
+
+251
+00:19:24,273 --> 00:19:26,920
+your service book, the orders you relied
+on.
+
+252
+00:19:28,520 --> 00:19:32,785
+Two live numbers. Dearness relief stands
+at sixty-three percent of basic pension,
+
+253
+00:19:32,785 --> 00:19:37,206
+including additional pension, effective
+first July two thousand twenty six, with
+the
+
+254
+00:19:37,206 --> 00:19:41,574
+usual round-up to the next full rupee —
+that is the fourth of November two
+thousand
+
+255
+00:19:41,574 --> 00:19:45,735
+twenty six memorandum. The additional
+pension ladder kicks in at eighty: twenty
+
+256
+00:19:45,735 --> 00:19:49,896
+percent more at eighty, thirty at eighty
+five, forty at ninety, fifty at ninety
+
+257
+00:19:49,896 --> 00:19:54,161
+five, hundred percent at a hundred — under
+Rule forty-four sub-rule six — and the
+
+258
+00:19:54,161 --> 00:19:58,425
+same percentages apply to family pension
+under Rule fifty sub-rule three, payable
+
+259
+00:19:58,425 --> 00:20:02,586
+from the first day of the month in which
+it falls due. And keep your eye on the
+
+260
+00:20:02,586 --> 00:20:06,955
+eighth Central Pay Commission, constituted
+third November two thousand twenty five,
+
+261
+00:20:06,955 --> 00:20:11,272
+terms of reference approved twenty eighth
+October two thousand twenty five, with a
+
+262
+00:20:11,272 --> 00:20:14,080
+report expected around May two thousand
+twenty seven.
+
+263
+00:20:15,680 --> 00:20:20,714
+Five mix-ups that cost people money. One:
+provisional pension while proceedings pend
+
+264
+00:20:20,714 --> 00:20:25,214
+is not the same as the final pension —
+gratuity stays frozen until the case
+
+265
+00:20:25,214 --> 00:20:30,188
+concludes. Two: if no family member is
+eligible for family pension but the
+deceased
+
+266
+00:20:30,188 --> 00:20:34,926
+named a gratuity nominee on Form six A,
+that nominee may claim in Form six A in
+
+267
+00:20:34,926 --> 00:20:39,604
+place of Form ten. Three: the gratuity
+nomination inside Form six A is not the
+
+268
+00:20:39,604 --> 00:20:44,519
+Common Nomination Form A — Form A is only
+for nominations made after retirement or
+
+269
+00:20:44,519 --> 00:20:49,553
+later changes, as the Department clarified
+on eleventh September twenty twenty four.
+
+270
+00:20:49,553 --> 00:20:54,349
+Four: retirement gratuity uses the
+quarter-month slab ladder up to sixteen
+and a
+
+271
+00:20:54,349 --> 00:20:59,383
+half times pay; death gratuity uses a
+different slab ladder from two to thirty
+three
+
+272
+00:20:59,383 --> 00:21:04,120
+times. Five: for a missing person, family
+pension starts from the latest of the
+
+273
+00:21:04,120 --> 00:21:08,680
+leave-end, pay-end, or police-report date
+— not from when you file Form ten.
+
+274
+00:21:10,280 --> 00:21:14,887
+The Central Civil Services Pension Rules,
+2021 were born on the twentieth of
+
+275
+00:21:14,887 --> 00:21:19,912
+December two thousand twenty one, vide
+Gazette notification G S R eight six eight
+E
+
+276
+00:21:19,912 --> 00:21:24,518
+of the Department of Pension and
+Pensioners Welfare. These rules replace
+the
+
+277
+00:21:24,518 --> 00:21:28,886
+nineteen seventy two set wholesale. They
+came into force immediately, on
+
+278
+00:21:28,886 --> 00:21:33,433
+publication. One major amendment has since
+landed: G S R four one zero E of
+
+279
+00:21:33,433 --> 00:21:38,039
+sixteenth July two thousand twenty four,
+which introduced the single pension
+
+280
+00:21:38,039 --> 00:21:42,945
+application Form six A, merged nine forms
+and formats, and rewrote parts of Rules
+
+281
+00:21:42,945 --> 00:21:47,970
+fifty-three to sixty. Everything in this
+film stands on those two instruments, plus
+
+282
+00:21:47,970 --> 00:21:51,440
+the orders issued up to November two
+thousand twenty six.
+
+283
+00:21:53,040 --> 00:21:57,645
+Rule two is the gate. Unless otherwise
+provided, these rules apply to civilians
+in
+
+284
+00:21:57,645 --> 00:22:02,360
+the Defence Services and to Government
+servants appointed substantively before or
+on
+
+285
+00:22:02,360 --> 00:22:06,743
+thirty-first December two thousand three,
+in pensionable establishments. Eight
+
+286
+00:22:06,743 --> 00:22:11,181
+categories walk out the door: railway
+servants; casual and daily-rated workers;
+
+287
+00:22:11,181 --> 00:22:15,785
+people paid from contingencies;
+contributory provident fund subscribers;
+All India
+
+288
+00:22:15,785 --> 00:22:20,279
+Services officers; locally recruited staff
+in foreign posts; contract appointees
+
+289
+00:22:20,279 --> 00:22:24,772
+unless their contract says otherwise; and
+anyone whose conditions of service are
+
+290
+00:22:24,772 --> 00:22:29,432
+fixed by the Constitution or a statute. If
+you are in any of these, these rules are
+
+291
+00:22:29,432 --> 00:22:30,320
+not your rules.
+
+292
+00:22:31,920 --> 00:22:36,979
+The exclusions in rule two are not the end
+of the story. The Explanation carves back
+
+293
+00:22:36,979 --> 00:22:41,681
+six situations: induction training before
+two thousand four leading to regular
+
+294
+00:22:41,681 --> 00:22:46,680
+appointment; initial appointment in a
+pensionable scheme elsewhere in Government
+or
+
+295
+00:22:46,680 --> 00:22:51,501
+an autonomous body before the cut-off;
+coverage extended later by special order;
+
+296
+00:22:51,501 --> 00:22:56,500
+casual labourers with pre-date temporary
+status who are regularised; — two thousand
+
+297
+00:22:56,500 --> 00:23:01,321
+five, the quiet one — NPS employees
+appointed after two thousand four who die
+in
+
+298
+00:23:01,321 --> 00:23:06,201
+service or are invalidated out: Invalid
+Pension under Rule thirty nine and Family
+
+299
+00:23:06,201 --> 00:23:11,141
+Pension under Rule fifty are payable, but
+only if the option under Rule ten of the
+
+300
+00:23:11,141 --> 00:23:15,842
+NPS Implementation Rules two thousand
+twenty one was exercised, or the default
+
+301
+00:23:15,842 --> 00:23:20,723
+option operates; and finally, temporary
+appointees who retired before substantive
+
+302
+00:23:20,723 --> 00:23:25,603
+confirmation, covered to the extent of the
+Temporary Service Rules nineteen sixty
+
+303
+00:23:25,603 --> 00:23:25,960
+five.
+
+304
+00:23:27,560 --> 00:23:32,196
+Rule three is where every later fight is
+settled. Emoluments and average emoluments
+
+305
+00:23:32,196 --> 00:23:36,832
+are not defined here; they import from
+Rules thirty one and thirty two. Pension
+and
+
+306
+00:23:36,832 --> 00:23:41,358
+family pension deliberately exclude
+dearness relief — DR rides on top, not
+inside
+
+307
+00:23:41,358 --> 00:23:45,994
+the number that commutations and ceilings
+apply to. A Head of Department and a Head
+
+308
+00:23:45,994 --> 00:23:50,354
+of Office are borrowed concepts from the
+Delegation of Financial Powers Rules,
+
+309
+00:23:50,354 --> 00:23:54,879
+nineteen seventy eight. And any word not
+defined here or in these rules takes its
+
+310
+00:23:54,879 --> 00:23:59,515
+meaning from the Fundamental Rules,
+nineteen twenty two. Learn this page
+before you
+
+311
+00:23:59,515 --> 00:24:00,840
+learn a single formula.
+
+312
+00:24:02,440 --> 00:24:07,361
+Rule four is narrow but absolute. When you
+are permanently transferred into a post
+
+313
+00:24:07,361 --> 00:24:12,400
+governed by these rules, these rules apply
+to you from the date of transfer. You get
+
+314
+00:24:12,400 --> 00:24:17,320
+one exit hatch: within six months of the
+transfer order, or six months from return
+
+315
+00:24:17,320 --> 00:24:22,181
+from leave if you were on leave on that
+day, you may elect in writing the pension
+
+316
+00:24:22,181 --> 00:24:27,220
+scheme you were under immediately before
+transfer. The authority making the
+transfer
+
+317
+00:24:27,220 --> 00:24:32,022
+order must receive it in writing. And once
+exercised, that option is final — the
+
+318
+00:24:32,022 --> 00:24:36,884
+rules say so expressly. If your office
+transfers you between schemes, diarise the
+
+319
+00:24:36,884 --> 00:24:38,840
+six-month deadline the same day.
+
+320
+00:24:40,440 --> 00:24:44,947
+Rule five is your freeze-frame clause. The
+rules that govern your claim are the ones
+
+321
+00:24:44,947 --> 00:24:49,188
+in force on the day you retire, resign,
+are discharged or die — not the ones in
+
+322
+00:24:49,188 --> 00:24:53,642
+force when you joined, and not the ones
+tomorrow. Rule five sub-rule two also
+fixes
+
+323
+00:24:53,642 --> 00:24:58,043
+a legal fiction: the day of retirement or
+death counts as a completed working day,
+
+324
+00:24:58,043 --> 00:25:01,967
+which keeps emolument and leave
+computations clean. Rule six then polices
+
+325
+00:25:01,967 --> 00:25:06,314
+double-dipping: one continuous service,
+one pension. A re-employed superannuation
+
+326
+00:25:06,314 --> 00:25:10,556
+pensioner does not earn a second pension
+for the re-employment, subject to Rule
+
+327
+00:25:10,556 --> 00:25:14,798
+nineteen and Rule twenty. The exception
+everyone forgets is the autonomous-body
+
+328
+00:25:14,798 --> 00:25:19,092
+proviso — properly permitted transfers in
+from PSUs or bodies before the cut-off
+
+329
+00:25:19,092 --> 00:25:23,440
+keep both pensions, with the gratuity
+capped at what combined service would
+give.
+
+330
+00:25:25,040 --> 00:25:29,466
+Rule seven is the pension equivalent of a
+suspended sentence. Good conduct is an
+
+331
+00:25:29,466 --> 00:25:33,673
+implied condition — you never sign it, it
+is simply always there. If you are
+
+332
+00:25:33,673 --> 00:25:37,989
+convicted of a serious crime — which Rule
+seven's Explanation reads to include
+
+333
+00:25:37,989 --> 00:25:42,579
+Official Secrets Act offences — or found
+guilty of grave misconduct, the appointing
+
+334
+00:25:42,579 --> 00:25:47,168
+authority may withhold or withdraw part or
+all of your pension, but never below the
+
+335
+00:25:47,168 --> 00:25:51,812
+nine-thousand-rupee floor. You get notice
+with fifteen days to represent, plus up to
+
+336
+00:25:51,812 --> 00:25:56,457
+fifteen more. Intelligence and security
+organisation retirees carry a separate
+duty:
+
+337
+00:25:56,457 --> 00:26:00,664
+no publication about organisation domain,
+personnel, expertise, or sensitive
+
+338
+00:26:00,664 --> 00:26:05,035
+material without Head of Organisation
+clearance — they signed an undertaking in
+
+339
+00:26:05,035 --> 00:26:09,679
+Format one, and breach is treated as grave
+misconduct. Appeals lie to the President,
+
+340
+00:26:09,679 --> 00:26:12,520
+with the Union Public Service Commission
+consulted.
+
+341
+00:26:14,120 --> 00:26:18,731
+Here is the anatomy of a withholding
+order. Something is found in departmental
+or
+
+342
+00:26:18,731 --> 00:26:23,230
+judicial proceedings — grave misconduct or
+negligence during service, including
+
+343
+00:26:23,230 --> 00:26:28,010
+re-employed service. The pensioner gets a
+fifteen-day notice to answer the proposal,
+
+344
+00:26:28,010 --> 00:26:32,678
+extendable to thirty. The Union Public
+Service Commission must be consulted
+before
+
+345
+00:26:32,678 --> 00:26:37,121
+the final order. The order can withhold or
+withdraw pension — fully or partly,
+
+346
+00:26:37,121 --> 00:26:41,844
+permanently or for a spell — and can also
+recover pecuniary loss, ordinarily capped
+
+347
+00:26:41,844 --> 00:26:46,625
+at one-third of the pension a month. The
+minimum-nine-thousand floor is
+untouchable.
+
+348
+00:26:46,625 --> 00:26:51,180
+And the machinery never ends: at any time
+the President may call for records and
+
+349
+00:26:51,180 --> 00:26:55,679
+confirm, modify or set aside the order, or
+admit review on fresh material — but
+
+350
+00:26:55,679 --> 00:26:59,840
+never without representation and
+consultation, and never below the floor.
+
+351
+00:27:01,440 --> 00:27:06,281
+Rule eight's harshest paragraph sets the
+pending-proceedings regime. If proceedings
+
+352
+00:27:06,281 --> 00:27:10,546
+are instituted or continued past
+retirement, provisional pension kicks in
+
+353
+00:27:10,546 --> 00:27:15,388
+automatically — sized at the maximum
+pension you would earn up to retirement,
+or up
+
+354
+00:27:15,388 --> 00:27:20,287
+to suspension if you retired under
+suspension. It runs from the day after
+retirement
+
+355
+00:27:20,287 --> 00:27:25,070
+to the day final orders issue. No gratuity
+moves until then. One nuance most miss:
+
+356
+00:27:25,070 --> 00:27:29,508
+merely being under investigation, without
+proceedings actually instituted by
+
+357
+00:27:29,508 --> 00:27:34,234
+retirement day, does not trigger this —
+pension and gratuity then flow under Rule
+
+358
+00:27:34,234 --> 00:27:38,730
+sixty-three. And for proceedings
+instituted after retirement, the
+President's
+
+359
+00:27:38,730 --> 00:27:43,514
+sanction in Format two is mandatory, the
+event cannot be more than four years old,
+
+360
+00:27:43,514 --> 00:27:46,280
+and the charge memorandum goes in Format
+three.
+
+361
+00:27:47,880 --> 00:27:52,819
+For a year after retiring from Group A,
+commercial employment is not a right — it
+is
+
+362
+00:27:52,819 --> 00:27:57,526
+a permission. File the Form one
+application before you accept anything,
+and make
+
+363
+00:27:57,526 --> 00:28:02,465
+sure your former office maintains the Form
+two checklist. The Government then weighs
+
+364
+00:28:02,465 --> 00:28:07,287
+seven factors: your cadre and last three
+years' exposure, whether the organisation
+
+365
+00:28:07,287 --> 00:28:11,529
+is conflict-tainted, its antecedents, your
+integrity record, whether the
+
+366
+00:28:11,529 --> 00:28:16,352
+remuneration is wildly above industry, and
+any other relevant matter. It can grant
+
+367
+00:28:16,352 --> 00:28:21,117
+with conditions, or refuse with reasons.
+You get thirty days to represent. Or you
+
+368
+00:28:21,117 --> 00:28:25,823
+can ignore the gate — and lose part or all
+of your pension, in an order based on
+
+369
+00:28:25,823 --> 00:28:29,600
+recorded reasons and your financial
+reality, after a show-cause.
+
+370
+00:28:31,200 --> 00:28:35,977
+The definition of commercial employment is
+broader and narrower than people think.
+
+371
+00:28:35,977 --> 00:28:40,524
+Broader: directorship, partnership, even
+honorary offices in trading firms and
+
+372
+00:28:40,524 --> 00:28:45,243
+cooperative societies. Narrower:
+employment under a Government-owned
+corporation;
+
+373
+00:28:45,243 --> 00:28:49,503
+scientific, literary, cultural and social
+work — the rule says liberally.
+
+374
+00:28:49,503 --> 00:28:53,877
+Consultancy or an independent practice
+counts only if you lack professional
+
+375
+00:28:53,877 --> 00:28:58,654
+qualification and the work rides your
+official knowledge, or you are qualified
+but
+
+376
+00:28:58,654 --> 00:29:03,028
+the matter gives clients an unfair edge
+from your old position, or the work
+
+377
+00:29:03,028 --> 00:29:07,575
+inevitably means liaison with your former
+colleagues. And it is explicitly not
+
+378
+00:29:07,575 --> 00:29:10,280
+qualified by pay — honorary is commercial
+too.
+
+379
+00:29:11,880 --> 00:29:16,312
+Rule ten is short and unforgiving. A Group
+A pensioner who wants any employment
+
+380
+00:29:16,312 --> 00:29:20,522
+under a Government outside India must get
+the Central Government's previous
+
+381
+00:29:20,522 --> 00:29:25,231
+permission. Without it, no pension is
+payable for the period of employment — and
+the
+
+382
+00:29:25,231 --> 00:29:29,718
+Government can stretch that non-payment
+longer. The only indulgence: if you were
+
+383
+00:29:29,718 --> 00:29:33,928
+permitted the job during leave preparatory
+to retirement, continuance after
+
+384
+00:29:33,928 --> 00:29:38,582
+retirement needs no fresh permission.
+These requests travel under the Government
+of
+
+385
+00:29:38,582 --> 00:29:43,014
+India Transaction of Business Rules,
+nineteen sixty one, with DoPT instructions
+
+386
+00:29:43,014 --> 00:29:47,556
+sitting on top. The same family of logic
+drives Rule twelve — service only counts
+
+387
+00:29:47,556 --> 00:29:50,160
+where the Government regulates duties and
+pay.
+
+388
+00:29:51,760 --> 00:29:56,582
+Quick tour of the numbered forms. Form one
+and Form two gate post-retirement
+
+389
+00:29:56,582 --> 00:30:01,904
+commercial employment. Form three is the
+gratuity nomination you file at
+appointment
+
+390
+00:30:01,904 --> 00:30:07,039
+and may refresh anytime. Form six A is the
+single pension application — it merged
+
+391
+00:30:07,039 --> 00:30:12,299
+Form three family details, Form four, Form
+six, Form eight, Form A, Formats one and
+
+392
+00:30:12,299 --> 00:30:17,496
+nine, the F M A intimation and the zero
+option form, and it went live in Bhavishya
+
+393
+00:30:17,496 --> 00:30:22,756
+and e-HRMS on fifteenth October two
+thousand twenty four. Form nine claims
+gratuity
+
+394
+00:30:22,756 --> 00:30:27,890
+on death or disappearance. Form ten claims
+family pension. Pin this table next to
+
+395
+00:30:27,890 --> 00:30:29,080
+your service book.
+
+396
+00:30:30,680 --> 00:30:35,340
+Now the formats — the working papers.
+Format one is the intelligence and
+security
+
+397
+00:30:35,340 --> 00:30:40,171
+retiree's publication undertaking. Format
+two sanctions post-retirement departmental
+
+398
+00:30:40,171 --> 00:30:44,718
+proceedings, Format three is the
+memorandum of charges served on the
+pensioner,
+
+399
+00:30:44,718 --> 00:30:49,549
+Format four is the service-verification
+certificate issued around eighteen years
+and
+
+400
+00:30:49,549 --> 00:30:54,038
+again five years before superannuation.
+Format five is the relieving order for
+
+401
+00:30:54,038 --> 00:30:58,812
+State-absorption cases. Format six is the
+medical certificate of incapacity. Format
+
+402
+00:30:58,812 --> 00:31:03,643
+seven and Format eight are indemnity bonds
+— Format eight for missing-person claims.
+
+403
+00:31:03,643 --> 00:31:08,190
+Formats eleven and twelve are the office's
+letters to the family after a death,
+
+404
+00:31:08,190 --> 00:31:10,520
+pointing them at Form nine and Form ten.
+
+405
+00:31:12,120 --> 00:31:17,228
+Chapters one and two are the frame
+everything hangs on: who is in, who is
+out, what
+
+406
+00:31:17,228 --> 00:31:22,397
+the law looks like on the day of
+entitlement, how conduct conditions follow
+you past
+
+407
+00:31:22,397 --> 00:31:27,506
+retirement, and how pension gets withheld
+when the judgment goes against you. Every
+
+408
+00:31:27,506 --> 00:31:32,431
+formula later assumes this frame. Now we
+count qualifying service — Rules eleven
+
+409
+00:31:32,431 --> 00:31:37,418
+through thirty — because every rupee of
+pension, gratuity and family pension is a
+
+410
+00:31:37,418 --> 00:31:42,283
+function of that count. If your service
+book is wrong, everything downstream is
+
+411
+00:31:42,283 --> 00:31:43,560
+wrong. That is next.
+
+412
+00:31:45,160 --> 00:31:50,128
+Chapter three, Rules eleven through thirty
+— the counting house. Everything in your
+
+413
+00:31:50,128 --> 00:31:54,742
+pension, your gratuity, your family
+pension, hangs off one question: how many
+
+414
+00:31:54,742 --> 00:31:59,532
+completed six-monthly periods of
+qualifying service do you have? This map
+is the
+
+415
+00:31:59,532 --> 00:32:04,560
+whole chapter. We will walk it rule by
+rule, because each one is a chance to lose
+or
+
+416
+00:32:04,560 --> 00:32:09,410
+save years of credit. Eleven fixes the
+starting date. Twelve lays the conditions.
+
+417
+00:32:09,410 --> 00:32:14,260
+Thirteen and fourteen rope in State
+Government and autonomous body service
+before
+
+418
+00:32:14,260 --> 00:32:19,169
+the cut-off date — thirty-first December
+two thousand three. Fifteen to twenty-two
+
+419
+00:32:19,169 --> 00:32:23,664
+decide whether specific slices — casual
+labour, probation, training, leave,
+
+420
+00:32:23,664 --> 00:32:28,692
+contract, re-employment — count.
+Twenty-three to twenty-eight deal with
+what happens
+
+421
+00:32:28,692 --> 00:32:33,482
+when service is suspended, lost,
+interrupted and rescued. Twenty-nine and
+thirty
+
+422
+00:32:33,482 --> 00:32:37,800
+close the chapter — the UN option and the
+mandatory verification audits.
+
+423
+00:32:39,400 --> 00:32:44,138
+Rule eleven fixes the opening date of the
+count: from the date of your first
+
+424
+00:32:44,138 --> 00:32:48,692
+appointment to a pensionable post.
+Temporary service before a substantive
+
+425
+00:32:48,692 --> 00:32:53,492
+appointment also counts, provided the
+appointment itself was on or before the
+
+426
+00:32:53,492 --> 00:32:58,538
+cut-off date. The age bar sits inside the
+same rule: service before eighteen does
+
+427
+00:32:58,538 --> 00:33:03,523
+not count — with the single military
+exception in Rule twenty. And remember
+Rule
+
+428
+00:33:03,523 --> 00:33:08,569
+five's fiction — the day of retirement or
+death is treated as a completed working
+
+429
+00:33:08,569 --> 00:33:13,800
+day. Counting always happens in completed
+six-monthly blocks, never in loose months.
+
+430
+00:33:15,400 --> 00:33:19,978
+Rule twelve is the load-bearing condition.
+For service to qualify, it must be paid
+
+431
+00:33:19,978 --> 00:33:24,225
+from the Consolidated Fund of India or
+from a Local Fund that the Government
+
+432
+00:33:24,225 --> 00:33:28,362
+administers — and your duties and pay must
+be regulated by the Government.
+
+433
+00:33:28,362 --> 00:33:32,554
+Contributory schemes boot a period out of
+the count: if you subscribed to a
+
+434
+00:33:32,554 --> 00:33:37,132
+contributory provident fund for those
+months, they are not pensionable months.
+The
+
+435
+00:33:37,132 --> 00:33:41,820
+Explanation to the rule defines service as
+a department, office or establishment set
+
+436
+00:33:41,820 --> 00:33:46,398
+up by the Government. Every other period
+in this chapter is measured against these
+
+437
+00:33:46,398 --> 00:33:50,480
+two sentences; fail either and nothing
+else in the chapter can rescue it.
+
+438
+00:33:52,080 --> 00:33:56,495
+Rule thirteen pulls State Government
+service into the Central pension count —
+but
+
+439
+00:33:56,495 --> 00:34:00,857
+only up to the thirty-first of December
+two thousand three. After that date, new
+
+440
+00:34:00,857 --> 00:34:05,326
+State appointments run through the NPS,
+not these rules. If you were deputed to or
+
+441
+00:34:05,326 --> 00:34:09,849
+absorbed into a State Government
+mid-career, the absorption and the
+pension-sharing
+
+442
+00:34:09,849 --> 00:34:14,372
+mechanics live in Rule thirty five, which
+we will cover in Chapter five — including
+
+443
+00:34:14,372 --> 00:34:18,680
+your written option either to take Central
+benefits now, or to count your State
+
+444
+00:34:18,680 --> 00:34:23,257
+service and let the State pay your
+pension. The takeaway today: State service
+before
+
+445
+00:34:23,257 --> 00:34:27,565
+the cut-off date is countable, and it is
+your duty to prove it with transferred
+
+446
+00:34:27,565 --> 00:34:28,480
+service records.
+
+447
+00:34:30,080 --> 00:34:34,580
+Rule fourteen splits the world into two.
+Autonomous and statutory bodies — a
+
+448
+00:34:34,580 --> 00:34:39,080
+university grant commission, a regulator,
+a broadcasting corporation — their
+
+449
+00:34:39,080 --> 00:34:43,813
+non-contributory pension service before
+the cut-off date can count here. But the
+
+450
+00:34:43,813 --> 00:34:48,605
+scheme had to be non-contributory;
+contribute and the period is out. At
+discharge
+
+451
+00:34:48,605 --> 00:34:53,280
+you may instead take a lump sum computed
+under the Commutation of Pension Rules
+
+452
+00:34:53,280 --> 00:34:58,189
+nineteen eighty one, in which case the
+period adds nothing to your count.
+Condition
+
+453
+00:34:58,189 --> 00:35:03,156
+c of the rule closes the loop — the lump
+sum must actually be paid and accepted.
+And
+
+454
+00:35:03,156 --> 00:35:08,065
+notice what is missing: Public Sector
+Undertakings. PSU service is never
+qualifying
+
+455
+00:35:08,065 --> 00:35:12,682
+under Rule fourteen. It can only come in
+through the absorption and conversion
+
+456
+00:35:12,682 --> 00:35:17,591
+machinery of Rules thirty five to thirty
+eight, and we will spend a full segment on
+
+457
+00:35:17,591 --> 00:35:18,000
+those.
+
+458
+00:35:19,600 --> 00:35:23,888
+Rule fifteen is the long-overdue salute to
+casual labourers. If you worked as a
+
+459
+00:35:23,888 --> 00:35:28,176
+casual labourer with temporary status
+conferred under the nineteen ninety three
+
+460
+00:35:28,176 --> 00:35:32,679
+scheme, and you were regularised before
+the pension system changed, exactly half
+of
+
+461
+00:35:32,679 --> 00:35:37,128
+that temporary-status service counts — and
+only the half up to the thirty-first of
+
+462
+00:35:37,128 --> 00:35:41,470
+December two thousand three. Count it in
+your six-monthly blocks like everything
+
+463
+00:35:41,470 --> 00:35:45,705
+else. Two practical notes: the temporary
+status endorsement must exist in your
+
+464
+00:35:45,705 --> 00:35:49,510
+service book, and the benefit belongs to
+the pre-cut-off cohort alone.
+
+465
+00:35:49,510 --> 00:35:51,440
+Regularisation later does not help.
+
+466
+00:35:53,040 --> 00:35:58,103
+Two short rules, two honest answers. Rule
+sixteen: your probation counts — but only
+
+467
+00:35:58,103 --> 00:36:03,226
+if it ends in confirmation. Resign during
+probation, or never get confirmed, and the
+
+468
+00:36:03,226 --> 00:36:08,229
+period earns nothing for pension. Rule
+seventeen: apprentice service never
+counts.
+
+469
+00:36:08,229 --> 00:36:12,810
+It is training, not service. The lone
+exception carved into the rule is the
+
+470
+00:36:12,810 --> 00:36:17,873
+Subordinate Accounts Service and similar
+accounts streams, where the trainee period
+
+471
+00:36:17,873 --> 00:36:22,755
+is the entry into the cadre itself —
+there, it counts. If your appointment
+order
+
+472
+00:36:22,755 --> 00:36:27,878
+mentions apprentice or trainee, check
+which of these two rules the office
+intends to
+
+473
+00:36:27,878 --> 00:36:32,640
+apply; the labels on the order matter less
+than the confirmation that follows.
+
+474
+00:36:34,240 --> 00:36:38,842
+Rule eighteen is the conversion rule for
+contract appointees. Serve on contract,
+
+475
+00:36:38,842 --> 00:36:43,614
+become substantive, and the contract
+period can count — if, and only if, you
+refund
+
+476
+00:36:43,614 --> 00:36:48,273
+the employer's contribution to the
+contributory provident fund, with
+interest, to
+
+477
+00:36:48,273 --> 00:36:52,818
+the Government. Your own contributions in
+the CPF remain yours. If you keep the
+
+478
+00:36:52,818 --> 00:36:57,590
+employer's share, the contract period
+stays out of the pension count. The refund
+is
+
+479
+00:36:57,590 --> 00:37:02,192
+one payment; the choice is between it and
+the years it buys. Anyone converting a
+
+480
+00:37:02,192 --> 00:37:06,680
+contract into regular service should
+demand the CPF statement before deciding.
+
+481
+00:37:08,280 --> 00:37:13,186
+Rule nineteen serves the
+retired-and-returned. A superannuation
+pensioner taken back
+
+482
+00:37:13,186 --> 00:37:18,093
+into service with fresh qualifying service
+may pull the earlier service into the new
+
+483
+00:37:18,093 --> 00:37:22,826
+count — by refunding the Government's
+contribution to your contributory
+provident
+
+484
+00:37:22,826 --> 00:37:27,270
+fund and the gratuity you drew, with
+interest. Payment goes by instalments —
+
+485
+00:37:27,270 --> 00:37:32,176
+thirty-six monthly instalments from your
+pay, or in lump sum if you prefer, with
+the
+
+486
+00:37:32,176 --> 00:37:37,025
+gratuity piece valued through the
+Commutation of Pension Rules nineteen
+eighty one.
+
+487
+00:37:37,025 --> 00:37:41,700
+Refund complete, earlier service counts
+again in the ordinary way. Remember Rule
+
+488
+00:37:41,700 --> 00:37:46,607
+six's ceiling — this is not a second
+pension for the same service; it is a
+merger of
+
+489
+00:37:46,607 --> 00:37:48,800
+counts into one eventual entitlement.
+
+490
+00:37:50,400 --> 00:37:55,232
+Rule twenty runs the rail-to-civil line.
+Serve in the Armed Forces, discharge, take
+
+491
+00:37:55,232 --> 00:37:59,892
+a civil post in Government service — the
+earlier military service counts, if you
+
+492
+00:37:59,892 --> 00:38:04,495
+refund the gratuity and the employer's
+provident fund contribution you drew, in
+
+493
+00:38:04,495 --> 00:38:09,327
+thirty-six monthly instalments or in one
+go. The Explanations to the rule carry the
+
+494
+00:38:09,327 --> 00:38:14,044
+awkward cases — reservists, re-engaged
+effectives, pre-appointed transferees. Two
+
+495
+00:38:14,044 --> 00:38:18,934
+hard boundaries: if you joined the forces
+after the cut-off date, your civil post is
+
+496
+00:38:18,934 --> 00:38:23,594
+NPS and the military pension continues
+separately; and options validly exercised
+
+497
+00:38:23,594 --> 00:38:28,311
+under the nineteen seventy two rules
+stand. Technical gaps on transfer are
+deemed
+
+498
+00:38:28,311 --> 00:38:30,440
+condoned — no fresh sanction needed.
+
+499
+00:38:32,040 --> 00:38:36,620
+Rule twenty one is the leave ledger.
+Earned leave with salary counts — simple.
+
+500
+00:38:36,620 --> 00:38:41,432
+Extraordinary leave supported by a medical
+certificate counts. Other extraordinary
+
+501
+00:38:41,432 --> 00:38:46,187
+leave — civil commotion, higher studies,
+exceptional grounds — counts only if the
+
+502
+00:38:46,187 --> 00:38:51,115
+appointing authority permitted it and the
+permission is inside your service book; no
+
+503
+00:38:51,115 --> 00:38:55,927
+entry, no count. And note the last row —
+open-ended extraordinary leave on private
+
+504
+00:38:55,927 --> 00:39:00,855
+affairs does not add to the count at all.
+The administrative sin is procrastination:
+
+505
+00:39:00,855 --> 00:39:05,551
+entries are supposed to be in the service
+book when the leave is sanctioned, not
+
+506
+00:39:05,551 --> 00:39:09,320
+discovered missing at
+five-years-to-superannuation verification.
+
+507
+00:39:10,920 --> 00:39:15,891
+Rule twenty two handles the training
+pocket. Training attached to a Group C
+cadre —
+
+508
+00:39:15,891 --> 00:39:20,507
+the accounts officer route, the postal
+assistant route — counts from day one.
+
+509
+00:39:20,507 --> 00:39:25,538
+Training that sits inside Group A or B
+onboarding is usually folded into the
+initial
+
+510
+00:39:25,538 --> 00:39:30,450
+pay order, and counts as part of the
+probation story instead. The dangerous
+corner
+
+511
+00:39:30,450 --> 00:39:35,361
+is the gap: too much joining time between
+training and posting, or an interruption
+
+512
+00:39:35,361 --> 00:39:40,273
+that the office regularises as
+extraordinary leave after the fact. Rule
+twenty two
+
+513
+00:39:40,273 --> 00:39:45,126
+sub-rule four says that regularised EOL
+counts — the gap does not silently devour
+
+514
+00:39:45,126 --> 00:39:50,157
+years. Joining time itself counts under
+the same rule. And a footnote nobody
+enjoys:
+
+515
+00:39:50,157 --> 00:39:54,240
+stipend-only exposure with no pay linkage
+is not qualifying service.
+
+516
+00:39:55,840 --> 00:40:00,751
+Rule twenty three is the suspension
+verdict rule. If the proceedings end in
+complete
+
+517
+00:40:00,751 --> 00:40:05,431
+exoneration, or with a minor penalty only,
+and the suspension itself is found to
+
+518
+00:40:05,431 --> 00:40:10,284
+have been wholly unjustified, the whole
+suspension period counts. Outside that,
+the
+
+519
+00:40:10,284 --> 00:40:15,138
+period counts only to the extent the
+reinstatement order expressly declares —
+not a
+
+520
+00:40:15,138 --> 00:40:19,529
+day more. The order has to say so in
+writing; ambiguity is not your friend.
+
+521
+00:40:19,529 --> 00:40:24,093
+Suspension is the most litigated page in
+the qualification ledger, because the
+
+522
+00:40:24,093 --> 00:40:28,947
+declaration, or its absence, is decided in
+the same file that decides your penalty.
+
+523
+00:40:28,947 --> 00:40:31,720
+Ask for the declaration before the file
+closes.
+
+524
+00:40:33,320 --> 00:40:37,914
+Rules twenty four to twenty six draw the
+forfeiture map. Dismissal or removal —
+
+525
+00:40:37,914 --> 00:40:42,507
+twentieth century words, modern file —
+forfeit every six-monthly block you ever
+
+526
+00:40:42,507 --> 00:40:46,871
+earned; the only grace note is Rule forty
+one's discretionary compassionate
+
+527
+00:40:46,871 --> 00:40:51,752
+allowance, capped at two-thirds.
+Reinstated after dismissal or removal —
+Rule twenty
+
+528
+00:40:51,752 --> 00:40:56,116
+five brings the past service back to life,
+and DoPPW's office memorandum of
+
+529
+00:40:56,116 --> 00:41:00,996
+twenty-sixth October two thousand twenty
+six restates exactly that, at sub-rule
+two.
+
+530
+00:41:00,996 --> 00:41:05,762
+Resignation normally forfeits — but not a
+technical resignation to take up another
+
+531
+00:41:05,762 --> 00:41:10,299
+qualifying appointment with proper
+permission, not a withdrawal allowed in
+the
+
+532
+00:41:10,299 --> 00:41:14,835
+public interest, and specifically not a
+resignation under Rules thirty five or
+
+533
+00:41:14,835 --> 00:41:19,543
+thirty six for absorption. Dismissal
+kills; reinstatement resurrects;
+resignation
+
+534
+00:41:19,543 --> 00:41:21,840
+usually stings but has three doors out.
+
+535
+00:41:23,440 --> 00:41:27,789
+Rule twenty seven says an interruption
+between two periods of qualifying service
+
+536
+00:41:27,789 --> 00:41:32,300
+forfeits the earlier period — full stop,
+unless the case fits an exception: joining
+
+537
+00:41:32,300 --> 00:41:36,811
+time counts; unauthorised absence that the
+office commutes into extraordinary leave
+
+538
+00:41:36,811 --> 00:41:40,784
+counts; authorised leave counts; a
+discharge for want of work followed by
+
+539
+00:41:40,784 --> 00:41:45,187
+reappointment counts; and war or civil
+commotion interruptions count. Rule twenty
+
+540
+00:41:45,187 --> 00:41:49,215
+eight is the safety net — interruptions
+that are not excepted are condoned
+
+541
+00:41:49,215 --> 00:41:53,457
+automatically, by default, without any
+file movement, unless your service book
+
+542
+00:41:53,457 --> 00:41:57,860
+carries a contrary entry, or the
+interruption flowed from resignation,
+dismissal,
+
+543
+00:41:57,860 --> 00:42:02,424
+removal or a strike. Refusal to condone
+requires exceptional and grave
+circumstances
+
+544
+00:42:02,424 --> 00:42:06,666
+and a hearing — ex parte orders are not
+condonations. Treat breaks honestly: a
+
+545
+00:42:06,666 --> 00:42:10,640
+service-book entry against you is a fight
+you then have to win on appeal.
+
+546
+00:42:12,240 --> 00:42:17,277
+Rule twenty nine is for the diplomats and
+the development economists. Posted to the
+
+547
+00:42:17,277 --> 00:42:21,955
+United Nations or another international
+organisation, you choose: pay monthly
+
+548
+00:42:21,955 --> 00:42:26,992
+service contributions to the Government of
+India during the posting, and the period
+
+549
+00:42:26,992 --> 00:42:31,969
+counts as qualifying service — or opt out,
+contribute nothing, and gain nothing in
+
+550
+00:42:31,969 --> 00:42:37,067
+the count. If contributions were deducted
+and you later decide not to count, you may
+
+551
+00:42:37,067 --> 00:42:42,044
+ask for a refund. The option is exercised
+in writing to the lending authority. Sit
+
+552
+00:42:42,044 --> 00:42:47,081
+on it, and your file will reach
+verification day carrying a silent gap in
+precisely
+
+553
+00:42:47,081 --> 00:42:49,480
+the years everyone assumes were golden.
+
+554
+00:42:51,080 --> 00:42:55,775
+Rule thirty forces the two audits every
+pensionable career must pass. Around
+
+555
+00:42:55,775 --> 00:43:00,836
+eighteen years of service, and again five
+years before superannuation, the Head of
+
+556
+00:43:00,836 --> 00:43:05,959
+Office and the Accounts Officer jointly
+verify your qualifying service line by
+line
+
+557
+00:43:05,959 --> 00:43:10,959
+— leave taken, suspensions regularised,
+training counted, breaks condoned. Format
+
+558
+00:43:10,959 --> 00:43:15,654
+four is signed by both, and the result
+goes to the Secretary by thirty-first
+
+559
+00:43:15,654 --> 00:43:20,532
+January. You are to be shown discrepancies
+and given a window — two months — to
+
+560
+00:43:20,532 --> 00:43:25,593
+object or put in the missing papers. After
+that window, the verification is final.
+
+561
+00:43:25,593 --> 00:43:30,167
+Final. That is the word that matters, and
+it is why nobody should read the
+
+562
+00:43:30,167 --> 00:43:32,240
+verification letter with a shrug.
+
+563
+00:43:33,840 --> 00:43:38,739
+That closes the counting chapter. The
+three lessons to carry forward: service
+counts
+
+564
+00:43:38,739 --> 00:43:43,580
+in completed six-monthly blocks; the
+thirty-first of December two thousand
+three is
+
+565
+00:43:43,580 --> 00:43:48,421
+the boundary every later rule leans on;
+and the count you see at eighteen years
+and
+
+566
+00:43:48,421 --> 00:43:53,319
+again at five-years-to-go is the count
+that survives to retirement — verification
+is
+
+567
+00:43:53,319 --> 00:43:57,872
+final. With the years settled, we can now
+put money on the table. Chapter four
+
+568
+00:43:57,872 --> 00:44:02,771
+defines emoluments in Rule thirty one and
+the ten-month average in Rule thirty two —
+
+569
+00:44:02,771 --> 00:44:07,612
+the two numbers that the fifty percent
+formula, the gratuity ceiling and the
+family
+
+570
+00:44:07,612 --> 00:44:08,880
+pension all multiply.
+
+571
+00:44:10,480 --> 00:44:15,489
+Chapter four is mercifully short and
+absolutely central. Rule thirty one
+defines
+
+572
+00:44:15,489 --> 00:44:20,436
+emoluments — the pay you draw on your last
+working day. Rule thirty two defines
+
+573
+00:44:20,436 --> 00:44:25,445
+average emoluments — your ten-month
+sustained pay, used when the last ten
+months
+
+574
+00:44:25,445 --> 00:44:30,578
+fell or were irregular. Every formula in
+the rest of this film quotes one of these
+
+575
+00:44:30,578 --> 00:44:35,711
+two numbers. The pension at Rule forty
+four is fifty percent of either figure.
+The
+
+576
+00:44:35,711 --> 00:44:40,843
+family pension at Rule fifty picks the
+higher of the two. And the gratuity at
+Rule
+
+577
+00:44:40,843 --> 00:44:45,605
+forty five adds the dearness allowance in
+force on your last day to whatever
+
+578
+00:44:45,605 --> 00:44:50,429
+emoluments it finds. Learn these two rules
+and the arithmetic everywhere else
+
+579
+00:44:50,429 --> 00:44:51,480
+becomes routine.
+
+580
+00:44:53,080 --> 00:44:58,349
+Rule thirty one core: emoluments equal
+your pay drawn under Fundamental Rule nine
+
+581
+00:44:58,349 --> 00:45:03,682
+sub-rule twenty-one — basic pay in the
+matrix level, plus non-practising
+allowance
+
+582
+00:45:03,682 --> 00:45:08,823
+if you're a medical officer, plus
+stagnation increment which the rule
+expressly
+
+583
+00:45:08,823 --> 00:45:14,221
+counts. Special pay attached to your post
+is part of that pay. Everything called an
+
+584
+00:45:14,221 --> 00:45:19,233
+allowance — dearness, house rent,
+transport, compensatory, honorarium —
+stays
+
+585
+00:45:19,233 --> 00:45:24,373
+outside. The one meaningful mercy:
+dearness allowance in force on your last
+day
+
+586
+00:45:24,373 --> 00:45:29,450
+counts as emoluments for gratuity, under
+the second proviso to Rule forty five
+
+587
+00:45:29,450 --> 00:45:34,269
+sub-rule six. For the pension formula
+itself, only basic pay plus NPA plus
+
+588
+00:45:34,269 --> 00:45:35,040
+stagnation.
+
+589
+00:45:36,640 --> 00:45:41,562
+The ledger, line by line. Pay drawn at
+retirement — counts. NPA for medical
+officers
+
+590
+00:45:41,562 --> 00:45:46,427
+and stagnation increment — count. Leave
+with pay and extraordinary leave on
+medical
+
+591
+00:45:46,427 --> 00:45:51,060
+grounds — count, and the rule says the pay
+you would have drawn counts, not the
+
+592
+00:45:51,060 --> 00:45:55,693
+subsistence. Suspension followed by
+reinstatement — same principle through
+Rule
+
+593
+00:45:55,693 --> 00:46:00,615
+thirty one sub-rule four, if the
+reinstatement order spares your pay.
+Officiating in
+
+594
+00:46:00,615 --> 00:46:05,364
+a higher post — counts only with the
+appointing authority's adequacy
+certificate;
+
+595
+00:46:05,364 --> 00:46:09,823
+without it, the officiating rate is
+ignored and the substantive rate stands.
+
+596
+00:46:09,823 --> 00:46:14,514
+Notional pay fixed retrospectively by
+court orders or Government — counts at the
+
+597
+00:46:14,514 --> 00:46:19,320
+notional figure as on retirement day.
+During PSU conversion deputation, the pay
+of
+
+598
+00:46:19,320 --> 00:46:24,011
+the Central pasting is treated as
+emoluments. And the exclusions —
+deputation to
+
+599
+00:46:24,011 --> 00:46:28,876
+State Government, foreign service pay,
+allowances, personal pay — stay out. When
+in
+
+600
+00:46:28,876 --> 00:46:32,640
+doubt, the service book and the fixation
+order are the arbiters.
+
+601
+00:46:34,240 --> 00:46:38,838
+The gap rules exist so that a calendar
+artifact does not cost you money. Leave on
+
+602
+00:46:38,838 --> 00:46:43,604
+medical — the pay you would have drawn.
+Suspension revoked or settled in your
+favour
+
+603
+00:46:43,604 --> 00:46:48,370
+— again the pay as if you had been on
+duty. Officiating higher post — the
+appointing
+
+604
+00:46:48,370 --> 00:46:52,631
+authority certifies adequacy or the
+substantive pay governs; an uncertified
+
+605
+00:46:52,631 --> 00:46:57,341
+officiating rate is simply not in play.
+Deputation and foreign service — the FR
+pay
+
+606
+00:46:57,341 --> 00:47:02,051
+you left behind stands for pension
+purposes. Conversion deputation into a PSU
+— the
+
+607
+00:47:02,051 --> 00:47:06,424
+Central pasting keeps your pay alive for
+this formula. Notional retrospective
+
+608
+00:47:06,424 --> 00:47:11,078
+fixation after a court order — rule thirty
+one sub-rules ten and eleven import the
+
+609
+00:47:11,078 --> 00:47:15,788
+notional figure exactly as of retirement
+date. Every one of these is an affirmative
+
+610
+00:47:15,788 --> 00:47:19,320
+bridge; without them the file computes
+your pension on a stub.
+
+611
+00:47:20,920 --> 00:47:25,431
+Rule thirty two is the parachute for the
+final ten months. Average emoluments equal
+
+612
+00:47:25,431 --> 00:47:29,728
+the mean of the emoluments drawn in the
+last ten months of service — with every
+
+613
+00:47:29,728 --> 00:47:34,186
+month artificially fixed at thirty days,
+so February and August weigh the same. If
+
+614
+00:47:34,186 --> 00:47:38,644
+any part of those ten months was
+non-qualifying extraordinary leave, or
+suspension
+
+615
+00:47:38,644 --> 00:47:43,209
+that never counted, that stretch is struck
+out and an equal length from before it is
+
+616
+00:47:43,209 --> 00:47:47,666
+pulled in. If your pay dropped late — a
+penalty, a medical downgrade — the average
+
+617
+00:47:47,666 --> 00:47:52,070
+is computed from the last ten qualifying
+months instead. And the rule carries its
+
+618
+00:47:52,070 --> 00:47:56,474
+own worked example: retiring on the
+sixteenth of July two thousand nineteen,
+with
+
+619
+00:47:56,474 --> 00:48:00,932
+sixteen days at one rate and fourteen at
+another, split pro rata on thirty. If you
+
+620
+00:48:00,932 --> 00:48:05,390
+don't have ten qualifying months at all —
+probationary temporary engagement — your
+
+621
+00:48:05,390 --> 00:48:06,840
+whole service is averaged.
+
+622
+00:48:08,440 --> 00:48:13,533
+Let's walk the rule's own illustration.
+Retire on the sixteenth of July two
+thousand
+
+623
+00:48:13,533 --> 00:48:18,567
+nineteen, ten months back lands on the
+sixteenth of October two thousand eighteen
+—
+
+624
+00:48:18,567 --> 00:48:23,241
+that first partial month counts at sixteen
+thirtieths. Eight full months from
+
+625
+00:48:23,241 --> 00:48:28,334
+November to June run at the old rate. The
+pay revision bites from first July, so the
+
+626
+00:48:28,334 --> 00:48:33,068
+first fifteen days of July count at the
+new rate. The sixteenth of July itself
+
+627
+00:48:33,068 --> 00:48:37,622
+counts as a completed working day under
+Rule five sub-rule two. The average
+
+628
+00:48:37,622 --> 00:48:42,356
+distributes the fractions exactly — no day
+of yours disappears into a rounding
+
+629
+00:48:42,356 --> 00:48:47,449
+decision. If your last ten months
+contained a suspension that never got
+regularised,
+
+630
+00:48:47,449 --> 00:48:51,883
+strike those days out and pull in a like
+number from earlier months — the
+
+631
+00:48:51,883 --> 00:48:54,280
+illustration shows the same arithmetic.
+
+632
+00:48:55,880 --> 00:48:59,1000
+Two numbers, one decision per rule. Rule
+thirty one is a photograph of your pay
+
+633
+00:48:59,1000 --> 00:49:04,068
+packet on the day you retire — best when
+your career ended on an upswing. Rule
+
+634
+00:49:04,068 --> 00:49:08,136
+thirty two is a moving average of the last
+ten months — best when the last ten
+
+635
+00:49:08,136 --> 00:49:12,461
+months went wrong, because the suspension
+or the pay cut is struck out and replaced
+
+636
+00:49:12,461 --> 00:49:16,735
+with earlier numbers. The pension formula
+in Rule forty four uses whichever figure
+
+637
+00:49:16,735 --> 00:49:20,855
+the rules prescribe; for gratuity, when
+your pay fell in the final stretch, the
+
+638
+00:49:20,855 --> 00:49:25,026
+average replaces the photograph; and for
+family pension, Explanation one to Rule
+
+639
+00:49:25,026 --> 00:49:29,352
+fifty picks the higher of the two
+automatically. You don't elect between
+them — the
+
+640
+00:49:29,352 --> 00:49:31,360
+rules route around the damage for you.
+
+641
+00:49:32,960 --> 00:49:37,961
+One door the law leaves ajar deliberately:
+for gratuity, dearness allowance in force
+
+642
+00:49:37,961 --> 00:49:42,904
+on your last day counts as emoluments —
+under the second proviso to Rule forty
+five
+
+643
+00:49:42,904 --> 00:49:47,728
+sub-rule six. So your gratuity computation
+sees basic pay plus dearness relief in
+
+644
+00:49:47,728 --> 00:49:52,553
+force that month, even though the pension
+formula never does. If your pay fell in
+
+645
+00:49:52,553 --> 00:49:57,378
+the last ten months, the average takes the
+place of the photograph there as well,
+
+646
+00:49:57,378 --> 00:50:02,143
+via the first proviso. And keep the
+gratuity ceiling in your pocket: twenty
+five
+
+647
+00:50:02,143 --> 00:50:07,145
+lakh rupees from first January two
+thousand twenty four, which the Government
+raised
+
+648
+00:50:07,145 --> 00:50:12,087
+with dearness-linked indexation in two
+thousand nineteen and again in twenty
+twenty
+
+649
+00:50:12,087 --> 00:50:12,440
+four.
+
+650
+00:50:14,040 --> 00:50:18,682
+Death in harness is not supposed to pay
+less because of a calendar accident.
+Family
+
+651
+00:50:18,682 --> 00:50:23,213
+pension is computed on the pay the
+deceased would have drawn — the rules read
+the
+
+652
+00:50:23,213 --> 00:50:27,468
+appointment letter, not the last salary
+bill, and the same notional-fixation
+
+653
+00:50:27,468 --> 00:50:31,834
+principle in Rule thirty one sub-rules ten
+and eleven applies. Rule thirty two
+
+654
+00:50:31,834 --> 00:50:36,476
+sub-rule six covers short service — if ten
+qualifying months don't exist, the whole
+
+655
+00:50:36,476 --> 00:50:41,173
+of the service is averaged. The
+family-pension explanation in Rule fifty
+Explanation
+
+656
+00:50:41,173 --> 00:50:45,484
+one then picks the higher of emoluments
+and average emoluments in every case.
+
+657
+00:50:45,484 --> 00:50:50,015
+Invalid pension and compulsory retirement
+computations run the same machinery. No
+
+658
+00:50:50,015 --> 00:50:54,602
+formula in this chapter is cruel on
+purpose — but all of them reward the file
+that
+
+659
+00:50:54,602 --> 00:50:55,320
+is complete.
+
+660
+00:50:56,920 --> 00:51:02,087
+Chapter four closes with the ledger
+balanced. Emoluments photograph the final
+day;
+
+661
+00:51:02,087 --> 00:51:07,067
+average emoluments protect the final ten
+months; dearness allowance enters only
+
+662
+00:51:07,067 --> 00:51:12,296
+through the gratuity door; and family
+pension automatically takes the higher of
+the
+
+663
+00:51:12,296 --> 00:51:17,214
+two numbers without your asking. With fuel
+in the tank, the engine comes next.
+
+664
+00:51:17,214 --> 00:51:21,945
+Chapter five is the showroom of pension
+classes — superannuation, retiring,
+
+665
+00:51:21,945 --> 00:51:26,926
+absorption, invalid, compulsory
+retirement, compassionate allowance and
+the two
+
+666
+00:51:26,926 --> 00:51:31,968
+voluntary retirement routes — Rules thirty
+three to forty three, and it is where
+
+667
+00:51:31,968 --> 00:51:33,960
+most lives change their ending.
+
+668
+00:51:35,560 --> 00:51:40,503
+Chapter five is the showroom — eleven ways
+a career ends in pension, each with its
+
+669
+00:51:40,503 --> 00:51:45,386
+own paperwork, its own trigger, and its
+own calculation quirks. Superannuation is
+
+670
+00:51:45,386 --> 00:51:50,210
+the quiet one — the calendar retires you.
+Retiring pension covers your own early
+
+671
+00:51:50,210 --> 00:51:54,974
+exit and the Government's surplus-staff
+route. Rules thirty five through thirty
+
+672
+00:51:54,974 --> 00:51:59,857
+eight are the four absorption and
+conversion corridors — the routes that
+move you
+
+673
+00:51:59,857 --> 00:52:04,919
+from Government to State service, to a
+company, to a PSU, to an autonomous body,
+and
+
+674
+00:52:04,919 --> 00:52:09,922
+they are where more pension disputes are
+born than anywhere else in the book. Rules
+
+675
+00:52:09,922 --> 00:52:14,686
+thirty nine and forty are the medical and
+penalty routes. Rule forty one is the
+
+676
+00:52:14,686 --> 00:52:19,331
+dismissed servant's thin cushion. And
+Rules forty two and forty three are the
+
+677
+00:52:19,331 --> 00:52:23,440
+dignity exits — thirty years and twenty
+years. Walk in rule by rule.
+
+678
+00:52:25,040 --> 00:52:29,858
+Rule thirty three is the retirement nobody
+argues about. The calendar, not the file,
+
+679
+00:52:29,858 --> 00:52:34,506
+ends your service — you reach the age
+fixed for your post and the pension
+becomes
+
+680
+00:52:34,506 --> 00:52:39,040
+payable the very next day. Sixty is the
+default, sixty five for medical faculty
+
+681
+00:52:39,040 --> 00:52:43,858
+posts under the relevant fundamental rule,
+and teaching cadres carry their own ages.
+
+682
+00:52:43,858 --> 00:52:48,619
+No application creates the entitlement —
+the paperwork only organises payment. What
+
+683
+00:52:48,619 --> 00:52:53,267
+you do verify: the exact age recorded
+against your post in your service book,
+and
+
+684
+00:52:53,267 --> 00:52:57,972
+the class of your pension. Superannuation
+and retiring pension share a formula but
+
+685
+00:52:57,972 --> 00:53:02,506
+not a name, and the name matters when
+someone asks whether your benefits can be
+
+686
+00:53:02,506 --> 00:53:05,000
+recovered on a later finding of
+misconduct.
+
+687
+00:53:06,600 --> 00:53:11,157
+Rule thirty four collects the voluntary
+and the ordered exits. Sub-rule one clause
+a
+
+688
+00:53:11,157 --> 00:53:15,392
+— your own volition before the normal age;
+clause b — the Voluntary Retirement
+
+689
+00:53:15,392 --> 00:53:19,949
+Scheme for Surplus Staff, the nineteenth
+February two thousand two office
+memorandum
+
+690
+00:53:19,949 --> 00:53:24,506
+scheme; clause c — the Government retiring
+you in the public interest, which is Rule
+
+691
+00:53:24,506 --> 00:53:28,902
+forty two's thirty-year game wearing a
+different label. Sub-rule two sweetens the
+
+692
+00:53:28,902 --> 00:53:33,030
+surplus-staff deal: opt for the scheme and
+take your ex-gratia alongside the
+
+693
+00:53:33,030 --> 00:53:37,479
+retirement gratuity. The maths — fifty
+percent of emoluments or average,
+whichever
+
+694
+00:53:37,479 --> 00:53:42,036
+the rules prescribe — is identical to
+superannuation. The difference between
+clauses
+
+695
+00:53:42,036 --> 00:53:45,360
+is who writes the trigger, and whether a
+file has to say yes.
+
+696
+00:53:46,960 --> 00:53:51,624
+Rule thirty five is the
+deputation-to-State settlement rule. You
+go on deputation to
+
+697
+00:53:51,624 --> 00:53:55,959
+a State, you stay, and the Central
+Government needs to know what you are —
+the
+
+698
+00:53:55,959 --> 00:54:00,404
+answer is in your option. Absorption means
+you are deemed to retire from Central
+
+699
+00:54:00,404 --> 00:54:04,958
+service on the day you actually join the
+State, or, if you were on deputation with
+
+700
+00:54:04,958 --> 00:54:09,512
+an unqualified resignation in hand, on the
+day that resignation is accepted — with
+
+701
+00:54:09,512 --> 00:54:14,176
+Rule thirty five handling
+leave-and-extraordinary-leave gaps in
+between. Format five
+
+702
+00:54:14,176 --> 00:54:18,786
+is the relieving order and the service
+book carries it. Then the election: option
+a
+
+703
+00:54:18,786 --> 00:54:23,395
+— take your pension and gratuity under
+Central rules right now; option b — bank
+the
+
+704
+00:54:23,395 --> 00:54:28,004
+whole combined career with the State, and
+the State pays the eventual pension while
+
+705
+00:54:28,004 --> 00:54:32,504
+the Centre contributes nothing further.
+Option b is usually rational if the State
+
+706
+00:54:32,504 --> 00:54:34,040
+scale is kinder at the end.
+
+707
+00:54:35,640 --> 00:54:40,553
+Lay the two options flat. Option a: the
+Centre cuts the cheque now — pension based
+
+708
+00:54:40,553 --> 00:54:45,525
+on your Central service up to absorption,
+gratuity likewise, and your book with the
+
+709
+00:54:45,525 --> 00:54:50,260
+Centre is closed. Your later State service
+runs into the State's pension or NPS
+
+710
+00:54:50,260 --> 00:54:54,758
+stream. Option b: you defer payment; the
+Centre discharges its liability at
+
+711
+00:54:54,758 --> 00:54:59,316
+absorption; your Central service travels
+to the State and the State computes
+
+712
+00:54:59,316 --> 00:55:04,229
+everything at your eventual retirement on
+combined service under its own rules and
+
+713
+00:55:04,229 --> 00:55:09,201
+dearness relief regime. Decide before you
+sign the joining report; the rules permit
+
+714
+00:55:09,201 --> 00:55:13,640
+the option only once, and the office will
+not chase you for it afterwards.
+
+715
+00:55:15,240 --> 00:55:19,891
+Rule thirty six is Rule thirty five's
+bigger sibling — absorption into a
+company, a
+
+716
+00:55:19,891 --> 00:55:24,265
+PSU, or an autonomous or statutory body.
+Same deemed-retirement doctrine, same
+
+717
+00:55:24,265 --> 00:55:28,805
+Format five, same election. Option a again
+pays you now. Option b routes you into
+
+718
+00:55:28,805 --> 00:55:33,456
+the body's pension scheme, and the Centre
+settles its share by paying a capitalised
+
+719
+00:55:33,456 --> 00:55:37,885
+lump sum into the body's fund — computed
+under the Commutation of Pension Rules
+
+720
+00:55:37,885 --> 00:55:42,481
+nineteen eighty one, so the body's actuary
+and the Government's table agree on the
+
+721
+00:55:42,481 --> 00:55:47,132
+transfer value. The practical sequence:
+the option letter first, the joining
+report
+
+722
+00:55:47,132 --> 00:55:51,506
+second, the service book endorsed third.
+Reverse that order and you will spend
+
+723
+00:55:51,506 --> 00:55:54,440
+months arguing about which side counts
+your service.
+
+724
+00:55:56,040 --> 00:56:00,641
+The four corridors in one frame. Thirty
+five — State Government, pension from the
+
+725
+00:56:00,641 --> 00:56:05,355
+State at your end. Thirty six — company or
+body you joined one-to-one, pension from
+
+726
+00:56:05,355 --> 00:56:09,900
+the employer, capitalised lump sum from
+the Centre into the fund. Thirty seven —
+
+727
+00:56:09,900 --> 00:56:14,557
+your entire department becomes a PSU —
+think BSNL, MTNL, airline ground handling
+—
+
+728
+00:56:14,557 --> 00:56:19,215
+and you are converted with it en masse;
+pension shifts into the PSU's pension fund
+
+729
+00:56:19,215 --> 00:56:23,367
+trust, formed under the rule's model, with
+a board on which Department of
+
+730
+00:56:23,367 --> 00:56:27,800
+Expenditure, Department of Pension,
+Ministry of Labour and the PSU itself sit.
+
+731
+00:56:27,800 --> 00:56:32,345
+Thirty eight is the same design for
+autonomous bodies — Prasar Bharati being
+the
+
+732
+00:56:32,345 --> 00:56:36,890
+named statutory child. Every route has the
+same fork — benefits now, or combined
+
+733
+00:56:36,890 --> 00:56:41,492
+service with the successor paying — and
+every route rewards the officer who reads
+
+734
+00:56:41,492 --> 00:56:43,680
+his option papers before signing them.
+
+735
+00:56:45,280 --> 00:56:49,871
+Rule thirty seven is thirty-one clauses of
+survival engineering, included for one
+
+736
+00:56:49,871 --> 00:56:54,574
+reason: if your department is converted
+into a PSU, this rule is your whole
+future.
+
+737
+00:56:54,574 --> 00:56:59,109
+On conversion day you are deemed
+deputationised to the successor — no
+deputation
+
+738
+00:56:59,109 --> 00:57:03,644
+allowance — for up to five years, with
+three months to opt plus three more under
+
+739
+00:57:03,644 --> 00:57:08,346
+grace. Opt a — you keep Central pasting
+and retire later on combined formula. Opt
+b
+
+740
+00:57:08,346 --> 00:57:12,937
+— you are absorbed permanently, posts
+vanish in the parent department, and
+within
+
+741
+00:57:12,937 --> 00:57:17,528
+two years, if surplus reversion is
+approved, you may come back if a suitable
+post
+
+742
+00:57:17,528 --> 00:57:22,231
+exists. Staying silent is not an option —
+silence means deemed absorbed. Pay of the
+
+743
+00:57:22,231 --> 00:57:26,710
+Central pasting computes your emoluments.
+Dearness relief follows Industrial da
+
+744
+00:57:26,710 --> 00:57:31,413
+rates, not the Central rates — the single
+biggest financial difference on the form.
+
+745
+00:57:31,413 --> 00:57:35,892
+Ten combined years and you may voluntarily
+retire. The pension fund trust model
+
+746
+00:57:35,892 --> 00:57:40,651
+means the Centre pays one lump sum and
+walks; and if the Government later
+disinvests
+
+747
+00:57:40,651 --> 00:57:45,074
+below fifty-one percent, the rule builds
+in safeguards, including the right to
+
+748
+00:57:45,074 --> 00:57:49,721
+voluntary retirement. And BSNL and MTNL
+sit under their own sub-rules — twenty six
+
+749
+00:57:49,721 --> 00:57:51,960
+to twenty eight — with separate orders.
+
+750
+00:57:53,560 --> 00:57:58,352
+Put the conversion on a wall timeline.
+Stage one — the conversion notification,
+an
+
+751
+00:57:58,352 --> 00:58:03,201
+appointed day. Stage two — overnight, your
+department's servants are deemed deputed
+
+752
+00:58:03,201 --> 00:58:08,108
+to the successor, unpaid for that
+deputation. Stage three — the option
+window, three
+
+753
+00:58:08,108 --> 00:58:12,784
+months plus the grace. Stage four — the
+election papers land in your controlling
+
+754
+00:58:12,784 --> 00:58:17,691
+officer's file. Stage five — miss the
+window and the rule deems you absorbed
+with no
+
+755
+00:58:17,691 --> 00:58:22,598
+second chance, barring the two-year
+reversion corridor. Stage six — the
+pension fund
+
+756
+00:58:22,598 --> 00:58:27,332
+trust is born and the Government pays its
+lump-sum and is released. Stage seven —
+
+757
+00:58:27,332 --> 00:58:31,950
+after absorption, dearness relief follows
+industrial da, and ten combined years
+
+758
+00:58:31,950 --> 00:58:36,280
+unlock voluntary retirement. Pin this
+flowchart beside your option letter.
+
+759
+00:58:37,880 --> 00:58:42,459
+Rule thirty eight is the same machine
+rerouted. A department becomes an
+autonomous
+
+760
+00:58:42,459 --> 00:58:47,092
+body — the example everyone uses is Prasar
+Bharati's birth in nineteen ninety seven
+
+761
+00:58:47,092 --> 00:58:51,506
+— and the officers in it are, again,
+deemed deputed from day one, again without
+
+762
+00:58:51,506 --> 00:58:56,139
+deputation allowance, again subject to the
+same five-year ceiling and option window
+
+763
+00:58:56,139 --> 00:59:00,608
+and deemed-absorption trap and two-year
+reversion corridor and identical pension
+
+764
+00:59:00,608 --> 00:59:05,242
+discharge design. One clause matters
+disproportionately: sub-rule twenty nine —
+the
+
+765
+00:59:05,242 --> 00:59:09,544
+Prasar Bharati carve-out — carves out the
+Indian Information Service, Central
+
+766
+00:59:09,544 --> 00:59:14,123
+Secretariat Service and similarly situated
+cadres whose work moves to the body but
+
+767
+00:59:14,123 --> 00:59:18,647
+who do not convert with it; they keep
+Central status and return to Government.
+If
+
+768
+00:59:18,647 --> 00:59:23,170
+your cadre is named anywhere in a
+conversion scheme, the carve-outs are
+where you
+
+769
+00:59:23,170 --> 00:59:26,480
+live — read them before the option window
+opens, not after.
+
+770
+00:59:28,080 --> 00:59:32,381
+Rule thirty nine is the invalid-pension
+rule, and its first door is not in these
+
+771
+00:59:32,381 --> 00:59:36,787
+rules at all — it is section twenty of the
+Rights of Persons with Disabilities Act
+
+772
+00:59:36,787 --> 00:59:41,247
+two thousand sixteen: a disability
+certificate under the R P w D Rules two
+thousand
+
+773
+00:59:41,247 --> 00:59:45,760
+seventeen can carry you straight to
+invalidation, whether or not you have ten
+years'
+
+774
+00:59:45,760 --> 00:59:50,114
+service. Door two is the classical route —
+application to the Head of Department,
+
+775
+00:59:50,114 --> 00:59:54,627
+followed by a mandatory medical
+examination within thirty days; a Medical
+Board sits
+
+776
+00:59:54,627 --> 00:59:59,087
+for gazetted officers or anyone earning
+above fifty four thousand a month at
+matrix
+
+777
+00:59:59,087 --> 01:00:03,547
+pay level, everyone else goes to the Civil
+Surgeon or the District Medical Officer.
+
+778
+01:00:03,547 --> 01:00:08,060
+Format six is the certificate that says
+bodily or mental infirmity incapacitates
+you
+
+779
+01:00:08,060 --> 01:00:12,467
+from service. The order sanctioning
+pension must issue within forty five days.
+And
+
+780
+01:00:12,467 --> 01:00:16,874
+the sub-ten-year rule everyone gets wrong
+— a person declared medically fit before
+
+781
+01:00:16,874 --> 01:00:21,121
+appointment who becomes incapacitated
+after joining qualifies too, if the other
+
+782
+01:00:21,121 --> 01:00:25,422
+conditions are met. Alternatively, if you
+are fit for a lower post, the offer of
+
+783
+01:00:25,422 --> 01:00:27,280
+lower-post employment comes first.
+
+784
+01:00:28,880 --> 01:00:33,886
+Walk the tree slowly, because the fork is
+final. Incapacity certified under the RPwD
+
+785
+01:00:33,886 --> 01:00:38,539
+door or by Format six under the classical
+door — both end in the same place: a
+
+786
+01:00:38,539 --> 01:00:43,427
+sanction order within forty five days and
+pension from the date relief is granted.
+
+787
+01:00:43,427 --> 01:00:47,844
+Two checks at the bottom of the tree: if
+you can perform a lower post, the
+
+788
+01:00:47,844 --> 01:00:52,673
+Government may — not must — offer that
+instead of pension; and if your qualifying
+
+789
+01:00:52,673 --> 01:00:57,561
+service is under ten years, the pension is
+still payable if you were certified fit
+
+790
+01:00:57,561 --> 01:01:02,273
+at appointment, but otherwise Rule forty
+four drops you to the service gratuity
+
+791
+01:01:02,273 --> 01:01:07,161
+computation. Keep the medical paperwork
+identical to what the appointing authority
+
+792
+01:01:07,161 --> 01:01:12,049
+saw before you joined — mismatches are the
+commonest reason Rule thirty nine files
+
+793
+01:01:12,049 --> 01:01:12,520
+bounce.
+
+794
+01:01:14,120 --> 01:01:18,473
+Rule forty is the penalty route with
+arithmetic. Compulsory retirement as a
+penalty
+
+795
+01:01:18,473 --> 01:01:22,774
+— the eleventh charge-sheet flavour of the
+CCS Conduct and Appeal Rules — does not
+
+796
+01:01:22,774 --> 01:01:27,126
+zero the pension. The default is
+two-thirds of the superannuation pension
+you would
+
+797
+01:01:27,126 --> 01:01:31,531
+have earned. The authority inflicting the
+penalty may sanction more — up to the full
+
+798
+01:01:31,531 --> 01:01:35,832
+amount — but crossing the two-thirds line
+rides on Union Public Service Commission
+
+799
+01:01:35,832 --> 01:01:40,133
+consultation, always. If the pension order
+does not arrive with the penalty order,
+
+800
+01:01:40,133 --> 01:01:44,226
+two-thirds runs provisionally and the
+excess, if any, follows later; the final
+
+801
+01:01:44,226 --> 01:01:48,527
+figure must be decided within three months
+of the penalty. The nine-thousand-rupee
+
+802
+01:01:48,527 --> 01:01:52,155
+floor from Rule forty four binds here too,
+and the gratuity is scaled
+
+803
+01:01:52,155 --> 01:01:55,160
+proportionately within the same
+twenty-five lakh ceiling.
+
+804
+01:01:56,760 --> 01:02:01,896
+Rule forty one is the law admitting its
+own severity. Dismissal and removal
+forfeit
+
+805
+01:02:01,896 --> 01:02:06,849
+your past service wholesale — every
+six-month block, every rupee. Rule forty
+one
+
+806
+01:02:06,849 --> 01:02:11,618
+reopens the door a crack for the genuinely
+deserving: up to two-thirds of the
+
+807
+01:02:11,618 --> 01:02:16,755
+superannuation pension you would have
+drawn, granted as a compassionate
+allowance —
+
+808
+01:02:16,755 --> 01:02:21,891
+not of right, but in recorded discretion,
+with the file noting why you deserve it —
+
+809
+01:02:21,891 --> 01:02:26,782
+misconduct driven by medical emergency,
+family catastrophe, decades of spotless
+
+810
+01:02:26,782 --> 01:02:31,980
+service before the one failure. The order
+must come within three months of dismissal
+
+811
+01:02:31,980 --> 01:02:36,933
+or removal — six in old cases already
+pending at commencement. The nine-thousand
+
+812
+01:02:36,933 --> 01:02:41,946
+floor applies here as well. The family
+half of this story belongs to Rule fifty —
+
+813
+01:02:41,946 --> 01:02:47,144
+keep those two rules in separate files in
+your head, because families, not dismissed
+
+814
+01:02:47,144 --> 01:02:52,280
+servants, are the intended beneficiaries
+of the compassionate scheme in hard cases.
+
+815
+01:02:53,880 --> 01:02:58,668
+Rule forty two is the thirty-year valve.
+After thirty years of qualifying service,
+
+816
+01:02:58,668 --> 01:03:03,340
+the file may retire you in the public
+interest — or you may retire yourself with
+
+817
+01:03:03,340 --> 01:03:08,128
+full formula intact. Three months' notice,
+or pay in lieu for the unexpired notice
+
+818
+01:03:08,128 --> 01:03:12,454
+period, and the procedure walks the
+Department of Personnel and Training's
+
+819
+01:03:12,454 --> 01:03:17,242
+instructions issued for Fundamental Rule
+fifty six cases — the same machinery used
+
+820
+01:03:17,242 --> 01:03:21,972
+for premature retirement, with the same
+safeguards including a reasoned order and
+
+821
+01:03:21,972 --> 01:03:26,702
+review. The pension flows from the date
+you demit office. If you hit thirty years
+
+822
+01:03:26,702 --> 01:03:31,317
+five years past your fifty-fourth
+birthday, this rule, not Rule forty three,
+is
+
+823
+01:03:31,317 --> 01:03:34,720
+usually the better door — better
+arithmetic, same silence.
+
+824
+01:03:36,320 --> 01:03:40,856
+Rule forty three is the twenty-year door,
+and it has locks, springs and a silent
+
+825
+01:03:40,856 --> 01:03:45,448
+latch. You may retire any time after
+twenty years of qualifying service by
+giving
+
+826
+01:03:45,448 --> 01:03:49,872
+three months' written notice. The
+administration must certify the twenty
+years
+
+827
+01:03:49,872 --> 01:03:54,632
+within fifteen days — or you retire
+anyway. The appointing authority must
+verify the
+
+828
+01:03:54,632 --> 01:03:59,224
+count before accepting, and note well —
+the six-month rounding in Rule forty four
+
+829
+01:03:59,224 --> 01:04:03,872
+sub-rule seven is not allowed for this
+verification; twenty means twenty.
+Officers
+
+830
+01:04:03,872 --> 01:04:08,464
+on foreign postings under I T E C and
+similar schemes cannot voluntarily retire
+—
+
+831
+01:04:08,464 --> 01:04:13,112
+they must be back home at least a year.
+Silence equals acceptance at the expiry of
+
+832
+01:04:13,112 --> 01:04:17,144
+the three months — acceptance not
+communicated by that date retires you
+
+833
+01:04:17,144 --> 01:04:21,624
+automatically. Unless you are suspended or
+charged with grave misconduct — then
+
+834
+01:04:21,624 --> 01:04:26,328
+acceptance is barred, and only the
+President may override. Commutation is
+barred in
+
+835
+01:04:26,328 --> 01:04:31,032
+the first three months from notice.
+Withdrawal of notice requires approval at
+least
+
+836
+01:04:31,032 --> 01:04:35,736
+fifteen days before the date. And the exit
+is shut to SVRS and absorption cohorts —
+
+837
+01:04:35,736 --> 01:04:40,104
+those ride their own rules. Disability
+cases interlock here via the Rights of
+
+838
+01:04:40,104 --> 01:04:42,120
+Persons with Disabilities Advisory.
+
+839
+01:04:43,720 --> 01:04:48,478
+The runway in six steps. Day zero — your
+written notice lands. Within fifteen days
+
+840
+01:04:48,478 --> 01:04:53,350
+the administration certifies the twenty
+years or tells you why not. In parallel,
+the
+
+841
+01:04:53,350 --> 01:04:57,993
+withholding check fires — suspension,
+pending charges, cognizance by a court for
+
+842
+01:04:57,993 --> 01:05:02,350
+grave misconduct — and acceptance is
+barred unless the President overrules.
+
+843
+01:05:02,350 --> 01:05:06,764
+Verification follows, strictly at twenty
+completed years on the calendar, no
+
+844
+01:05:06,764 --> 01:05:11,521
+rounding. By day ninety either a signed
+acceptance emerges, or the calendar itself
+
+845
+01:05:11,521 --> 01:05:16,222
+accepts on your behalf. From that date,
+three months of notice become your notice
+
+846
+01:05:16,222 --> 01:05:21,037
+period — commutation is locked for its
+first ninety days, withdrawal needs
+approval
+
+847
+01:05:21,037 --> 01:05:25,680
+at least fifteen days ahead, and your
+pension starts from the date you walk out.
+
+848
+01:05:27,280 --> 01:05:32,086
+Eleven doors, one corridor behind them
+all. Whichever way a career ends, Chapter
+
+849
+01:05:32,086 --> 01:05:37,129
+five funnels every pension class into the
+same computation in Chapters six and seven
+
+850
+01:05:37,129 --> 01:05:41,994
+— the fifty percent formula, the service
+gratuity for the under-ten-year brigade,
+
+851
+01:05:41,994 --> 01:05:46,681
+retirement gratuity, death gratuity, the
+residuary gratuity, and the ceilings.
+
+852
+01:05:46,681 --> 01:05:51,605
+Decide your option in the absorption
+corridors before you sign the joining
+papers,
+
+853
+01:05:51,605 --> 01:05:56,471
+not after; remember that the RPwD Act is
+your friend in the invalid corridor; and
+
+854
+01:05:56,471 --> 01:06:01,336
+before you file the voluntary retirement
+notice, verify your twenty years against
+
+855
+01:06:01,336 --> 01:06:06,201
+Rule forty four sub-rule seven — because
+this time the rounding does not work for
+
+856
+01:06:06,201 --> 01:06:08,040
+you. Next, the formula itself.
+
+857
+01:06:09,640 --> 01:06:14,543
+Chapters six and seven are the closing
+algebra. Rule forty four settles the
+pension
+
+858
+01:06:14,543 --> 01:06:19,037
+— half your pay, within the nine thousand
+floor and the one lakh twenty five
+
+859
+01:06:19,037 --> 01:06:23,999
+thousand ceiling, or a service gratuity
+under ten years. Rule forty five settles
+the
+
+860
+01:06:23,999 --> 01:06:28,901
+gratuity — both kinds — with the rates
+table and the residuary backstop. Rule
+forty
+
+861
+01:06:28,901 --> 01:06:33,746
+six is your nomination. Rule forty seven
+decides who actually receives the cheque.
+
+862
+01:06:33,746 --> 01:06:38,649
+Rules forty eight and forty nine are the
+dark corridor — debarment and lapse. Every
+
+863
+01:06:38,649 --> 01:06:43,610
+figure in this chapter was extracted from
+the notification itself; keep a calculator
+
+864
+01:06:43,610 --> 01:06:46,120
+handy for the worked examples that follow.
+
+865
+01:06:47,720 --> 01:06:52,038
+Rule forty four is the heart of the whole
+notification. Ten or more years of
+
+866
+01:06:52,038 --> 01:06:56,748
+qualifying service buys the fifty percent
+pension — half of your emoluments or half
+
+867
+01:06:56,748 --> 01:07:01,514
+of your average emoluments, whichever the
+rules route you into. The arithmetic lives
+
+868
+01:07:01,514 --> 01:07:05,944
+between a floor of nine thousand a month
+and a ceiling of one lakh twenty five
+
+869
+01:07:05,944 --> 01:07:10,542
+thousand. Invalid pension rides the same
+fifty percent rate even under ten years.
+
+870
+01:07:10,542 --> 01:07:15,252
+Below ten years and not an invalid case —
+no pension at all, only service gratuity.
+
+871
+01:07:15,252 --> 01:07:20,018
+Two kindly rounding rules close the book:
+any three months or more in the final year
+
+872
+01:07:20,018 --> 01:07:24,728
+count as a completed six-month block, and
+nine years nine months stands as ten. And
+
+873
+01:07:24,728 --> 01:07:29,439
+always — the final payable amount rounds
+UP to the next whole rupee, even mid-month
+
+874
+01:07:29,439 --> 01:07:30,560
+when payments stop.
+
+875
+01:07:32,160 --> 01:07:36,903
+Rule forty four sub-rule two answers the
+only real question in pension math —
+
+876
+01:07:36,903 --> 01:07:41,889
+photograph or average. Your pay reduced in
+the last ten months for any reason — a
+
+877
+01:07:41,889 --> 01:07:46,875
+penalty, a downgrade, a temporary cut —
+the average emoluments of Rule thirty two
+
+878
+01:07:46,875 --> 01:07:51,800
+win automatically; the office does not
+need your affidavit, the rule compels it.
+
+879
+01:07:51,800 --> 01:07:56,787
+Non-qualifying extraordinary leave and
+suspicious suspension stretches are struck
+
+880
+01:07:56,787 --> 01:08:01,529
+out of the ten months and replaced from
+earlier service before the average is
+
+881
+01:08:01,529 --> 01:08:06,516
+struck. Retrospective notional fixes —
+courts and orders — are imported into both
+
+882
+01:08:06,516 --> 01:08:11,502
+numbers. Otherwise — the photograph on
+retirement day governs. The family pension
+
+883
+01:08:11,502 --> 01:08:16,670
+Explanation later picks the higher of the
+two on its own; here you just need to know
+
+884
+01:08:16,670 --> 01:08:18,920
+which number your file used and why.
+
+885
+01:08:20,520 --> 01:08:25,145
+From the first of August two thousand
+twenty two, every pensioner crossing
+eighty
+
+886
+01:08:25,145 --> 01:08:29,938
+began collecting this ladder: twenty
+percent extra at eighty, thirty at
+eighty-five,
+
+887
+01:08:29,938 --> 01:08:34,563
+forty at ninety, fifty at ninety-five, and
+double at a hundred. It is computed on
+
+888
+01:08:34,563 --> 01:08:39,357
+BASIC pension — not on dearness relief —
+and it is payable from the first day of
+the
+
+889
+01:08:39,357 --> 01:08:43,982
+calendar month in which the birthday
+lands; born the twentieth of August
+nineteen
+
+890
+01:08:43,982 --> 01:08:48,775
+forty two, the twenty percent starts on
+the first of August two thousand twenty
+two,
+
+891
+01:08:48,775 --> 01:08:53,569
+not the twentieth. DoPPW's twenty
+twenty-five orders reiterate that release
+from the
+
+892
+01:08:53,569 --> 01:08:58,194
+first of the month, including for family
+pensioners in Rule fifty sub-rule three.
+
+893
+01:08:58,194 --> 01:09:02,480
+The table is in the rule itself — no
+discretion, no application, no appeal.
+
+894
+01:09:04,080 --> 01:09:08,536
+Under ten years of qualifying service
+there is no pension — Rule forty four pays
+you
+
+895
+01:09:08,536 --> 01:09:12,887
+half a month's emoluments for every
+completed six-month block instead, and
+nothing
+
+896
+01:09:12,887 --> 01:09:16,977
+else. A career of five years two months
+yields ten full blocks — five months'
+
+897
+01:09:16,977 --> 01:09:21,275
+emoluments in the bank — and the terminal
+three-month stub, if it exists, becomes
+
+898
+01:09:21,275 --> 01:09:25,732
+block eleven by the three-month rounding
+rule. The cliff edge lives one step
+higher:
+
+899
+01:09:25,732 --> 01:09:30,030
+nine years nine months buys you the full
+ten-year treatment and the fifty percent
+
+900
+01:09:30,030 --> 01:09:34,487
+pension, so anyone exiting at
+nine-and-a-half should look very hard at
+stretching to
+
+901
+01:09:34,487 --> 01:09:38,943
+nine years nine before filing papers.
+There is no other ceiling in this clause —
+the
+
+902
+01:09:38,943 --> 01:09:42,560
+formula is the ceiling. And every total
+rounds up to the next rupee.
+
+903
+01:09:44,160 --> 01:09:48,681
+Keep these two panels in one frame. Rule
+forty four is the monthly stream for life
+—
+
+904
+01:09:48,681 --> 01:09:52,617
+fifty percent, floored and ceiled,
+improvable after eighty, dilutable for
+
+905
+01:09:52,617 --> 01:09:57,085
+commutation by forty percent of it,
+restorable after fifteen years. Rule forty
+five
+
+906
+01:09:57,085 --> 01:10:01,233
+is the one-time retirement or death cheque
+— a quarter of your emoluments per
+
+907
+01:10:01,233 --> 01:10:05,435
+completed six-month block for retirement,
+the slab table for death, everything
+
+908
+01:10:05,435 --> 01:10:09,850
+subject to the twenty-five lakh ceiling.
+The gratuity sees dearness allowance; the
+
+909
+01:10:09,850 --> 01:10:14,264
+pension never does. Both count the same
+six-month blocks — the same counting house
+
+910
+01:10:14,264 --> 01:10:18,785
+you walked through in Chapter three feeds
+both. If someone tells you the gratuity is
+
+911
+01:10:18,785 --> 01:10:23,200
+automatic and the pension needs an
+application, tell them both need the same
+file.
+
+912
+01:10:24,800 --> 01:10:29,974
+The death gratuity slab table, exactly as
+printed in sub-rule one clause b. Under a
+
+913
+01:10:29,974 --> 01:10:34,840
+year — two times emoluments. One to five —
+six times. Five to eleven — twelve.
+
+914
+01:10:34,840 --> 01:10:39,953
+Eleven to twenty — twenty. Twenty and
+beyond — half a month's emoluments for
+every
+
+915
+01:10:39,953 --> 01:10:44,696
+completed six-month block, capped at
+thirty-three times. Death by suicide is
+
+916
+01:10:44,696 --> 01:10:49,931
+expressly included by sub-rule two — the
+slabs do not blink. Two general limits
+wrap
+
+917
+01:10:49,931 --> 01:10:55,044
+the whole table, and the retirement
+gratuity with it: no payment may exceed
+twenty
+
+918
+01:10:55,044 --> 01:10:59,787
+five lakh rupees from the first of January
+two thousand twenty four, and any
+
+919
+01:10:59,787 --> 01:11:04,530
+fraction of a rupee is rounded up. The
+retirement gratuity itself is gentler
+
+920
+01:11:04,530 --> 01:11:08,718
+arithmetic — one quarter of emoluments per
+six-month block, ceiling
+
+921
+01:11:08,718 --> 01:11:10,320
+sixteen-and-a-half times.
+
+922
+01:11:11,920 --> 01:11:17,367
+The eleven-clause family tree in Rule
+forty five's Explanation — one dictionary
+
+923
+01:11:17,367 --> 01:11:23,018
+serving Rules forty five through forty
+nine. Clause one: wife or wives,
+judicially
+
+924
+01:11:23,018 --> 01:11:28,533
+separated counts. Two: husband likewise.
+Three: sons, natural, step and adopted.
+
+925
+01:11:28,533 --> 01:11:33,571
+Four: unmarried daughters. Five: widowed
+or divorced daughters — the rule
+
+926
+01:11:33,571 --> 01:11:39,358
+deliberately keeps them in. Six and seven:
+parents, including adoptive parents where
+
+927
+01:11:39,358 --> 01:11:45,077
+personal law permits. Eight: brothers,
+ordinary and stepbrothers — for the
+disabled
+
+928
+01:11:45,077 --> 01:11:50,320
+and the mentally retarded without age
+limit, otherwise under eighteen. Nine:
+
+929
+01:11:50,320 --> 01:11:56,039
+unmarried, widowed or divorced sisters,
+step included. Ten: married daughters —
+in,
+
+930
+01:11:56,039 --> 01:12:01,690
+at last. Eleven: children of a
+pre-deceased son — in. Memorise the clause
+numbers;
+
+931
+01:12:01,690 --> 01:12:06,320
+every nomination fight in this chapter is
+argued in clause numbers.
+
+932
+01:12:07,920 --> 01:12:12,873
+Rule forty six is not optional paperwork;
+every appointment must carry a Form three
+
+933
+01:12:12,873 --> 01:12:17,591
+nomination with it. The grammar of the
+form: with family, you nominate family —
+
+934
+01:12:17,591 --> 01:12:22,485
+clause by clause from the eleven; without
+family, you may name anyone, including a
+
+935
+01:12:22,485 --> 01:12:27,203
+body of individuals. Name several and the
+shares must add to a hundred. You may
+
+936
+01:12:27,203 --> 01:12:32,097
+substitute alternates — but if you have
+more than one family member, the alternate
+
+937
+01:12:32,097 --> 01:12:36,933
+must still be family. Acquire a family
+later and your old nomination to outsiders
+
+938
+01:12:36,933 --> 01:12:41,591
+dies automatically. Marry after
+nominating, and the family nomination
+survives
+
+939
+01:12:41,591 --> 01:12:46,486
+unless you kill it. Cancellation any time,
+but only with a fresh nomination riding
+
+940
+01:12:46,486 --> 01:12:51,380
+on the same envelope. The Head of Office
+verifies, countersigns, enters it in your
+
+941
+01:12:51,380 --> 01:12:56,275
+service book, hands you back the signed
+copy. And the legal effect date is receipt
+
+942
+01:12:56,275 --> 01:12:59,400
+by the office, not signature by you — file
+it early.
+
+943
+01:13:01,000 --> 01:13:05,815
+When the cheque falls due, the office runs
+this tree. A valid nomination — pay the
+
+944
+01:13:05,815 --> 01:13:10,398
+nominee. The named nominee dies before you
+with no alternate and no passing of
+
+945
+01:13:10,398 --> 01:13:15,213
+rights — the dead nominee's share splits
+equally among the family members alive at
+
+946
+01:13:15,213 --> 01:13:20,143
+your death, whether or not the others were
+nominated. No nomination at all — clauses
+
+947
+01:13:20,143 --> 01:13:24,958
+one to five of the family list first,
+equal shares; only when nobody in that
+class
+
+948
+01:13:24,958 --> 01:13:29,831
+survives do clauses six to eleven take,
+again equally. Die after retirement
+without
+
+949
+01:13:29,831 --> 01:13:34,704
+receiving the retirement gratuity — the
+family claims it in the same way.
+Guardians
+
+950
+01:13:34,704 --> 01:13:39,461
+draw for minors, with the certificate or
+with Format seven's bond. And the office
+
+951
+01:13:39,461 --> 01:13:44,276
+may not hold everyone's cheques hostage to
+one slow claimant — de-link and pay the
+
+952
+01:13:44,276 --> 01:13:45,320
+ready ones first.
+
+953
+01:13:46,920 --> 01:13:51,139
+Rule forty eight is the ugliest clause in
+the chapter and the most mercifully
+
+954
+01:13:51,139 --> 01:13:55,412
+procedural. If a family member is charged
+with murdering you, or abetting it —
+
+955
+01:13:55,412 --> 01:13:59,793
+including abetting suicide — their share
+of the gratuity freezes while the trial
+
+956
+01:13:59,793 --> 01:14:04,065
+runs; the office holds it, pays nobody
+else either, and waits for the verdict.
+
+957
+01:14:04,065 --> 01:14:08,554
+Conviction — the murderer forfeits; their
+share is re-distributed to the surviving
+
+958
+01:14:08,554 --> 01:14:13,152
+eligible family, or lapses under Rule
+forty nine. Acquittal — the money moves to
+the
+
+959
+01:14:13,152 --> 01:14:17,641
+acquitted. The same fork applies to
+gratuity left undisbursed at death. The
+office
+
+960
+01:14:17,641 --> 01:14:22,130
+does not need to morally adjudicate
+anything; it needs a charge sheet, a
+judgment,
+
+961
+01:14:22,130 --> 01:14:23,320
+and Rule forty eight.
+
+962
+01:14:24,920 --> 01:14:29,655
+Rule forty nine is the last-stop rule. Die
+before receiving your gratuity, leave no
+
+963
+01:14:29,655 --> 01:14:34,164
+member of the eleven-clause family, and
+have no subsisting nomination — and the
+
+964
+01:14:34,164 --> 01:14:38,730
+money lapses to the Government. One line
+of hope survives in the proviso: anyone
+
+965
+01:14:38,730 --> 01:14:43,465
+holding a Succession Certificate from a
+court naming the gratuity as the subject
+of
+
+966
+01:14:43,465 --> 01:14:48,199
+succession collects. The doctrine is
+strict because it has to be; the
+Government is
+
+967
+01:14:48,199 --> 01:14:52,596
+not permitted to hunt for heirs. Keep your
+Form three nomination fresh — that
+
+968
+01:14:52,596 --> 01:14:57,274
+document is the difference between your
+money reaching someone and it returning to
+
+969
+01:14:57,274 --> 01:14:58,120
+the Exchequer.
+
+970
+01:14:59,720 --> 01:15:04,684
+The ceiling card — keep it visible while
+we compute. Minimum pension nine thousand
+a
+
+971
+01:15:04,684 --> 01:15:09,530
+month; maximum one lakh twenty five
+thousand. Service gratuity at half a month
+per
+
+972
+01:15:09,530 --> 01:15:14,085
+block. Retirement gratuity sixteen and a
+half times emoluments maximum; death
+
+973
+01:15:14,085 --> 01:15:18,990
+gratuity thirty three times. Both capped
+at twenty five lakh rupees since the first
+
+974
+01:15:18,990 --> 01:15:23,837
+of January two thousand twenty four, by
+the thirtieth May two thousand twenty four
+
+975
+01:15:23,837 --> 01:15:28,684
+office memorandum. Dearness allowance on
+your last day counts for the gratuity but
+
+976
+01:15:28,684 --> 01:15:33,589
+never for the pension. The eighty-plus
+ladder adds twenty to one hundred percent
+of
+
+977
+01:15:33,589 --> 01:15:38,494
+basic pension. And every fraction rounds
+upward — the rules have never once rounded
+
+978
+01:15:38,494 --> 01:15:42,640
+down for you, and Rule forty four
+sub-rules nine and ten say so twice.
+
+979
+01:15:44,240 --> 01:15:48,714
+One complete file, top to bottom.
+Thirty-one years four months becomes
+sixty-two
+
+980
+01:15:48,714 --> 01:15:53,353
+full six-month blocks, and the four-month
+stub rounds up to block sixty-three. Last
+
+981
+01:15:53,353 --> 01:15:57,882
+basic one lakh twenty thousand, DA at
+sixty three percent in force — seventy
+five
+
+982
+01:15:57,882 --> 01:16:02,190
+thousand six hundred on top, visible only
+to the gratuity. The pension: sixty
+
+983
+01:16:02,190 --> 01:16:06,277
+thousand a month, comfortably under the
+ceiling. The retirement gratuity:
+
+984
+01:16:06,277 --> 01:16:10,971
+one-quarter times one lakh ninety five
+thousand six hundred times sixty three
+blocks
+
+985
+01:16:10,971 --> 01:16:15,555
+— thirty lakh eighty six thousand seven
+hundred, capped at twenty five lakh by the
+
+986
+01:16:15,555 --> 01:16:20,195
+ceiling clause and the twenty twenty four
+office memorandum. Family pension: thirty
+
+987
+01:16:20,195 --> 01:16:24,779
+percent of the higher of the two emolument
+figures, thirty six thousand a month in
+
+988
+01:16:24,779 --> 01:16:29,253
+the ordinary case, fifty percent enhanced
+for the first seven or ten years after
+
+989
+01:16:29,253 --> 01:16:33,781
+your death if you die after retirement or
+in service. Illustrative numbers — your
+
+990
+01:16:33,781 --> 01:16:37,040
+file will differ in the decimal places,
+not in the method.
+
+991
+01:16:38,640 --> 01:16:42,909
+The switch nobody should flip blindly.
+Under the Commutation of Pension Rules
+
+992
+01:16:42,909 --> 01:16:47,396
+nineteen eighty one, up to forty percent
+of your pension may be surrendered for a
+
+993
+01:16:47,396 --> 01:16:51,665
+lump sum today — computed from the
+Government's factor table by your age next
+
+994
+01:16:51,665 --> 01:16:56,262
+birthday in the month of commutation. The
+commuted forty percent stops arriving for
+
+995
+01:16:56,262 --> 01:17:00,914
+fifteen years, then silently returns.
+Dearness relief, importantly, pays on the
+full
+
+996
+01:17:00,914 --> 01:17:05,456
+basic pension throughout, including the
+part you sold. Pensioners who commute lose
+
+997
+01:17:05,456 --> 01:17:10,053
+nothing for the first fifteen years in
+rupee terms net of DR — but they do lose
+the
+
+998
+01:17:10,053 --> 01:17:14,541
+restored amount's purchasing power
+eventually. The caveat at the door: Rule
+forty
+
+999
+01:17:14,541 --> 01:17:19,192
+three bars commutation in the first three
+months from a voluntary retirement notice,
+
+1000
+01:17:19,192 --> 01:17:23,680
+and acting within a year of the qualifying
+date usually locks the youngest price.
+
+1001
+01:17:25,280 --> 01:17:30,042
+Chapters six and seven end where the
+family's chapter begins. You now know the
+
+1002
+01:17:30,042 --> 01:17:35,166
+formula, the gratuity rates, the
+nomination machinery and the forfeiture
+rules. What
+
+1003
+01:17:35,166 --> 01:17:40,169
+you do with them makes this real: file
+Form three today, know your clause
+numbers,
+
+1004
+01:17:40,169 --> 01:17:44,569
+and remember the eleven-family definition
+before you start writing share
+
+1005
+01:17:44,569 --> 01:17:49,693
+percentages. Chapters eight and nine open
+the family door entirely — Rule fifty, the
+
+1006
+01:17:49,693 --> 01:17:54,696
+family pension itself, the thirty percent
+ordinary and the fifty percent enhanced,
+
+1007
+01:17:54,696 --> 01:17:59,819
+the missing-person special procedure in
+Rule fifty one, and Rule fifty two,
+dearness
+
+1008
+01:17:59,819 --> 01:18:04,280
+relief at sixty three percent and drifting
+upward every January and July.
+
+1009
+01:18:05,880 --> 01:18:10,552
+Chapters eight and nine belong to the
+family. Rule fifty is the workhorse — who
+
+1010
+01:18:10,552 --> 01:18:15,225
+qualifies, what rate, for how long, and
+how the family divides the cheque. Rule
+
+1011
+01:18:15,225 --> 01:18:20,073
+fifty one handles the loved one who
+vanished without a body to bury —
+presumption,
+
+1012
+01:18:20,073 --> 01:18:24,862
+provisional payment against indemnity
+bonds, finality. Rule fifty two is
+dearness
+
+1013
+01:18:24,862 --> 01:18:29,710
+relief at sixty three percent from July
+two thousand twenty six, re-notified every
+
+1014
+01:18:29,710 --> 01:18:34,499
+January and July forever, and it rides on
+the pension, the family pension and the
+
+1015
+01:18:34,499 --> 01:18:39,113
+additional increments after eighty — even
+on the commuted forty percent. Every
+
+1016
+01:18:39,113 --> 01:18:44,019
+number in this chapter was read directly
+from the gazette or the DoPPW orders cited
+
+1017
+01:18:44,019 --> 01:18:44,720
+against it.
+
+1018
+01:18:46,320 --> 01:18:50,939
+Rule fifty opens with three doors into
+family pension. Door one — death after
+
+1019
+01:18:50,939 --> 01:18:55,735
+completing one year of continuous service
+on the establishment. Door two — death
+
+1020
+01:18:55,735 --> 01:19:00,531
+sooner, if and only if the deceased was
+medically examined and declared fit when
+
+1021
+01:19:00,531 --> 01:19:05,446
+appointed. Door three — death after
+retirement, provided the deceased was
+actually
+
+1022
+01:19:05,446 --> 01:19:10,479
+in receipt of a pension or a compassionate
+allowance when they died. The Explanation
+
+1023
+01:19:10,479 --> 01:19:15,394
+limits continuous service to periods paid
+by the establishment — suspension months
+
+1024
+01:19:15,394 --> 01:19:20,367
+and pre-eighteen service do not stack
+toward the year. Payment starts the day
+after
+
+1025
+01:19:20,367 --> 01:19:25,341
+death, every month, and no nomination form
+controls it — Form three is for gratuity
+
+1026
+01:19:25,341 --> 01:19:29,960
+only. Family pension is a statutory right
+that writes itself into every file.
+
+1027
+01:19:31,560 --> 01:19:36,091
+The rates, exactly as sub-rule two prints
+them. Thirty percent of pay, ordinary,
+
+1028
+01:19:36,091 --> 01:19:40,678
+minimum nine thousand and maximum seventy
+five thousand. Fifty percent enhanced —
+
+1029
+01:19:40,678 --> 01:19:45,321
+for ten years when death occurs in
+service; for seven years, or until the
+date the
+
+1030
+01:19:45,321 --> 01:19:49,853
+deceased would have turned sixty seven,
+whichever is earlier, when death follows
+
+1031
+01:19:49,853 --> 01:19:54,384
+retirement, by the office memorandum of
+twenty ninth October two thousand twenty
+
+1032
+01:19:54,384 --> 01:19:58,691
+six. The enhanced figure can never exceed
+the pension actually authorised on
+
+1033
+01:19:58,691 --> 01:20:03,390
+retirement — and if that pension was
+smaller than even the ordinary family
+pension,
+
+1034
+01:20:03,390 --> 01:20:07,810
+the whole fifty percent is capped at the
+ordinary thirty. The enhanced ceiling
+
+1035
+01:20:07,810 --> 01:20:12,173
+itself is one lakh twenty five thousand.
+When the enhanced window closes, the
+
+1036
+01:20:12,173 --> 01:20:16,201
+survivor steps down to the ordinary thirty
+percent — the file does this
+
+1037
+01:20:16,201 --> 01:20:17,040
+automatically.
+
+1038
+01:20:18,640 --> 01:20:24,076
+Three explanations do the fine print.
+Explanation one defines pay for family
+pension
+
+1039
+01:20:24,076 --> 01:20:29,512
+as the richer of the two — Rule thirty
+one's emoluments or Rule thirty two's
+average
+
+1040
+01:20:29,512 --> 01:20:34,820
+— whichever is more, automatically,
+without asking the family to compute
+anything.
+
+1041
+01:20:34,820 --> 01:20:39,873
+Explanation two widens the comparison cap
+for enhanced family pension: pension
+
+1042
+01:20:39,873 --> 01:20:45,181
+authorised on retirement includes the part
+the deceased commuted away. Explanation
+
+1043
+01:20:45,181 --> 01:20:50,425
+three widens it further — pension on
+compulsory retirement, and the
+compassionate
+
+1044
+01:20:50,425 --> 01:20:55,349
+allowance on dismissal or removal, count
+as pension authorised too. In every
+
+1045
+01:20:55,349 --> 01:21:00,785
+litigated family-pension file these three
+sentences do the quiet work while everyone
+
+1046
+01:21:00,785 --> 01:21:02,640
+argues about the slab rates.
+
+1047
+01:21:04,240 --> 01:21:08,655
+The same age ladder Rule forty four prints
+for pensioners applies, mirrored, to
+
+1048
+01:21:08,655 --> 01:21:13,290
+family pensioners after eighty — twenty
+percent, thirty, forty, fifty, one
+hundred.
+
+1049
+01:21:13,290 --> 01:21:17,980
+It is computed on basic family pension
+before dearness relief, and it begins, by
+the
+
+1050
+01:21:17,980 --> 01:21:22,615
+twenty twenty five DoPPW order and Rule
+fifty sub-rule three clause b, on the
+first
+
+1051
+01:21:22,615 --> 01:21:26,809
+day of the month in which the birthday
+lands — not the birthday itself. The
+
+1052
+01:21:26,809 --> 01:21:31,389
+illustration buried in the provision says
+a family pensioner born on the twentieth
+
+1053
+01:21:31,389 --> 01:21:35,804
+of August nineteen forty two and another
+born on the first of August both start
+
+1054
+01:21:35,804 --> 01:21:40,273
+drawing the twenty percent from the first
+of August two thousand twenty two. The
+
+1055
+01:21:40,273 --> 01:21:44,853
+birthday month, not the birthday, is the
+trigger — tell every widow and widower in
+
+1056
+01:21:44,853 --> 01:21:46,840
+your office that sentence for free.
+
+1057
+01:21:48,440 --> 01:21:52,999
+Rule fifty's middle section answers the
+question that keeps addresses in order.
+
+1058
+01:21:52,999 --> 01:21:57,558
+Multiple widows — equal shares, each
+getting one divided by the count; the same
+
+1059
+01:21:57,558 --> 01:22:02,288
+arithmetic applies to a female servant's
+several husbands, though the statute book
+
+1060
+01:22:02,288 --> 01:22:07,075
+presumes rather fewer of those. Children
+draw after the surviving spouse — sons and
+
+1061
+01:22:07,075 --> 01:22:11,920
+unmarried daughters until twenty-five,
+disabled children for life without age
+limit,
+
+1062
+01:22:11,920 --> 01:22:16,536
+children of a pre-deceased son standing in
+their dead father's shoes to the same
+
+1063
+01:22:16,536 --> 01:22:21,266
+limits. The share table is alive — a
+daughter turning twenty-five exits, her
+share
+
+1064
+01:22:21,266 --> 01:22:25,711
+redistributes; a divorce re-enters a
+widowed daughter. Every qualifying event
+
+1065
+01:22:25,711 --> 01:22:29,985
+re-opens the division; the office
+recomputes, and the bank, on intimation,
+
+1066
+01:22:29,985 --> 01:22:30,840
+redistributes.
+
+1067
+01:22:32,440 --> 01:22:37,383
+The claim order in one picture. The spouse
+is first — widow or widower draws from
+
+1068
+01:22:37,383 --> 01:22:42,447
+the day after death, ordinary or enhanced
+rate as the case decides. When the spouse
+
+1069
+01:22:42,447 --> 01:22:47,571
+is gone or disqualified — death,
+remarriage, disqualification — the next
+class steps
+
+1070
+01:22:47,571 --> 01:22:52,514
+in: sons and unmarried daughters under
+twenty-five, disabled children without any
+
+1071
+01:22:52,514 --> 01:22:57,639
+age bar, and the children of a
+pre-deceased son. Then the widening circle
+— sisters,
+
+1072
+01:22:57,639 --> 01:23:02,642
+parents, brothers with the disability
+carve-out for brothers. Same class,
+multiple
+
+1073
+01:23:02,642 --> 01:23:07,525
+survivors — equal division; different
+events redraw the table automatically. And
+
+1074
+01:23:07,525 --> 01:23:12,529
+when no family member survives anywhere in
+these classes, the family pension claim
+
+1075
+01:23:12,529 --> 01:23:17,653
+dies with the file — but the gratuity
+claim under Rule eighty sub-rule five
+proceeds
+
+1076
+01:23:17,653 --> 01:23:22,717
+on a Form six A route independent of Form
+ten, by the amendment G S R four one zero
+
+1077
+01:23:22,717 --> 01:23:23,440
+E inserted.
+
+1078
+01:23:25,040 --> 01:23:30,140
+A short but expensive overlap. If a family
+is awarded pension under the nineteen
+
+1079
+01:23:30,140 --> 01:23:35,366
+thirty nine Extraordinary Pension Rules —
+the warfare and duty-death regime — Rule
+
+1080
+01:23:35,366 --> 01:23:40,654
+fifty sub-rule five clause a switches off
+this rule's family pension for exactly as
+
+1081
+01:23:40,654 --> 01:23:46,006
+long as the 1939 award runs. If the 1939
+claim is still being examined when the
+file
+
+1082
+01:23:46,006 --> 01:23:51,169
+reaches you, family pension under the
+nineteen twenty one rules may be
+authorised
+
+1083
+01:23:51,169 --> 01:23:56,457
+provisionally — and discontinued the day
+the 1939 PPO issues. The threshold for the
+
+1084
+01:23:56,457 --> 01:24:01,620
+1939 award is death attributable to, or
+aggravated by, Government duty — a higher
+
+1085
+01:24:01,620 --> 01:24:06,720
+bar. Flag it early; two entitlements never
+coexist, but two files certainly can.
+
+1086
+01:24:08,320 --> 01:24:13,258
+The missing person is the hardest file in
+the building, and Rule fifty one exists so
+
+1087
+01:24:13,258 --> 01:24:18,138
+the family is not held to the truth's
+pace. A Government servant unseen and
+unheard
+
+1088
+01:24:18,138 --> 01:24:23,076
+— death is treated as occurring on the
+date of the last verifiable act, or leave,
+or
+
+1089
+01:24:23,076 --> 01:24:27,782
+the police report, whichever the file
+fixes, after the mandatory six months. The
+
+1090
+01:24:27,782 --> 01:24:32,081
+family then files Format eight, the
+indemnity bond; Format nine, the bank
+
+1091
+01:24:32,081 --> 01:24:36,903
+undertaking; Form ten for family pension;
+Form nine for gratuity — and provisional
+
+1092
+01:24:36,903 --> 01:24:41,784
+money starts moving. Finality comes later:
+a court's certificate of presumed death,
+
+1093
+01:24:41,784 --> 01:24:46,257
+or the long arc of seven years by DoPPW
+orders. Even here, the fifteenth-day
+
+1094
+01:24:46,257 --> 01:24:51,021
+provisional family pension rule of Rule
+seventy five sub-rule one applies, by the
+
+1095
+01:24:51,021 --> 01:24:55,494
+twenty twenty six office memorandum, and
+the difference in death gratuity is
+
+1096
+01:24:55,494 --> 01:24:57,760
+released within three months of claim.
+
+1097
+01:24:59,360 --> 01:25:04,066
+The missing-person pipeline, six steps.
+The office files the police report the day
+
+1098
+01:25:04,066 --> 01:25:08,886
+the absence is noticed — delay here
+cascades everywhere. Six months of silence
+runs,
+
+1099
+01:25:08,886 --> 01:25:13,593
+anchored to the last verifiable act — the
+last leave, the last sign-in, the police
+
+1100
+01:25:13,593 --> 01:25:18,412
+report's date. The family executes Format
+eight, indemnifying the Government against
+
+1101
+01:25:18,412 --> 01:25:23,232
+anyone who walks in later with a claim;
+Format nine binds the bank to the same.
+Form
+
+1102
+01:25:23,232 --> 01:25:27,655
+ten and Form nine file together — family
+pension and gratuity both begin. The
+
+1103
+01:25:27,655 --> 01:25:32,305
+fifteen-day provisional rule applies from
+day one by the twenty twenty six office
+
+1104
+01:25:32,305 --> 01:25:37,068
+memorandum, and the death gratuity top-up
+reaches the family within three months of
+
+1105
+01:25:37,068 --> 01:25:41,831
+claim. Finality waits for the certificate
+of presumed death — and until then, every
+
+1106
+01:25:41,831 --> 01:25:45,120
+payment is provisional and recoverable
+through the bonds.
+
+1107
+01:25:46,720 --> 01:25:50,856
+Rule fifty two is the rule that pays for
+January and July, every year, forever —
+
+1108
+01:25:50,856 --> 01:25:55,043
+dearness relief at whatever rate the
+Government notifies for the half-year,
+sixty
+
+1109
+01:25:55,043 --> 01:25:58,923
+three percent from the first of July two
+thousand twenty six, by the office
+
+1110
+01:25:58,923 --> 01:26:02,906
+memorandum of the fourth of November two
+thousand twenty six. It rides on the
+
+1111
+01:26:02,906 --> 01:26:07,195
+pension you draw, on the family pension
+your widow draws, on the additional
+pension
+
+1112
+01:26:07,195 --> 01:26:11,382
+you add after eighty, and on the commuted
+forty percent you sold — DR ignores the
+
+1113
+01:26:11,382 --> 01:26:15,569
+commutation entirely. It follows the A I C
+P I industrial-workers index, released
+
+1114
+01:26:15,569 --> 01:26:19,858
+half-yearly, never merged into basic
+pension absent a pay commission's
+instruction.
+
+1115
+01:26:19,858 --> 01:26:24,095
+And the eighth Central Pay Commission,
+constituted in November two thousand
+twenty
+
+1116
+01:26:24,095 --> 01:26:28,333
+five with terms of reference from the
+twenty eighth of October, will rewrite
+these
+
+1117
+01:26:28,333 --> 01:26:32,673
+rates and likely the ceilings when it
+reports, around May two thousand twenty
+seven.
+
+1118
+01:26:32,673 --> 01:26:34,920
+Watch it the way pensioners watch
+monsoons.
+
+1119
+01:26:36,520 --> 01:26:41,853
+Here is the mirror every family must hold
+up. Your pension — Rule forty four — runs
+
+1120
+01:26:41,853 --> 01:26:47,250
+fifty percent, floored at nine thousand,
+ceilinged at one lakh twenty five
+thousand,
+
+1121
+01:26:47,250 --> 01:26:52,011
+for life. Their pension — Rule fifty —
+pays thirty percent ordinary with a
+
+1122
+01:26:52,011 --> 01:26:57,090
+seventy-five-thousand ceiling, but fifty
+percent enhanced stepping to your full
+
+1123
+01:26:57,090 --> 01:27:02,296
+one-lakh-twenty-five band for the first
+window after your death. Payable from the
+
+1124
+01:27:02,296 --> 01:27:07,566
+day after death, never a gap day; add-ons
+after eighty in both lanes; both swim in
+
+1125
+01:27:07,566 --> 01:27:12,899
+the same dearness relief river. The one
+asymmetry to memorise: family pension
+never
+
+1126
+01:27:12,899 --> 01:27:17,914
+commutes, and it is the only instrument in
+the whole notification that divides
+
+1127
+01:27:17,914 --> 01:27:20,200
+itself among multiple living hands.
+
+1128
+01:27:21,800 --> 01:27:26,656
+The ceiling card, five rows per side of
+the argument. Ordinary family pension
+thirty
+
+1129
+01:27:26,656 --> 01:27:31,456
+percent, seventy-five-thousand ceiling;
+enhanced fifty percent for a service
+death,
+
+1130
+01:27:31,456 --> 01:27:36,198
+ten years, one-lakh-twenty-five ceiling;
+enhanced after retirement, seven years or
+
+1131
+01:27:36,198 --> 01:27:40,769
+sixty-seven, whichever first. Pay means
+the richer of the two figures — always.
+
+1132
+01:27:40,769 --> 01:27:45,511
+Eighty-plus adds the ladder from the
+month's start. Dearness relief at sixty
+three
+
+1133
+01:27:45,511 --> 01:27:49,967
+percent floats above everything. Multiple
+widows divide equally. The enhanced
+
+1134
+01:27:49,967 --> 01:27:54,652
+pension never fictionalises above what was
+authorised on retirement. And when the
+
+1135
+01:27:54,652 --> 01:27:59,452
+file is a missing person's, the
+fifteen-day provisional family pension
+rule applies
+
+1136
+01:27:59,452 --> 01:28:00,080
+unchanged.
+
+1137
+01:28:01,680 --> 01:28:06,823
+That closes the family's ledger. Every
+family pension number is now in your hand
+—
+
+1138
+01:28:06,823 --> 01:28:11,842
+ordinary, enhanced, additional,
+dearness-relieved, split, or presumptive
+for the
+
+1139
+01:28:11,842 --> 01:28:17,109
+missing. What remains in this film is the
+filing system behind it all — Chapters ten
+
+1140
+01:28:17,109 --> 01:28:22,253
+to thirteen, Rules fifty three to eighty
+seven, where the pension claim physically
+
+1141
+01:28:22,253 --> 01:28:27,148
+travels: the six-months-before application
+in Form six A, the head of office's
+
+1142
+01:28:27,148 --> 01:28:32,353
+forwarding in Format ten, the accounts
+officer's authority, the provisional
+pension
+
+1143
+01:28:32,353 --> 01:28:37,620
+within ten days of retirement, the final
+PPO, and the rules for death during
+service
+
+1144
+01:28:37,620 --> 01:28:41,400
+or after retirement. The maze has a map;
+next comes the map.
+
+1145
+01:28:43,000 --> 01:28:47,511
+The final stretch — chapters ten through
+thirteen — is the file's physical journey
+
+1146
+01:28:47,511 --> 01:28:52,021
+from retirement or death to money in hand.
+Chapter ten covers the claim — the list
+
+1147
+01:28:52,021 --> 01:28:56,369
+of dues, six-month filing, verification,
+provisional arrangements and the final
+
+1148
+01:28:56,369 --> 01:29:00,662
+pension payment order. Chapter eleven
+covers payment — where and how the money
+
+1149
+01:29:00,662 --> 01:29:05,282
+moves. Chapter twelve is the death and
+missing-persons claims block — family
+pension
+
+1150
+01:29:05,282 --> 01:29:09,847
+from day one, fifteen-day provisional
+target. Chapter thirteen is the
+miscellaneous
+
+1151
+01:29:09,847 --> 01:29:14,303
+drawer — appeals, reduction bar,
+transition. And riding on top sits the
+sixteenth
+
+1152
+01:29:14,303 --> 01:29:18,760
+July two thousand twenty four amendment, G
+S R four one zero E, which rewrote the
+
+1153
+01:29:18,760 --> 01:29:23,216
+front end of this chapter into one form —
+Form six A. Full verbatim text of Rules
+
+1154
+01:29:23,216 --> 01:29:27,401
+fifty three to eighty seven sits in the
+notification itself; where this film
+
+1155
+01:29:27,401 --> 01:29:29,520
+paraphrases, the notification governs.
+
+1156
+01:29:31,120 --> 01:29:35,104
+Form six A is the flagship of the two
+thousand twenty four amendment — one
+
+1157
+01:29:35,104 --> 01:29:39,512
+integrated claim replacing nine
+instruments, from nomination to family
+particulars
+
+1158
+01:29:39,512 --> 01:29:43,762
+to bank undertaking to the zero-option
+branch. It lives in Bhavishya and e-HRMS
+
+1159
+01:29:43,762 --> 01:29:48,276
+since the fifteenth of October two
+thousand twenty four, per the Department's
+office
+
+1160
+01:29:48,276 --> 01:29:52,526
+memorandum — the retirement office will
+not accept paper filing for most cadres
+
+1161
+01:29:52,526 --> 01:29:56,616
+anymore. For superannuation, file six
+months before the date. For voluntary,
+
+1162
+01:29:56,616 --> 01:30:01,131
+compulsory, invalid and compassionate
+retirements — the moment the order issues.
+Two
+
+1163
+01:30:01,131 --> 01:30:05,486
+provisos matter: commutation is barred in
+the first three months from a voluntary
+
+1164
+01:30:05,486 --> 01:30:09,682
+retirement notice, and a corrigendum
+question hangs over the amendment's exact
+
+1165
+01:30:09,682 --> 01:30:14,091
+effective date — the gazette said one
+hundred and twenty days, the live
+deployment
+
+1166
+01:30:14,091 --> 01:30:18,446
+said immediately; neither has been
+formally clarified to my knowledge — treat
+the
+
+1167
+01:30:18,446 --> 01:30:22,430
+fifteenth of October two thousand twenty
+four as operational, and flag the
+
+1168
+01:30:22,430 --> 01:30:26,520
+discrepancy in your representation if a
+filing is refused on cutoff grounds.
+
+1169
+01:30:28,120 --> 01:30:32,904
+Follow one file down the pipe. Fifteen
+months out, your Head of Office opens the
+
+1170
+01:30:32,904 --> 01:30:37,806
+retiring list — Rule fifty four — an
+inventory of everyone leaving and every
+rupee
+
+1171
+01:30:37,806 --> 01:30:42,826
+due to them. Six months out, your Form six
+A goes in, with your service history, pay
+
+1172
+01:30:42,826 --> 01:30:47,670
+fixations and nomination already inside
+it. The office then assembles Format ten,
+
+1173
+01:30:47,670 --> 01:30:52,690
+the forwarding letter with the computation
+sheet — your pension, your gratuity, your
+
+1174
+01:30:52,690 --> 01:30:57,415
+commutation if any — and ships it to the
+Accounts Officer. The Accounts Officer
+
+1175
+01:30:57,415 --> 01:31:02,140
+checks and authorises, and the Pension
+Payment Order issues at least two months
+
+1176
+01:31:02,140 --> 01:31:07,101
+before your last day. The day after
+retirement, the money starts. And for two
+years
+
+1177
+01:31:07,101 --> 01:31:12,062
+afterwards, nobody can trim your pension
+without DoPPW's concurrence — that is Rule
+
+1178
+01:31:12,062 --> 01:31:14,720
+sixty six sub-rule two, your friend
+forever.
+
+1179
+01:31:16,320 --> 01:31:20,985
+The complete deadline sheet — print it,
+stick it on the inside of the cupboard.
+
+1180
+01:31:20,985 --> 01:31:25,008
+Fifteen months before, the list. Six
+months before, your Form six A.
+
+1181
+01:31:25,008 --> 01:31:29,848
+Non-superannuation exits — the day the
+order signs. Verification at eighteen
+years
+
+1182
+01:31:29,848 --> 01:31:34,396
+and at five years to go. Forwarding with
+Format ten whenever the file ripens,
+
+1183
+01:31:34,396 --> 01:31:39,352
+targeting PPO two months ahead of the
+date. Provisional pension within ten days
+when
+
+1184
+01:31:39,352 --> 01:31:44,192
+nothing is pending, and from day one when
+proceedings are; three months to wrap up
+
+1185
+01:31:44,192 --> 01:31:48,915
+after proceedings end. The two-year
+revision bar after the PPO. Three months
+for
+
+1186
+01:31:48,915 --> 01:31:53,405
+compassionate allowance; forty five days
+for invalid sanction; three months'
+
+1187
+01:31:53,405 --> 01:31:57,894
+voluntary retirement notice with silence
+as acceptance; fifteen days for the
+
+1188
+01:31:57,894 --> 01:32:02,792
+family's first cheque. Miss a deadline —
+nothing collapses, but everything reorders
+
+1189
+01:32:02,792 --> 01:32:04,600
+itself around the slowest one.
+
+1190
+01:32:06,200 --> 01:32:10,304
+Two provisional pipes, one common tap at
+the bank. Rule sixty two is the
+
+1191
+01:32:10,304 --> 01:32:14,802
+administrative delay pipe — your papers
+are clean, the Pension Payment Order is
+
+1192
+01:32:14,802 --> 01:32:19,299
+merely late, so provisional pension starts
+from the day after retirement and is
+
+1193
+01:32:19,299 --> 01:32:24,021
+reconciled later; no recovery even if the
+final number settles lower. Rule eight is
+
+1194
+01:32:24,021 --> 01:32:28,800
+the proceedings pipe — a charge sheet
+exists or is imminent, so the same
+provisional
+
+1195
+01:32:28,800 --> 01:32:33,410
+starts, but gratuity freezes entirely
+until the verdict lands. Merely being
+under
+
+1196
+01:32:33,410 --> 01:32:38,076
+investigation is not the proceedings pipe
+— the distinction is whether proceedings
+
+1197
+01:32:38,076 --> 01:32:42,742
+were instituted by retirement day. And
+every pension file that comes back from
+the
+
+1198
+01:32:42,742 --> 01:32:47,015
+Accounts Officer comes back for the same
+omission — nobody wrote down which
+
+1199
+01:32:47,015 --> 01:32:49,320
+provisional regime it is. Write it down.
+
+1200
+01:32:50,920 --> 01:32:55,945
+The Pension Payment Order is one envelope
+and four numbers — your basic pension, the
+
+1201
+01:32:55,945 --> 01:33:00,851
+commuted part if you sold it, the ordinary
+family pension for your spouse, and the
+
+1202
+01:33:00,851 --> 01:33:05,522
+enhanced window for the first seven or ten
+years of grief. It is signed by the
+
+1203
+01:33:05,522 --> 01:33:10,428
+Accounts Officer, not by your head of
+office, and it is typically dated to land
+at
+
+1204
+01:33:10,428 --> 01:33:15,394
+least two months before your last working
+day. It gets revised — notional fixations
+
+1205
+01:33:15,394 --> 01:33:20,300
+after court orders, restoration of the
+commuted forty percent after fifteen
+years,
+
+1206
+01:33:20,300 --> 01:33:25,030
+re-division of family pension when a child
+crosses twenty-five, post-retirement
+
+1207
+01:33:25,030 --> 01:33:29,759
+misconduct orders. And if it is wrong,
+speak within the two-year window — after
+
+1208
+01:33:29,759 --> 01:33:32,360
+that, only DoPPW's concurrence can bend
+it.
+
+1209
+01:33:33,960 --> 01:33:38,555
+Rule sixty six sub-rule two is the
+strongest sentence in the second half of
+this
+
+1210
+01:33:38,555 --> 01:33:43,376
+film: two years from the date your pension
+is authorised, no authority can reduce it
+
+1211
+01:33:43,376 --> 01:33:48,197
+or withdraw it without prior concurrence
+of the Department of Pension and
+Pensioners
+
+1212
+01:33:48,197 --> 01:33:52,962
+Welfare. The twenty twenty-four and twenty
+twenty-five office memoranda restate the
+
+1213
+01:33:52,962 --> 01:33:57,783
+bar twice — the founding idea being that a
+pensioner must not live under a permanent
+
+1214
+01:33:57,783 --> 01:34:02,491
+sword. Note what the bar does not block:
+upward revision — arrears and corrections
+
+1215
+01:34:02,491 --> 01:34:06,689
+in your favour always flow. And the narrow
+carve-outs — fraud, discovered
+
+1216
+01:34:06,689 --> 01:34:11,397
+misrepresentation, and court orders.
+Appeals climb from your Head of Department
+to
+
+1217
+01:34:11,397 --> 01:34:16,162
+DoPPW; grievances ride CPGRAMS on
+thirty-day service standards. Read your
+PPO once,
+
+1218
+01:34:16,162 --> 01:34:17,920
+carefully, in the first month.
+
+1219
+01:34:19,520 --> 01:34:24,358
+Chapter eleven is plumbing, and plumbing
+matters most when it bursts. Pension flows
+
+1220
+01:34:24,358 --> 01:34:29,254
+monthly through your Pension Disbursing
+Authority — bank, treasury, or post office
+—
+
+1221
+01:34:29,254 --> 01:34:34,092
+into the account your Form six A
+nominated. In India, in rupees. Outside
+India, the
+
+1222
+01:34:34,092 --> 01:34:38,758
+route runs through Indian missions and
+DoPPW's instructions with the Ministry of
+
+1223
+01:34:38,758 --> 01:34:43,078
+External Affairs — do not assume your
+foreign account receives it; arrange
+
+1224
+01:34:43,078 --> 01:34:47,916
+re-designation before you move. One
+unsigned document switches off everything
+— the
+
+1225
+01:34:47,916 --> 01:34:52,639
+life certificate, annual, physical or
+digital via Jeevan Pramaan; miss it and
+the
+
+1226
+01:34:52,639 --> 01:34:57,362
+tap closes without ceremony. On death, the
+bank discontinues automatically — from
+
+1227
+01:34:57,362 --> 01:35:02,027
+the day after. What does not happen
+automatically is family pension — that
+needs
+
+1228
+01:35:02,027 --> 01:35:06,750
+Form ten, the family's own claim,
+processed afresh. Suspension disputes go
+to the
+
+1229
+01:35:06,750 --> 01:35:07,960
+PDA with your proof.
+
+1230
+01:35:09,560 --> 01:35:14,396
+When an officer dies in harness, the
+office — not the grieving family — starts
+the
+
+1231
+01:35:14,396 --> 01:35:19,348
+paperwork. Rule seventy one puts the duty
+on the Head of Office: within days, Format
+
+1232
+01:35:19,348 --> 01:35:24,067
+eleven and Format twelve go to the family
+with blank Form ten and Form nine. The
+
+1233
+01:35:24,067 --> 01:35:28,961
+family returns them with the death
+certificate, and the file moves through
+the same
+
+1234
+01:35:28,961 --> 01:35:33,797
+Format ten forwarding machinery, but on a
+war footing — provisional family pension
+
+1235
+01:35:33,797 --> 01:35:38,516
+inside fifteen days, by Rule seventy five
+sub-rule one and the twenty twenty six
+
+1236
+01:35:38,516 --> 01:35:43,410
+office memorandum — six-monthly
+verification later, money first. The
+gratuity rides
+
+1237
+01:35:43,410 --> 01:35:48,304
+the slab table — two, six, twelve, twenty,
+thirty-three times emoluments, capped at
+
+1238
+01:35:48,304 --> 01:35:52,965
+twenty five lakh. And enhanced fifty
+percent family pension runs ten years from
+
+1239
+01:35:52,965 --> 01:35:57,160
+death for the family — regardless of
+anything else in the service book.
+
+1240
+01:35:58,760 --> 01:36:03,534
+Death after retirement runs a parallel
+track. The pension simply stops; the
+family
+
+1241
+01:36:03,534 --> 01:36:08,307
+does not inherit it. What they claim is
+fresh: Form ten for family pension, riding
+
+1242
+01:36:08,307 --> 01:36:12,966
+on the dead pensioner's PPO, the death
+certificate, and the bank intimation. The
+
+1243
+01:36:12,966 --> 01:36:17,740
+enhanced fifty percent window here is
+shorter than service death — seven years,
+or
+
+1244
+01:36:17,740 --> 01:36:22,456
+until the date he would have turned sixty
+seven, whichever ends first, and it can
+
+1245
+01:36:22,456 --> 01:36:27,057
+never exceed the pension he was receiving,
+including its commuted part for this
+
+1246
+01:36:27,057 --> 01:36:31,945
+comparison. If he died before the
+retirement gratuity was paid, Form nine
+opens that
+
+1247
+01:36:31,945 --> 01:36:36,719
+claim too — equal shares, nomination
+rules, everything as we saw in Chapter
+seven.
+
+1248
+01:36:36,719 --> 01:36:40,400
+File both forms together; every office
+prefers a complete file.
+
+1249
+01:36:42,000 --> 01:36:47,229
+A surgical fix in the twenty twenty four
+amendment. Before G S R four one zero E,
+if
+
+1250
+01:36:47,229 --> 01:36:52,397
+a pensioner died leaving no family member
+eligible for family pension, the gratuity
+
+1251
+01:36:52,397 --> 01:36:57,319
+claim could be left legally stranded — the
+office demanded Form ten, the family
+
+1252
+01:36:57,319 --> 01:37:02,486
+couldn't produce it, the money waited. The
+proviso to Rule eighty sub-rule five now
+
+1253
+01:37:02,486 --> 01:37:07,285
+says: where no eligible family member
+exists, the nominee may file Form six A
+
+1254
+01:37:07,285 --> 01:37:12,391
+instead of Form ten, and the gratuity
+claim proceeds. The nomination must be
+alive
+
+1255
+01:37:12,391 --> 01:37:17,436
+and valid under Rule forty six — the
+family-acquisition invalidation rules
+apply.
+
+1256
+01:37:17,436 --> 01:37:22,665
+This is precisely the kind of orphan case
+that fills tribunal dockets; one paragraph
+
+1257
+01:37:22,665 --> 01:37:23,280
+fixed it.
+
+1258
+01:37:24,880 --> 01:37:29,723
+The miscellaneous drawer — chapter
+thirteen — is short and statutory.
+Currency, PDA
+
+1259
+01:37:29,723 --> 01:37:34,566
+delegation, treasury-rule savings, and the
+residuary clause that keeps the nineteen
+
+1260
+01:37:34,566 --> 01:37:39,408
+seventy two transition humming until every
+office has absorbed the new set. Nothing
+
+1261
+01:37:39,408 --> 01:37:44,021
+in it carries a personal financial
+decision for you; everything in it tells
+the
+
+1262
+01:37:44,021 --> 01:37:48,921
+office how to keep the lights on. The only
+clause anyone ever cites is the residuary
+
+1263
+01:37:48,921 --> 01:37:53,591
+— when a case has no answer anywhere else
+in the book, the Government adapts the
+
+1264
+01:37:53,591 --> 01:37:58,146
+correspondent nineteen seventy two
+provision — and when that too runs dry,
+the
+
+1265
+01:37:58,146 --> 01:38:01,720
+Department writes an office memorandum and
+the world adjusts.
+
+1266
+01:38:03,320 --> 01:38:08,258
+When the pension is wrong, escalate in
+order. Represent to your Head of Office
+with
+
+1267
+01:38:08,258 --> 01:38:12,902
+the PPO and the service book — most errors
+die here. Failing that, the Head of
+
+1268
+01:38:12,902 --> 01:38:17,781
+Department. Failing that, the Department
+of Pension and Pensioners Welfare, routed
+
+1269
+01:38:17,781 --> 01:38:22,367
+through your parent ministry. In parallel,
+register a CPGRAMS grievance — the
+
+1270
+01:38:22,367 --> 01:38:27,305
+thirty-first of October two thousand
+twenty five memorandum sets thirty days as
+the
+
+1271
+01:38:27,305 --> 01:38:31,890
+service standard for every pension-related
+grievance, and the twenty-sixth of
+
+1272
+01:38:31,890 --> 01:38:36,711
+October twenty twenty six restored those
+timelines where they had slipped. Beyond
+
+1273
+01:38:36,711 --> 01:38:41,708
+DoPPW lies the Central Administrative
+Tribunal and the High Court — pension
+disputes
+
+1274
+01:38:41,708 --> 01:38:46,587
+are service matters, and limitation runs
+against you from the moment of rejection.
+
+1275
+01:38:46,587 --> 01:38:51,349
+Rule sixty six sub-rule two is your floor
+the whole way up — they cannot quietly
+
+1276
+01:38:51,349 --> 01:38:55,640
+reduce it after two years, but you must
+still climb the ladder yourself.
+
+1277
+01:38:57,240 --> 01:39:02,064
+The paper trail in one frame. Every row is
+a live instrument; each one is cited in
+
+1278
+01:39:02,064 --> 01:39:06,947
+these slides only after checking the
+office memorandum's own text. The two
+thousand
+
+1279
+01:39:06,947 --> 01:39:11,830
+twenty-four arc — five sixteen and July
+sixteenth, and the October live
+deployment.
+
+1280
+01:39:11,830 --> 01:39:16,712
+The two thousand twenty-five arc —
+reduction bar restated, grievance
+timelines, and
+
+1281
+01:39:16,712 --> 01:39:21,595
+the eighth Pay Commission's terms of
+reference on the twenty-eighth of October.
+The
+
+1282
+01:39:21,595 --> 01:39:26,477
+two thousand twenty-six arc — Rule twenty
+five reinstatement reaffirmed in October,
+
+1283
+01:39:26,477 --> 01:39:31,011
+family pension quantum and the fifteen-day
+provisional rule reaffirmed on the
+
+1284
+01:39:31,011 --> 01:39:35,894
+twenty-ninth, and dearness relief at sixty
+three percent from the first of July, on
+
+1285
+01:39:35,894 --> 01:39:40,602
+the fourth of November. Do not litigate on
+this slide — open the gazette and the
+
+1286
+01:39:40,602 --> 01:39:42,520
+O.M. against it before you rely.
+
+1287
+01:39:44,120 --> 01:39:48,545
+One gazette, six consequences. Form six A
+swallowed nine forms and formats into a
+
+1288
+01:39:48,545 --> 01:39:52,807
+single integrated application. Rule fifty
+seven fixed the six-month filing for
+
+1289
+01:39:52,807 --> 01:39:57,286
+superannuation and immediate filing for
+everyone else; Rule fifty eight made clear
+
+1290
+01:39:57,286 --> 01:40:01,711
+that non-superannuation cases cannot wait
+for a six-month runway. The Rule eighty
+
+1291
+01:40:01,711 --> 01:40:06,297
+sub-rule five proviso rescued gratuity
+claims with no living family. The
+commutation
+
+1292
+01:40:06,297 --> 01:40:10,506
+stay of three months from a voluntary
+retirement notice was codified. And one
+
+1293
+01:40:10,506 --> 01:40:13,797
+genuine ambiguity sits in the file — the
+gazette speaks of a
+
+1294
+01:40:13,797 --> 01:40:18,222
+one-hundred-and-twenty-day commencement
+while the operative office memorandum set
+
+1295
+01:40:18,222 --> 01:40:22,755
+the fifteenth of October two thousand
+twenty four as the live date on Bhavishya;
+no
+
+1296
+01:40:22,755 --> 01:40:27,179
+corrigendum has been verified as of this
+recording. If your filing is rejected on
+
+1297
+01:40:27,179 --> 01:40:31,280
+commencement grounds, that is a DoPPW
+representation with a sixty-day fuse.
+
+1298
+01:40:32,880 --> 01:40:38,582
+The master recap — pin this one page and
+you carry the whole book. Appointment:
+file
+
+1299
+01:40:38,582 --> 01:40:44,217
+the nomination. Career: respect the two
+verifications. Notice: dues list at
+fifteen
+
+1300
+01:40:44,217 --> 01:40:49,919
+months, Form six A at six. Retirement: PPO
+before the day, or provisional within ten
+
+1301
+01:40:49,919 --> 01:40:55,487
+days after. The pension itself: fifty
+percent, banded. The gratuity: a quarter
+per
+
+1302
+01:40:55,487 --> 01:41:01,055
+block, capped. Eighty: the ladder. Death:
+day-after family pension, provisional in
+
+1303
+01:41:01,055 --> 01:41:06,690
+fifteen days. The missing: the long
+provisional runway on two bonds. And fifty
+two,
+
+1304
+01:41:06,690 --> 01:41:12,258
+every July and January forever, at sixty
+three percent and rising with the index —
+
+1305
+01:41:12,258 --> 01:41:17,960
+until the eighth Pay Commission rewrites
+it all. One page. That is the
+notification.
+
+1306
+01:41:19,560 --> 01:41:24,892
+Welcome to Part ten — worked inside the
+notification, not one step away from it.
+
+1307
+01:41:24,892 --> 01:41:30,225
+This is the part you rewind. Every slide
+computes one thing on paper: gratuities
+
+1308
+01:41:30,225 --> 01:41:35,557
+both ways, the twenty five lakh ceiling,
+the eleven exit doors and what actually
+
+1309
+01:41:35,557 --> 01:41:41,021
+changes between them, the whole of Rule
+eight from who-signs to how much recovers,
+
+1310
+01:41:41,021 --> 01:41:45,564
+and Rule fifty's two quiet machines — the
+would-be-67 switch and the
+
+1311
+01:41:45,564 --> 01:41:50,830
+month-of-birthday ladder. One page of
+numbers to pin above your desk closes the
+
+1312
+01:41:50,830 --> 01:41:56,426
+block, and then the myths round and the
+sign-off. Take your calculator. Every
+figure
+
+1313
+01:41:56,426 --> 01:41:59,520
+here follows the same rules your file
+follows.
+
+1314
+01:42:01,120 --> 01:42:05,780
+Retirement gratuity, computed the way the
+office computes it. Thirty-one years four
+
+1315
+01:42:05,780 --> 01:42:10,163
+months: sixty-two complete six-month
+blocks, and the four-month stub qualifies
+
+1316
+01:42:10,163 --> 01:42:14,767
+because three or more months count as a
+full block — sixty-three blocks. Basic pay
+
+1317
+01:42:14,767 --> 01:42:19,483
+seventy-eight thousand three hundred; DA
+at sixty-three percent in force on the
+last
+
+1318
+01:42:19,483 --> 01:42:23,921
+day, because Rule forty-five sub-rule six
+opens the DA door for gratuity only —
+
+1319
+01:42:23,921 --> 01:42:28,581
+forty-nine thousand three hundred
+twenty-nine. One-quarter of one lakh
+twenty-seven
+
+1320
+01:42:28,581 --> 01:42:33,186
+thousand six hundred twenty-nine, times
+sixty-three — twenty lakh ten thousand one
+
+1321
+01:42:33,186 --> 01:42:37,902
+hundred fifty-seven, rounded up to the
+next rupee. Comfortably under the
+twenty-five
+
+1322
+01:42:37,902 --> 01:42:42,617
+lakh ceiling. The pension beside it:
+thirty-nine thousand one hundred fifty —
+the DA
+
+1323
+01:42:42,617 --> 01:42:47,000
+never follows you into the pension
+formula. Two formulas, one file, no
+mixing.
+
+1324
+01:42:48,600 --> 01:42:53,211
+When the counter never reaches ten years
+and the exit is not an invalid one, the
+
+1325
+01:42:53,211 --> 01:42:57,707
+pension door is shut — but the gratuity
+door is not. Eight years eight months:
+
+1326
+01:42:57,707 --> 01:43:02,375
+seventeen complete six-month blocks, and
+the two-month stub dies because three or
+
+1327
+01:43:02,375 --> 01:43:07,213
+more months are the minimum threshold —
+Rule forty-four sub-rule seven. Half a
+month
+
+1328
+01:43:07,213 --> 01:43:11,938
+per block makes eight and a half months of
+emoluments; emoluments again see the DA
+
+1329
+01:43:11,938 --> 01:43:16,776
+side door, seventy-three thousand three
+hundred fifty — the cheque comes to six
+lakh
+
+1330
+01:43:16,776 --> 01:43:21,386
+twenty-three thousand four hundred
+seventy-five. And remember the carve-out:
+the
+
+1331
+01:43:21,386 --> 01:43:26,054
+invalid pension route is never closed by
+the ten-year wall — medical board first,
+
+1332
+01:43:26,054 --> 01:43:29,640
+RpWD section twenty if available, full
+fifty percent for life.
+
+1333
+01:43:31,240 --> 01:43:35,948
+Same department, same pay bracket, two
+families, two answers. File A: nine years
+
+1334
+01:43:35,948 --> 01:43:40,888
+seven months — inside the five-to-eleven
+slab, twelve times emoluments — twelve
+lakh
+
+1335
+01:43:40,888 --> 01:43:45,828
+fifty-one thousand eight hundred forty.
+File B: twenty-three years two months —
+past
+
+1336
+01:43:45,828 --> 01:43:50,362
+the twenty-year break, half a month per
+completed six-month block — forty-six
+
+1337
+01:43:50,362 --> 01:43:55,128
+blocks, twenty-three months of emoluments,
+twenty-three lakh ninety-nine thousand
+
+1338
+01:43:55,128 --> 01:43:59,719
+three hundred sixty — perilously close to
+the twenty-five lakh ceiling but not
+
+1339
+01:43:59,719 --> 01:44:04,485
+touching it. Run the same pay with a
+higher DA in force on the date of death,
+and
+
+1340
+01:44:04,485 --> 01:44:08,961
+the ceiling bites. The slab table does not
+stretch, and the ceiling does not
+
+1341
+01:44:08,961 --> 01:44:09,600
+negotiate.
+
+1342
+01:44:11,200 --> 01:44:15,628
+The ceiling is where the formula goes to
+die — gracefully, but finally. Take a
+
+1343
+01:44:15,628 --> 01:44:20,392
+top-of-scale salary, thirty-three years of
+service, sixty percent DA: the retirement
+
+1344
+01:44:20,392 --> 01:44:24,932
+gratuity computes to thirty-nine lakh
+sixty thousand — the cheque is twenty-five
+
+1345
+01:44:24,932 --> 01:44:29,304
+lakh. Death gratuity on the same numbers
+computes to seventy-nine lakh twenty
+
+1346
+01:44:29,304 --> 01:44:33,788
+thousand — the cheque is still twenty-five
+lakh. The eleven-to-twenty slab on a
+
+1347
+01:44:33,788 --> 01:44:38,497
+moderate salary stays under the line; so
+does most of the genuine middle of the pay
+
+1348
+01:44:38,497 --> 01:44:43,149
+matrix. Raise the DA on the date that
+matters — retirement or death — and your
+raw
+
+1349
+01:44:43,149 --> 01:44:47,745
+arithmetic inflates while your payable
+stays frozen. The ceiling was twenty lakh;
+
+1350
+01:44:47,745 --> 01:44:52,509
+the thirtieth of May twenty-twenty-four
+memorandum moved it to twenty-five lakh
+with
+
+1351
+01:44:52,509 --> 01:44:55,480
+effect from the first of January
+twenty-twenty-four.
+
+1352
+01:44:57,080 --> 01:45:01,667
+The file does not die with the
+file-keeper. Rule forty-five sub-rule
+three — the
+
+1353
+01:45:01,667 --> 01:45:06,425
+residuary hatch — keeps an admitted
+gratuity alive when death overtakes the
+cheque,
+
+1354
+01:45:06,425 --> 01:45:11,069
+paying the same family the death-gratuity
+scheme would have paid. The queue never
+
+1355
+01:45:11,069 --> 01:45:15,543
+starts with a court: it starts with your
+Form three nomination — alive, valid,
+
+1356
+01:45:15,543 --> 01:45:20,300
+family-first. Then Rule forty-seven's
+family order, equal shares when there is
+more
+
+1357
+01:45:20,300 --> 01:45:24,774
+than one hand. Minors take their share
+through a guardian with Format seven; a
+
+1358
+01:45:24,774 --> 01:45:29,475
+conflicted nominee may de-link with Form
+nine. The top-up of any shortfall reaches
+
+1359
+01:45:29,475 --> 01:45:34,232
+the family within three months by the
+twenty twenty-six office memorandum. And
+when
+
+1360
+01:45:34,232 --> 01:45:38,990
+the queue is empty — no family, no
+nomination — Rule forty-nine closes the
+file and
+
+1361
+01:45:38,990 --> 01:45:43,690
+returns the money to the Government,
+unless a succession certificate claws it
+back
+
+1362
+01:45:43,690 --> 01:45:44,200
+in time.
+
+1363
+01:45:45,800 --> 01:45:51,127
+Ten traps, ten corrections, all
+examinable. DA rides into the gratuity
+formula and
+
+1364
+01:45:51,127 --> 01:45:56,583
+never into the pension. A stub of three or
+more months counts as a block; two months
+
+1365
+01:45:56,583 --> 01:46:01,332
+do not. Fractions round up, always. The
+twenty-five lakh ceiling is not a
+
+1366
+01:46:01,332 --> 01:46:06,467
+retirement-gratuity privilege — it wraps
+both. Nomination moves gratuity money,
+
+1367
+01:46:06,467 --> 01:46:11,602
+never family pension — that needs Form
+ten. The nominee is not your heir — Rule
+
+1368
+01:46:11,602 --> 01:46:16,415
+forty-seven pays the named hand regardless
+of your will. During Rule eight
+
+1369
+01:46:16,415 --> 01:46:21,614
+proceedings the gratuity freezes entirely
+while the pension flows provisionally.
+
+1370
+01:46:21,614 --> 01:46:26,749
+Blocks run from your appointment, not from
+April first. And the residuary hatch
+
+1371
+01:46:26,749 --> 01:46:30,600
+keeps the cheque alive even when death
+outruns the payment.
+
+1372
+01:46:32,200 --> 01:46:37,699
+Eleven doors, and the file looks different
+through every one of them. Superannuation
+
+1373
+01:46:37,699 --> 01:46:43,198
+needs no application — the calendar itself
+writes the order. The absorption routes —
+
+1374
+01:46:43,198 --> 01:46:48,503
+State, PSU, conversion, autonomous body —
+turn on the (a)-or-(b) option, and that
+
+1375
+01:46:48,503 --> 01:46:53,872
+option, once signed, is final. The invalid
+door insists on the RpWD section twenty
+
+1376
+01:46:53,872 --> 01:46:58,789
+route before any pension talk, and never
+closes below ten years. Compulsory
+
+1377
+01:46:58,789 --> 01:47:03,900
+retirement consults the UPSC and pays
+two-thirds until the final orders — full
+
+1378
+01:47:03,900 --> 01:47:09,270
+pension only at the end. Compassionate
+allowance is the hardest case on this map
+—
+
+1379
+01:47:09,270 --> 01:47:13,863
+dismissal with a deserving hand, capped at
+two-thirds. The thirty-year
+
+1380
+01:47:13,863 --> 01:47:19,232
+public-interest door pays full pension
+with honour. The twenty-year voluntary
+door
+
+1381
+01:47:19,232 --> 01:47:22,920
+accepts your silence as its signature on
+day ninety-one.
+
+1382
+01:47:24,520 --> 01:47:29,353
+Hold the frame still and only the door
+moves. The fifty percent, the nine
+thousand
+
+1383
+01:47:29,353 --> 01:47:34,303
+floor, the one lakh twenty-five thousand
+ceiling, the forty-percent commutation
+cap,
+
+1384
+01:47:34,303 --> 01:47:39,137
+the counting rules, the dearness relief
+river — none of these knows which door you
+
+1385
+01:47:39,137 --> 01:47:43,679
+used. What changes is the paperwork
+choreography: which pay base routes you —
+
+1386
+01:47:43,679 --> 01:47:48,629
+photograph or average; who must nod first
+— the UPSC for the penalty doors; how much
+
+1387
+01:47:48,629 --> 01:47:53,346
+flows on day one — two-thirds provisional
+behind the compulsory-retirement door;
+
+1388
+01:47:53,346 --> 01:47:58,004
+which medical certificate opens the
+invalid door; and which option, (a) or
+(b),
+
+1389
+01:47:58,004 --> 01:48:02,838
+permanently binds the absorption routes.
+Master the constant frame, and every door
+
+1390
+01:48:02,838 --> 01:48:05,400
+is a variation on a theme you already
+know.
+
+1391
+01:48:07,000 --> 01:48:11,749
+One officer, one pay packet —
+seventy-eight thousand three hundred — and
+three
+
+1392
+01:48:11,749 --> 01:48:16,798
+exits. Through the superannuation door:
+thirty-nine thousand one hundred fifty
+from
+
+1393
+01:48:16,798 --> 01:48:21,908
+day one, silence required of no one.
+Through the compulsory-retirement penalty
+door:
+
+1394
+01:48:21,908 --> 01:48:26,837
+the same file, the UPSC's nod, and
+two-thirds — twenty-six thousand one
+hundred —
+
+1395
+01:48:26,837 --> 01:48:31,826
+until the final order, then the full
+number. Through the invalid door: the
+medical
+
+1396
+01:48:31,826 --> 01:48:36,935
+board and the RpWD section twenty route,
+and the full number for life — the
+ten-year
+
+1397
+01:48:36,935 --> 01:48:42,045
+wall never applies. Gratuity computes
+identically in all three files, and the
+family
+
+1398
+01:48:42,045 --> 01:48:47,154
+pension machine does not care which door
+was used. Only the penalty door changes
+the
+
+1399
+01:48:47,154 --> 01:48:50,280
+interim quantum — and only until the
+verdict lands.
+
+1400
+01:48:51,880 --> 01:48:57,373
+Rule eight is the pension system's dark
+art — and it is written for the President
+
+1401
+01:48:57,373 --> 01:49:02,599
+alone. No head of office, no
+administrative officer, nobody. The UPSC
+must be
+
+1402
+01:49:02,599 --> 01:49:08,025
+consulted in every case — the one
+mandatory outside voice in the entire
+chapter.
+
+1403
+01:49:08,025 --> 01:49:13,385
+Reasons in writing, always. Three
+triggers: departmental proceedings pending
+at
+
+1404
+01:49:13,385 --> 01:49:19,012
+retirement, judicial proceedings pending,
+or grave misconduct discovered afterwards
+
+1405
+01:49:19,012 --> 01:49:24,505
+with sanction inside four years. Gratuity
+freezes entirely — not delayed, frozen.
+
+1406
+01:49:24,505 --> 01:49:30,200
+Pension flows provisionally so the retiree
+eats. Recovery never exceeds one-third of
+
+1407
+01:49:30,200 --> 01:49:35,760
+the monthly pension, and gratuity is
+raided first. Four years after retirement
+the
+
+1408
+01:49:35,760 --> 01:49:41,388
+power expires — and a review or appeal
+always lies to the President. If any of
+this
+
+1409
+01:49:41,388 --> 01:49:46,680
+is missing from your file — UPSC, reasons,
+sanction — the order is vulnerable.
+
+1410
+01:49:48,280 --> 01:49:53,118
+Watch the machine work. Second of January
+— the charge memo lands; proceedings
+
+1411
+01:49:53,118 --> 01:49:57,895
+deemed instituted from that instant.
+Thirty-first of March — he superannuates
+
+1412
+01:49:57,895 --> 01:50:03,101
+mid-inquiry; from the first of April the
+provisional pension flows, and the
+gratuity
+
+1413
+01:50:03,101 --> 01:50:08,246
+is frozen solid. Twentieth of November —
+the inquiry proves six lakh forty thousand
+
+1414
+01:50:08,246 --> 01:50:13,390
+of pecuniary loss; the President, on the
+UPSC's advice, clips twenty-five percent —
+
+1415
+01:50:13,390 --> 01:50:18,351
+twelve thousand a month for thirty-six
+months — bringing in four lakh thirty-two
+
+1416
+01:50:18,351 --> 01:50:23,495
+thousand through the pension side, and two
+lakh eight thousand more from the frozen
+
+1417
+01:50:23,495 --> 01:50:28,640
+gratuity. Six lakh forty thousand — exact.
+Had the loss outrun both, recovery would
+
+1418
+01:50:28,640 --> 01:50:33,784
+continue at no more than one-third of the
+monthly pension. And note the sunset: had
+
+1419
+01:50:33,784 --> 01:50:38,929
+no order issued by the thirty-first of
+March twenty thirty, Rule eight's power
+over
+
+1420
+01:50:38,929 --> 01:50:41,440
+this pension would have expired forever.
+
+1421
+01:50:43,040 --> 01:50:47,978
+Five instruments, and examiners love them
+precisely because everyone fuses them
+
+1422
+01:50:47,978 --> 01:50:52,792
+together. Withhold — future installments
+temporarily cut. Withdraw — what was
+
+1423
+01:50:52,792 --> 01:50:57,977
+already authorised, reduced. Forfeit — the
+nuclear one, the whole service erased by
+
+1424
+01:50:57,977 --> 01:51:03,223
+the dismissal penalty itself. Freeze — the
+Rule eight and Rule nine machinery on the
+
+1425
+01:51:03,223 --> 01:51:08,408
+gratuity while proceedings run. And the
+four-year bar — a substantive expiry, not
+a
+
+1426
+01:51:08,408 --> 01:51:13,654
+technicality; after four years from
+retirement the President's hand is stayed.
+Every
+
+1427
+01:51:13,654 --> 01:51:18,715
+one of these carries the same three keys —
+President, UPSC, written reasons — and
+
+1428
+01:51:18,715 --> 01:51:22,480
+every one is reviewable. Losing any one
+key loses the order.
+
+1429
+01:51:24,080 --> 01:51:29,156
+Pin this table. Rule seven is the moral
+mortgage on your pension — conduct for
+life,
+
+1430
+01:51:29,156 --> 01:51:33,694
+in exchange for the cheque for life. Rule
+eight is the eviction machinery —
+
+1431
+01:51:33,694 --> 01:51:38,710
+temporary or permanent cuts after
+President-level process, UPSC advice, and
+written
+
+1432
+01:51:38,710 --> 01:51:43,547
+reasons. Rule sixty-six sub-rule two is
+the opposite pole — the shield that says
+
+1433
+01:51:43,547 --> 01:51:48,623
+after two years from authorisation, nobody
+trims your pension without the Department
+
+1434
+01:51:48,623 --> 01:51:53,639
+of Pension and Pensioners Welfare
+concurring, full stop. One is the promise,
+one is
+
+1435
+01:51:53,639 --> 01:51:58,535
+the breach, one is the limitation. Fraud,
+misrepresentation discovered later, and
+
+1436
+01:51:58,535 --> 01:52:01,760
+court orders pierce the last one — nothing
+else does.
+
+1437
+01:52:03,360 --> 01:52:07,472
+The enhanced window, worked end to end.
+Pension authorised at retirement —
+
+1438
+01:52:07,472 --> 01:52:12,078
+forty-four thousand — sixty percent
+retained after commuting forty percent,
+but the
+
+1439
+01:52:12,078 --> 01:52:16,629
+authorised figure stays forty-four
+thousand, and Explanation two says the
+commuted
+
+1440
+01:52:16,629 --> 01:52:20,632
+part counts toward the cap. Death in
+twenty twenty-six, age sixty-four —
+
+1441
+01:52:20,632 --> 01:52:24,964
+would-be-sixty-seven in twenty twenty-nine
+— the seven-year limit would run to
+
+1442
+01:52:24,964 --> 01:52:29,570
+twenty thirty-three, so
+would-be-sixty-seven wins: the enhanced
+fifty percent flows
+
+1443
+01:52:29,570 --> 01:52:33,956
+from the day after death to the birthday
+in twenty twenty-nine. Enhanced equals
+
+1444
+01:52:33,956 --> 01:52:38,617
+fifty percent of pay — forty-four thousand
+— capped at the authorised pension — also
+
+1445
+01:52:38,617 --> 01:52:43,114
+forty-four thousand — no squeeze in this
+file. But rerun it with an average-based
+
+1446
+01:52:43,114 --> 01:52:47,665
+authorisation of thirty thousand, and
+enhanced collapses to thirty thousand.
+Then,
+
+1447
+01:52:47,665 --> 01:52:52,271
+ordinary for life: twenty-six thousand
+four hundred. Dearness relief at
+sixty-three
+
+1448
+01:52:52,271 --> 01:52:54,080
+percent layers over every stage.
+
+1449
+01:52:55,680 --> 01:53:00,167
+Two widows born on the first and the
+twentieth of the same month both start
+their
+
+1450
+01:53:00,167 --> 01:53:04,708
+twenty-percent additional family pension
+on the first of that month — the birthday
+
+1451
+01:53:04,708 --> 01:53:09,140
+never matters, the birthday month does.
+Here: family pension thirty-two thousand
+
+1452
+01:53:09,140 --> 01:53:13,681
+four hundred; age eighty arrives in August
+twenty twenty-two, so from the first of
+
+1453
+01:53:13,681 --> 01:53:18,277
+August the additional twenty percent kicks
+in — six thousand four hundred eighty on
+
+1454
+01:53:18,277 --> 01:53:22,873
+the basic family pension, never on the
+dearness relief. Thirty-eight thousand
+eight
+
+1455
+01:53:22,873 --> 01:53:27,469
+hundred eighty gross before dearness
+relief; dearness relief at sixty-three
+percent
+
+1456
+01:53:27,469 --> 01:53:32,119
+on all of it — twenty-four thousand four
+hundred ninety-four and forty paise —
+lands
+
+1457
+01:53:32,119 --> 01:53:36,770
+at sixty-three thousand three hundred
+seventy-five rupees. At eighty-five the
+ladder
+
+1458
+01:53:36,770 --> 01:53:41,256
+climbs to thirty percent — sixty-eight
+thousand six hundred fifty-six. Tell every
+
+1459
+01:53:41,256 --> 01:53:45,360
+surviving spouse in your office: the first
+of the month, not the birthday.
+
+1460
+01:53:46,960 --> 01:53:52,090
+The share table is alive — it breathes
+with every qualifying event. Son turns
+
+1461
+01:53:52,090 --> 01:53:57,681
+twenty-five: out, and the rest re-share.
+Daughter marries: out, shares
+redistributed
+
+1462
+01:53:57,681 --> 01:54:03,207
+the same month. Widow remarries: her lane
+closes, and the next eligible class steps
+
+1463
+01:54:03,207 --> 01:54:08,666
+in. The widowed or divorced daughter whose
+marriage fails re-enters — she was only
+
+1464
+01:54:08,666 --> 01:54:14,257
+ever parked. The disabled child never
+leaves — no age bar, ever. The enhanced
+window
+
+1465
+01:54:14,257 --> 01:54:19,585
+closing — would-be-67, or seven or ten
+years — changes the rate, not the roster:
+
+1466
+01:54:19,585 --> 01:54:25,110
+everybody stays, the cheque shrinks to
+ordinary thirty percent. And the children
+of
+
+1467
+01:54:25,110 --> 01:54:30,372
+a pre-deceased son stand exactly where
+their father would have stood — same age
+
+1468
+01:54:30,372 --> 01:54:35,963
+limits, same lanes. Every event means one
+intimation to the office and the bank, one
+
+1469
+01:54:35,963 --> 01:54:39,120
+fresh computation, one intimation to the
+payee.
+
+1470
+01:54:40,720 --> 01:54:45,791
+Ten traps, again — this time the family
+lane. Day after death, not the following
+
+1471
+01:54:45,791 --> 01:54:51,113
+month. Equal shares, never one hundred
+percent to one hand. Enhanced lasts seven,
+or
+
+1472
+01:54:51,113 --> 01:54:55,934
+ten, or thirty — never forever. Enhanced
+is capped by what was authorised at
+
+1473
+01:54:55,934 --> 01:55:00,943
+retirement — commuted or not. Family
+pension cannot be commuted, ever. The bank
+
+1474
+01:55:00,943 --> 01:55:06,077
+stops the pension on death — it does not
+start the family pension; Form ten does.
+
+1475
+01:55:06,077 --> 01:55:10,772
+The married daughter is parked, not
+entitled; widowhood re-opens. One lakh
+
+1476
+01:55:10,772 --> 01:55:15,906
+twenty-five thousand is the enhanced
+ceiling — ordinary is seventy-five
+thousand.
+
+1477
+01:55:15,906 --> 01:55:21,103
+The eighty-plus ladder starts on the first
+of the birthday month. And the gratuity
+
+1478
+01:55:21,103 --> 01:55:26,362
+never dies intestate — the Rule eighty
+sub-rule five proviso routes it through
+Form
+
+1479
+01:55:26,362 --> 01:55:26,800
+six A.
+
+1480
+01:55:28,400 --> 01:55:32,890
+Forty percent, and not a rupee more — the
+Commutation of Pension Rules carve the
+
+1481
+01:55:32,890 --> 01:55:37,491
+maximum; the Government of India does not
+negotiate it upwards. Sell forty percent
+
+1482
+01:55:37,491 --> 01:55:41,759
+of the forty thousand — sixteen thousand a
+month — and the cheque arrives as
+
+1483
+01:55:41,759 --> 01:55:46,249
+commuted value: sixteen thousand, times
+twelve, times the commutation factor for
+
+1484
+01:55:46,249 --> 01:55:50,905
+your age — eight point one nine four at
+sixty, from the Table in the Commutation
+of
+
+1485
+01:55:50,905 --> 01:55:55,561
+Pension Rules — roughly fifteen lakh
+seventy-three thousand, paid once. For
+fifteen
+
+1486
+01:55:55,561 --> 01:55:59,996
+years you draw twenty-four thousand a
+month; after fifteen years the full forty
+
+1487
+01:55:59,996 --> 01:56:04,264
+thousand resumes — and dearness relief
+paid on the whole forty at all times,
+
+1488
+01:56:04,264 --> 01:56:08,920
+including the years the sixteen is away.
+One caution for the voluntary retiree: the
+
+1489
+01:56:08,920 --> 01:56:13,133
+commutation bar runs three months from
+your notice. The age sixty factor is
+
+1490
+01:56:13,133 --> 01:56:15,960
+illustrative — the Table moves with your
+birthday.
+
+1491
+01:56:17,560 --> 01:56:22,980
+Sixteen numbers, and the whole
+notification fits on one wall. Nine
+thousand under
+
+1492
+01:56:22,980 --> 01:56:28,004
+everything. Seventy-five thousand for the
+ordinary family ceiling, one lakh
+
+1493
+01:56:28,004 --> 01:56:33,557
+twenty-five for yours and theirs enhanced.
+Twenty-five lakh for the gratuity. Forty
+
+1494
+01:56:33,557 --> 01:56:38,978
+percent in, fifteen years out — the
+commutation arc. Sixty-three percent
+dearness
+
+1495
+01:56:38,978 --> 01:56:44,134
+relief, from July twenty twenty-six, on
+every rupee including the sold forty.
+
+1496
+01:56:44,134 --> 01:56:49,752
+Sixty-seven would-be — the enhanced
+window's horizon. Ten years service death,
+seven
+
+1497
+01:56:49,752 --> 01:56:55,041
+years retired death — then thirty percent
+forever. Eighty, eighty-five, ninety,
+
+1498
+01:56:55,041 --> 01:57:00,263
+ninety-five, one hundred — the ladder that
+starts on the first of the birthday
+
+1499
+01:57:00,263 --> 01:57:05,882
+month. Ninety days' silence is your
+signature. Two years buys finality.
+Fifteen days
+
+1500
+01:57:05,882 --> 01:57:10,906
+buys the first cheque. Four years sunsets
+Rule eight. Thirty days settles a
+
+1501
+01:57:10,906 --> 01:57:15,995
+grievance. Three months — for notice, for
+the compassionate verdict, for the
+
+1502
+01:57:15,995 --> 01:57:20,160
+gratuity top-up. Pin it up. Re-read it
+every January and July.
+
+1503
+01:57:21,760 --> 01:57:26,263
+Part ten closes the working ledger. You
+can now compute the retirement and death
+
+1504
+01:57:26,263 --> 01:57:30,933
+gratuities with the twenty-five lakh bite,
+price the pension and the family pension
+
+1505
+01:57:30,933 --> 01:57:35,436
+at every slab from nine thousand to one
+lakh twenty-five thousand, commute forty
+
+1506
+01:57:35,436 --> 01:57:39,995
+percent and restore it fifteen years
+later, and stack dearness relief on any
+base
+
+1507
+01:57:39,995 --> 01:57:44,720
+including the commuted one. You can
+interrogate Rule eight without fear — who
+signs,
+
+1508
+01:57:44,720 --> 01:57:49,167
+what freezes, how far recovery reaches,
+and when the four-year sunset kills the
+
+1509
+01:57:49,167 --> 01:57:53,559
+power. You know the eleven exit doors and
+the conditions attached to each. Two
+
+1510
+01:57:53,559 --> 01:57:58,229
+things remain: the myths, round two — and
+the sign-off. The filing cabinet is still
+
+1511
+01:57:58,229 --> 01:58:01,120
+yours to open — now with arithmetic in
+your pocket.
+
+1512
+01:58:02,720 --> 01:58:07,515
+Ten more myths, ten corrections. Dearness
+relief does not stop on the commuted part.
+
+1513
+01:58:07,515 --> 01:58:11,746
+Family pension starts the day after death.
+Widows keep their pension after
+
+1514
+01:58:11,746 --> 01:58:16,484
+remarriage — it is the widowed daughter
+whose share ends. The gratuity slabs run
+to
+
+1515
+01:58:16,484 --> 01:58:21,053
+thirty-three times, always capped at
+twenty-five lakh. The missing file needs
+no
+
+1516
+01:58:21,053 --> 01:58:25,735
+certificate to start — just the bar and
+two bonds. Form six A has a six-month fuse
+
+1517
+01:58:25,735 --> 01:58:30,361
+and a zero-fuse — know which is yours. One
+service, one pension. Silence from the
+
+1518
+01:58:30,361 --> 01:58:34,987
+appointing authority is acceptance at day
+ninety-one. Suspension kills your count
+
+1519
+01:58:34,987 --> 01:58:39,725
+only when the order says so. And no
+nomination does not mean court — it means
+equal
+
+1520
+01:58:39,725 --> 01:58:42,320
+shares to the family the Explanation
+defines.
+
+1521
+01:58:43,920 --> 01:58:48,968
+Before you act on anything you have heard:
+this is an explanation, not a brief —
+
+1522
+01:58:48,968 --> 01:58:53,766
+every number traced to the gazette or the
+orders cited against it, and every
+
+1523
+01:58:53,766 --> 01:58:58,751
+simplification flagged where it occurred;
+the notification text governs, not my
+
+1524
+01:58:58,751 --> 01:59:03,549
+paraphrase. Not legal advice — your case,
+your facts, your counsel. Two live
+
+1525
+01:59:03,549 --> 01:59:08,722
+uncertainties to carry: the effective-date
+ambiguity around G S R four one zero E,
+
+1526
+01:59:08,722 --> 01:59:13,769
+and the eighth Central Pay Commission, due
+around May two thousand twenty seven,
+
+1527
+01:59:13,769 --> 01:59:19,066
+which will re-price this entire film.
+Re-watch after January and July of every
+year,
+
+1528
+01:59:19,066 --> 01:59:24,051
+when dearness relief moves. The rules
+belong to you now — the filing cabinet is
+
+1529
+01:59:24,051 --> 01:59:25,360
+still yours to open.

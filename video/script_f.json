@@ -1,0 +1,331 @@
+[
+ {
+  "key": "f01_chapter5_map",
+  "kicker": "Chapter V · Pension Classes",
+  "title": "Eleven Ways Out of Service — Pick Your Rule",
+  "type": "table",
+  "columns": ["Rule", "Pension class", "Trigger"],
+  "col_fracs": [0.10, 0.34, 0.56],
+  "rows": [
+   ["33", "Superannuation pension", "Reaching the age fixed for your post — automatic"],
+   ["34", "Retiring pension", "Own volition / FR 56 / SVRS / Govt-ordered (surplus staff)"],
+   ["35", "Absorption — State Govt", "Deputation/absorption; State pays if you opt so"],
+   ["36", "Absorption — PSU/body", "Transfer to company/body; lump-sum discharge option"],
+   ["37", "Conversion — PSU route", "Department converted en-masse into PSU (e.g., BSNL/MTNL)"],
+   ["38", "Conversion — autonomous body", "Department converted into autonomous body (e.g., Prasar Bharati)"],
+   ["39", "Invalid pension", "Incapacity certified — or RPwD Act s.20 disability route"],
+   ["40", "Compulsory retirement pension", "Penalty of compulsory retirement"],
+   ["41", "Compassionate allowance", "Dismissal/removal + deserving on superannuation"],
+   ["42", "30-year retirement (public interest)", "30 years' qualifying service — pension on notice"],
+   ["43", "Voluntary retirement — 20 years", "20 years' qualifying service + 3 months' notice"]
+  ],
+  "sources": ["Rules 33-43, G.S.R. 868(E), Chapter V"],
+  "narration": "Chapter five is the showroom — eleven ways a career ends in pension, each with its own paperwork, its own trigger, and its own calculation quirks. Superannuation is the quiet one — the calendar retires you. Retiring pension covers your own early exit and the Government's surplus-staff route. Rules thirty five through thirty eight are the four absorption and conversion corridors — the routes that move you from Government to State service, to a company, to a PSU, to an autonomous body, and they are where more pension disputes are born than anywhere else in the book. Rules thirty nine and forty are the medical and penalty routes. Rule forty one is the dismissed servant's thin cushion. And Rules forty two and forty three are the dignity exits — thirty years and twenty years. Walk in rule by rule."
+ },
+ {
+  "key": "f02_rule33_super",
+  "kicker": "Rule 33 · Superannuation",
+  "title": "Superannuation Pension — The Silent Door",
+  "type": "bullets",
+  "bullets": [
+   "Rule 33: pension payable on reaching the age of superannuation fixed for the post",
+   "Standard age — 60 years (FR 56(1)(a)); different ages for medical faculty (65) and some teaching posts",
+   "Pension runs from the day AFTER the superannuation date",
+   "No application required for entitlement — only for payment mechanics (Rule 53 onwards)",
+   "Date is fixed by the FR/RRB orders for the post — verify it in your service book",
+   "'Superannuation pension' != 'retiring pension' — the class name decides your commutation & recovery math"
+  ],
+  "sources": ["Rule 33; FR 56(1); Rule 53-63 procedure, G.S.R. 868(E)"],
+  "narration": "Rule thirty three is the retirement nobody argues about. The calendar, not the file, ends your service — you reach the age fixed for your post and the pension becomes payable the very next day. Sixty is the default, sixty five for medical faculty posts under the relevant fundamental rule, and teaching cadres carry their own ages. No application creates the entitlement — the paperwork only organises payment. What you do verify: the exact age recorded against your post in your service book, and the class of your pension. Superannuation and retiring pension share a formula but not a name, and the name matters when someone asks whether your benefits can be recovered on a later finding of misconduct."
+ },
+ {
+  "key": "f03_rule34_retiring",
+  "kicker": "Rule 34 · Retiring Pension",
+  "title": "Retiring Pension — The Voluntary Exit Family",
+  "type": "bullets",
+  "bullets": [
+   "Rule 34(1)(a): retiring pension on own volition/FR 56 — before or on reaching superannuation age",
+   "Rule 34(1)(b): SVRS — Scheme for Voluntary Retirement, O.M. 28.02.2002",
+   "Rule 34(1)(c): Government-ordered retirement in public interest (FR 56 / Rule 42 / Rule 46 CCS CCA)",
+   "Rule 34(2): surplus staff opting for SVRS — ex-gratia along with retirement gratuity",
+   "Qualifying service and pay formulas identical to superannuation pension",
+   "Effective only on acceptance — silence doesn't retire anyone here (contrast Rule 43(6))"
+  ],
+  "sources": ["Rule 34, G.S.R. 868(E); SVRS O.M. 28.02.2002"],
+  "narration": "Rule thirty four collects the voluntary and the ordered exits. Sub-rule one clause a — your own volition before the normal age; clause b — the Voluntary Retirement Scheme for Surplus Staff, the nineteenth February two thousand two office memorandum scheme; clause c — the Government retiring you in the public interest, which is Rule forty two's thirty-year game wearing a different label. Sub-rule two sweetens the surplus-staff deal: opt for the scheme and take your ex-gratia alongside the retirement gratuity. The maths — fifty percent of emoluments or average, whichever the rules prescribe — is identical to superannuation. The difference between clauses is who writes the trigger, and whether a file has to say yes."
+ },
+ {
+  "key": "f04_rule35_state_absorption",
+  "kicker": "Rule 35 · State Absorption",
+  "title": "Absorbed Into State Government — Timeline & Option",
+  "type": "bullets",
+  "bullets": [
+   "Applies when you are BORNE ON THE CADRES OF a State Government (substantively) — deputation then absorption",
+   "Deemed retired from Central service on the date of joining State service / acceptance of resignation",
+   "Technical resignation route: date = date of actual joining under the State",
+   "If deputation first — the unqualified resignation acceptance date governs",
+   "Format 5 — the relieving order; service book entry mandatory",
+   "Option (a): Central benefits now — pension + gratuity computed today",
+   "Option (b): count State service with the State paying your pension on eventual retirement — Government pays nothing further"
+  ],
+  "sources": ["Rule 35(1)-(11); Format 5, G.S.R. 868(E)"],
+  "narration": "Rule thirty five is the deputation-to-State settlement rule. You go on deputation to a State, you stay, and the Central Government needs to know what you are — the answer is in your option. Absorption means you are deemed to retire from Central service on the day you actually join the State, or, if you were on deputation with an unqualified resignation in hand, on the day that resignation is accepted — with Rule thirty five handling leave-and-extraordinary-leave gaps in between. Format five is the relieving order and the service book carries it. Then the election: option a — take your pension and gratuity under Central rules right now; option b — bank the whole combined career with the State, and the State pays the eventual pension while the Centre contributes nothing further. Option b is usually rational if the State scale is kinder at the end."
+ },
+ {
+  "key": "f05_rule35_option_compare",
+  "kicker": "Rule 35 · The Election",
+  "title": "Option (a) Now vs Option (b) Combined — Side by Side",
+  "type": "compare",
+  "left": {
+   "title": "Option (a) — CG benefits now",
+   "rows": [
+    "Pension + gratuity computed on Central service till absorption",
+    "Paid immediately on absorption",
+    "State service afterwards — NPS stream (if appointed on/after 01.01.2004) or State scheme",
+    "No Central liability afterwards",
+    "Best when you want cash now & State service is short/NPS"
+   ]
+  },
+  "right": {
+   "title": "Option (b) — CG pays nothing; State pays all",
+   "rows": [
+    "Combined service (CG + State) counts for the eventual State pension",
+    "Central Government discharges liability fully at absorption",
+    "Pension computed by State at the time of your eventual retirement under State rules",
+    "Gratuity computed on combined qualifying service under these rules (as applicable)",
+    "Best when State tenure is long and State rules are kinder"
+   ]
+  },
+  "sources": ["Rule 35(3)-(11), G.S.R. 868(E)"],
+  "narration": "Lay the two options flat. Option a: the Centre cuts the cheque now — pension based on your Central service up to absorption, gratuity likewise, and your book with the Centre is closed. Your later State service runs into the State's pension or NPS stream. Option b: you defer payment; the Centre discharges its liability at absorption; your Central service travels to the State and the State computes everything at your eventual retirement on combined service under its own rules and dearness relief regime. Decide before you sign the joining report; the rules permit the option only once, and the office will not chase you for it afterwards."
+ },
+ {
+  "key": "f06_rule36_psu_body",
+  "kicker": "Rule 36 · PSU / Body Absorption",
+  "title": "Absorbed Into a Company or Body — The Same Door, Wider",
+  "type": "bullets",
+  "bullets": [
+   "Rule 36 — absorption in a Central/State/autonomous/statutory body or PSU",
+   "‘Body’ = autonomous or statutory body; ‘Company’ = PSU/SOE/State PSU",
+   "Deemed retired on the date of absorption (joining of the new post)",
+   "Format 5 — relieving order; service book closed",
+   "Option (a): Central pension + gratuity now on CG service",
+   "Option (b): combined service counts; the body pays the eventual pension — Centre discharges liability via lump sum into the body's fund",
+   "Lump sum to the employer/body capitalised per Commutation of Pension Rules, 1981 (Rule 36(4))"
+  ],
+  "sources": ["Rule 36(1)-(10); Format 5, G.S.R. 868(E)"],
+  "narration": "Rule thirty six is Rule thirty five's bigger sibling — absorption into a company, a PSU, or an autonomous or statutory body. Same deemed-retirement doctrine, same Format five, same election. Option a again pays you now. Option b routes you into the body's pension scheme, and the Centre settles its share by paying a capitalised lump sum into the body's fund — computed under the Commutation of Pension Rules nineteen eighty one, so the body's actuary and the Government's table agree on the transfer value. The practical sequence: the option letter first, the joining report second, the service book endorsed third. Reverse that order and you will spend months arguing about which side counts your service."
+ },
+ {
+  "key": "f07_absorption_ladder",
+  "kicker": "Rules 35-38 · The Ladder",
+  "title": "Four Absorption Routes — One Comparative Table",
+  "type": "table",
+  "columns": ["Route", "Who absorbs you", "Your eventual pension paid by", "Option (b) mechanism"],
+  "col_fracs": [0.16, 0.22, 0.31, 0.31],
+  "rows": [
+   ["Rule 35", "State Government", "State Government", "State counts your CG service; State pays on retirement"],
+   ["Rule 36", "PSU / autonomous / statutory body", "The Company or Body", "Lump sum to body's fund capitalised per Commutation Rules 1981"],
+   ["Rule 37", "Department to PSU (en-masse)", "PSU pension fund (trust)", "Formula in force; DR as Industrial DA; VR after 10 yrs combined"],
+   ["Rule 38", "Department to autonomous body (en-masse)", "The body", "Parallel to 37; Prasar Bharati carve-out (Rule 38(29))"]
+  ],
+  "sources": ["Rules 35-38, G.S.R. 868(E)"],
+  "narration": "The four corridors in one frame. Thirty five — State Government, pension from the State at your end. Thirty six — company or body you joined one-to-one, pension from the employer, capitalised lump sum from the Centre into the fund. Thirty seven — your entire department becomes a PSU — think BSNL, MTNL, airline ground handling — and you are converted with it en masse; pension shifts into the PSU's pension fund trust, formed under the rule's model, with a board on which Department of Expenditure, Department of Pension, Ministry of Labour and the PSU itself sit. Thirty eight is the same design for autonomous bodies — Prasar Bharati being the named statutory child. Every route has the same fork — benefits now, or combined service with the successor paying — and every route rewards the officer who reads his option papers before signing them."
+ },
+ {
+  "key": "f08_rule37_conversion",
+  "kicker": "Rule 37 · PSU Conversion",
+  "title": "Department Becomes a PSU — Your 31-Clause Life Raft",
+  "type": "bullets",
+  "bullets": [
+   "Applies where a DEPARTMENT OF THE GOVERNMENT is converted into a PSU/corporation",
+   "Government servants in it are deemed on deputation — WITHOUT deputation allowance — up to 5 years (+ 3 months' option window + 3 months' grace)",
+   "Issue-by-matter: option (a) retain CG status & count CG service at eventual combined retirement, or (b) absorb permanently in PSU",
+   "No option within window => DEEMED ABSORBED — no second chance",
+   "Posts abolished in Government on deemed absorption; reverters allowed within 2 years on surplus, if suitably posted",
+   "Pay of the Central PC (pasting) treated as emoluments even after absorption — Rule 31 bridge",
+   "DR on pension per Industrial DA, not CG DA — the biggest financial difference",
+   "Voluntary retirement after 10 years' combined service in the PSU",
+   "Pension Fund Trust model — Govt lump-sum discharges its liability; disinvestment >=51% safeguards",
+   "BSNL/MTNL — sub-rules (26)-(28) carve-out, their own orders govern"
+  ],
+  "sources": ["Rule 37(1)-(31), G.S.R. 868(E)"],
+  "narration": "Rule thirty seven is thirty-one clauses of survival engineering, included for one reason: if your department is converted into a PSU, this rule is your whole future. On conversion day you are deemed deputationised to the successor — no deputation allowance — for up to five years, with three months to opt plus three more under grace. Opt a — you keep Central pasting and retire later on combined formula. Opt b — you are absorbed permanently, posts vanish in the parent department, and within two years, if surplus reversion is approved, you may come back if a suitable post exists. Staying silent is not an option — silence means deemed absorbed. Pay of the Central pasting computes your emoluments. Dearness relief follows Industrial da rates, not the Central rates — the single biggest financial difference on the form. Ten combined years and you may voluntarily retire. The pension fund trust model means the Centre pays one lump sum and walks; and if the Government later disinvests below fifty-one percent, the rule builds in safeguards, including the right to voluntary retirement. And BSNL and MTNL sit under their own sub-rules — twenty six to twenty eight — with separate orders."
+ },
+ {
+  "key": "f09_rule37_flow",
+  "kicker": "Rule 37 · Timeline",
+  "title": "The Conversion Timeline — Signposts You Cannot Miss",
+  "type": "flowchart",
+  "nodes": [
+   "Conversion S.O. published — department becomes a PSU on the appointed day",
+   "All servants deemed on deputation to the PSU from day 1 — no deputation allowance",
+   "Option window opens: 3 months to elect (a) CG pasting retained, or (b) absorption — +3 months' grace",
+   "Election filed to Format-style option letter to appointing authority; service book updated",
+   "No option filed to DEEMED ABSORBED (Rule 37(4)) — PSU pay scale, no reversion without consent (except 2-yr reversion on surplus)",
+   "PensionFund trust constituted; Govt lump sum discharges CG liability at absorption",
+   "Post-absorption: DR per Industrial DA; VR possible after 10 years' combined service"
+  ],
+  "sources": ["Rule 37(1)-(31), G.S.R. 868(E)"],
+  "narration": "Put the conversion on a wall timeline. Stage one — the conversion notification, an appointed day. Stage two — overnight, your department's servants are deemed deputed to the successor, unpaid for that deputation. Stage three — the option window, three months plus the grace. Stage four — the election papers land in your controlling officer's file. Stage five — miss the window and the rule deems you absorbed with no second chance, barring the two-year reversion corridor. Stage six — the pension fund trust is born and the Government pays its lump-sum and is released. Stage seven — after absorption, dearness relief follows industrial da, and ten combined years unlock voluntary retirement. Pin this flowchart beside your option letter."
+ },
+ {
+  "key": "f10_rule38_autonomous",
+  "kicker": "Rule 38 · Autonomous Body",
+  "title": "Department Becomes an Autonomous Body — Parallel Life Raft",
+  "type": "bullets",
+  "bullets": [
+   "Rule 38 — identical architecture for conversion into an autonomous body",
+   "Government servants deemed deputed without deputation allowance — 5-year ceiling + option window",
+   "Option (a)/(b) — same as Rule 37; no option => deemed absorbed",
+   "Posts abolished on deemed absorption; 2-year reversion corridor retained",
+   "Pension fund / discharge mechanism identical in spirit to Rule 37",
+   "Rule 38(29): Prasar Bharati carve-out — Indian Information Service/CSS etc. serving transferred functions EXCLUDED from automatic conversion",
+   "Autonomous body pay + industrial DA regime; option letter is everything"
+  ],
+  "sources": ["Rule 38(1)-(29), G.S.R. 868(E)"],
+  "narration": "Rule thirty eight is the same machine rerouted. A department becomes an autonomous body — the example everyone uses is Prasar Bharati's birth in nineteen ninety seven — and the officers in it are, again, deemed deputed from day one, again without deputation allowance, again subject to the same five-year ceiling and option window and deemed-absorption trap and two-year reversion corridor and identical pension discharge design. One clause matters disproportionately: sub-rule twenty nine — the Prasar Bharati carve-out — carves out the Indian Information Service, Central Secretariat Service and similarly situated cadres whose work moves to the body but who do not convert with it; they keep Central status and return to Government. If your cadre is named anywhere in a conversion scheme, the carve-outs are where you live — read them before the option window opens, not after."
+ },
+ {
+  "key": "f11_rule39_invalid_a",
+  "kicker": "Rule 39 · Invalid Pension",
+  "title": "Invalid Pension — Two Independent Doors",
+  "type": "bullets",
+  "bullets": [
+   "Door 1: Rights of Persons with Disabilities Act, 2016 (s.20) — certificate of disability under RPwD Rules, 2017",
+   "Door 2: application to Head of Department + medical examination",
+   "Medical exam within 30 days — Medical Board if Gazetted officer OR pay > Rs 54,000/month (FR 9(21)(a)(i))",
+   "Others — examined by Civil Surgeon / District Medical Officer",
+   "Format 6 — the incapacity certificate (inability to perform duties due to bodily/mental infirmity)",
+   "Grant within 45 days of the medical report",
+   "<10 years' qualifying service — still admissible if declared fit before appointment + other conditions met",
+   "Fit for a lower post? — lower-post employment option instead of pension"
+  ],
+  "sources": ["Rule 39(1)-(9); RPwD Act 2016 s.20; RPwD Rules 2017; Format 6; FR 9(21), G.S.R. 868(E)"],
+  "narration": "Rule thirty nine is the invalid-pension rule, and its first door is not in these rules at all — it is section twenty of the Rights of Persons with Disabilities Act two thousand sixteen: a disability certificate under the R P w D Rules two thousand seventeen can carry you straight to invalidation, whether or not you have ten years' service. Door two is the classical route — application to the Head of Department, followed by a mandatory medical examination within thirty days; a Medical Board sits for gazetted officers or anyone earning above fifty four thousand a month at matrix pay level, everyone else goes to the Civil Surgeon or the District Medical Officer. Format six is the certificate that says bodily or mental infirmity incapacitates you from service. The order sanctioning pension must issue within forty five days. And the sub-ten-year rule everyone gets wrong — a person declared medically fit before appointment who becomes incapacitated after joining qualifies too, if the other conditions are met. Alternatively, if you are fit for a lower post, the offer of lower-post employment comes first."
+ },
+ {
+  "key": "f12_rule39_flow",
+  "kicker": "Rule 39 · Decision Tree",
+  "title": "The Invalid Pension Decision Tree",
+  "type": "flowchart",
+  "nodes": [
+   "Incapacity arises — bodily or mental infirmity makes you unfit for your duties",
+   "Route A — RPwD Act s.20: disability certificate under RPwD Rules 2017 to invalidation process starts",
+   "Route B — application to Head of Department; medical exam <=30 days (Board if gazetted / pay > Rs 54,000; else Civil Surgeon)",
+   "Format 6 certificate issued — incapacity certified",
+   "Sanction within 45 days — pension from date of relief",
+   "If fit for lower post (not your own): Government may offer lower-post appointment instead of pension",
+   "<10 years QS — admissible if medically fit at appointment (else only service gratuity route under Rule 44(2))"
+  ],
+  "sources": ["Rule 39(1)-(9), G.S.R. 868(E)"],
+  "narration": "Walk the tree slowly, because the fork is final. Incapacity certified under the RPwD door or by Format six under the classical door — both end in the same place: a sanction order within forty five days and pension from the date relief is granted. Two checks at the bottom of the tree: if you can perform a lower post, the Government may — not must — offer that instead of pension; and if your qualifying service is under ten years, the pension is still payable if you were certified fit at appointment, but otherwise Rule forty four drops you to the service gratuity computation. Keep the medical paperwork identical to what the appointing authority saw before you joined — mismatches are the commonest reason Rule thirty nine files bounce."
+ },
+ {
+  "key": "f13_rule40_compulsory",
+  "kicker": "Rule 40 · Compulsory Retirement",
+  "title": "Compulsory Retirement — From 2/3 to the Full Number",
+  "type": "bullets",
+  "bullets": [
+   "Rule 40: compulsorily retired as PENALTY (CCS CCA Rule) — pension/gratuity payable",
+   "Default: 2/3rd of the superannuation pension — unless the authority sanctions more",
+   "Up to FULL superannuation pension, if the competent authority so orders",
+   "Full pension requires UPSC consultation",
+   "Not automatic at retirement: provisional 2/3 runs if orders don't arrive simultaneously",
+   "Final amount decided within 3 months of the penalty order",
+   "Floor of Rule 44 minimum (Rs 9,000) protects even the 2/3 figure",
+   "Gratuity — proportionate portion; gratuity ceiling Rs 25 lakh applies as usual"
+  ],
+  "sources": ["Rule 40; Rule 44 minimum; CCS (CCA) Rules, 1965, Rule 11(vii), G.S.R. 868(E)"],
+  "narration": "Rule forty is the penalty route with arithmetic. Compulsory retirement as a penalty — the eleventh charge-sheet flavour of the CCS Conduct and Appeal Rules — does not zero the pension. The default is two-thirds of the superannuation pension you would have earned. The authority inflicting the penalty may sanction more — up to the full amount — but crossing the two-thirds line rides on Union Public Service Commission consultation, always. If the pension order does not arrive with the penalty order, two-thirds runs provisionally and the excess, if any, follows later; the final figure must be decided within three months of the penalty. The nine-thousand-rupee floor from Rule forty four binds here too, and the gratuity is scaled proportionately within the same twenty-five lakh ceiling."
+ },
+ {
+  "key": "f14_rule41_compassionate",
+  "kicker": "Rule 41 · Compassionate Allowance",
+  "title": "Dismissed — Removed — Yet Deserving: The Rs-Zero Floor",
+  "type": "bullets",
+  "bullets": [
+   "Rule 41: on dismissal/removal, past service forfeits — pension, gratuity, all of it",
+   "Compassionate allowance: the deserving can receive up to 2/3 of the pension admissible had they superannuated",
+   "Applies where pension is otherwise zero — it is the law's thin cushion, not a right",
+   "Decision by the competent authority within 3 months of dismissal/removal",
+   "6 months allowed in pre-commencement cases",
+   "Order is discretionary — reasons must be recorded; no hearing is mandated but reasoned orders are standard",
+   "Floor of Rule 44 minimum (Rs 9,000) is preserved even here",
+   "Family pension remains payable on death even where compassionate allowance is refused? — verify in the file; Rule 50 governs family entitlement independently"
+  ],
+  "sources": ["Rule 41, G.S.R. 868(E); Rule 44 minimum; Rule 50"],
+  "narration": "Rule forty one is the law admitting its own severity. Dismissal and removal forfeit your past service wholesale — every six-month block, every rupee. Rule forty one reopens the door a crack for the genuinely deserving: up to two-thirds of the superannuation pension you would have drawn, granted as a compassionate allowance — not of right, but in recorded discretion, with the file noting why you deserve it — misconduct driven by medical emergency, family catastrophe, decades of spotless service before the one failure. The order must come within three months of dismissal or removal — six in old cases already pending at commencement. The nine-thousand floor applies here as well. The family half of this story belongs to Rule fifty — keep those two rules in separate files in your head, because families, not dismissed servants, are the intended beneficiaries of the compassionate scheme in hard cases."
+ },
+ {
+  "key": "f15_rule42_30yr",
+  "kicker": "Rule 42 · 30 Years",
+  "title": "Thirty Years of Qualifying Service — Retire with Honour",
+  "type": "bullets",
+  "bullets": [
+   "Rule 42: after 30 years' qualifying service — retirement in public interest / own winding-down",
+   "3 months' notice or pay in lieu — the file moves on your clock, not theirs",
+   "Procedure follows the DoP&T instructions for FR 56 / Rule 56 voluntary retirement",
+   "Pension payable from the date of retirement (30 years completed)",
+   "Same 50% formula — identical to superannuation pension",
+   "Often used in conduct-efficiency proceedings via FR 56 (premature retirement)",
+   "Quasi-compulsory flavour when ordered — own volition flavour when requested"
+  ],
+  "sources": ["Rule 42; FR 56(1)(b); DoP&T FR-56 instructions, G.S.R. 868(E)"],
+  "narration": "Rule forty two is the thirty-year valve. After thirty years of qualifying service, the file may retire you in the public interest — or you may retire yourself with full formula intact. Three months' notice, or pay in lieu for the unexpired notice period, and the procedure walks the Department of Personnel and Training's instructions issued for Fundamental Rule fifty six cases — the same machinery used for premature retirement, with the same safeguards including a reasoned order and review. The pension flows from the date you demit office. If you hit thirty years five years past your fifty-fourth birthday, this rule, not Rule forty three, is usually the better door — better arithmetic, same silence."
+ },
+ {
+  "key": "f16_rule43_vr",
+  "kicker": "Rule 43 · Voluntary Retirement",
+  "title": "Twenty Years and Three Months — The Exit Checklist",
+  "type": "bullets",
+  "bullets": [
+   "Rule 43(1): any time after 20 years' qualifying service — by giving 3 months' written notice",
+   "Rule 43(2): administration authority must certify you have the 20 years — within 15 days",
+   "Rule 43(2): without that certificate, you may proceed to retire by notice anyway",
+   "Verification: appointing authority must verify completion of 20 years — Rule 44(7) rounding NOT applied",
+   "Rule 43(4): ITEC/foreign postings — bar unless >=1 year back in India",
+   "Rule 43(6): acceptance not communicated => effective on expiry of 3 months from notice (silence = acceptance)",
+   "Withholding grounds: charged/suspension/judicial cognizance grave misconduct — acceptance barred",
+   "Acceptance despite bar — President's approval required in such cases",
+   "Voluntary retirement under this rule cannot be commuted before 3 months from the notice date",
+   "Withdrawal — only with approval, >=15 days before effective date",
+   "RPwD advisory: disability retirement route interplays here",
+   "Rule 43(1) proviso: SVRS/absorption cases — Rule 43 exit NOT available"
+  ],
+  "sources": ["Rule 43(1)-(10), G.S.R. 868(E); Rule 44(7)"],
+  "narration": "Rule forty three is the twenty-year door, and it has locks, springs and a silent latch. You may retire any time after twenty years of qualifying service by giving three months' written notice. The administration must certify the twenty years within fifteen days — or you retire anyway. The appointing authority must verify the count before accepting, and note well — the six-month rounding in Rule forty four sub-rule seven is not allowed for this verification; twenty means twenty. Officers on foreign postings under I T E C and similar schemes cannot voluntarily retire — they must be back home at least a year. Silence equals acceptance at the expiry of the three months — acceptance not communicated by that date retires you automatically. Unless you are suspended or charged with grave misconduct — then acceptance is barred, and only the President may override. Commutation is barred in the first three months from notice. Withdrawal of notice requires approval at least fifteen days before the date. And the exit is shut to SVRS and absorption cohorts — those ride their own rules. Disability cases interlock here via the Rights of Persons with Disabilities Advisory."
+ },
+ {
+  "key": "f17_rule43_flow",
+  "kicker": "Rule 43 · Procedural Flow",
+  "title": "From Notice to Pension — The 90-Day Runway",
+  "type": "flowchart",
+  "nodes": [
+   "Day 0 — written notice to appointing authority (3 months' notice or pay in lieu)",
+   "Day <=15 — administration authority certificate: 20 years QS confirmed (or denial with reasons)",
+   "Withholding check — suspension / charge-sheet / judicial cognizance for grave misconduct? to acceptance barred (President may approve otherwise)",
+   "Verification by appointing authority — Rule 44(7) rounding NOT applied",
+   "Day <=90 — acceptance issued or silence = acceptance on expiry (Rule 43(6))",
+   "Post-acceptance: no commutation, no withdrawal w/o >=15-day approval; pension starts from the VR date"
+  ],
+  "sources": ["Rule 43(2)-(9), G.S.R. 868(E)"],
+  "narration": "The runway in six steps. Day zero — your written notice lands. Within fifteen days the administration certifies the twenty years or tells you why not. In parallel, the withholding check fires — suspension, pending charges, cognizance by a court for grave misconduct — and acceptance is barred unless the President overrules. Verification follows, strictly at twenty completed years on the calendar, no rounding. By day ninety either a signed acceptance emerges, or the calendar itself accepts on your behalf. From that date, three months of notice become your notice period — commutation is locked for its first ninety days, withdrawal needs approval at least fifteen days ahead, and your pension starts from the date you walk out."
+ },
+ {
+  "key": "f18_handoff",
+  "kicker": "Handoff",
+  "title": "Chapter V Done — Eleven Doors, One Formula",
+  "type": "bullets",
+  "bullets": [
+   "All eleven classes compute on the same formula pool — Rules 44 onwards",
+   "Class name chosen by the FILE determines recovery rights & gratuity ceilings",
+   "Absorption (35-38) — decide the option before the joining report, never after",
+   "Invalid pension — RPwD s.20 is a law, not a mercy (Rule 39)",
+   "VR notice — silence is acceptance; verify the 20 years first (Rule 43)",
+   "Next — Chapter VI-VII: Rules 44-49 — the formula itself: pension, service gratuity, retirement & death gratuity"
+  ],
+  "sources": ["Chapters V-VII, G.S.R. 868(E)"],
+  "narration": "Eleven doors, one corridor behind them all. Whichever way a career ends, Chapter five funnels every pension class into the same computation in Chapters six and seven — the fifty percent formula, the service gratuity for the under-ten-year brigade, retirement gratuity, death gratuity, the residuary gratuity, and the ceilings. Decide your option in the absorption corridors before you sign the joining papers, not after; remember that the RPwD Act is your friend in the invalid corridor; and before you file the voluntary retirement notice, verify your twenty years against Rule forty four sub-rule seven — because this time the rounding does not work for you. Next, the formula itself."
+ }
+]

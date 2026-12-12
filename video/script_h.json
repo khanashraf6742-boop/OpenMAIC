@@ -1,0 +1,249 @@
+[
+ {
+  "key": "h01_chapter89_map",
+  "kicker": "Chapters VIII-IX · Family Pension",
+  "title": "Rules 50-52 — The Family's Ledger",
+  "type": "table",
+  "columns": ["Rule", "What it governs"],
+  "col_fracs": [0.10, 0.90],
+  "rows": [
+   ["50", "Family pension — entitlement (50(1)); rates 30% ordinary / 50% enhanced with own floor & ceiling (50(2)); additional FP ladder after 80 (50(3)); sharing among widows, sons, daughters, disabled (50(5)-(11)); Extraordinary Pension Rules overlap (50(5)(a)-(b)); Explanation 1-3"],
+   ["51", "Missing Government servants — presumed-death machinery; provisional family pension & gratuity against indemnity (Formats 8-9); finalisation on certificate/order; Form 9/10 claims"],
+   ["52", "Dearness relief — granted at rates notified from time to time; payable on pension, family pension and additional pension; 63% w.e.f. 01.07.2026 (O.M. 04.11.2026); payable on commuted portion"]
+  ],
+  "sources": ["Rules 50-52, G.S.R. 868(E); O.M. 29.10.2026; O.M. 04.11.2026"],
+  "narration": "Chapters eight and nine belong to the family. Rule fifty is the workhorse — who qualifies, what rate, for how long, and how the family divides the cheque. Rule fifty one handles the loved one who vanished without a body to bury — presumption, provisional payment against indemnity bonds, finality. Rule fifty two is dearness relief at sixty three percent from July two thousand twenty six, re-notified every January and July forever, and it rides on the pension, the family pension and the additional increments after eighty — even on the commuted forty percent. Every number in this chapter was read directly from the gazette or the DoPPW orders cited against it."
+ },
+ {
+  "key": "h02_rule501_entitlement",
+  "kicker": "Rule 50(1) · Entitlement",
+  "title": "When Family Pension Begins — Three Triggers",
+  "type": "bullets",
+  "bullets": [
+   "Rule 50(1)(i): death after completion of ONE YEAR of continuous service",
+   "Rule 50(1)(ii): death before one year — permitted if medically examined & declared fit at the time of appointment",
+   "Rule 50(1)(iii): death after retirement while IN RECEIPT of pension / compassionate allowance",
+   "Payable from the DATE FOLLOWING the date of death",
+   "Explanation: continuous service = emoluments-drawing service — excludes suspension periods and service before age 18",
+   "Pay runs to the family — not into the estate; nominations do NOT control family pension"
+  ],
+  "sources": ["Rule 50(1) + Explanation 1, G.S.R. 868(E)"],
+  "narration": "Rule fifty opens with three doors into family pension. Door one — death after completing one year of continuous service on the establishment. Door two — death sooner, if and only if the deceased was medically examined and declared fit when appointed. Door three — death after retirement, provided the deceased was actually in receipt of a pension or a compassionate allowance when they died. The Explanation limits continuous service to periods paid by the establishment — suspension months and pre-eighteen service do not stack toward the year. Payment starts the day after death, every month, and no nomination form controls it — Form three is for gratuity only. Family pension is a statutory right that writes itself into every file."
+ },
+ {
+  "key": "h03_rule502_rates",
+  "kicker": "Rule 50(2) · Rates",
+  "title": "Thirty Percent Ordinary — Fifty Enhanced — Two Ceilings",
+  "type": "table",
+  "columns": ["Situation", "Rate", "Period"],
+  "col_fracs": [0.38, 0.22, 0.40],
+  "rows": [
+   ["Death in service (ordinary entitlement)", "50% of pay", "10 years from death"],
+   ["Death after retirement (ordinary entitlement)", "50% of pay", "7 years — or till the date the deceased would have turned 67 (O.M. 29.10.2026) — whichever less"],
+   ["After enhanced period expires", "30% of pay", "For life — of the eligible member"],
+   ["Minimum / maximum — ordinary", "Rs 9,000 / Rs 75,000", "Per month"],
+   ["Minimum / maximum — enhanced", "Rs 9,000 / Rs 1,25,000", "Per month (sub-rule (iv))"],
+   ["Enhanced FP can't exceed pension authorised", "Cap", "Where retirement pension < ordinary FP, enhanced limited to ordinary FP (2nd proviso)"]
+  ],
+  "sources": ["Rule 50(2)(a)(i)-(iv) + provisos; Explanation 1-3; O.M. 29.10.2026, G.S.R. 868(E)"],
+  "narration": "The rates, exactly as sub-rule two prints them. Thirty percent of pay, ordinary, minimum nine thousand and maximum seventy five thousand. Fifty percent enhanced — for ten years when death occurs in service; for seven years, or until the date the deceased would have turned sixty seven, whichever is earlier, when death follows retirement, by the office memorandum of twenty ninth October two thousand twenty six. The enhanced figure can never exceed the pension actually authorised on retirement — and if that pension was smaller than even the ordinary family pension, the whole fifty percent is capped at the ordinary thirty. The enhanced ceiling itself is one lakh twenty five thousand. When the enhanced window closes, the survivor steps down to the ordinary thirty percent — the file does this automatically."
+ },
+ {
+  "key": "h04_rule502_explanations",
+  "kicker": "Rule 50(2) Exp.",
+  "title": "The Three Explanations — Pay Means What?",
+  "type": "bullets",
+  "bullets": [
+   "Explanation 1: ‘pay’ = emoluments (Rule 31) OR average emoluments (Rule 32) — whichever is MORE",
+   "Explanation 2: ‘pension authorised on retirement’ includes the COMMUTED portion the deceased surrendered",
+   "Explanation 3: the same includes pension sanctioned on compulsory retirement AND compassionate allowance on dismissal/removal",
+   "Where no pension was authorised at all (death in service before pension order) — 50% of pay, straightforward",
+   "These three explanations decide the comparison cap in Rule 50(2)(a)(iii)"
+  ],
+  "sources": ["Explanation 1-3 to Rule 50(2)(a), G.S.R. 868(E)"],
+  "narration": "Three explanations do the fine print. Explanation one defines pay for family pension as the richer of the two — Rule thirty one's emoluments or Rule thirty two's average — whichever is more, automatically, without asking the family to compute anything. Explanation two widens the comparison cap for enhanced family pension: pension authorised on retirement includes the part the deceased commuted away. Explanation three widens it further — pension on compulsory retirement, and the compassionate allowance on dismissal or removal, count as pension authorised too. In every litigated family-pension file these three sentences do the quiet work while everyone argues about the slab rates."
+ },
+ {
+  "key": "h05_rule503_additional",
+  "kicker": "Rule 50(3) · Additional FP",
+  "title": "Eighty-Plus Family Pensioners — The Same Ladder",
+  "type": "table",
+  "columns": ["Age of family pensioner", "Additional family pension"],
+  "col_fracs": [0.55, 0.45],
+  "rows": [
+   ["80 to < 85 years", "20% of basic family pension"],
+   ["85 to < 90 years", "30% of basic family pension"],
+   ["90 to < 95 years", "40% of basic family pension"],
+   ["95 to < 100 years", "50% of basic family pension"],
+   ["100 years or more", "100% of basic family pension"]
+  ],
+  "sources": ["Rule 50(3)(a)-(b), G.S.R. 868(E); O.M. 38/10(03)/2025-P&PW(A)"],
+  "narration": "The same age ladder Rule forty four prints for pensioners applies, mirrored, to family pensioners after eighty — twenty percent, thirty, forty, fifty, one hundred. It is computed on basic family pension before dearness relief, and it begins, by the twenty twenty five DoPPW order and Rule fifty sub-rule three clause b, on the first day of the month in which the birthday lands — not the birthday itself. The illustration buried in the provision says a family pensioner born on the twentieth of August nineteen forty two and another born on the first of August both start drawing the twenty percent from the first of August two thousand twenty two. The birthday month, not the birthday, is the trigger — tell every widow and widower in your office that sentence for free."
+ },
+ {
+  "key": "h06_rule50_sharing",
+  "kicker": "Rule 50(5)-(11) · Sharing",
+  "title": "One Family, Several Hands — How the Pension Splits",
+  "type": "bullets",
+  "bullets": [
+   "Multiple widows of a male servant / widower appointment among several — EQUAL shares (Rule 50(8)(a); O.M. 09.03.2023)",
+   "Children — sons and unmarried daughters till 25; disabled children without age bar",
+   "Children of a pre-deceased son — eligible to the same age limits (Rule 50(7))",
+   "Sharing between spouse and children: spouse draws first; children follow on spouse's death/remarriage",
+   "Shares recomputed on every qualifying event — a child crossing 25 exits; a new child enters",
+   "Married daughters (not widowed/divorced/disabled) — not eligible while married",
+   "Divorced daughters — eligible; remarriage of a widowed daughter ends her share"
+  ],
+  "sources": ["Rule 50(5)-(11), G.S.R. 868(E); O.M. 09.03.2023"],
+  "narration": "Rule fifty's middle section answers the question that keeps addresses in order. Multiple widows — equal shares, each getting one divided by the count; the same arithmetic applies to a female servant's several husbands, though the statute book presumes rather fewer of those. Children draw after the surviving spouse — sons and unmarried daughters until twenty-five, disabled children for life without age limit, children of a pre-deceased son standing in their dead father's shoes to the same limits. The share table is alive — a daughter turning twenty-five exits, her share redistributes; a divorce re-enters a widowed daughter. Every qualifying event re-opens the division; the office recomputes, and the bank, on intimation, redistributes."
+ },
+ {
+  "key": "h07_rule50_who_flow",
+  "kicker": "Rule 50 · Claim Order",
+  "title": "Priority Order — Who Claims, In What Sequence",
+  "type": "flowchart",
+  "nodes": [
+   "Government servant / pensioner dies — family files Form 10 (widow/widower or eligible member)",
+   "Class 1 — surviving spouse (widow / widower): draws immediately, ordinary or enhanced as applicable",
+   "Class 2 — on spouse's death/remarriage/disqualification: sons/daughters under 25 (unmarried); disabled of any age; children of pre-deceased son",
+   "Class 3 — unmarried/widowed/divorced sisters; father; mother; brother (incl. disabled brothers without age bar)",
+   "Multiple claimants in one class — EQUAL shares; shares recompute on every qualifying event",
+   "No eligible member anywhere — Form 10 lapses; gratuity route (Form 9) proceeds independently (Rule 80(5), proviso as amended by G.S.R. 410(E))"
+  ],
+  "sources": ["Rule 50(5)-(11); Rule 80(5) proviso; G.S.R. 410(E), G.S.R. 868(E)"],
+  "narration": "The claim order in one picture. The spouse is first — widow or widower draws from the day after death, ordinary or enhanced rate as the case decides. When the spouse is gone or disqualified — death, remarriage, disqualification — the next class steps in: sons and unmarried daughters under twenty-five, disabled children without any age bar, and the children of a pre-deceased son. Then the widening circle — sisters, parents, brothers with the disability carve-out for brothers. Same class, multiple survivors — equal division; different events redraw the table automatically. And when no family member survives anywhere in these classes, the family pension claim dies with the file — but the gratuity claim under Rule eighty sub-rule five proceeds on a Form six A route independent of Form ten, by the amendment G S R four one zero E inserted."
+ },
+ {
+  "key": "h08_rule50_extraordinary",
+  "kicker": "Rule 50(5)(a)-(b)",
+  "title": "The Extraordinary Pension Rules Overlap",
+  "type": "bullets",
+  "bullets": [
+   "Rule 50(5)(a): CCS (Extraordinary Pension) Rules, 1939 award in force → NO family pension under these rules DURING the 1939 award's currency",
+   "Rule 50(5)(b): 1939 claim under consideration → family pension may be authorised provisionally",
+   "If 1939 award is subsequently authorised — revised PPO issues; the 2021 family pension is DISCONTINUED from then",
+   "Practical sequence — flag the 1939 file early; double payment never happens, but double paperwork does",
+   "1939 awards follow death ‘attributable to or aggravated by Government duty’ — a higher, warfare/terror/field threshold"
+  ],
+  "sources": ["Rule 50(5)(a)-(b), G.S.R. 868(E); CCS (Extraordinary Pension) Rules, 1939"],
+  "narration": "A short but expensive overlap. If a family is awarded pension under the nineteen thirty nine Extraordinary Pension Rules — the warfare and duty-death regime — Rule fifty sub-rule five clause a switches off this rule's family pension for exactly as long as the 1939 award runs. If the 1939 claim is still being examined when the file reaches you, family pension under the nineteen twenty one rules may be authorised provisionally — and discontinued the day the 1939 PPO issues. The threshold for the 1939 award is death attributable to, or aggravated by, Government duty — a higher bar. Flag it early; two entitlements never coexist, but two files certainly can."
+ },
+ {
+  "key": "h09_rule51_missing",
+  "kicker": "Rule 51 · Missing Person",
+  "title": "The Missing Government Servant — Provisional Truth",
+  "type": "bullets",
+  "bullets": [
+   "Rule 51: person NOT SEEN OR HEARD of for — death treated on the date the last factually known thing happened (duty/leave/police report) — after the bar period",
+   "Family must wait 6 months (Rule 51) before provisional family pension/gratuity can be released",
+   "Format 8 — indemnity bond by the family before payments; Format 9 — bank's undertaking where noted pension is paid",
+   "Form 10 — claim for family pension; Form 9 — claim for gratuity (Rule 51 read with Rules 47/71)",
+   "Finalisation — only on a competent court's certificate of presumed death OR on expiry of 7 years per Limitation Act methodology adopted by DoPPW orders",
+   "O.M. 29.10.2026 reiterates the 15-day provisional family pension (Rule 75(1)) even in missing cases",
+   "Death gratuity difference — released to the family within 3 months of claim"
+  ],
+  "sources": ["Rule 51; Formats 8-9; Form 9-10; O.M. 29.10.2026; Rule 75(1), G.S.R. 868(E)"],
+  "narration": "The missing person is the hardest file in the building, and Rule fifty one exists so the family is not held to the truth's pace. A Government servant unseen and unheard — death is treated as occurring on the date of the last verifiable act, or leave, or the police report, whichever the file fixes, after the mandatory six months. The family then files Format eight, the indemnity bond; Format nine, the bank undertaking; Form ten for family pension; Form nine for gratuity — and provisional money starts moving. Finality comes later: a court's certificate of presumed death, or the long arc of seven years by DoPPW orders. Even here, the fifteenth-day provisional family pension rule of Rule seventy five sub-rule one applies, by the twenty twenty six office memorandum, and the difference in death gratuity is released within three months of claim."
+ },
+ {
+  "key": "h10_rule51_flow",
+  "kicker": "Rule 51 · Procedure",
+  "title": "Six Months, Two Bonds, One Form",
+  "type": "flowchart",
+  "nodes": [
+   "Person missing — employer files police report; service book annotated",
+   "Family waits 6 months from last seen/heard/leave/police report (Rule 51)",
+   "Format 8 indemnity bond + Format 9 bank undertaking executed by family",
+   "Form 10 (FP) + Form 9 (gratuity) filed — provisional payments begin",
+   "15-day provisional FP target (Rule 75(1); O.M. 29.10.2026); gratuity difference ≤ 3 months",
+   "Certificate of presumed death / 7-year lapse — final PPO issues; excess adjusted against the bond"
+  ],
+  "sources": ["Rule 51; Format 8; Format 9; Rule 75(1); O.M. 29.10.2026, G.S.R. 868(E)"],
+  "narration": "The missing-person pipeline, six steps. The office files the police report the day the absence is noticed — delay here cascades everywhere. Six months of silence runs, anchored to the last verifiable act — the last leave, the last sign-in, the police report's date. The family executes Format eight, indemnifying the Government against anyone who walks in later with a claim; Format nine binds the bank to the same. Form ten and Form nine file together — family pension and gratuity both begin. The fifteen-day provisional rule applies from day one by the twenty twenty six office memorandum, and the death gratuity top-up reaches the family within three months of claim. Finality waits for the certificate of presumed death — and until then, every payment is provisional and recoverable through the bonds."
+ },
+ {
+  "key": "h11_rule52_dr",
+  "kicker": "Rule 52 · Dearness Relief",
+  "title": "DR — The River That Pays Everyone",
+  "type": "bullets",
+  "bullets": [
+   "Rule 52: DR granted at rates specified by the Government from time to time",
+   "Payable on pension — AND on family pension (Rule 52 read with 50)",
+   "Payable on ADDITIONAL pension / additional family pension (O.M. 38/10(03)/2025-P&PW(A))",
+   "Payable on commuted portion of pension (full pension base for DR)",
+   "63% w.e.f. 01.07.2026 — O.M. dated 04.11.2026, No.42/02/2024-P&PW(D)/E-9475",
+   "Notification & release — 01 January / 01 July, with AICPI(IW)-linked indexation",
+   "DR is never merged into basic pension except by specific pay-commission orders (8th CPC pending)"
+  ],
+  "sources": ["Rule 52, G.S.R. 868(E); O.M. 04.11.2026; O.M. 38/10(03)/2025-P&PW(A); 8th Central Pay Commission ToR 28.10.2025"],
+  "narration": "Rule fifty two is the rule that pays for January and July, every year, forever — dearness relief at whatever rate the Government notifies for the half-year, sixty three percent from the first of July two thousand twenty six, by the office memorandum of the fourth of November two thousand twenty six. It rides on the pension you draw, on the family pension your widow draws, on the additional pension you add after eighty, and on the commuted forty percent you sold — DR ignores the commutation entirely. It follows the A I C P I industrial-workers index, released half-yearly, never merged into basic pension absent a pay commission's instruction. And the eighth Central Pay Commission, constituted in November two thousand twenty five with terms of reference from the twenty eighth of October, will rewrite these rates and likely the ceilings when it reports, around May two thousand twenty seven. Watch it the way pensioners watch monsoons."
+ },
+ {
+  "key": "h12_rule44_vs_50",
+  "kicker": "Rules 44 vs 50",
+  "title": "Your Pension vs Their Pension — Side-by-Side",
+  "type": "compare",
+  "left": {
+   "title": "Rule 44 · Your pension",
+   "rows": [
+    "50% of emoluments/average — the day after you retire",
+    "Min 9,000 — Max 1,25,000",
+    "For YOUR life — discontinued on death",
+    "Additional 20-100% after 80 (Rule 44(6))",
+    "DA/DR payable (Rule 52); commutable 40%",
+    "Stops at death — family pension takes over"
+   ]
+  },
+  "right": {
+   "title": "Rule 50 · Family pension",
+   "rows": [
+    "30% ordinary / 50% enhanced (10 yrs service-death; 7 yrs/67 cap retired-death)",
+    "Min 9,000 — Max 75,000 ordinary; 1,25,000 enhanced",
+    "For the family's life-window — spouse then eligible children etc.",
+    "Additional 20-100% after 80 (Rule 50(3))",
+    "DR payable; not commutable; splits among eligible members",
+    "Begins the day AFTER death — no gap day"
+   ]
+  },
+  "sources": ["Rules 44, 50, 52; O.M. 04.11.2026; O.M. 29.10.2026, G.S.R. 868(E)"],
+  "narration": "Here is the mirror every family must hold up. Your pension — Rule forty four — runs fifty percent, floored at nine thousand, ceilinged at one lakh twenty five thousand, for life. Their pension — Rule fifty — pays thirty percent ordinary with a seventy-five-thousand ceiling, but fifty percent enhanced stepping to your full one-lakh-twenty-five band for the first window after your death. Payable from the day after death, never a gap day; add-ons after eighty in both lanes; both swim in the same dearness relief river. The one asymmetry to memorise: family pension never commutes, and it is the only instrument in the whole notification that divides itself among multiple living hands."
+ },
+ {
+  "key": "h13_quick_ref",
+  "kicker": "Quick Reference",
+  "title": "The Family Pension Ceiling Card",
+  "type": "table",
+  "columns": ["Item", "Rule / source", "Value"],
+  "col_fracs": [0.34, 0.22, 0.44],
+  "rows": [
+   ["FP ordinary", "50(2)(a)(i)", "30% of pay — min 9,000; max 75,000"],
+   ["FP enhanced (death in service)", "50(2)(a)(ii)", "50% — 10 years — max 1,25,000"],
+   ["FP enhanced (death after retirement)", "50(2)(a)(iii)", "50% — 7 yrs or till age 67 would accrue — less of the two"],
+   ["Explanation 1", "50(2) Exp. 1", "Pay = emoluments or average, whichever MORE"],
+   ["Additional FP (80+)", "50(3)", "20/30/40/50/100% — from 1st of month"],
+   ["DR", "52; O.M. 04.11.2026", "63% w.e.f. 01.07.2026 — payable on FP"],
+   ["FP splits", "50(8)(a)", "Multiple widows — equal shares"],
+   ["Enhanced cap", "50(2)(a)(iii) provisos", "Never exceeds pension authorised on retirement"],
+   ["Missing case — provisional FP", "51; Rule 75(1)", "15 days (O.M. 29.10.2026)"],
+   ["Gratuity on death", "45(1)(b)", "2/6/12/20/33 x emoluments slabs"]
+  ],
+  "sources": ["Rules 45, 50, 51, 52, 75; O.M. 04.11.2026; O.M. 29.10.2026, G.S.R. 868(E)"],
+  "narration": "The ceiling card, five rows per side of the argument. Ordinary family pension thirty percent, seventy-five-thousand ceiling; enhanced fifty percent for a service death, ten years, one-lakh-twenty-five ceiling; enhanced after retirement, seven years or sixty-seven, whichever first. Pay means the richer of the two figures — always. Eighty-plus adds the ladder from the month's start. Dearness relief at sixty three percent floats above everything. Multiple widows divide equally. The enhanced pension never fictionalises above what was authorised on retirement. And when the file is a missing person's, the fifteen-day provisional family pension rule applies unchanged."
+ },
+ {
+  "key": "h14_handoff",
+  "kicker": "Handoff",
+  "title": "Chapters VIII-IX Done — Now the Paper Maze",
+  "type": "bullets",
+  "bullets": [
+   "FP begins the day AFTER death — no gap, no application to create the right",
+   "Enhanced window: 10 years (service death) / 7 years or age-67 cap (retired death)",
+   "Multiple widows — equal shares, recomputed on every event (Rule 50(8)(a))",
+   "Missing person — 6-month bar, two bonds, provisional FP in 15 days (Rule 51; Rule 75(1))",
+   "DR 63% from 01.07.2026 — rides on FP, additional FP, and commuted base (Rule 52)",
+   "Next — Chapters X-XIII: Rules 53-87 — the procedure, the file movement, the PPO"
+  ],
+  "sources": ["Chapters VIII-XIII, G.S.R. 868(E)"],
+  "narration": "That closes the family's ledger. Every family pension number is now in your hand — ordinary, enhanced, additional, dearness-relieved, split, or presumptive for the missing. What remains in this film is the filing system behind it all — Chapters ten to thirteen, Rules fifty three to eighty seven, where the pension claim physically travels: the six-months-before application in Form six A, the head of office's forwarding in Format ten, the accounts officer's authority, the provisional pension within ten days of retirement, the final PPO, and the rules for death during service or after retirement. The maze has a map; next comes the map."
+ }
+]

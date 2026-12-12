@@ -1,0 +1,144 @@
+[
+ {
+  "key": "01_rebuild_title",
+  "kicker": "Whiteboard explainer",
+  "title": "CCS (Pension) Rules, 2021: The Honest Map",
+  "bullets": [
+   "For Central Government civil servants covered by the 2021 Rules",
+   "How service earns pension, gratuity and family pension",
+   "Built from the Gazette, DoPPW orders and 2026 clarifications",
+   "This is a guide, not legal advice — verify official documents"
+  ],
+  "sources": ["G.S.R. 868(E), 20 Dec 2021; G.S.R. 770(E), 7 Oct 2022; G.S.R. 410(E), 16 Jul 2024"],
+  "narration": "Welcome. This is a whiteboard explainer of the Central Civil Services Pension Rules, 2021: what they cover, how qualifying service is measured, how pension and gratuity are calculated, who gets family pension, and the deadlines that keep retirement moving. The official text and the later DoPPW orders are the authority. This recording is educational, not a case specific legal opinion. Keep that in mind throughout."
+ },
+ {
+  "key": "02_bigpicture",
+  "kicker": "Big picture",
+  "title": "What These Rules Actually Do",
+  "bullets": [
+   "Define who is covered and what is excluded",
+   "Define qualifying service, emoluments and average emoluments",
+   "Fix pension, service gratuity, retirement/death/residuary gratuity",
+   "Fix family pension priority, missing-case defaults and DR",
+   "Set the paperwork clock from one year before retirement to payment"
+  ],
+  "sources": ["CCS (Pension) Rules, 2021, Rules 1-87"],
+  "narration": "The rules are not just a pension table. They start with coverage, then define what counts as qualifying service, how pay is measured, how long your family benefits run, and the exact forms and timelines officers must follow. If you joined under the newer National Pension System or the Unified Pension Scheme, parts will look different; this explainer is for the defined benefit framework of the CCS Pension Rules."
+ },
+ {
+  "key": "03_chapter_map",
+  "kicker": "Roadmap",
+  "title": "Thirteen Chapters, One Retirement File",
+  "bullets": [
+   "Ch I Rules 1-4: title, application, definitions",
+   "Ch II Rules 5-10: conduct, proceedings and employment",
+   "Ch III Rules 11-30: qualifying service and verification",
+   "Ch IV Rules 31-32: emoluments and average emoluments",
+   "Ch V-VII Rules 33-49: superannuation, pension classes, gratuities",
+   "Ch VIII-IX Rules 50-52: family pension, DR",
+   "Ch X-XIII Rules 53-87: procedure, death cases and miscellaneous"
+  ],
+  "sources": ["Contents of G.S.R. 868(E), 20 Dec 2021"],
+  "narration": "Think of the rules as a factory line. Chapter one says whether you are in the factory. Chapter two asks whether proceedings or post retirement conduct can touch your pension. Chapter three measures qualifying service. Chapter four prices that service. Chapters five to seven create pension and gratuity. Chapter eight and nine are for family pension and dearness relief. The remaining chapters run the machinery: lists, verification, Form six A, forwarding to the Accounts Officer, PPO, death claims and appeals."
+ },
+ {
+  "key": "04_eligibility",
+  "kicker": "Rule 2",
+  "title": "Who Is Covered — and Who Is Not",
+  "bullets": [
+   "Generally: substantive Central Government civil service appointed on or before 31.12.2003",
+   "Exclusions include Railways, All India Services, casual/daily-rated paid from contingencies and contributory funds",
+   "Six Explanation categories extend coverage beyond the simple date line",
+   "Post-2004 NPS employees are generally outside, except option cases",
+   "Where NPS invalid or family pension option applies, Rule 39 and Rule 50 may help"
+  ],
+  "sources": ["Rule 2 and Explanation; PIB/DoEPW coverage orders"],
+  "narration": "The date line is the thirtieth first of December two thousand three. If you were appointed substantively before that, you are usually in. The exclusions matter: Railways, All India Services and persons in contributory schemes are handled elsewhere. The Explanation also brings back people with qualifying pre two thousand four training, transfers between schemes, casual labour regularised after being in service earlier, temporary appointees who retired before substantive confirmation, and NPS employees who exercised the option for invalid and family pension."
+ },
+ {
+  "key": "05_qualifying_service",
+  "kicker": "Rules 11-30",
+  "title": "Qualifying Service: The Count That Decides Everything",
+  "bullets": [
+   "Service after appointment, plus prior service expressly counted by the rules",
+   "Leave with leave salary, authorised deputation to qualifying institutions/UN bodies can count",
+   "Dismissal/removal/resignation normally forfeits service — reinstatement has strict conditions",
+   "Interruption generally forfeits, subject to exceptions and condonation",
+   "Verification at 18 years and when 5 years remain; final except change in rules"
+  ],
+  "sources": ["Rules 11-30; Rule 21; Rule 25; Rule 26; Rule 27; Rule 28; Rule 30"],
+  "narration": "Your file can say thirty years of employment, but the rules count what the rules call qualifying service. Leave with salary can count. Suspension is tricky: it counts only if you are exonerated or receive only a minor penalty and the suspension is held wholly unjustified. Resignation is even trickier. If you are reinstated after dismissal or removal, your past service can count, but the gap and suspension do not count unless the reinstating authority expressly regularises them as duty or leave — the Department repeated this in its twenty sixth October two thousand twenty six order."
+ },
+ {
+  "key": "06_pension_formula",
+  "kicker": "Rules 31-32, 44",
+  "title": "Pension: Fifty Percent, With Guard Rails",
+  "bullets": [
+   "Emoluments: last basic pay under FR 9(21)(a)(i), plus NPA for MOs",
+   "Average emoluments: best of last 10 months of service",
+   "10+ years: 50% of emoluments or average emoluments, whichever is higher",
+   "Minimum Rs 9,000 · maximum Rs 1,25,000 per month",
+   "Below 10 years: service gratuity, half month emoluments per six-monthly period",
+   "Additional pension after 80: 20/30/40/50/100%"
+  ],
+  "sources": ["Rules 31, 32, 44(1)-(10)"],
+  "narration": "The headline formula is fifty percent of pay. Not last pay blindly: the rules choose the better of last drawn emoluments and the average over the ten month period, capped between nine thousand and one lakh twenty five thousand rupees a month. If you die during a penalty that only reduces pay temporarily, the fiction of the pay behind the penalty applies only if the pay would have been regained when the penalty expired. After eighty, an additional pension is added to both pension and the compassionate allowance, if any."
+ },
+ {
+  "key": "07_gratuity",
+  "kicker": "Rules 45-49",
+  "title": "Gratuity: Retirement, Death and Residual",
+  "bullets": [
+   "Retirement gratuity: 5+ years, 1/4 of emoluments per six-monthly period",
+   "Maximum: 161/2 times emoluments; Rs 25 lakh since 01.01.2024",
+   "Death gratuity slab: up to 33 times emoluments, same Rs 25 lakh ceiling",
+   "Residuary gratuity if total received within 5 years of retirement is under 12x emoluments",
+   "Nomination in Form 3; no valid nomination: equal shares under the family clauses"
+  ],
+  "sources": ["Rules 45-49; DoPPW O.M. 30.05.2024"],
+  "narration": "Retirement gratuity is a lump sum once you have five years of qualifying service: one quarter of emoluments for every completed six monthly period, up to sixteen and a half times pay — and as of January two thousand twenty four, capped at twenty five lakh rupees, not the older twenty lakh. Death gratuity has its own slab ladder, and the residuary benefit catches cases where an early retire dies within five years and the family has received much less than twelve times emoluments in total."
+ },
+ {
+  "key": "08_family_pension",
+  "kicker": "Rules 50-52",
+  "title": "Family Pension: Order, Rate and Age-67 Ladder",
+  "bullets": [
+   "Ordinary: 30% of pay, min Rs 9,000, max Rs 75,000",
+   "Enhanced: 50% (min Rs 9,000, max Rs 1,25,000) — death in service = 10 years",
+   "Death after retirement: 7 years or till notional age 67 — fixed, not substituted by a higher superannuation age (O.M. 29.10.2026)",
+   "Multiple wives: shares in equal proportions; shares of deceased/ineligible spouse pass to her child/children (Rule 50(8))",
+   "DR: 63% of pension from 01.07.2026"
+  ],
+  "sources": ["Rule 50(2); Rule 50(8); O.M. 29.10.2026; O.M. 04.11.2026"],
+  "narration": "Family pension is not a casual monthly transfer. The ordinary rate is thirty percent of pay, the enhanced rate is fifty percent. If a serving employee dies, the enhanced rate runs for ten years; if a pensioner dies, it runs for seven years or till the age that would have been sixty seven had he lived, whichever is earlier. That age is fixed — it does not drift upward because your superannuation age was sixty five. If there is more than one wife, they share equally, and if one wife dies or is ineligible, her share passes to her child or children — it does not lapse. Dearness relief sits on top at the current sixty three percent."
+ },
+ {
+  "key": "09_procedure",
+  "kicker": "Rules 53-87",
+  "title": "The Paperwork Clock Starts a Year Early",
+  "bullets": [
+   "One year before superannuation: preparatory work begins",
+   "By 6 months before retirement: file Form 6-A through Bhavishya/e-HRMS",
+   "By 4 months: pension case moves to Accounts Officer",
+   "By 2 months: PPO issued; CPAO issues Special Seal within 21 days",
+   "Death claims: 15-day provisional family pension; final PPO in about one month"
+  ],
+  "sources": ["Rules 53-87; G.S.R. 410(E); O.M. 26.10.2026; O.M. 29.10.2026"],
+  "narration": "The process is not a suggestion. One year before superannuation, the office starts verification. Six months before, you file Form six A. Four months before, the case goes to the Accounts Officer. Two months before, the pension payment order is issued. For a serving employee who dies, the family pension claim reaches the Head of Office and, once eligibility is satisfied, provisional family pension is drawn within fifteen days. If the department drags its feet for administrative reasons, interest can follow."
+ },
+ {
+  "key": "10_faq_closing",
+  "kicker": "FAQ + bottom line",
+  "title": "The Short Answers — and the Receipts to Keep",
+  "bullets": [
+   "NPS joined after 01.01.2004? Generally no CCS pension — check Rule 2 Explanation",
+   "Under ten years? No pension, but service gratuity may be payable",
+   "Commuted part? Up to 40%, restored after 15 years; DR on full pension",
+   "Missing person? Family pension date is tied to police report — six-month bar",
+   "Keep: service book, Form 6-A receipt, NDC, nomination receipts, family proof"
+  ],
+  "sources": ["Rules 2, 44, 45, 46, 51, 52, 84; Commutation Rules 1981"],
+  "narration": "The fast answers: if you joined after the first of January two thousand four, you are usually not under these rules, subject to the Explanation. Under ten years, there is no pension, but a service gratuity can be due. A pensioner may commute up to forty percent for a lump sum; restoration comes after fifteen years, and dearness relief continues on the unreduced basic pension. For a missing servant, the family pension clock anchors to the police report. And when the time comes, the three receipts that save pension lives are your verified service book, Form six A acknowledgement and the No Demand Certificate."
+ }
+]

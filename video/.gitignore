@@ -1,0 +1,5 @@
+# Generated media — frames/ and *.mp4 are build artifacts (rebuilt each session); audio/ is COMMITTED because narration TTS is a one-shot expensive artifact
+frames/
+tmp/
+*.mp4
+check_rebuild*.jpg

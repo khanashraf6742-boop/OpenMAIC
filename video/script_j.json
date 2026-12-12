@@ -1,0 +1,1215 @@
+[
+ {
+  "key": "j01_partx_map",
+  "kicker": "Part X · Worked Examples",
+  "type": "table",
+  "title": "The Examinable Core — Ten Computations Worth Mastering",
+  "columns": [
+   "Block",
+   "What this part drills"
+  ],
+  "col_fracs": [
+   0.18,
+   0.82
+  ],
+  "rows": [
+   [
+    "Gratuity worked",
+    "Retirement gratuity (Q6-block method + DA door) · death gratuity slab · the Rs 25 lakh cap · residuary gratuity · service gratuity under 10 years"
+   ],
+   [
+    "Types of pension",
+    "The nuance matrix for eleven exit doors · same formula, different doors · worked side-by-side for three exits"
+   ],
+   [
+    "Rule 8 in full",
+    "The withholding machine — who, when, what freezes · worked timeline with recovery math · Rule 7 / Rule 8 / Rule 66(2) compared"
+   ],
+   [
+    "Rule 50 nuances",
+    "Would-be-67 mechanics · birthday-month ladder with DR · the share table that re-opens · fine-print traps"
+   ],
+   [
+    "Commutation",
+    "The 40% switch — worked example, restoration at 15 years, DR on the full pension"
+   ],
+   [
+    "Desk sheet",
+    "The numbers to memorise — one page, pinned above the file"
+   ]
+  ],
+  "sources": [
+   "Rules 31, 32, 39-50, 66; G.S.R. 868(E); O.M. 30.05.2024; O.M. 38/10(03)/2025-P&PW(A) — illustration figures are illustrative"
+  ],
+  "narration": "Welcome to Part ten — worked inside the notification, not one step away from it. This is the part you rewind. Every slide computes one thing on paper: gratuities both ways, the twenty five lakh ceiling, the eleven exit doors and what actually changes between them, the whole of Rule eight from who-signs to how much recovers, and Rule fifty's two quiet machines — the would-be-67 switch and the month-of-birthday ladder. One page of numbers to pin above your desk closes the block, and then the myths round and the sign-off. Take your calculator. Every figure here follows the same rules your file follows."
+ },
+ {
+  "key": "j02_grat_worked_ret",
+  "kicker": "Worked · Retirement Gratuity",
+  "type": "table",
+  "title": "Sixty-Three Blocks, One Quarter Each",
+  "columns": [
+   "Step",
+   "Working",
+   "Result"
+  ],
+  "col_fracs": [
+   0.26,
+   0.52,
+   0.22
+  ],
+  "rows": [
+   [
+    "Qualifying service",
+    "31 yrs 4 m → 62 full six-month blocks; 4-month stub ≥ 3 months counts once (Rule 44(7))",
+    "63 blocks"
+   ],
+   [
+    "Basic pay (last drawn)",
+    "Rs 78,300 (retired 30.11.2026)",
+    "Rs 78,300"
+   ],
+   [
+    "DA in force (63%)",
+    "O.M. 04.11.2026 — gratuity counts DA (Rule 45(6), 2nd proviso)",
+    "Rs 49,329"
+   ],
+   [
+    "Emoluments for gratuity",
+    "78,300 + 49,329",
+    "Rs 1,27,629"
+   ],
+   [
+    "Retirement gratuity",
+    "1/4 × 1,27,629 × 63",
+    "Rs 20,10,157 (rounds up)"
+   ],
+   [
+    "Ceiling check",
+    "Well under Rs 25,00,000 (O.M. 30.05.2024, w.e.f. 01.01.2024)",
+    "Not bitten"
+   ],
+   [
+    "Pension, for contrast",
+    "50% × 78,300 — DA never enters the pension",
+    "Rs 39,150 / month"
+   ]
+  ],
+  "sources": [
+   "Rules 44(7),(9), 45(1)(a), 45(6), O.M. 30.05.2024; G.S.R. 868(E) — illustration figures"
+  ],
+  "narration": "Retirement gratuity, computed the way the office computes it. Thirty-one years four months: sixty-two complete six-month blocks, and the four-month stub qualifies because three or more months count as a full block — sixty-three blocks. Basic pay seventy-eight thousand three hundred; DA at sixty-three percent in force on the last day, because Rule forty-five sub-rule six opens the DA door for gratuity only — forty-nine thousand three hundred twenty-nine. One-quarter of one lakh twenty-seven thousand six hundred twenty-nine, times sixty-three — twenty lakh ten thousand one hundred fifty-seven, rounded up to the next rupee. Comfortably under the twenty-five lakh ceiling. The pension beside it: thirty-nine thousand one hundred fifty — the DA never follows you into the pension formula. Two formulas, one file, no mixing."
+ },
+ {
+  "key": "j02b_service_gratuity",
+  "kicker": "Worked · Under Ten Years",
+  "type": "table",
+  "title": "No Pension — The Service Gratuity Backstop",
+  "columns": [
+   "Step",
+   "Working",
+   "Result"
+  ],
+  "col_fracs": [
+   0.26,
+   0.52,
+   0.22
+  ],
+  "rows": [
+   [
+    "Position",
+    "8 yrs 8 m qualifying service; resigns with permission (a resignation, not dismissal)",
+    "Below 10 yrs"
+   ],
+   [
+    "Rule 44 route",
+    "No 10 years' QS — no pension (Rule 44(1)); service gratuity instead (Rule 44(5))",
+    "Gratuity route"
+   ],
+   [
+    "Blocks",
+    "8 yrs 8 m → 17 full blocks; 2-month stub < 3 months dropped",
+    "17 blocks"
+   ],
+   [
+    "Rate",
+    "Half a month's emoluments per six-month block",
+    "8.5 months"
+   ],
+   [
+    "Emoluments",
+    "Pay Rs 45,000 + DA 63% (28,350) — gratuity convention",
+    "Rs 73,350"
+   ],
+   [
+    "Service gratuity",
+    "8.5 × 73,350",
+    "Rs 6,23,475 (rounds up)"
+   ],
+   [
+    "Invalid carve-out",
+    "Invalid pension escapes the 10-year bar — full 50% rate (Rule 39 + Rule 44(1) proviso)",
+    "Different door"
+   ]
+  ],
+  "sources": [
+   "Rule 44(5), (7), (9); Rule 39; Rule 45(6), G.S.R. 868(E) — illustration figures"
+  ],
+  "narration": "When the counter never reaches ten years and the exit is not an invalid one, the pension door is shut — but the gratuity door is not. Eight years eight months: seventeen complete six-month blocks, and the two-month stub dies because three or more months are the minimum threshold — Rule forty-four sub-rule seven. Half a month per block makes eight and a half months of emoluments; emoluments again see the DA side door, seventy-three thousand three hundred fifty — the cheque comes to six lakh twenty-three thousand four hundred seventy-five. And remember the carve-out: the invalid pension route is never closed by the ten-year wall — medical board first, RpWD section twenty if available, full fifty percent for life."
+ },
+ {
+  "key": "j03_grat_death_worked",
+  "kicker": "Worked · Death Gratuity",
+  "type": "table",
+  "title": "Two Files, Same Death — Two Different Cheques",
+  "columns": [
+   "Element",
+   "File A — 9 yrs 7 m",
+   "File B — 23 yrs 2 m"
+  ],
+  "col_fracs": [
+   0.24,
+   0.38,
+   0.38
+  ],
+  "rows": [
+   [
+    "Slab (Rule 45(1)(b))",
+    "5 yrs or more, less than 11 → 12 x emoluments",
+    "20 yrs or more → ½ month per completed six-month block, max 33 x"
+   ],
+   [
+    "Qualifying blocks",
+    "Slab applies — no block math needed",
+    "46 blocks (23y × 2); 2-month stub dropped"
+   ],
+   [
+    "Emoluments incl. DA (63%)",
+    "Pay 64,000 + 40,320 = Rs 1,04,320",
+    "Pay 64,000 + 40,320 = Rs 1,04,320"
+   ],
+   [
+    "Computation",
+    "12 × 1,04,320",
+    "46 × ½ × 1,04,320 = 23 × 1,04,320"
+   ],
+   [
+    "Death gratuity",
+    "Rs 12,51,840",
+    "Rs 23,99,360 (under Rs 25 L — no cap bite)"
+   ],
+   [
+    "Residuary door",
+    "If dies before payment — Rule 45(3) keeps it alive",
+    "Same safeguard"
+   ]
+  ],
+  "sources": [
+   "Rule 45(1)(b), (2), (3), (6); O.M. 30.05.2024, G.S.R. 868(E) — illustration figures"
+  ],
+  "narration": "Same department, same pay bracket, two families, two answers. File A: nine years seven months — inside the five-to-eleven slab, twelve times emoluments — twelve lakh fifty-one thousand eight hundred forty. File B: twenty-three years two months — past the twenty-year break, half a month per completed six-month block — forty-six blocks, twenty-three months of emoluments, twenty-three lakh ninety-nine thousand three hundred sixty — perilously close to the twenty-five lakh ceiling but not touching it. Run the same pay with a higher DA in force on the date of death, and the ceiling bites. The slab table does not stretch, and the ceiling does not negotiate."
+ },
+ {
+  "key": "j04_gratuity_ceiling",
+  "kicker": "Worked · The Rs 25 Lakh Cap",
+  "type": "table",
+  "title": "The Ceiling That Swallows the Top of the Formula",
+  "columns": [
+   "Scenario",
+   "Raw computation",
+   "Payable"
+  ],
+  "col_fracs": [
+   0.32,
+   0.44,
+   0.24
+  ],
+  "rows": [
+   [
+    "Retirement gratuity, 33y, high pay",
+    "1/4 × (1,50,000 + 60% DA = 2,40,000) × 66 blocks = Rs 39,60,000",
+    "Rs 25,00,000 (capped)"
+   ],
+   [
+    "Death gratuity, 20+ y, high pay",
+    "½ × 2,40,000 × 66 blocks = 33 x = Rs 79,20,000",
+    "Rs 25,00,000 (capped)"
+   ],
+   [
+    "Death gratuity, 11-20 slab, moderate pay",
+    "20 × (70,000 + 63% DA = 1,14,100) = Rs 22,82,000",
+    "Rs 22,82,000 (no bite)"
+   ],
+   [
+    "Retirement gratuity, 31y, moderate pay",
+    "1/4 × (78,300 + 63% = 1,27,629) × 63 = Rs 20,10,157",
+    "Rs 20,10,157 (no bite)"
+   ]
+  ],
+  "sources": [
+   "Rule 45; O.M. 30.05.2024 (ceiling Rs 20 L → Rs 25 L w.e.f. 01.01.2024); G.S.R. 868(E) — illustration figures"
+  ],
+  "narration": "The ceiling is where the formula goes to die — gracefully, but finally. Take a top-of-scale salary, thirty-three years of service, sixty percent DA: the retirement gratuity computes to thirty-nine lakh sixty thousand — the cheque is twenty-five lakh. Death gratuity on the same numbers computes to seventy-nine lakh twenty thousand — the cheque is still twenty-five lakh. The eleven-to-twenty slab on a moderate salary stays under the line; so does most of the genuine middle of the pay matrix. Raise the DA on the date that matters — retirement or death — and your raw arithmetic inflates while your payable stays frozen. The ceiling was twenty lakh; the thirtieth of May twenty-twenty-four memorandum moved it to twenty-five lakh with effect from the first of January twenty-twenty-four."
+ },
+ {
+  "key": "j05_residuary_queue",
+  "kicker": "Rules 45(3) · 46-49",
+  "type": "bullets",
+  "title": "If the Cheque-Writer Dies Before the Cheque",
+  "bullets": [
+   "Rule 45(3) — residuary gratuity: death after retirement / before payment → the admitted gratuity survives, payable to the same family entitled under the death-gratuity scheme",
+   "Order of the queue: live nomination (Form 3, Rule 46) → family in Rule 47's order → equal shares — no will, no court, no probate",
+   "Children: minor draws through guardian on Format 7; nominee may de-link his claim on Form 9 (Rule 47)",
+   "Difference between what was paid and what is due → topped up within 3 months of claim (O.M. 29.10.2026, death cases)",
+   "No family + no nomination → Rule 49 lapse: the cheque returns to Government — unless a Succession Certificate surfaces in time",
+   "Murder/abetment charge against a claimant → claim suspended; conviction → permanently debarred (Rule 48)"
+  ],
+  "sources": [
+   "Rule 45(3); Rules 46-49, G.S.R. 868(E); O.M. 29.10.2026"
+  ],
+  "narration": "The file does not die with the file-keeper. Rule forty-five sub-rule three — the residuary hatch — keeps an admitted gratuity alive when death overtakes the cheque, paying the same family the death-gratuity scheme would have paid. The queue never starts with a court: it starts with your Form three nomination — alive, valid, family-first. Then Rule forty-seven's family order, equal shares when there is more than one hand. Minors take their share through a guardian with Format seven; a conflicted nominee may de-link with Form nine. The top-up of any shortfall reaches the family within three months by the twenty twenty-six office memorandum. And when the queue is empty — no family, no nomination — Rule forty-nine closes the file and returns the money to the Government, unless a succession certificate claws it back in time."
+ },
+ {
+  "key": "j06_gratuity_traps",
+  "kicker": "Gratuity · Fine Print",
+  "type": "table",
+  "title": "Ten Gratuity Traps the Examiner Loves",
+  "columns": [
+   "Trap",
+   "The correction"
+  ],
+  "col_fracs": [
+   0.42,
+   0.58
+  ],
+  "rows": [
+   [
+    "‘Gratuity uses basic pay only’",
+    "DA in force on the last day COUNTS (Rule 45(6), 2nd proviso)"
+   ],
+   [
+    "‘Any partial 6-month block counts’",
+    "Stub ≥ 3 months counts once; < 3 months ignored (Rule 44(7))"
+   ],
+   [
+    "‘Fraction of a rupee rounds away’",
+    "Rounds UP to the next rupee (Rule 44(9))"
+   ],
+   [
+    "‘Ceiling only for retirement gratuity’",
+    "Rs 25,00,000 wraps BOTH gratuities (O.M. 30.05.2024)"
+   ],
+   [
+    "‘Nomination gets you the money — always’",
+    "Only gratuity; family pension needs Form 10 afresh"
+   ],
+   [
+    "‘Heir = nominee’",
+    "Nomination ≠ succession — Rule 47 pays nominee/equal shares regardless of will"
+   ],
+   [
+    "‘Gratuity waits out Rule 8 proceedings’",
+    "Frozen IN FULL until verdict; pension flows provisionally"
+   ],
+   [
+    "‘6-month blocks from 1 April’",
+    "Blocks run off qualifying SERVICE, not the financial year"
+   ],
+   [
+    "‘Residuary gratuity = State charity’",
+    "Rule 45(3) keeps it payable to the family entitled under Rule 45(1)"
+   ],
+   [
+    "‘Death gratuity needs a nomination’",
+    "No — slabs pay the eligible family; nomination is for the machinery"
+   ]
+  ],
+  "sources": [
+   "Rules 44(7),(9), 45(1)-(6), 46-49; O.M. 30.05.2024, G.S.R. 868(E)"
+  ],
+  "narration": "Ten traps, ten corrections, all examinable. DA rides into the gratuity formula and never into the pension. A stub of three or more months counts as a block; two months do not. Fractions round up, always. The twenty-five lakh ceiling is not a retirement-gratuity privilege — it wraps both. Nomination moves gratuity money, never family pension — that needs Form ten. The nominee is not your heir — Rule forty-seven pays the named hand regardless of your will. During Rule eight proceedings the gratuity freezes entirely while the pension flows provisionally. Blocks run from your appointment, not from April first. And the residuary hatch keeps the cheque alive even when death outruns the payment."
+ },
+ {
+  "key": "j07_types_matrix",
+  "kicker": "Rules 33-43 · The Nuance Matrix",
+  "type": "table",
+  "title": "Eleven Doors Out of Service — What Each One Actually Demands",
+  "columns": [
+   "Rule",
+   "Door",
+   "The fine print that decides your file"
+  ],
+  "col_fracs": [
+   0.07,
+   0.25,
+   0.68
+  ],
+  "rows": [
+   [
+    "33",
+    "Superannuation",
+    "Age on the statutory date — no application needed; pension day after retirement"
+   ],
+   [
+    "34",
+    "Retiring / VRS (scheme)",
+    "Surplus staff, VR Scheme — the scheme's own terms bind you"
+   ],
+   [
+    "35",
+    "State absorption",
+    "Permanent absorption in State Govt — option (a) now vs (b) combined; final"
+   ],
+   [
+    "36",
+    "PSU / company absorption",
+    "Absorption with consent — same (a)/(b) split; lump-sum alternative"
+   ],
+   [
+    "37",
+    "Department → PSU conversion",
+    "31 sub-rules — the BSNL/MTNL raft; option window and trust pension fund"
+   ],
+   [
+    "38",
+    "Autonomous body conversion",
+    "Parallel raft; Prasar Bharati expressly excluded"
+   ],
+   [
+    "39",
+    "Invalid pension",
+    "RpWD Act s.20 first; medical board; 10-year bar waived (sub-rule (9))"
+   ],
+   [
+    "40",
+    "Compulsory retirement (penalty)",
+    "UPSC consulted; pension limited to 2/3 till orders, then full; 3 months"
+   ],
+   [
+    "41",
+    "Compassionate allowance",
+    "Dismissed but deserving — UPSC; 2/3 cap; 3-6 months to decide"
+   ],
+   [
+    "42",
+    "30 years' service in public interest",
+    "Government may retire you; full pension, gratuity intact"
+   ],
+   [
+    "43",
+    "20-year voluntary",
+    "3-month notice; silence = acceptance at day 91; 3-month commutation bar from notice"
+   ]
+  ],
+  "sources": [
+   "Rules 33-43, G.S.R. 868(E); see script_f.json for per-rule detail"
+  ],
+  "narration": "Eleven doors, and the file looks different through every one of them. Superannuation needs no application — the calendar itself writes the order. The absorption routes — State, PSU, conversion, autonomous body — turn on the (a)-or-(b) option, and that option, once signed, is final. The invalid door insists on the RpWD section twenty route before any pension talk, and never closes below ten years. Compulsory retirement consults the UPSC and pays two-thirds until the final orders — full pension only at the end. Compassionate allowance is the hardest case on this map — dismissal with a deserving hand, capped at two-thirds. The thirty-year public-interest door pays full pension with honour. The twenty-year voluntary door accepts your silence as its signature on day ninety-one."
+ },
+ {
+  "key": "j08_same_formula",
+  "kicker": "Types of Pension · The Constant Frame",
+  "type": "compare",
+  "title": "Same Formula, Different Doors",
+  "left": {
+   "title": "What NEVER changes",
+   "rows": [
+    "50% of the qualifying base — Rule 44(1)",
+    "Floor Rs 9,000 / ceiling Rs 1,25,000 — Rule 44(3)",
+    "40% maximum commutation (Commutation Rules 1981)",
+    "Qualifying-service counting rules (Chapter III)",
+    "DR at notified rates on the pension (Rule 52)",
+    "Family pension reads the pay packet — Rule 50(2)",
+    "Gratuity DA side door — Rule 45(6)"
+   ]
+  },
+  "right": {
+   "title": "What CHANGES by the door",
+   "rows": [
+    "Which pay base routes you in — Rule 44(2) photograph vs Rule 32 average",
+    "Who must agree first — UPSC for Rules 40 & 41; nobody for Rule 33",
+    "Quantum on day one — 2/3 provisional (Rule 40) vs full at once",
+    "Condition precedent — medical board + RpWD (Rule 39); notice + silence (Rule 43)",
+    "Lapse protection — Rule 36/37 option (a) vs (b) is final",
+    "Compassionate allowance never exceeds 2/3 of pension (Rule 41)",
+    "30-year retirement: public-interest finding required (Rule 42)"
+   ]
+  },
+  "sources": [
+   "Rules 33-44; Commutation of Pension Rules 1981; G.S.R. 868(E)"
+  ],
+  "narration": "Hold the frame still and only the door moves. The fifty percent, the nine thousand floor, the one lakh twenty-five thousand ceiling, the forty-percent commutation cap, the counting rules, the dearness relief river — none of these knows which door you used. What changes is the paperwork choreography: which pay base routes you — photograph or average; who must nod first — the UPSC for the penalty doors; how much flows on day one — two-thirds provisional behind the compulsory-retirement door; which medical certificate opens the invalid door; and which option, (a) or (b), permanently binds the absorption routes. Master the constant frame, and every door is a variation on a theme you already know."
+ },
+ {
+  "key": "j09_types_worked3",
+  "kicker": "Worked · Three Doors One Packet",
+  "type": "table",
+  "title": "Same Officer, Three Exits — Watch the File Diverge",
+  "columns": [
+   "Element",
+   "Superannuation (33)",
+   "Compulsory penalty (40)",
+   "Invalid (39)"
+  ],
+  "col_fracs": [
+   0.22,
+   0.26,
+   0.26,
+   0.26
+  ],
+  "rows": [
+   [
+    "Trigger",
+    "Reaches 60",
+    "Major penalty after UPSC",
+    "Medical board + RpWD s.20"
+   ],
+   [
+    "Pension from day 1",
+    "Rs 39,150 in full",
+    "2/3 → Rs 26,100 provisional; full on final order",
+    "Rs 39,150 in full"
+   ],
+   [
+    "Ceiling/floor",
+    "Within band — no bite",
+    "Same band",
+    "Same band"
+   ],
+   [
+    "Retirement gratuity",
+    "Rs 20,10,157 (worked earlier)",
+    "Same figure — gratuity does not blink",
+    "Same figure"
+   ],
+   [
+    "Family pension",
+    "Rule 50 machinery — identical",
+    "Identical (dismissal variant → compassionate door)",
+    "Identical"
+   ],
+   [
+    "Commutation",
+    "40% available immediately",
+    "Available after final orders",
+    "Available immediately"
+   ]
+  ],
+  "sources": [
+   "Rules 33, 39, 40, 41, 44-45, G.S.R. 868(E) — illustration figures"
+  ],
+  "narration": "One officer, one pay packet — seventy-eight thousand three hundred — and three exits. Through the superannuation door: thirty-nine thousand one hundred fifty from day one, silence required of no one. Through the compulsory-retirement penalty door: the same file, the UPSC's nod, and two-thirds — twenty-six thousand one hundred — until the final order, then the full number. Through the invalid door: the medical board and the RpWD section twenty route, and the full number for life — the ten-year wall never applies. Gratuity computes identically in all three files, and the family pension machine does not care which door was used. Only the penalty door changes the interim quantum — and only until the verdict lands."
+ },
+ {
+  "key": "j10_rule8_anatomy",
+  "kicker": "Rule 8 · Full Anatomy",
+  "type": "table",
+  "title": "Who Can Cut Your Pension — and How Far",
+  "columns": [
+   "Element",
+   "The rule, exactly"
+  ],
+  "col_fracs": [
+   0.28,
+   0.72
+  ],
+  "rows": [
+   [
+    "Who can order",
+    "The PRESIDENT — and only the President; not the department head, not the accounts officer"
+   ],
+   [
+    "Mandatory consult",
+    "UPSC must be consulted IN EVERY CASE before the order"
+   ],
+   [
+    "Reasons",
+    "Reasons in writing must be recorded and communicated (Format 2 sanction; Format 3 memorandum of charges)"
+   ],
+   [
+    "Trigger 1",
+    "Departmental proceedings pending on the date of retirement/VC — instituted before retirement"
+   ],
+   [
+    "Trigger 2",
+    "Judicial proceedings pending or a charge/summons in a court/tribunal"
+   ],
+   [
+    "Trigger 3",
+    "Grave misconduct or serious crime discovered AFTER retirement — with sanction within 4 years"
+   ],
+   [
+    "What freezes",
+    "Gratuity — WHOLLY or partly, no release at all till verdict"
+   ],
+   [
+    "What flows",
+    "Provisional pension from the day after retirement; gratuity stays on ice"
+   ],
+   [
+    "Recovery cap",
+    "Recovery of pecuniary loss from pension ≤ 1/3 of monthly pension; gratuity recovered FIRST"
+   ],
+   [
+    "The 4-year bar",
+    "No order may be passed after expiry of FOUR YEARS from retirement — Rule 8 has a sunset"
+   ],
+   [
+    "Review / appeal",
+    "President may review or revise; appeal lies to the President through DoPPW"
+   ]
+  ],
+  "sources": [
+   "Rule 8; Formats 2 & 3; Rules 66, G.S.R. 868(E)"
+  ],
+  "narration": "Rule eight is the pension system's dark art — and it is written for the President alone. No head of office, no administrative officer, nobody. The UPSC must be consulted in every case — the one mandatory outside voice in the entire chapter. Reasons in writing, always. Three triggers: departmental proceedings pending at retirement, judicial proceedings pending, or grave misconduct discovered afterwards with sanction inside four years. Gratuity freezes entirely — not delayed, frozen. Pension flows provisionally so the retiree eats. Recovery never exceeds one-third of the monthly pension, and gratuity is raided first. Four years after retirement the power expires — and a review or appeal always lies to the President. If any of this is missing from your file — UPSC, reasons, sanction — the order is vulnerable."
+ },
+ {
+  "key": "j11_rule8_worked",
+  "kicker": "Worked · Rule 8 Timeline",
+  "type": "table",
+  "title": "A Charge Sheet, a Retirement, and a Recovery — Date by Date",
+  "columns": [
+   "Date",
+   "Event",
+   "Consequence"
+  ],
+  "col_fracs": [
+   0.17,
+   0.42,
+   0.41
+  ],
+  "rows": [
+   [
+    "02.01.2026",
+    "Charge memo served; inquiry opened",
+    "Proceedings deemed instituted — from this date"
+   ],
+   [
+    "31.03.2026",
+    "Retires on superannuation — inquiry pending",
+    "Provisional pension from 01.04.2026 (10 days, Rule 62); gratuity frozen"
+   ],
+   [
+    "20.11.2026",
+    "Inquiry finds pecuniary loss of Rs 6,40,000 proved",
+    "Report to President with UPSC consultation"
+   ],
+   [
+    "05.01.2027",
+    "Order: pension reduced 25% for 36 months + recovery of the loss",
+    "25% × 48,000 = 12,000 / month × 36 = Rs 4,32,000 clipped"
+   ],
+   [
+    "Same order",
+    "Balance loss from gratuity",
+    "Gratuity frozen → recover Rs 2,08,000 first from it"
+   ],
+   [
+    "Total recovery",
+    "4,32,000 (pension clip) + 2,08,000 (gratuity)",
+    "Rs 6,40,000 — exact fit, no overflow"
+   ],
+   [
+    "2027 onwards",
+    "Appeal lies to the President; review of the order possible on representation",
+    "Bar: no order could have issued after 31.03.2030"
+   ]
+  ],
+  "sources": [
+   "Rule 8; Rule 62(1); illustration dates — Rule 66(2) governs downward revision after authorisation"
+  ],
+  "narration": "Watch the machine work. Second of January — the charge memo lands; proceedings deemed instituted from that instant. Thirty-first of March — he superannuates mid-inquiry; from the first of April the provisional pension flows, and the gratuity is frozen solid. Twentieth of November — the inquiry proves six lakh forty thousand of pecuniary loss; the President, on the UPSC's advice, clips twenty-five percent — twelve thousand a month for thirty-six months — bringing in four lakh thirty-two thousand through the pension side, and two lakh eight thousand more from the frozen gratuity. Six lakh forty thousand — exact. Had the loss outrun both, recovery would continue at no more than one-third of the monthly pension. And note the sunset: had no order issued by the thirty-first of March twenty thirty, Rule eight's power over this pension would have expired forever."
+ },
+ {
+  "key": "j12_rule8_traps",
+  "kicker": "Rule 8 · Traps",
+  "type": "table",
+  "title": "Withhold, Withdraw, Forfeit, Freeze, Bar — Know Which Is Which",
+  "columns": [
+   "Instrument",
+   "What it does",
+   "Limits"
+  ],
+  "col_fracs": [
+   0.18,
+   0.45,
+   0.37
+  ],
+  "rows": [
+   [
+    "Withhold",
+    "Future installments stopped/cut temporarily",
+    "President + UPSC + reasons in writing; 4-year bar"
+   ],
+   [
+    "Withdraw",
+    "Already-authorised pension reduced or stopped",
+    "Same keys — President, UPSC, writing, 4-year bar"
+   ],
+   [
+    "Forfeit",
+    "Entire service wiped on dismissal/removal",
+    "Only via the penalty itself (Rule 24); Rule 25 reinstates on review"
+   ],
+   [
+    "Freeze (8/9)",
+    "Gratuity locked until verdict; pension provisional",
+    "Released on final orders; recovery from gratuity first"
+   ],
+   [
+    "Review/Revision",
+    "Principal may modify own order on representation",
+    "UPSC consulted again; fresh reasons recorded"
+   ],
+   [
+    "The 4-year bar",
+    "No Rule 8 order after 4 years from retirement",
+    "Not a procedural defect — a substantive expiry"
+   ]
+  ],
+  "sources": [
+   "Rules 7, 8, 24-25, 44, 66(2), G.S.R. 868(E)"
+  ],
+  "narration": "Five instruments, and examiners love them precisely because everyone fuses them together. Withhold — future installments temporarily cut. Withdraw — what was already authorised, reduced. Forfeit — the nuclear one, the whole service erased by the dismissal penalty itself. Freeze — the Rule eight and Rule nine machinery on the gratuity while proceedings run. And the four-year bar — a substantive expiry, not a technicality; after four years from retirement the President's hand is stayed. Every one of these carries the same three keys — President, UPSC, written reasons — and every one is reviewable. Losing any one key loses the order."
+ },
+ {
+  "key": "j13_three_locks",
+  "kicker": "Rule 7 vs Rule 8 vs Rule 66(2)",
+  "type": "table",
+  "title": "Three Locks, Three Keys — The Whole Threat Map in One Table",
+  "columns": [
+   "",
+   "Rule 7 — Good Conduct",
+   "Rule 8 — Withholding",
+   "Rule 66(2) — Finality"
+  ],
+  "col_fracs": [
+   0.16,
+   0.28,
+   0.28,
+   0.28
+  ],
+  "rows": [
+   [
+    "What it is",
+    "Standing condition — your pension is lent for life in exchange for good conduct",
+    "The machinery to punish breach — withhold/withdraw after due process",
+    "A shield — no reduction after 2 years from authorisation w/o DoPPW concurrence"
+   ],
+   [
+    "Trigger",
+    "Serious crime; grave misconduct; conduct unbecoming",
+    "Pending proceedings; post-retirement discovery with sanction in 4 years",
+    "Any downward revision attempt after Rule 63 authorisation + 2 years"
+   ],
+   [
+    "Who acts",
+    "President (via MoC/DoPPW)",
+    "President, UPSC mandatory",
+    "DoPPW must CONCUR — the veto rests there"
+   ],
+   [
+    "What it protects",
+    "The moral foundation of the pension",
+    "Government's recovery interest",
+    "Your expectation of a settled old age"
+   ],
+   [
+    "Ends when",
+    "Acquittal/exoneration or finding on representation",
+    "Final orders + review/appeal",
+    "Only DoPPW concurrence, fraud, misrepresentation, court orders"
+   ]
+  ],
+  "sources": [
+   "Rules 7, 8, 66(2); DoPPW O.Ms 18.10.2024 & 30.10.2025; G.S.R. 868(E)"
+  ],
+  "narration": "Pin this table. Rule seven is the moral mortgage on your pension — conduct for life, in exchange for the cheque for life. Rule eight is the eviction machinery — temporary or permanent cuts after President-level process, UPSC advice, and written reasons. Rule sixty-six sub-rule two is the opposite pole — the shield that says after two years from authorisation, nobody trims your pension without the Department of Pension and Pensioners Welfare concurring, full stop. One is the promise, one is the breach, one is the limitation. Fraud, misrepresentation discovered later, and court orders pierce the last one — nothing else does."
+ },
+ {
+  "key": "j14_wb67_worked",
+  "kicker": "Worked · Would-be-67",
+  "type": "table",
+  "title": "The Would-be-67 Switch, Loaded with Real Numbers",
+  "columns": [
+   "Step",
+   "Working",
+   "Result"
+  ],
+  "col_fracs": [
+   0.26,
+   0.5,
+   0.24
+  ],
+  "rows": [
+   [
+    "Pension authorised (retirement 30.06.2024)",
+    "50% × 88,000 pay",
+    "Rs 44,000 / month"
+   ],
+   [
+    "Commutation at 40%",
+    "17,600 surrendered; 44,000 stays AUTHORISED (Explanation 2 — commuted part counts for the cap)",
+    "Authorised = 44,000"
+   ],
+   [
+    "Death 12.10.2026, age 64 (would-be-67 in 2029)",
+    "Retirement-death enhanced window = 7 years OR till would-be-67 — whichever earlier (O.M. 29.10.2026)",
+    "Window = 2026-2029"
+   ],
+   [
+    "Enhanced family pension",
+    "50% × 88,000 = 44,000; cap = pension authorised (incl. commuted) = 44,000 — no squeeze",
+    "Rs 44,000 / month"
+   ],
+   [
+    "Alternative — avg-based pension",
+    "If authorised pension had been Rs 30,000 (Rule 32 route), enhanced caps at 30,000 — not at 44,000",
+    "Rs 30,000 / month"
+   ],
+   [
+    "Ordinary from 2030",
+    "30% × 88,000 = 26,400 (floor/ceiling check passes)",
+    "Rs 26,400 / month"
+   ],
+   [
+    "DR on every stage",
+    "63% on full amount — Rule 52, including commuted part irrelevant here",
+    "× 1.63"
+   ]
+  ],
+  "sources": [
+   "Rule 50(2) + provisos + Explanation 2; O.M. 29.10.2026; Rule 52, G.S.R. 868(E) — illustration figures"
+  ],
+  "narration": "The enhanced window, worked end to end. Pension authorised at retirement — forty-four thousand — sixty percent retained after commuting forty percent, but the authorised figure stays forty-four thousand, and Explanation two says the commuted part counts toward the cap. Death in twenty twenty-six, age sixty-four — would-be-sixty-seven in twenty twenty-nine — the seven-year limit would run to twenty thirty-three, so would-be-sixty-seven wins: the enhanced fifty percent flows from the day after death to the birthday in twenty twenty-nine. Enhanced equals fifty percent of pay — forty-four thousand — capped at the authorised pension — also forty-four thousand — no squeeze in this file. But rerun it with an average-based authorisation of thirty thousand, and enhanced collapses to thirty thousand. Then, ordinary for life: twenty-six thousand four hundred. Dearness relief at sixty-three percent layers over every stage."
+ },
+ {
+  "key": "j15_ladder_worked",
+  "kicker": "Worked · Birthday-Month Ladder",
+  "type": "table",
+  "title": "Age 80, August 1942 — Why Two Widows Start the Same Day",
+  "columns": [
+   "Step",
+   "Working",
+   "Result"
+  ],
+  "col_fracs": [
+   0.26,
+   0.5,
+   0.24
+  ],
+  "rows": [
+   [
+    "Family pension (FP)",
+    "Rs 32,400 per month (30%)",
+    "Base"
+   ],
+   [
+    "Born 20.08.1942 — turns 80 on 20.08.2022",
+    "Rule 50(3)(b): starts 1st of the MONTH of the birthday — not the birthday",
+    "From 01.08.2022"
+   ],
+   [
+    "Age-80 slab",
+    "+20% of basic FP",
+    "+ Rs 6,480 → Rs 38,880"
+   ],
+   [
+    "DR 63% on 38,880",
+    "DR rides the additional too (Rule 52)",
+    "+ Rs 24,494.40"
+   ],
+   [
+    "Gross FP at 80",
+    "38,880 × 1.63",
+    "Rs 63,375 (rounded up)"
+   ],
+   [
+    "Same member, age 85 (01.08.2027)",
+    "+30% of basic FP = 9,720 → 42,120 × 1.63",
+    "Rs 68,656 (rounded up)"
+   ],
+   [
+    "Key rule",
+    "Ladder computed on BASIC FP, never on DR; birthday MONTH is the trigger",
+    "First of month"
+   ]
+  ],
+  "sources": [
+   "Rule 50(3); O.M. 38/10(03)/2025-P&PW(A) (~30.10.2025); Rule 52, O.M. 04.11.2026, G.S.R. 868(E) — illustration figures"
+  ],
+  "narration": "Two widows born on the first and the twentieth of the same month both start their twenty-percent additional family pension on the first of that month — the birthday never matters, the birthday month does. Here: family pension thirty-two thousand four hundred; age eighty arrives in August twenty twenty-two, so from the first of August the additional twenty percent kicks in — six thousand four hundred eighty on the basic family pension, never on the dearness relief. Thirty-eight thousand eight hundred eighty gross before dearness relief; dearness relief at sixty-three percent on all of it — twenty-four thousand four hundred ninety-four and forty paise — lands at sixty-three thousand three hundred seventy-five rupees. At eighty-five the ladder climbs to thirty percent — sixty-eight thousand six hundred fifty-six. Tell every surviving spouse in your office: the first of the month, not the birthday."
+ },
+ {
+  "key": "j16_share_events",
+  "kicker": "Rule 50 · The Re-Division Ledger",
+  "type": "table",
+  "title": "Every Qualifying Event Re-Opens the Share Table",
+  "columns": [
+   "Event",
+   "Who enters / exits",
+   "Re-division"
+  ],
+  "col_fracs": [
+   0.3,
+   0.34,
+   0.36
+  ],
+  "rows": [
+   [
+    "Son reaches 25",
+    "He exits",
+    "Remaining members re-share equally"
+   ],
+   [
+    "Unmarried daughter marries",
+    "She exits",
+    "Share redistributes at once"
+   ],
+   [
+    "Widow remarries",
+    "Her share ends",
+    "To the next eligible class (children etc.)"
+   ],
+   [
+    "Daughter (widowed/divorced) whose marriage fails",
+    "She re-enters",
+    "Fresh claim; shares recomputed"
+   ],
+   [
+    "Disabled child (any age)",
+    "Never exits",
+    "Lifelong share, reserved lane"
+   ],
+   [
+    "Enhanced window closes (would-be-67 / 7-10 yrs)",
+    "Quantum drops, NOT membership",
+    "All stay members; rate falls to 30%"
+   ],
+   [
+    "Pre-deceased son's children",
+    "Stand in his shoes to 25",
+    "Same age limits as a direct son/daughter"
+   ]
+  ],
+  "sources": [
+   "Rule 50(5)-(11), G.S.R. 868(E); O.M. 09.03.2023; O.M. 29.10.2026 — intimation to Head of Office & bank required"
+  ],
+  "narration": "The share table is alive — it breathes with every qualifying event. Son turns twenty-five: out, and the rest re-share. Daughter marries: out, shares redistributed the same month. Widow remarries: her lane closes, and the next eligible class steps in. The widowed or divorced daughter whose marriage fails re-enters — she was only ever parked. The disabled child never leaves — no age bar, ever. The enhanced window closing — would-be-67, or seven or ten years — changes the rate, not the roster: everybody stays, the cheque shrinks to ordinary thirty percent. And the children of a pre-deceased son stand exactly where their father would have stood — same age limits, same lanes. Every event means one intimation to the office and the bank, one fresh computation, one intimation to the payee."
+ },
+ {
+  "key": "j17_rule50_traps",
+  "kicker": "Rule 50 · Fine Print",
+  "type": "table",
+  "title": "Ten Family-Pension Traps That Look Like Knowledge",
+  "columns": [
+   "Trap",
+   "The correction"
+  ],
+  "col_fracs": [
+   0.42,
+   0.58
+  ],
+  "rows": [
+   [
+    "‘Family pension begins the month after death’",
+    "The DAY AFTER death — Rule 50(1)"
+   ],
+   [
+    "‘The widow keeps 100% always’",
+    "Equal shares with co-widows & eligible children per class rules"
+   ],
+   [
+    "‘Enhanced FP is forever’",
+    "10 yrs (service death) / 7 yrs or would-be-67 (retired death) — then 30%"
+   ],
+   [
+    "‘Enhanced = pay-based, always’",
+    "Capped at pension authorised incl. commuted part (Explanation 2)"
+   ],
+   [
+    "‘FP is commutable if small’",
+    "Never — not 1%, not ever, for any amount"
+   ],
+   [
+    "‘Bank stops the pension; family pension follows’",
+    "No — family pension needs Form 10 and a FRESH authority"
+   ],
+   [
+    "‘Married daughter keeps FP’",
+    "No — resumes only if widowed/divorced (and not remarried)"
+   ],
+   [
+    "‘Ordinary FP ceiling is 1,25,000’",
+    "1,25,000 is the ENHANCED ceiling — ordinary caps at 75,000"
+   ],
+   [
+    "‘Additional FP from the birthday itself’",
+    "From the first of the birthday MONTH (Rule 50(3)(b))"
+   ],
+   [
+    "‘No eligible member → money lapses at once’",
+    "Residuary/Form 6-A door saves the gratuity (Rule 80(5) + G.S.R. 410(E) proviso)"
+   ]
+  ],
+  "sources": [
+   "Rule 50(1),(2),(3),(8); Rule 80(5); G.S.R. 410(E); O.M. 29.10.2026; Explanation 2, G.S.R. 868(E)"
+  ],
+  "narration": "Ten traps, again — this time the family lane. Day after death, not the following month. Equal shares, never one hundred percent to one hand. Enhanced lasts seven, or ten, or thirty — never forever. Enhanced is capped by what was authorised at retirement — commuted or not. Family pension cannot be commuted, ever. The bank stops the pension on death — it does not start the family pension; Form ten does. The married daughter is parked, not entitled; widowhood re-opens. One lakh twenty-five thousand is the enhanced ceiling — ordinary is seventy-five thousand. The eighty-plus ladder starts on the first of the birthday month. And the gratuity never dies intestate — the Rule eighty sub-rule five proviso routes it through Form six A."
+ },
+ {
+  "key": "j18_commutation_worked",
+  "kicker": "Worked · Commutation",
+  "type": "table",
+  "title": "The Forty-Percent Switch — Live Numbers",
+  "columns": [
+   "Step",
+   "Working",
+   "Result"
+  ],
+  "col_fracs": [
+   0.26,
+   0.5,
+   0.24
+  ],
+  "rows": [
+   [
+    "Pension (Rule 44)",
+    "Floor/ceiling check — within band",
+    "Rs 40,000 / month"
+   ],
+   [
+    "Maximum commute (40%)",
+    "40% × 40,000",
+    "Rs 16,000 / month surrendered"
+   ],
+   [
+    "Commuted value",
+    "16,000 × 12 × commutation factor at age 60 (≈ 8.194, Table — Commutation of Pension Rules, 1981)",
+    "Rs 15,73,248 (illustrative)"
+   ],
+   [
+    "Monthly during 15 years",
+    "40,000 − 16,000",
+    "Rs 24,000 / month"
+   ],
+   [
+    "After 15 years",
+    "Restoration — full pension resumes",
+    "Rs 40,000 / month"
+   ],
+   [
+    "DR throughout",
+    "63% on the FULL 40,000 — including the commuted 16,000 (Rule 52)",
+    "× 1.63 always"
+   ],
+   [
+    "VRS timing bar",
+    "3-month commutation bar from voluntary-retirement notice (Rule 43)",
+    "Time it right"
+   ]
+  ],
+  "sources": [
+   "Commutation of Pension Rules, 1981 (40% max; 15-year restoration); Rule 52; Rule 43 proviso; G.S.R. 868(E) — factor age-dependent; check current Table"
+  ],
+  "narration": "Forty percent, and not a rupee more — the Commutation of Pension Rules carve the maximum; the Government of India does not negotiate it upwards. Sell forty percent of the forty thousand — sixteen thousand a month — and the cheque arrives as commuted value: sixteen thousand, times twelve, times the commutation factor for your age — eight point one nine four at sixty, from the Table in the Commutation of Pension Rules — roughly fifteen lakh seventy-three thousand, paid once. For fifteen years you draw twenty-four thousand a month; after fifteen years the full forty thousand resumes — and dearness relief paid on the whole forty at all times, including the years the sixteen is away. One caution for the voluntary retiree: the commutation bar runs three months from your notice. The age sixty factor is illustrative — the Table moves with your birthday."
+ },
+ {
+  "key": "j19_numbers_sheet",
+  "kicker": "Desk Sheet · Pin This Up",
+  "type": "table",
+  "title": "Sixteen Numbers Carry the Whole Book",
+  "columns": [
+   "Number",
+   "Where it lives",
+   "One-line use"
+  ],
+  "col_fracs": [
+   0.2,
+   0.28,
+   0.52
+  ],
+  "rows": [
+   [
+    "9,000",
+    "Rules 44(3), 50(2)",
+    "Minimum pension & family pension — the floor never breaks"
+   ],
+   [
+    "75,000",
+    "Rule 50(2)(a)",
+    "Ordinary family pension ceiling"
+   ],
+   [
+    "1,25,000",
+    "Rules 44(3), 50(2)(a)",
+    "Pension ceiling; ENHANCED family pension ceiling"
+   ],
+   [
+    "25,00,000",
+    "O.M. 30.05.2024",
+    "Gratuity ceiling — both kinds, from 01.01.2024"
+   ],
+   [
+    "40%",
+    "Commutation Rules 1981",
+    "Maximum commutable share of pension"
+   ],
+   [
+    "15 years",
+    "Commutation Rules 1981",
+    "Commuted portion restored after 15 years"
+   ],
+   [
+    "63%",
+    "O.M. 04.11.2026",
+    "DR w.e.f. 01.07.2026 — on pension, FP, additional, commuted"
+   ],
+   [
+    "67",
+    "O.M. 29.10.2026",
+    "Would-be-67 cap on the 7-year enhanced window (retired death)"
+   ],
+   [
+    "10 yrs / 7 yrs",
+    "Rule 50(2); O.M. 29.10.2026",
+    "Enhanced FP window — service death / retirement death"
+   ],
+   [
+    "80 / 85 / 90 / 95 / 100",
+    "Rules 44(6), 50(3)",
+    "+20/30/40/50/100% additional pension after birthday MONTH"
+   ],
+   [
+    "90 days",
+    "Rule 43(6)",
+    "VRS silence = acceptance at day 91"
+   ],
+   [
+    "2 years",
+    "Rule 66(2)",
+    "No reduction after 2 years without DoPPW concurrence"
+   ],
+   [
+    "15 days",
+    "Rule 75(1); O.M. 29.10.2026",
+    "Provisional family pension target"
+   ],
+   [
+    "4 years",
+    "Rule 8",
+    "Sunset on withholding/withdrawal orders"
+   ],
+   [
+    "30 days",
+    "O.M. 31.10.2025 / 26.10.2026",
+    "CPGRAMS grievance service standard"
+   ],
+   [
+    "3 months",
+    "Rules 43, 41; O.M. 29.10.2026",
+    "VRS notice; compassionate decision; death-gratuity top-up"
+   ]
+  ],
+  "sources": [
+   "Consolidated — Rules 8, 43, 44, 50, 66, 75; Commutation Rules 1981; O.Ms cited inline — verify against current notifications"
+  ],
+  "narration": "Sixteen numbers, and the whole notification fits on one wall. Nine thousand under everything. Seventy-five thousand for the ordinary family ceiling, one lakh twenty-five for yours and theirs enhanced. Twenty-five lakh for the gratuity. Forty percent in, fifteen years out — the commutation arc. Sixty-three percent dearness relief, from July twenty twenty-six, on every rupee including the sold forty. Sixty-seven would-be — the enhanced window's horizon. Ten years service death, seven years retired death — then thirty percent forever. Eighty, eighty-five, ninety, ninety-five, one hundred — the ladder that starts on the first of the birthday month. Ninety days' silence is your signature. Two years buys finality. Fifteen days buys the first cheque. Four years sunsets Rule eight. Thirty days settles a grievance. Three months — for notice, for the compassionate verdict, for the gratuity top-up. Pin it up. Re-read it every January and July."
+ },
+ {
+  "key": "j20_partx_handoff",
+  "kicker": "Part X Done",
+  "type": "bullets",
+  "title": "The Book Is Yours Now — Two Things Left",
+  "bullets": [
+   "You can now compute: retirement & death gratuity (with the Rs 25 L bite), pension & family pension at every slab, commutation and restoration, DR on any base",
+   "You can now interrogate: Rule 8 (who/what/when/how much), the 11 exit doors and their conditions, would-be-67, birthday-month ladder, share re-division",
+   "Every figure here follows the same notification — the file is the exam",
+   "Remaining: the myths round-up (Round 2) — then the closing sign-off",
+   "If this part changed even one form you file — it paid for itself"
+  ],
+  "sources": [
+   "Rules 6-87, G.S.R. 868(E), as applied in this deck"
+  ],
+  "narration": "Part ten closes the working ledger. You can now compute the retirement and death gratuities with the twenty-five lakh bite, price the pension and the family pension at every slab from nine thousand to one lakh twenty-five thousand, commute forty percent and restore it fifteen years later, and stack dearness relief on any base including the commuted one. You can interrogate Rule eight without fear — who signs, what freezes, how far recovery reaches, and when the four-year sunset kills the power. You know the eleven exit doors and the conditions attached to each. Two things remain: the myths, round two — and the sign-off. The filing cabinet is still yours to open — now with arithmetic in your pocket."
+ },
+ {
+  "key": "i17_myths_two",
+  "kicker": "Myths · Round 2",
+  "title": "Ten More Mix-Ups That Cost People Money",
+  "type": "table",
+  "columns": [
+   "Myth",
+   "Reality"
+  ],
+  "col_fracs": [
+   0.38,
+   0.62
+  ],
+  "rows": [
+   [
+    "‘DR stops on the commuted portion’",
+    "DR pays on FULL pension incl. commuted 40% (Rule 52)"
+   ],
+   [
+    "‘Family pension starts the month after death’",
+    "From the DATE AFTER death — no gap day (Rule 50(1))"
+   ],
+   [
+    "‘Re-married widow loses FP’",
+    "Widow keeps FP; a remarried widowed DAUGHTER's share ceases"
+   ],
+   [
+    "‘GRATUITY max is 16.5 months’",
+    "20 x for 11-20 slab; 33 x top slab; ALL capped Rs 25 L (Rule 45)"
+   ],
+   [
+    "‘Missing case needs a death certificate’",
+    "No — provisional FP on Format 8/9 + 6-month bar; final on certificate later (Rule 51)"
+   ],
+   [
+    "‘I can file Form 6-A any time before retirement’",
+    "6 months BEFORE for superannuation — others immediate (Rule 57-58)"
+   ],
+   [
+    "‘Two pensions allowed if from different employers’",
+    "One service, one pension — Rule 6; transfers count once"
+   ],
+   [
+    "‘Voluntary retirement silence = rejection’",
+    "Silence = ACCEPTANCE at expiry of 3 months (Rule 43(6))"
+   ],
+   [
+    "‘Suspension kills my count’",
+    "Only if unexonerated + order declares otherwise (Rule 23)"
+   ],
+   [
+    "‘No nomination — gratuity goes to court’",
+    "Rule 47(1)(b): equal shares to eligible family — no court needed"
+   ]
+  ],
+  "sources": [
+   "Rules 6, 23, 43(6), 45, 47(1)(b), 50(1), 52; Rule 30; G.S.R. 868(E)"
+  ],
+  "narration": "Ten more myths, ten corrections. Dearness relief does not stop on the commuted part. Family pension starts the day after death. Widows keep their pension after remarriage — it is the widowed daughter whose share ends. The gratuity slabs run to thirty-three times, always capped at twenty-five lakh. The missing file needs no certificate to start — just the bar and two bonds. Form six A has a six-month fuse and a zero-fuse — know which is yours. One service, one pension. Silence from the appointing authority is acceptance at day ninety-one. Suspension kills your count only when the order says so. And no nomination does not mean court — it means equal shares to the family the Explanation defines."
+ },
+ {
+  "key": "i18_closing",
+  "kicker": "Closing",
+  "title": "What This Film Is — and What It Is Not",
+  "type": "bullets",
+  "bullets": [
+   "Every rule number cited was read from G.S.R. 868(E) or the cited O.M. — verify against the gazette before acting",
+   "Where the film simplifies (rounded figures, merged steps), the notification text governs",
+   "Not legal advice — individual cases need qualified advice; disputes belong to your HOO/DoPPW/CAT",
+   "G.S.R. 410(E) effective-date ambiguity persists — check for a corrigendum before filing decisions",
+   "8th Central Pay Commission — report ~May 2027; ceilings and rates will change",
+   "Keep in touch — review this film after each January/July DR release"
+  ],
+  "sources": [
+   "G.S.R. 868(E); G.S.R. 410(E); O.M. 04.11.2026; 8th CPC ToR 28.10.2025"
+  ],
+  "narration": "Before you act on anything you have heard: this is an explanation, not a brief — every number traced to the gazette or the orders cited against it, and every simplification flagged where it occurred; the notification text governs, not my paraphrase. Not legal advice — your case, your facts, your counsel. Two live uncertainties to carry: the effective-date ambiguity around G S R four one zero E, and the eighth Central Pay Commission, due around May two thousand twenty seven, which will re-price this entire film. Re-watch after January and July of every year, when dearness relief moves. The rules belong to you now — the filing cabinet is still yours to open."
+ }
+]

@@ -1,0 +1,300 @@
+[
+ {
+  "key": "g01_chapter67_map",
+  "kicker": "Chapters VI-VII · The Formula",
+  "title": "Rules 44-49 — Where Service Becomes Money",
+  "type": "table",
+  "columns": ["Rule", "What it computes / does"],
+  "col_fracs": [0.12, 0.88],
+  "rows": [
+   ["44", "Amount of pension — 50% of emoluments/average; min Rs 9,000; max Rs 1,25,000; <10 yrs → service gratuity; additional pension ladder after 80"],
+   ["45", "Retirement gratuity & death gratuity — rates table; residuary gratuity (45(3)); DA counts as emoluments (45(6))"],
+   ["46", "Nominations for gratuity — Form 3; family-first; alternate nominee; invalidation; countersign"],
+   ["47", "Persons to whom gratuity is payable — nominee or equal shares; de-link claims (Form 9); minor via guardian (Format 7)"],
+   ["48", "Debarring a person from gratuity — murder/abet charge: suspended claim; conviction — debarred; suicide-abetment included"],
+   ["49", "Lapse of gratuity — no family + no nomination → to Government; Succession Certificate saves it"]
+  ],
+  "sources": ["Rules 44-49, G.S.R. 868(E)"],
+  "narration": "Chapters six and seven are the closing algebra. Rule forty four settles the pension — half your pay, within the nine thousand floor and the one lakh twenty five thousand ceiling, or a service gratuity under ten years. Rule forty five settles the gratuity — both kinds — with the rates table and the residuary backstop. Rule forty six is your nomination. Rule forty seven decides who actually receives the cheque. Rules forty eight and forty nine are the dark corridor — debarment and lapse. Every figure in this chapter was extracted from the notification itself; keep a calculator handy for the worked examples that follow."
+ },
+ {
+  "key": "g02_rule44_core",
+  "kicker": "Rule 44 · Amount of Pension",
+  "title": "The Fifty Percent Rule — With Floors and Ceilings",
+  "type": "bullets",
+  "bullets": [
+   "Rule 44(1): 10+ years' qualifying service → monthly pension = 50% of emoluments or 50% of average emoluments (Rule 32) — as applicable",
+   "Rule 44(3): minimum Rs 9,000 per month — maximum Rs 1,25,000 per month",
+   "Invalid pension — available even below 10 years' QS at the 50% rate (Rule 44(1) proviso / Rule 39)",
+   "Below 10 years' QS (not invalid) → NO pension — service gratuity instead (next slide)",
+   "Rule 44(7): fraction ≥ 3 months in the final year is treated as a completed six-month period",
+   "Rule 44(8): 9 years 9 months to under 10 years → treated as 10 years — pension granted at 50%",
+   "Rule 44(9): round off rupee — any fraction → next higher rupee",
+   "Rule 44(10): mid-month discontinuation — fraction of month also rounded up"
+  ],
+  "sources": ["Rule 44(1),(3),(7)-(10), G.S.R. 868(E)"],
+  "narration": "Rule forty four is the heart of the whole notification. Ten or more years of qualifying service buys the fifty percent pension — half of your emoluments or half of your average emoluments, whichever the rules route you into. The arithmetic lives between a floor of nine thousand a month and a ceiling of one lakh twenty five thousand. Invalid pension rides the same fifty percent rate even under ten years. Below ten years and not an invalid case — no pension at all, only service gratuity. Two kindly rounding rules close the book: any three months or more in the final year count as a completed six-month block, and nine years nine months stands as ten. And always — the final payable amount rounds UP to the next whole rupee, even mid-month when payments stop."
+ },
+ {
+  "key": "g03_rule44_which_base",
+  "kicker": "Rule 44(2) · Which Base",
+  "title": "Rule 44(2) — When Average Replaces Emoluments",
+  "type": "table",
+  "columns": ["Pay situation in last 10 months", "Pension base"],
+  "col_fracs": [0.62, 0.38],
+  "rows": [
+   ["Pay reduced during last 10 months (any reason)", "Average emoluments (Rule 32)"],
+   ["EOL (non-qualifying) taken with pay disregarded", "Average computed on qualifying months only"],
+   ["Suspension — disregarded period", "Average over non-suspended months; earlier months pulled in"],
+   ["Pay fixed/revised with retrospective effect in last 10 months", "Emoluments count INCLUDING notional increase (Rule 31(10)-(11))"],
+   ["Officiating higher pay — adequate certificate absent", "Substantive pay only"],
+   ["Otherwise", "Emoluments on the day of retirement"]
+  ],
+  "sources": ["Rule 44(2); Rules 31, 32, G.S.R. 868(E)"],
+  "narration": "Rule forty four sub-rule two answers the only real question in pension math — photograph or average. Your pay reduced in the last ten months for any reason — a penalty, a downgrade, a temporary cut — the average emoluments of Rule thirty two win automatically; the office does not need your affidavit, the rule compels it. Non-qualifying extraordinary leave and suspicious suspension stretches are struck out of the ten months and replaced from earlier service before the average is struck. Retrospective notional fixes — courts and orders — are imported into both numbers. Otherwise — the photograph on retirement day governs. The family pension Explanation later picks the higher of the two on its own; here you just need to know which number your file used and why."
+ },
+ {
+  "key": "g04_rule44_additional",
+  "kicker": "Rule 44(6) · Additional Pension",
+  "title": "After 80 — The Additional Pension Ladder",
+  "type": "table",
+  "columns": ["Age of pensioner", "Additional pension"],
+  "col_fracs": [0.55, 0.45],
+  "rows": [
+   ["80 years to < 85 years", "20% of basic pension"],
+   ["85 years to < 90 years", "30% of basic pension"],
+   ["90 years to < 95 years", "40% of basic pension"],
+   ["95 years to < 100 years", "50% of basic pension"],
+   ["100 years or more", "100% of basic pension"]
+  ],
+  "sources": ["Rule 44(6)(a)-(b), G.S.R. 868(E); payable from 1st of the month due (O.M. 38/10(03)/2025-P&PW(A))"],
+  "narration": "From the first of August two thousand twenty two, every pensioner crossing eighty began collecting this ladder: twenty percent extra at eighty, thirty at eighty-five, forty at ninety, fifty at ninety-five, and double at a hundred. It is computed on BASIC pension — not on dearness relief — and it is payable from the first day of the calendar month in which the birthday lands; born the twentieth of August nineteen forty two, the twenty percent starts on the first of August two thousand twenty two, not the twentieth. DoPPW's twenty twenty-five orders reiterate that release from the first of the month, including for family pensioners in Rule fifty sub-rule three. The table is in the rule itself — no discretion, no application, no appeal."
+ },
+ {
+  "key": "g05_rule44_service_gratuity",
+  "kicker": "Rule 44(2) · Service Gratuity",
+  "title": "Under Ten Years — Half a Month per Six-Month Block",
+  "type": "bullets",
+  "bullets": [
+   "Less than 10 years' qualifying service (and not invalid/compulsory/compassionate cases) → service gratuity, not pension",
+   "Service gratuity = half of one month's emoluments for EACH completed six-monthly period of qualifying service",
+   "Fraction ≥ 3 months in the terminal year = one more completed six-month block (Rule 44(7))",
+   "9y9m-and-above → deemed 10 years → 50% pension instead (Rule 44(8)) — the quiet cliff edge",
+   "Service gratuity has no ceiling other than the formula itself",
+   "Rounding: next higher rupee (Rule 44(9))"
+  ],
+  "sources": ["Rule 44(2),(7)-(10), G.S.R. 868(E)"],
+  "narration": "Under ten years of qualifying service there is no pension — Rule forty four pays you half a month's emoluments for every completed six-month block instead, and nothing else. A career of five years two months yields ten full blocks — five months' emoluments in the bank — and the terminal three-month stub, if it exists, becomes block eleven by the three-month rounding rule. The cliff edge lives one step higher: nine years nine months buys you the full ten-year treatment and the fifty percent pension, so anyone exiting at nine-and-a-half should look very hard at stretching to nine years nine before filing papers. There is no other ceiling in this clause — the formula is the ceiling. And every total rounds up to the next rupee."
+ },
+ {
+  "key": "g06_rule44_vs_45",
+  "kicker": "Rules 44 vs 45",
+  "title": "Pension Or Gratuity? — Side-by-Side",
+  "type": "compare",
+  "left": {
+   "title": "Rule 44 · Pension",
+   "rows": [
+    "Monthly, for life (from day after retirement)",
+    "50% of emoluments/average — floor 9,000; ceiling 1,25,000",
+    "Qualifying service 10+ years (else service gratuity)",
+    "Additional pension after 80 (20/30/40/50/100%)",
+    "DA/DR payable on pension (Rule 52)",
+    "Commutable up to 40% (Commutation Rules, 1981)"
+   ]
+  },
+  "right": {
+   "title": "Rule 45 · Gratuity",
+   "rows": [
+    "One-time lump sum on retirement/death",
+    "1/4 of emoluments × six-month blocks (RG); death slab rates",
+    "No minimum QS for death gratuity; RG needs qualifying service",
+    "Ceiling Rs 25,00,000 (from 01.01.2024)",
+    "DA in force on last day counts as emoluments (45(6))",
+    "Residuary gratuity if death within 5 yrs of small total (45(3))"
+   ]
+  },
+  "sources": ["Rules 44, 45; Commutation of Pension Rules, 1981; O.M. 30.05.2024, G.S.R. 868(E)"],
+  "narration": "Keep these two panels in one frame. Rule forty four is the monthly stream for life — fifty percent, floored and ceiled, improvable after eighty, dilutable for commutation by forty percent of it, restorable after fifteen years. Rule forty five is the one-time retirement or death cheque — a quarter of your emoluments per completed six-month block for retirement, the slab table for death, everything subject to the twenty-five lakh ceiling. The gratuity sees dearness allowance; the pension never does. Both count the same six-month blocks — the same counting house you walked through in Chapter three feeds both. If someone tells you the gratuity is automatic and the pension needs an application, tell them both need the same file."
+ },
+ {
+  "key": "g07_rule45_rates",
+  "kicker": "Rule 45 · Gratuity Rates",
+  "title": "Death Gratuity — The Slab Table (Rule 45(1)(b))",
+  "type": "table",
+  "columns": ["Length of qualifying service", "Rate"],
+  "col_fracs": [0.55, 0.45],
+  "rows": [
+   ["Less than 1 year", "2 x emoluments"],
+   ["1 year or more, < 5 years", "6 x emoluments"],
+   ["5 years or more, < 11 years", "12 x emoluments"],
+   ["11 years or more, < 20 years", "20 x emoluments"],
+   ["20 years or more", "Half of emoluments per completed six-month block (max 33 x emoluments)"]
+  ],
+  "sources": ["Rule 45(1)(b), G.S.R. 868(E); ceiling Rs 25,00,000 — O.M. 30.05.2024, w.e.f. 01.01.2024"],
+  "narration": "The death gratuity slab table, exactly as printed in sub-rule one clause b. Under a year — two times emoluments. One to five — six times. Five to eleven — twelve. Eleven to twenty — twenty. Twenty and beyond — half a month's emoluments for every completed six-month block, capped at thirty-three times. Death by suicide is expressly included by sub-rule two — the slabs do not blink. Two general limits wrap the whole table, and the retirement gratuity with it: no payment may exceed twenty five lakh rupees from the first of January two thousand twenty four, and any fraction of a rupee is rounded up. The retirement gratuity itself is gentler arithmetic — one quarter of emoluments per six-month block, ceiling sixteen-and-a-half times."
+ },
+ {
+  "key": "g08_rule45_family",
+  "kicker": "Rule 45 Explanation · Family",
+  "title": "Who Counts as ‘Family’ for Gratuity",
+  "type": "bullets",
+  "bullets": [
+   "(i) wife or wives (including judicially separated) — male Government servant",
+   "(ii) husband (including judicially separated) — female Government servant",
+   "(iii) sons — including stepsons and adopted sons",
+   "(iv) unmarried daughters — including step/adopted daughters",
+   "(v) widowed or divorced daughters — including step/adopted daughters",
+   "(vi) father — including adoptive parents (where personal law allows)",
+   "(vii) mother — including adoptive parents (where personal law allows)",
+   "(viii) brothers incl. stepbrothers — of unsound mind/disabled (no age limit); others below 18",
+   "(ix) unmarried / widowed / divorced sisters — including stepsisters",
+   "(x) married daughters",
+   "(xi) children of a pre-deceased son",
+   "Explanation governs Rules 45-49 — the same ‘family’ everywhere in the chapter"
+  ],
+  "sources": ["Rule 45(6) Explanation (i)-(xi), G.S.R. 868(E)"],
+  "narration": "The eleven-clause family tree in Rule forty five's Explanation — one dictionary serving Rules forty five through forty nine. Clause one: wife or wives, judicially separated counts. Two: husband likewise. Three: sons, natural, step and adopted. Four: unmarried daughters. Five: widowed or divorced daughters — the rule deliberately keeps them in. Six and seven: parents, including adoptive parents where personal law permits. Eight: brothers, ordinary and stepbrothers — for the disabled and the mentally retarded without age limit, otherwise under eighteen. Nine: unmarried, widowed or divorced sisters, step included. Ten: married daughters — in, at last. Eleven: children of a pre-deceased son — in. Memorise the clause numbers; every nomination fight in this chapter is argued in clause numbers."
+ },
+ {
+  "key": "g09_rule46_nomination",
+  "kicker": "Rule 46 · Nominations",
+  "title": "The Nomination — Your Gratuity's Will",
+  "type": "bullets",
+  "bullets": [
+   "Rule 46(1): EVERY government servant, on initial appointment, files Form 3 nomination",
+   "Rule 46(2): with a family — nomination in favour of family member(s); without — any person/body of individuals",
+   "Rule 46(3): multiple nominees — shares must add to 100%",
+   "Rule 46(4): alternate nominee for a specified nominee who predeceases; family-only alternate if >1 family member",
+   "Rule 46(5): acquiring a family later — the old no-family nomination becomes invalid",
+   "Rule 46(6): marriage of an unmarried servant does NOT invalidate a family nomination by itself",
+   "Rule 46(7)-(8): cancel anytime by written notice + fresh nomination",
+   "Rule 46(9)(a)-(d): HOO verifies, countersigns, enters in service book, returns copy to you",
+   "Rule 46(10): effective from the date the Head of Office RECEIVES it"
+  ],
+  "sources": ["Rule 46(1)-(10), G.S.R. 868(E); Form 3"],
+  "narration": "Rule forty six is not optional paperwork; every appointment must carry a Form three nomination with it. The grammar of the form: with family, you nominate family — clause by clause from the eleven; without family, you may name anyone, including a body of individuals. Name several and the shares must add to a hundred. You may substitute alternates — but if you have more than one family member, the alternate must still be family. Acquire a family later and your old nomination to outsiders dies automatically. Marry after nominating, and the family nomination survives unless you kill it. Cancellation any time, but only with a fresh nomination riding on the same envelope. The Head of Office verifies, countersigns, enters it in your service book, hands you back the signed copy. And the legal effect date is receipt by the office, not signature by you — file it early."
+ },
+ {
+  "key": "g10_rule47_flow",
+  "kicker": "Rule 47 · Order of Payment",
+  "title": "Who Gets the Cheque — The Claim Tree",
+  "type": "flowchart",
+  "nodes": [
+   "Gratuity payable — Rule 45 event (retirement / death / residuary)",
+   "Valid nomination in force? — yes → pay the nominee(s) in the shares specified (Rule 46)",
+   "Nominee predeceased / right not passed on → their share splits EQUALLY among surviving family members eligible at death (Rule 47(2))",
+   "No subsisting nomination — first class (clauses (i)-(v)) surviving members take EQUAL shares; else second class (clauses (vi)-(xi)) in equal shares",
+   "Death after retirement, no gratuity received → family takes it as above (Rule 47(3))",
+   "Minor's share → guardian (certificate of guardianship, or indemnity bond Format 7 without it)",
+   "Member didn't file Form 9 yet? — sanction others' shares meanwhile (Rule 47(8))"
+  ],
+  "sources": ["Rule 47(1)-(8); Format 7; Form 9, G.S.R. 868(E)"],
+  "narration": "When the cheque falls due, the office runs this tree. A valid nomination — pay the nominee. The named nominee dies before you with no alternate and no passing of rights — the dead nominee's share splits equally among the family members alive at your death, whether or not the others were nominated. No nomination at all — clauses one to five of the family list first, equal shares; only when nobody in that class survives do clauses six to eleven take, again equally. Die after retirement without receiving the retirement gratuity — the family claims it in the same way. Guardians draw for minors, with the certificate or with Format seven's bond. And the office may not hold everyone's cheques hostage to one slow claimant — de-link and pay the ready ones first."
+ },
+ {
+  "key": "g11_rule48_debar",
+  "kicker": "Rule 48 · Murder Debar",
+  "title": "The Murder Exception — Claim Suspended, Then Lost",
+  "type": "bullets",
+  "bullets": [
+   "Rule 48(1): charged with murdering (or abetting murder of) the Government servant → share SUSPENDED pending trial",
+   "Rule 48(2)(a): convicted — DEBARRED; share goes to other eligible members (or lapses per Rule 49)",
+   "Rule 48(2)(b): acquitted — share payable to the acquitted claimant",
+   "Rule 48(3): same logic applies to UNDISBURSED gratuity under Rule 47(3)",
+   "Explanation: ‘murder/abetment’ includes abetting death by suicide",
+   "Applies while proceedings are alive — stay or acquittal both lift the suspension"
+  ],
+  "sources": ["Rule 48(1)-(3) + Explanation, G.S.R. 868(E)"],
+  "narration": "Rule forty eight is the ugliest clause in the chapter and the most mercifully procedural. If a family member is charged with murdering you, or abetting it — including abetting suicide — their share of the gratuity freezes while the trial runs; the office holds it, pays nobody else either, and waits for the verdict. Conviction — the murderer forfeits; their share is re-distributed to the surviving eligible family, or lapses under Rule forty nine. Acquittal — the money moves to the acquitted. The same fork applies to gratuity left undisbursed at death. The office does not need to morally adjudicate anything; it needs a charge sheet, a judgment, and Rule forty eight."
+ },
+ {
+  "key": "g12_rule49_lapse",
+  "kicker": "Rule 49 · Lapse",
+  "title": "No Family, No Nomination — The Cheque Returns to Delhi",
+  "type": "bullets",
+  "bullets": [
+   "Rule 49: dies in service / after retirement without receiving gratuity + leaves NO family + no subsisting nomination → amount LAPSES to Government",
+   "Proviso: payable to a person holding a Succession Certificate for the gratuity granted by a court",
+   "A nomination that has become invalid (acquiring family / invalidated nominee event) counts as none",
+   "Rule 46(6): marriage alone doesn't invalidate a family nomination — lapse needs BOTH failures",
+   "Practical effect — keep Form 3 current; do not let both predicates stand"
+  ],
+  "sources": ["Rule 49 proviso; Rule 46, G.S.R. 868(E)"],
+  "narration": "Rule forty nine is the last-stop rule. Die before receiving your gratuity, leave no member of the eleven-clause family, and have no subsisting nomination — and the money lapses to the Government. One line of hope survives in the proviso: anyone holding a Succession Certificate from a court naming the gratuity as the subject of succession collects. The doctrine is strict because it has to be; the Government is not permitted to hunt for heirs. Keep your Form three nomination fresh — that document is the difference between your money reaching someone and it returning to the Exchequer."
+ },
+ {
+  "key": "g13_rule44_45_ceilings",
+  "kicker": "Rules 44-45 · Quick Reference",
+  "title": "The Ceiling Card — Pin This Above the File",
+  "type": "table",
+  "columns": ["Item", "Rule", "Value"],
+  "col_fracs": [0.40, 0.18, 0.42],
+  "rows": [
+   ["Minimum pension", "44(3)", "Rs 9,000 / month"],
+   ["Maximum pension", "44(3)", "Rs 1,25,000 / month"],
+   ["Service gratuity", "44(2)", "1/2 month's emoluments per 6-month block"],
+   ["Retirement gratuity (max)", "45(1)(a)", "16.5 x emoluments; capped Rs 25,00,000"],
+   ["Death gratuity (max)", "45(1)(b)", "33 x emoluments (20+ yrs slab); capped Rs 25,00,000"],
+   ["Ceiling effective", "O.M. 30.05.2024", "Rs 25 lakh w.e.f. 01.01.2024"],
+   ["DA counts for gratuity", "45(6) proviso 2", "DA in force on last day counts"],
+   ["Additional pension (80+)", "44(6)", "20/30/40/50/100% of basic pension"],
+   ["Rounding", "44(9)-(10)", "Fractions → next higher rupee; mid-month too"],
+   ["5-yr residuary gratuity", "45(3)", "Deficiency vs 12 x emoluments, paid to family"]
+  ],
+  "sources": ["Rules 44-45; O.M. 30.05.2024, G.S.R. 868(E)"],
+  "narration": "The ceiling card — keep it visible while we compute. Minimum pension nine thousand a month; maximum one lakh twenty five thousand. Service gratuity at half a month per block. Retirement gratuity sixteen and a half times emoluments maximum; death gratuity thirty three times. Both capped at twenty five lakh rupees since the first of January two thousand twenty four, by the thirtieth May two thousand twenty four office memorandum. Dearness allowance on your last day counts for the gratuity but never for the pension. The eighty-plus ladder adds twenty to one hundred percent of basic pension. And every fraction rounds upward — the rules have never once rounded down for you, and Rule forty four sub-rules nine and ten say so twice."
+ },
+ {
+  "key": "g14_worked_combined",
+  "kicker": "Worked Example",
+  "title": "Full File Worked — Pension + Gratuity Together",
+  "type": "table",
+  "columns": ["Step", "Computation", "Result"],
+  "col_fracs": [0.34, 0.44, 0.22],
+  "rows": [
+   ["Qualifying service", "31 years 4 months → 62 full blocks + 4 months (≥3) = 63 blocks", "63 six-month periods"],
+   ["Last basic pay", "Rs 1,20,000 (matrix level, retired 30.11.2026)", "Emoluments Rs 1,20,000"],
+   ["DA in force (63%)", "O.M. 04.11.2026 — w.e.f. 01.07.2026", "Rs 75,600"],
+   ["Pension (Rule 44)", "50% × 1,20,000", "Rs 60,000 / month (below ceiling)"],
+   ["RG emoluments (Rule 45(6))", "1,20,000 + 75,600", "Rs 1,95,600"],
+   ["Retirement gratuity", "1/4 × 1,95,600 × 63 blocks = 30,86,700 → exceeds ceiling", "Rs 25,00,000 (capped)"],
+   ["Service gratuity n/a", "10+ years' QS — pension route applies", "—"],
+   ["Family pension (Rule 50)", "30% × max(1,20,000 / avg) — min 9,000, max 75,000", "Rs 36,000 / month (ordinary)"]
+  ],
+  "sources": ["Rules 44, 45(6), 50; O.M. 04.11.2026; Rule 44(7)-(9), G.S.R. 868(E) — illustration figures are illustrative"],
+  "narration": "One complete file, top to bottom. Thirty-one years four months becomes sixty-two full six-month blocks, and the four-month stub rounds up to block sixty-three. Last basic one lakh twenty thousand, DA at sixty three percent in force — seventy five thousand six hundred on top, visible only to the gratuity. The pension: sixty thousand a month, comfortably under the ceiling. The retirement gratuity: one-quarter times one lakh ninety five thousand six hundred times sixty three blocks — thirty lakh eighty six thousand seven hundred, capped at twenty five lakh by the ceiling clause and the twenty twenty four office memorandum. Family pension: thirty percent of the higher of the two emolument figures, thirty six thousand a month in the ordinary case, fifty percent enhanced for the first seven or ten years after your death if you die after retirement or in service. Illustrative numbers — your file will differ in the decimal places, not in the method."
+ },
+ {
+  "key": "g15_commutation",
+  "kicker": "Commutation Rules",
+  "title": "The Forty-Percent Switch — Commutation",
+  "type": "bullets",
+  "bullets": [
+   "Up to 40% of pension may be commuted into a lump sum — CCS (Commutation of Pension) Rules, 1981",
+   "Commuted portion stops being payable until restored",
+   "Restoration after 15 years from the date of commutation",
+   "DR payable on FULL pension, including commuted portion (Rule 52)",
+   "Value of commuted portion = commutation table × pension × factor — age-based (age next birthday at the month of commutation)",
+   "Voluntary retirement before 3 months of notice can't commute before 3 months (Rule 43 proviso)",
+   "Application — within one year of qualifying date usually gets the best price"
+  ],
+  "sources": ["CCS (Commutation of Pension) Rules, 1981; Rule 52; Rule 43 proviso, G.S.R. 868(E)"],
+  "narration": "The switch nobody should flip blindly. Under the Commutation of Pension Rules nineteen eighty one, up to forty percent of your pension may be surrendered for a lump sum today — computed from the Government's factor table by your age next birthday in the month of commutation. The commuted forty percent stops arriving for fifteen years, then silently returns. Dearness relief, importantly, pays on the full basic pension throughout, including the part you sold. Pensioners who commute lose nothing for the first fifteen years in rupee terms net of DR — but they do lose the restored amount's purchasing power eventually. The caveat at the door: Rule forty three bars commutation in the first three months from a voluntary retirement notice, and acting within a year of the qualifying date usually locks the youngest price."
+ },
+ {
+  "key": "g16_handoff",
+  "kicker": "Handoff",
+  "title": "Chapters VI-VII Done — The Family Steps Forward",
+  "type": "bullets",
+  "bullets": [
+   "Pension: 50% formula, ceiling Rs 1,25,000; family pension: 30/50% with own ceiling (Rule 50)",
+   "Gratuity ceiling Rs 25 lakh (01.01.2024) — one-time, includes death cases",
+   "Form 3 nomination — the only instruction the cheque-book obeys",
+   "Family for gratuity = the 11-clause Explanation (i)-(xi) of Rule 45",
+   "Suspension/murder debarring — claim frozen, conviction decides (Rule 48)",
+   "Next — Chapters VIII-IX: Rules 50-52 — family pension, dearness relief, missing persons"
+  ],
+  "sources": ["Chapters VI-IX, G.S.R. 868(E)"],
+  "narration": "Chapters six and seven end where the family's chapter begins. You now know the formula, the gratuity rates, the nomination machinery and the forfeiture rules. What you do with them makes this real: file Form three today, know your clause numbers, and remember the eleven-family definition before you start writing share percentages. Chapters eight and nine open the family door entirely — Rule fifty, the family pension itself, the thirty percent ordinary and the fifty percent enhanced, the missing-person special procedure in Rule fifty one, and Rule fifty two, dearness relief at sixty three percent and drifting upward every January and July."
+ }
+]
