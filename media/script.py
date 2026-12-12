@@ -30,6 +30,8 @@ kept tight so it stays legible; the detail is carried by the narration.
 
 """Board content for the CCS (Conduct) Rules 1964 explainer."""
 
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
 SCENES = [
     # -- 0
 {'chapter': 0,
@@ -101,14 +103,9 @@ SCENES = [
              'text': '3(1)(i)-(iii) Every servant shall at all times maintain absolute integrity, maintain devotion '
                      'to duty, and do nothing unbecoming of a Government servant.'},
             {'kind': 'k',
-             'text': '3(1)(iv)-(xxi) Eighteen further clauses were inserted by G.S.R. 845(E), 27.11.2014 - the '
-                     'supremacy of the Constitution and democratic values; sovereignty and integrity of India; high '
-                     'ethical standards; POLITICAL NEUTRALITY; merit, fairness and impartiality; accountability and '
-                     'transparency; responsiveness to the public, particularly the weaker sections; courtesy to the '
-                     'public; decisions solely in the public interest and economical use of public resources; '
-                     'declaration of private interests; no financial or other obligation that may influence him; no '
-                     'misuse of position for gain; decisions on merit alone; no discrimination; nothing contrary to '
-                     'law; discipline and obedience to lawful orders; confidentiality; and professionalism.'},
+             'text': '3(1)(iv)-(xxi) Eighteen clauses inserted by G.S.R. 845(E), 27.11.2014 - read them in the table '
+                     'above. A charge sheet now cites political neutrality, declaration of private interests, and '
+                     'misuse of position for gain more often than the original three.'},
             {'kind': 'k',
              'text': '3(2)(i) A servant in a supervisory post shall take all possible steps to ensure the integrity '
                      'and devotion to duty of those under his control. 3(2)(ii) He shall act in his best judgment '
