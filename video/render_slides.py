@@ -86,7 +86,7 @@ CALLOUTS = {
  "d07_rule16_17_probation": ("Rule 17", "apprentice —\nno count"),
  "d08_rule18_contract": ("CPF", "refund the employer\nshare to convert"),
  "d09_rule19_reemployed": ("36", "monthly instalments\nto refund"),
- "d10_rule20_military": ("Rule 20", "military → civil —\nrefund & count"),
+ "d10_rule20_military": ("Rule 20", "military -> civil —\nrefund & count"),
  "d11_rule21_leave": ("EOL", "only the certified\nkind counts"),
  "d12_rule22_training": ("Rule 22(4)", "regularised gaps\ncount"),
  "d13_rule23_suspension": ("Rule 23", "vindication unlocks\nthe count"),
@@ -265,7 +265,7 @@ def hero_slide(slide, idx, total):
     sw = d.textlength(subline, font=sub)
     d.text(((W - sw)/2, yline + 46), subline, font=sub, fill=BLUE)
     # feature chips
-    chips = ["SOURCE-VERIFIED", "ELIGIBILITY → GRATUITY → FAMILY PENSION", "PROCEDURE & TIMELINES"]
+    chips = ["SOURCE-VERIFIED", "ELIGIBILITY -> GRATUITY -> FAMILY PENSION", "PROCEDURE & TIMELINES"]
     cf = F_SMALL(22)
     widths = [d.textlength(c, font=cf) + 54 for c in chips]
     total_w = sum(widths) + 20*(len(chips)-1)

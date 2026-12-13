@@ -78,6 +78,39 @@ for s in slides:
         if t != "bullets":
             warn(f"{k}: unknown type '{t}' — rendered as bullets; check renderer")
 
+# ---------- 1b) glyph coverage in the two slide fonts ----------
+try:
+    from fontTools.ttLib import TTFont
+    def cmaps():
+        out = {}
+        for n in ("Kalam-Bold.ttf", "PatrickHand-Regular.ttf"):
+            out[n] = TTFont(os.path.join(ROOT, "assets", "fonts", n)).getBestCmap()
+        return out
+    def _walk(v, acc):
+        if isinstance(v, str):
+            acc.update(c for c in v if ord(c) > 127)
+        elif isinstance(v, list):
+            for x in v: _walk(x, acc)
+        elif isinstance(v, dict):
+            for x in v.values(): _walk(x, acc)
+    chars = set()
+    for s in slides:
+        _walk(s, chars)
+    for cal in R.CALLOUTS.values():
+        if cal:
+            for v in cal: _walk(v, chars)
+    missing = []
+    for n, cm in cmaps().items():
+        for c in sorted(chars, key=ord):
+            if ord(c) not in cm:
+                missing.append(f"{c!r} missing from {n}")
+    if missing:
+        for m in missing: fail(f"glyph: {m}")
+    else:
+        ok(f"glyph coverage: all {len(chars)} non-ASCII chars present in both fonts")
+except ImportError:
+    warn("fontTools unavailable — glyph coverage check skipped")
+
 # ---------- 2) geometry ----------
 def y_body(s):
     tf = R.F_TITLE(46 if len(s["title"]) < 62 else 38)

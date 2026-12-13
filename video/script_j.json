@@ -61,7 +61,7 @@
   "rows": [
    [
     "Qualifying service",
-    "31 yrs 4 m → 62 full six-month blocks; 4-month stub ≥ 3 months counts once (Rule 44(7))",
+    "31 yrs 4 m -> 62 full six-month blocks; 4-month stub ≥ 3 months counts once (Rule 44(7))",
     "63 blocks"
    ],
    [
@@ -128,7 +128,7 @@
    ],
    [
     "Blocks",
-    "8 yrs 8 m → 17 full blocks; 2-month stub < 3 months dropped",
+    "8 yrs 8 m -> 17 full blocks; 2-month stub < 3 months dropped",
     "17 blocks"
    ],
    [
@@ -175,8 +175,8 @@
   "rows": [
    [
     "Slab (Rule 45(1)(b))",
-    "5 yrs or more, less than 11 → 12 x emoluments",
-    "20 yrs or more → ½ month per completed six-month block, max 33 x"
+    "5 yrs or more, less than 11 -> 12 x emoluments",
+    "20 yrs or more -> ½ month per completed six-month block, max 33 x"
    ],
    [
     "Qualifying blocks",
@@ -247,7 +247,7 @@
    ]
   ],
   "sources": [
-   "Rule 45; O.M. 30.05.2024 (ceiling Rs 20 L → Rs 25 L w.e.f. 01.01.2024); G.S.R. 868(E) — illustration figures"
+   "Rule 45; O.M. 30.05.2024 (ceiling Rs 20 L -> Rs 25 L w.e.f. 01.01.2024); G.S.R. 868(E) — illustration figures"
   ],
   "narration": "The ceiling is where the formula goes to die — gracefully, but finally. Take a top-of-scale salary, thirty-three years of service, sixty percent DA: the retirement gratuity computes to thirty-nine lakh sixty thousand — the cheque is twenty-five lakh. Death gratuity on the same numbers computes to seventy-nine lakh twenty thousand — the cheque is still twenty-five lakh. The eleven-to-twenty slab on a moderate salary stays under the line; so does most of the genuine middle of the pay matrix. Raise the DA on the date that matters — retirement or death — and your raw arithmetic inflates while your payable stays frozen. The ceiling was twenty lakh; the thirtieth of May twenty-twenty-four memorandum moved it to twenty-five lakh with effect from the first of January twenty-twenty-four."
  },
@@ -257,12 +257,12 @@
   "type": "bullets",
   "title": "If the Cheque-Writer Dies Before the Cheque",
   "bullets": [
-   "Rule 45(3) — residuary gratuity: death after retirement / before payment → the admitted gratuity survives, payable to the same family entitled under the death-gratuity scheme",
-   "Order of the queue: live nomination (Form 3, Rule 46) → family in Rule 47's order → equal shares — no will, no court, no probate",
+   "Rule 45(3) — residuary gratuity: death after retirement / before payment -> the admitted gratuity survives, payable to the same family entitled under the death-gratuity scheme",
+   "Order of the queue: live nomination (Form 3, Rule 46) -> family in Rule 47's order -> equal shares — no will, no court, no probate",
    "Children: minor draws through guardian on Format 7; nominee may de-link his claim on Form 9 (Rule 47)",
-   "Difference between what was paid and what is due → topped up within 3 months of claim (O.M. 29.10.2026, death cases)",
-   "No family + no nomination → Rule 49 lapse: the cheque returns to Government — unless a Succession Certificate surfaces in time",
-   "Murder/abetment charge against a claimant → claim suspended; conviction → permanently debarred (Rule 48)"
+   "Difference between what was paid and what is due -> topped up within 3 months of claim (O.M. 29.10.2026, death cases)",
+   "No family + no nomination -> Rule 49 lapse: the cheque returns to Government — unless a Succession Certificate surfaces in time",
+   "Murder/abetment charge against a claimant -> claim suspended; conviction -> permanently debarred (Rule 48)"
   ],
   "sources": [
    "Rule 45(3); Rules 46-49, G.S.R. 868(E); O.M. 29.10.2026"
@@ -367,7 +367,7 @@
    ],
    [
     "37",
-    "Department → PSU conversion",
+    "Department -> PSU conversion",
     "31 sub-rules — the BSNL/MTNL raft; option window and trust pension fund"
    ],
    [
@@ -467,7 +467,7 @@
    [
     "Pension from day 1",
     "Rs 39,150 in full",
-    "2/3 → Rs 26,100 provisional; full on final order",
+    "2/3 -> Rs 26,100 provisional; full on final order",
     "Rs 39,150 in full"
    ],
    [
@@ -485,7 +485,7 @@
    [
     "Family pension",
     "Rule 50 machinery — identical",
-    "Identical (dismissal variant → compassionate door)",
+    "Identical (dismissal variant -> compassionate door)",
     "Identical"
    ],
    [
@@ -603,7 +603,7 @@
    [
     "Same order",
     "Balance loss from gratuity",
-    "Gratuity frozen → recover Rs 2,08,000 first from it"
+    "Gratuity frozen -> recover Rs 2,08,000 first from it"
    ],
    [
     "Total recovery",
@@ -813,7 +813,7 @@
    [
     "Age-80 slab",
     "+20% of basic FP",
-    "+ Rs 6,480 → Rs 38,880"
+    "+ Rs 6,480 -> Rs 38,880"
    ],
    [
     "DR 63% on 38,880",
@@ -827,7 +827,7 @@
    ],
    [
     "Same member, age 85 (01.08.2027)",
-    "+30% of basic FP = 9,720 → 42,120 × 1.63",
+    "+30% of basic FP = 9,720 -> 42,120 × 1.63",
     "Rs 68,656 (rounded up)"
    ],
    [
@@ -949,7 +949,7 @@
     "From the first of the birthday MONTH (Rule 50(3)(b))"
    ],
    [
-    "‘No eligible member → money lapses at once’",
+    "‘No eligible member -> money lapses at once’",
     "Residuary/Form 6-A door saves the gratuity (Rule 80(5) + G.S.R. 410(E) proviso)"
    ]
   ],
