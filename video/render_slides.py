@@ -35,7 +35,7 @@ CALLOUTS = {
  "04_eligibility": ("31.12.2003", "the coverage\ndate line"),
  "05_qualifying_service": ("18 y / 5 y", "verification\nmilestones"),
  "06_pension_formula": ("50 %", "of emoluments or\navg. emoluments"),
- "07_gratuity": ("₹ 25 L", "gratuity ceiling\nfrom 01.01.2024"),
+ "07_gratuity": ("Rs 25 L", "gratuity ceiling\nfrom 01.01.2024"),
  "08_family_pension": ("30 / 50 %", "ordinary / enhanced\nfamily pension"),
  "09_procedure": ("T − 6 mo", "Form 6-A\nfiling deadline"),
  "10_faq_closing": ("40 %", "max commuted\n(restored in 15 yrs)"),
@@ -47,11 +47,11 @@ CALLOUTS = {
  "16_ch5_superannuation": ("R. 33 / 34", "superannuation vs\nvoluntary retirement"),
  "17_invalid_family_election": ("Rule 2(5)", "the NPS carve-out —\nverify the option"),
  "18_pension_types": ("Rule 44", "pension classes:\nordinary to invalid"),
- "19_gratuity_formula": ("₹ 25 L", "cap on gratuity\n(from 01.01.2024)"),
+ "19_gratuity_formula": ("Rs 25 L", "cap on gratuity\n(from 01.01.2024)"),
  "20_death_gratuity": ("33×", "max multiple —\ndeath gratuity"),
  "21_residuary_gratuity": ("12 ×", "emoluments shortfall\nwithin 5 years"),
  "22_family_priority": ("Form 3", "gratuity nomination —\n≠ Form A / Form 6-A"),
- "23_family_basics": ("₹ 9,000–\n₹ 75,000", "ordinary family\npension band"),
+ "23_family_basics": ("Rs 9,000–\nRs 75,000", "ordinary family\npension band"),
  "24_family_priority_order": ("50(8)(a)", "multiple wives —\nequal shares"),
  "25_enhanced_family_pension": ("67", "fixed age — enhanced\nFP stops here"),
  "26_missing_person": ("Rule 51", "missing person —\n6-month bar"),
@@ -349,8 +349,7 @@ def draw_flow(d, slide, x, y, col_w):
     cy = y
     for i, n in enumerate(nodes):
         h = heights[i]
-        bw = min(max_w, 200 + d.textlength(str(n).split("\n")[0], font=nf))
-        bw = max_w
+        bw = max_w  # full-width nodes read best for dense procedure text
         d.rounded_rectangle([x, cy, x + bw, cy + h], radius=18, fill=(243, 250, 251), outline=TEAL, width=3)
         d.ellipse([x + 16, cy + h//2 - 17, x + 50, cy + h//2 + 17], fill=TEAL)
         d.text((x + 26, cy + h//2 - 13), str(i+1), font=F_KICK(24), fill=(255,255,255))

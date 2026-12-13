@@ -40,21 +40,23 @@ def wrap_lines(text, width=42):
     return lines
 
 def make_cues(text, start, span):
-    """Greedy word-pack into <=2-line cues of ~42 cols; time ∝ chars."""
-    words, chunks, cur, limit = text.split(), [], "", 84
+    """Greedy word-pack with a hard 2-line limit at 42 cols; time ∝ chars."""
+    words = text.split()
+    chunks, cur = [], []
     for w in words:
-        if len(cur) + len(w) + (1 if cur else 0) <= limit:
-            cur = (cur + " " + w).strip()
+        trial = " ".join(cur + [w])
+        if cur and len(wrap_lines(trial, 42)) > 2:
+            chunks.append(" ".join(cur)); cur = [w]
         else:
-            chunks.append(cur); cur = w
+            cur.append(w)
     if cur:
-        chunks.append(cur)
-    total = sum(len(c) + 1 for c in chunks)
+        chunks.append(" ".join(cur))
     cues, t = [], start
+    cum = 0
     for i, c in enumerate(chunks):
-        frac = (len(c) + 1) / total
-        end = start + span * (sum(len(x) + 1 for x in chunks[:i + 1]) / total)
-        cues.append((t, min(end, start + span), wrap_lines(c)))
+        cum += len(c) + 1
+        end = start + span * (cum / (sum(len(x) + 1 for x in chunks)))
+        cues.append((t, min(end, start + span), wrap_lines(c, 42)))
         t = end
     return cues
 
@@ -77,8 +79,9 @@ def main():
         dur = probe(clip)
         seg = dur + 1.2
         chapters.append((offset, s['title']))
-        if s['key'].startswith(('c01', 'd01', 'e01', 'f01', 'g01', 'h01', 'i01', 'j01', '02_')):
-            part_markers[s['key']] = offset
+        for pref in ('01_rebuild_title', 'c01', 'd01', 'e01', 'f01', 'g01', 'h01', 'i01', 'j01'):
+            if s['key'].startswith(pref):
+                part_markers[pref] = offset
         speech_start = offset + 0.4
         span = max(dur - 0.4, 1.0)
         for a, b, lines in make_cues(s['narration'], speech_start, span):
@@ -93,14 +96,13 @@ def main():
     with open(os.path.join(ROOT, 'chapters.txt'), 'w') as f:
         for off, title in chapters:
             f.write(f"{ts(off, srt=False)} {title}\n")
-    labels = {'02_': 'Part 0 · Overview', 'c01': 'Part 1 · Rules 1-10', 'd01': 'Part 2 · Rules 11-30',
+    labels = {'01_rebuild_title': 'Part 0 · Overview', 'c01': 'Part 1 · Rules 1-10', 'd01': 'Part 2 · Rules 11-30',
               'e01': 'Part 3 · Rules 31-32', 'f01': 'Part 4 · Rules 33-43', 'g01': 'Part 5 · Rules 44-49',
               'h01': 'Part 6 · Rules 50-52', 'i01': 'Part 7 · Rules 53-87', 'j01': 'Part 8 · Worked Examples & Nuances'}
     with open(os.path.join(ROOT, 'chapters_parts.txt'), 'w') as f:
         for pref, label in labels.items():
-            key = next((k for k in part_markers if k.startswith(pref)), None)
-            if key:
-                f.write(f"{ts(part_markers[key], srt=False)} {label}\n")
+            if pref in part_markers:
+                f.write(f"{ts(part_markers[pref], srt=False)} {label}\n")
     print(f"slides: {len(slides)}  cues: {cue_idx - 1}")
     print(f"total runtime: {ts(offset, srt=False)}  ({offset:.1f}s)")
 

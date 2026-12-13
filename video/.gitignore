@@ -3,3 +3,5 @@ frames/
 tmp/
 *.mp4
 check_rebuild*.jpg
+.build-venv/
+__pycache__/

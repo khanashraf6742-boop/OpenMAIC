@@ -33,8 +33,7 @@ Verified via web reproductions:
 - Commutation of Pension Rules 1981: 40% max; restoration 15 years; DR on full pension.
 - 8th CPC: ToR 28.10.2025; constituted 03.11.2025; report ~May 2027.
 
-Deck roadmap (target ~150 slides, two-hour runtime; existing 34 overview slides retained as open):
-Part 0: overview (existing 34) — 21 min
+Deck roadmap — delivered: 164 slides across script_a…script_j (Parts 0-8 + Part X worked examples); runtime ~2h (verified 01:59:26). History: existing 34 overview slides retained as open; 21-min original overview obsolete.
 Part 1: Rules 1-10 deep-dive (Ch I-II) ~14 slides
 Part 2: Rules 11-30 (qualifying service) ~18 slides incl. flow
 Part 3: Rules 31-32 (emoluments) ~8 slides with table what counts/doesn't
