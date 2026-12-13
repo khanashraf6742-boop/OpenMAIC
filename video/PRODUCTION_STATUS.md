@@ -1,7 +1,7 @@
 # PRODUCTION STATUS
 
 ## Current build (11–12 Dec 2026) — 164-slide "full masterclass" edition
-- **Deliverable**: `video/CCS_Pension_Rules_2021_Explainer.mp4` — **01:59:26** runtime, 1920×1080, 24 fps, h264/AAC (mono 44.1 kHz), ~144 MB; full `-f null` decode pass clean (exit 0, no errors, 12 Dec 2026). The earlier 21-min overview and the 1:42 overview+Parts rebuild are obsolete.
+- **Deliverable**: `video/CCS_Pension_Rules_2021_Explainer.mp4` — **01:59:26** runtime, 1920×1080, 24 fps, h264/AAC (mono 44.1 kHz), ~144 MB; **limited-range yuv420p(tv)** (was yuvj420p), **moov/faststart** enabled; full `-f null` decode pass clean (exit 0, no errors, 12 Dec 2026). The earlier 21-min overview and the 1:42 overview+Parts rebuild are obsolete.
 - **164 slides** across `script_a.json`…`script_j.json`: a/b = 34 overview, c = Rules 1–10, d = Rules 11–30, e = Rules 31–32, f = Rules 33–43, g = Rules 44–49, h = Rules 50–52, i = Rules 53–87 + O.M. timeline + master recap, **j = Part X — worked computations & examinable nuances** (21 new slides: retirement/death/service gratuity worked examples, the ₹25 lakh ceiling bite, residuary gratuity queue, types-of-pension nuance matrix + three-exit worked comparison, Rule 8 full anatomy/worked timeline/trap table/Rule 7-vs-8-vs-66(2) comparison, would-be-67 and birthday-month worked FP math, share-table re-division ledger, commutation worked example, 16-number desk sheet), then the myths round and closing.
 - **Audio**: 164/164 narration clips (voice-00), all committed under `video/audio/` (tracked since `cc94877`). `make_audio_plan.py` regenerates the plan; `make_subtitles.py` generates **CCS_Pension_Rules_2021_Explainer.srt** (1529 cues, 2-line cues, timing matched to the assemble model) and **chapters.txt** (164 markers) / **chapters_parts.txt** (9 parts) — both SRT and chapters are tracked in git.
 - **Renderer v3.1**: sticky-note layouts; `type=table` (auto-shrink/zebra), `type=flowchart`, `type=compare`; footer now renders a full 2-line disclaimer that fits even at 164 slides (rail auto-shrinks); title slide carries a "CURRENT AS OF DEC 2026 · DR MOVES…" ribbon. Frames/`tmp/`/MP4 are git-ignored build artifacts.
@@ -14,11 +14,15 @@
 - 8th CPC report due ~May 2027 — ceilings/rates re-price when it lands. DR moves January/July (63% from 01.07.2026, O.M. 04.11.2026).
 - Announced live uncertainties stay flagged; no 2024–2026 order is asserted without the citation captured in this file/SOURCE_NOTES.
 
+## Audit & stress test (12 Dec 2026) — `audit.py`, run on every build
+Machine-checked facets (exit 1 on any FAIL): slide JSON inventory & per-type schema; glyph coverage of ALL non-ASCII chars used by slides/CALLOUTS against both Kalam-Bold and PatrickHand cmaps (12 chars pass; U+2192 purged — fonts lack it); renderer geometry estimated with the renderer's own fonts (no table/compare/flowchart/bullet overflow ≤ H-118); all 164 clips decode with `-xerror` and ≥ 40 KB; SRT monotonic, ≤ 2×42 cols, exact narration reconstruction; chapters ascending from 00:00:00. Result: **0 FAIL / 0 warn**. Known residual: SRT timing is proportional, not word-level forced alignment; TTS pronunciation is voice-00's business (spot-checked).
+
 ## Verification checklist (this build)
 - [x] 164/164 frames rendered clean (v3.1; spot-checked j07/j10/j19 + title)
 - [x] 164/164 narration clips present; full audio probe (durations sum ≈ 99 min) + per-clip size/ID3 sanity
 - [x] SRT generated from the same timing model as assemble.py (1529 cues)
-- [x] Final MP4 probe: 01:59:26.56; full decode clean
+- [x] Final MP4 probe: 01:59:26.56; limited-range tv tag; faststart; full decode clean
+- [x] `audit.py` run: 0 FAIL / 0 warn (schema, glyphs, geometry, audio decode, SRT, chapters)
 - [x] QA sweep of scripts: no repeated-word defects ("twenty twenty …" is intentional), no narration > 1500 chars, keys unique
 - [x] Footer disclaimer fully visible at 164-slide rail; title "current as of" ribbon added
 
