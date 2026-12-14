@@ -2295,1662 +2295,1754 @@ entertaining officers of a higher class is forbidden under any circumstances.
 Not discouraged - forbidden.
 
 575
-00:36:39,550 --> 00:36:43,914
-Rule 15 is private trade and employment, the longest rule in the book. Sub-rule 1:
+00:36:39,550 --> 00:36:43,120
+Rule 15 is the private trade rule, and sub-rule one has six limbs, not two.
 
 576
-00:36:44,014 --> 00:36:48,324
-no servant shall, except with previous sanction, engage in any trade or business,
+00:36:43,220 --> 00:36:46,252
+Every one of them needs the previous sanction of the Government.
 
 577
-00:36:48,424 --> 00:36:52,461
-or negotiate for or undertake any employment other than his official duties.
+00:36:46,352 --> 00:36:49,481
+Limb (a) - engage directly or indirectly in any trade or business.
 
 578
-00:36:52,561 --> 00:36:56,708
-Trade covers the shop, the consultancy, the partnership, the proprietary firm;
+00:36:49,581 --> 00:36:52,466
+Limb (b) - negotiate for, or undertake, any other employment.
 
 579
-00:36:56,808 --> 00:36:59,593
-the second limb covers any other work, even honorary.
+00:36:52,566 --> 00:36:54,179
+Limb (c) - hold an elective office,
 
 580
-00:36:59,693 --> 00:37:01,389
-The proviso is a permission list:
+00:36:54,279 --> 00:36:57,261
+or canvass for a candidate for an elective office, in any body,
 
 581
-00:37:01,489 --> 00:37:05,690
-without sanction a servant may do honorary social or charitable work, literary,
+00:36:57,361 --> 00:36:58,632
+whether incorporated or not.
 
 582
-00:37:05,790 --> 00:37:10,100
-artistic or scientific work, observe strict personal privacy in his private life,
+00:36:58,732 --> 00:37:02,693
+Limb (d) - canvass in support of the insurance agency or commission agency business
 
 583
-00:37:10,200 --> 00:37:12,386
-and act as guardian of a minor's property,
+00:37:02,793 --> 00:37:04,063
+of any member of his family.
 
 584
-00:37:12,486 --> 00:37:15,054
-executor of a will or trustee of a private trust.
+00:37:04,163 --> 00:37:07,439
+Limb (e) - take part, except in the discharge of his official duties,
 
 585
-00:37:15,154 --> 00:37:18,255
-What it does not permit is a fee, which is governed by sub-rule 4.
+00:37:07,539 --> 00:37:08,418
+in the registration,
 
 586
-00:37:18,355 --> 00:37:19,661
-Sub-rule 2 is the family bar:
+00:37:08,518 --> 00:37:12,479
+promotion or management of any bank or other company registered under the Companies
 
 587
-00:37:19,761 --> 00:37:22,473
-without previous sanction no servant shall permit his son,
+00:37:12,579 --> 00:37:15,415
+Act, or of any co-operative society for commercial purposes.
 
 588
-00:37:22,573 --> 00:37:26,498
-daughter or other dependent to accept employment in a company or firm with which he
+00:37:15,515 --> 00:37:19,379
+And limb (f) - participate in or associate himself with the making of a sponsored
 
 589
-00:37:26,598 --> 00:37:30,087
-has official dealings, or which has official dealings with the Government.
+00:37:19,479 --> 00:37:20,847
+radio or television programme,
 
 590
-00:37:30,187 --> 00:37:31,833
-Two clarifications settled by order.
+00:37:20,947 --> 00:37:24,664
+a programme commissioned by Government media but produced by a private agency,
 
 591
-00:37:31,933 --> 00:37:35,615
-A family business run by the spouse is caught if the servant takes part in its
+00:37:24,764 --> 00:37:26,621
+or a privately produced media programme.
 
 592
-00:37:35,715 --> 00:37:37,312
-management or draws income from it.
+00:37:26,721 --> 00:37:28,774
+The proviso to limb (f) saves one case only:
 
 593
-00:37:37,412 --> 00:37:39,979
-And shares in a public limited company are permissible,
+00:37:28,874 --> 00:37:32,737
+no previous permission is needed where he participates in a programme produced or
 
 594
-00:37:40,079 --> 00:37:42,743
-but not in a company with which he has official dealings,
+00:37:32,837 --> 00:37:35,576
+commissioned by Government media in his official capacity.
 
 595
-00:37:42,843 --> 00:37:45,120
-and not in a capacity that puts him on the board.
+00:37:35,676 --> 00:37:36,946
+So the surprise is limb (f).
 
 596
-00:38:08,650 --> 00:38:09,295
-Rule 15, sub-rule three.
+00:37:37,046 --> 00:37:40,028
+A sponsored programme is caught by Rule 15, not only by Rule 8.
 
 597
-00:38:09,395 --> 00:38:11,872
-Every Government servant shall report to the Government if any member of his family
+00:37:40,128 --> 00:37:42,050
+Sub-rule two is the permission-free list,
 
 598
-00:38:11,972 --> 00:38:12,928
-is engaged in a trade or business,
+00:37:42,150 --> 00:37:44,810
+and it is the one that is mislabelled in most summaries.
 
 599
-00:38:13,028 --> 00:38:15,474
-or if any member of his family owns or manages an insurance agency or a commission
+00:37:44,910 --> 00:37:48,655
+Without previous sanction a servant may undertake honorary work of a social or
 
 600
-00:38:15,574 --> 00:38:15,691
-agency.
+00:37:48,755 --> 00:37:49,542
+charitable nature;
 
 601
-00:38:15,791 --> 00:38:17,057
-This is a reporting duty, not a prohibition.
+00:37:49,642 --> 00:37:52,697
+occasional work of a literary, artistic or scientific character;
 
 602
-00:38:17,157 --> 00:38:19,075
-It does not stop the business and it does not ask for permission.
+00:37:52,797 --> 00:37:55,014
+participate in sports activities as an amateur;
 
 603
-00:38:19,175 --> 00:38:21,062
-It asks for a report, and it is the clause most often forgotten,
+00:37:55,114 --> 00:37:58,317
+take part, without holding an elective office, in the registration,
 
 604
-00:38:21,162 --> 00:38:22,304
-precisely because it asks for so little.
+00:37:58,417 --> 00:38:01,866
+promotion or management of a literary, scientific or charitable society,
 
 605
-00:38:22,404 --> 00:38:23,236
-Sub-rule four is the fee rule.
+00:38:01,966 --> 00:38:05,711
+or of a club or similar organisation - and the same for a co-operative society
 
 606
-00:38:23,336 --> 00:38:25,813
-No servant shall accept any fee for work done for any private or public body or any
+00:38:05,811 --> 00:38:08,324
+substantially for the benefit of Government servants.
 
 607
-00:38:25,913 --> 00:38:27,831
-private person, without the sanction of the prescribed authority,
+00:38:08,424 --> 00:38:12,465
+Two provisos attach: he shall discontinue the activity if the Government so directs;
 
 608
-00:38:27,931 --> 00:38:29,228
-unless a general or special order permits it.
+00:38:12,565 --> 00:38:16,507
+and in a case under clause (d) or clause (e) his official duties shall not suffer,
 
 609
-00:38:29,328 --> 00:38:33,175
-The Explanation sends you to Fundamental Rule 9, clause six-A,
+00:38:16,607 --> 00:38:19,958
+and he shall report to the Government within one month of taking part,
 
 610
-00:38:33,275 --> 00:38:34,640
-for the meaning of fee.
+00:38:20,058 --> 00:38:21,880
+giving the nature of his participation.
 
 611
-00:38:34,740 --> 00:38:39,669
-An honorarium is a fee. A sitting fee is a fee. A consultancy payment is a fee.
+00:38:21,980 --> 00:38:24,246
+Six limbs need sanction; five activities do not.
 
 612
-00:38:39,769 --> 00:38:44,253
-Change the label and the rule does not move. Rule 15-A is accommodation.
+00:38:24,346 --> 00:38:27,302
+The dividing line is an elective office, a commercial purpose,
 
 613
-00:38:44,353 --> 00:38:47,182
-Sub-rule one - no servant shall sublet, lease,
+00:38:27,402 --> 00:38:29,324
+and a fee - and the fee is sub-rule four.
 
 614
-00:38:47,282 --> 00:38:52,402
-or otherwise allow any other person to occupy Government accommodation allotted to
+00:39:08,450 --> 00:39:09,095
+Rule 15, sub-rule three.
 
 615
-00:38:52,502 --> 00:38:52,657
-him.
+00:39:09,195 --> 00:39:11,672
+Every Government servant shall report to the Government if any member of his family
 
 616
-00:38:52,757 --> 00:38:55,713
-Sub-rule two - after the allotment is cancelled,
+00:39:11,772 --> 00:39:12,728
+is engaged in a trade or business,
 
 617
-00:38:55,813 --> 00:39:00,233
-he shall vacate within the time-limit fixed by the allotting authority.
+00:39:12,828 --> 00:39:15,274
+or if any member of his family owns or manages an insurance agency or a commission
 
 618
-00:39:00,333 --> 00:39:05,518
-Two separate defaults: letting someone in, and staying on after the allotment dies.
+00:39:15,374 --> 00:39:15,491
+agency.
 
 619
-00:39:05,618 --> 00:39:10,674
-The table on the board works through eleven activities and tells you whether each
+00:39:15,591 --> 00:39:16,857
+This is a reporting duty, not a prohibition.
 
 620
-00:39:10,774 --> 00:39:11,884
-one needs sanction.
+00:39:16,957 --> 00:39:18,875
+It does not stop the business and it does not ask for permission.
 
 621
-00:39:45,750 --> 00:39:48,494
-Rule 16 is where the film was wrong, so let us read it slowly. Sub-rule one:
+00:39:18,975 --> 00:39:20,862
+It asks for a report, and it is the clause most often forgotten,
 
 622
-00:39:48,594 --> 00:39:51,413
-no Government servant shall speculate in any stock, share or other investment.
+00:39:20,962 --> 00:39:22,104
+precisely because it asks for so little.
 
 623
-00:39:51,513 --> 00:39:51,974
-Then a proviso,
+00:39:22,204 --> 00:39:23,036
+Sub-rule four is the fee rule.
 
 624
-00:39:52,074 --> 00:39:54,743
-which is the only permission in the rule - it does not apply to occasional
+00:39:23,136 --> 00:39:25,613
+No servant shall accept any fee for work done for any private or public body or any
 
 625
-00:39:54,843 --> 00:39:57,550
-investments made through stock brokers or other persons duly authorised and
+00:39:25,713 --> 00:39:27,631
+private person, without the sanction of the prescribed authority,
 
 626
-00:39:57,650 --> 00:40:00,693
-licensed, or who have obtained a certificate of registration under the relevant law.
+00:39:27,731 --> 00:39:29,028
+unless a general or special order permits it.
 
 627
-00:40:00,793 --> 00:40:02,676
-And the Explanation tells you what speculation means:
+00:39:29,128 --> 00:39:32,975
+The Explanation sends you to Fundamental Rule 9, clause six-A,
 
 628
-00:40:02,776 --> 00:40:04,398
-frequent purchase or sale, or both, of shares,
+00:39:33,075 --> 00:39:34,440
+for the meaning of fee.
 
 629
-00:40:04,498 --> 00:40:06,643
-securities or other investments is deemed to be speculation.
+00:39:34,540 --> 00:39:39,469
+An honorarium is a fee. A sitting fee is a fee. A consultancy payment is a fee.
 
 630
-00:40:06,743 --> 00:40:07,466
-The test is frequency.
+00:39:39,569 --> 00:39:44,053
+Change the label and the rule does not move. Rule 15-A is accommodation.
 
 631
-00:40:07,566 --> 00:40:10,273
-A man who loses money often is speculating just as much as a man who gains.
+00:39:44,153 --> 00:39:46,982
+Sub-rule one - no servant shall sublet, lease,
 
 632
-00:40:10,373 --> 00:40:12,181
-Sub-rule two is a prohibition and not a permission,
+00:39:47,082 --> 00:39:52,202
+or otherwise allow any other person to occupy Government accommodation allotted to
 
 633
-00:40:12,281 --> 00:40:13,940
-and this is the sentence the old books corrupt.
+00:39:52,302 --> 00:39:52,457
+him.
 
 634
-00:40:14,040 --> 00:40:14,763
-No servant shall make,
+00:39:52,557 --> 00:39:55,513
+Sub-rule two - after the allotment is cancelled,
 
 635
-00:40:14,863 --> 00:40:17,682
-or permit any member of his family or any person acting on his behalf to make,
+00:39:55,613 --> 00:40:00,033
+he shall vacate within the time-limit fixed by the allotting authority.
 
 636
-00:40:17,782 --> 00:40:20,825
-any investment which is likely to embarrass or influence him in the discharge of his
+00:40:00,133 --> 00:40:05,318
+Two separate defaults: letting someone in, and staying on after the allotment dies.
 
 637
-00:40:20,925 --> 00:40:21,424
-official duties.
+00:40:05,418 --> 00:40:10,474
+The table on the board works through eleven activities and tells you whether each
 
 638
-00:40:21,524 --> 00:40:22,509
-That is a bar, not a licence.
+00:40:10,574 --> 00:40:11,684
+one needs sanction.
 
 639
-00:40:22,609 --> 00:40:27,315
-There is no general permission to invest in this rulebook at all - a bona fide
+00:40:45,550 --> 00:40:48,294
+Rule 16 is where the film was wrong, so let us read it slowly. Sub-rule one:
 
 640
-00:40:27,415 --> 00:40:31,628
-purchase is lawful because it is not speculation and not embarrassing,
+00:40:48,394 --> 00:40:51,213
+no Government servant shall speculate in any stock, share or other investment.
 
 641
-00:40:31,728 --> 00:40:33,107
-and for no other reason.
+00:40:51,313 --> 00:40:51,774
+Then a proviso,
 
 642
-00:40:33,207 --> 00:40:36,126
-The rule then says what embarrassment looks like:
+00:40:51,874 --> 00:40:54,543
+which is the only permission in the rule - it does not apply to occasional
 
 643
-00:40:36,226 --> 00:40:40,993
-any purchase of shares out of the quotas reserved for Directors of companies or
+00:40:54,643 --> 00:40:57,350
+investments made through stock brokers or other persons duly authorised and
 
 644
-00:40:41,093 --> 00:40:46,045
-their friends and associates is deemed to be an investment likely to embarrass the
+00:40:57,450 --> 00:41:00,493
+licensed, or who have obtained a certificate of registration under the relevant law.
 
 645
-00:40:46,145 --> 00:40:46,538
-servant.
+00:41:00,593 --> 00:41:02,476
+And the Explanation tells you what speculation means:
 
 646
-00:40:46,638 --> 00:40:51,714
-And the Government's order of the eighteenth of September 1976 is blunter still - do
+00:41:02,576 --> 00:41:04,198
+frequent purchase or sale, or both, of shares,
 
 647
-00:40:51,814 --> 00:40:54,240
-not buy out of a director's quota at all.
+00:41:04,298 --> 00:41:06,443
+securities or other investments is deemed to be speculation.
 
 648
-00:40:54,340 --> 00:40:56,212
-Sub-rule three is the last word:
+00:41:06,543 --> 00:41:07,266
+The test is frequency.
 
 649
-00:40:56,312 --> 00:41:00,894
-if any question arises whether a transaction is of the nature referred to in
+00:41:07,366 --> 00:41:10,073
+A man who loses money often is speculating just as much as a man who gains.
 
 650
-00:41:00,994 --> 00:41:06,070
-sub-rule one or sub-rule two, the decision of the Government thereon shall be final.
+00:41:10,173 --> 00:41:11,981
+Sub-rule two is a prohibition and not a permission,
 
 651
-00:41:06,170 --> 00:41:07,795
-Keeping the date, the price,
+00:41:12,081 --> 00:41:13,740
+and this is the sentence the old books corrupt.
 
 652
-00:41:07,895 --> 00:41:12,046
-the quantity and the source of funds for every trade is not tidiness.
+00:41:13,840 --> 00:41:14,563
+No servant shall make,
 
 653
-00:41:12,146 --> 00:41:15,004
-It is your only answer when the question is put.
+00:41:14,663 --> 00:41:17,482
+or permit any member of his family or any person acting on his behalf to make,
 
 654
-00:41:54,850 --> 00:41:58,430
-Sub-rule four of Rule 16 is the lending and borrowing rule,
+00:41:17,582 --> 00:41:20,625
+any investment which is likely to embarrass or influence him in the discharge of his
 
 655
-00:41:58,530 --> 00:42:00,987
-and it is longer than most people expect.
+00:41:20,725 --> 00:41:21,224
+official duties.
 
 656
-00:42:01,087 --> 00:42:05,976
-Save in the ordinary course of business with a bank or a public limited company,
+00:41:21,324 --> 00:41:22,309
+That is a bar, not a licence.
 
 657
-00:42:06,076 --> 00:42:10,279
-no servant shall - either himself, or through a member of his family,
+00:41:22,409 --> 00:41:27,115
+There is no general permission to invest in this rulebook at all - a bona fide
 
 658
-00:42:10,379 --> 00:42:14,333
-or through any other person acting on his behalf - do two things.
+00:41:27,215 --> 00:41:31,428
+purchase is lawful because it is not speculation and not embarrassing,
 
 659
-00:42:14,433 --> 00:42:18,699
-First, lend or borrow or deposit money, as a principal or as an agent,
+00:41:31,528 --> 00:41:32,907
+and for no other reason.
 
 660
-00:42:18,799 --> 00:42:20,570
-to or from or with any person,
+00:41:33,007 --> 00:41:35,926
+The rule then says what embarrassment looks like:
 
 661
-00:42:20,670 --> 00:42:25,123
-firm or private limited company within the local limits of his authority,
+00:41:36,026 --> 00:41:40,793
+any purchase of shares out of the quotas reserved for Directors of companies or
 
 662
-00:42:25,223 --> 00:42:28,366
-or with whom he is likely to have official dealings,
+00:41:40,893 --> 00:41:45,845
+their friends and associates is deemed to be an investment likely to embarrass the
 
 663
-00:42:28,466 --> 00:42:32,919
-or otherwise place himself under a pecuniary obligation to such a person,
+00:41:45,945 --> 00:41:46,338
+servant.
 
 664
-00:42:33,019 --> 00:42:33,917
-firm or company.
+00:41:46,438 --> 00:41:51,514
+And the Government's order of the eighteenth of September 1976 is blunter still - do
 
 665
-00:42:34,017 --> 00:42:36,723
-Second, lend money to any person at interest,
+00:41:51,614 --> 00:41:54,040
+not buy out of a director's quota at all.
 
 666
-00:42:36,823 --> 00:42:41,276
-or in any manner whereby a return in money or in kind is charged or paid.
+00:41:54,140 --> 00:41:56,012
+Sub-rule three is the last word:
 
 667
-00:42:41,376 --> 00:42:43,396
-Notice the words that do the work.
+00:41:56,112 --> 00:42:00,694
+if any question arises whether a transaction is of the nature referred to in
 
 668
-00:42:43,496 --> 00:42:47,949
-Deposit - which catches the fixed deposit with a private limited company,
+00:42:00,794 --> 00:42:05,870
+sub-rule one or sub-rule two, the decision of the Government thereon shall be final.
 
 669
-00:42:48,049 --> 00:42:49,446
-treated as a loan to it.
+00:42:05,970 --> 00:42:07,595
+Keeping the date, the price,
 
 670
-00:42:49,546 --> 00:42:51,502
-Pecuniary obligation - which catches the friendly loan with no paper at all.
+00:42:07,695 --> 00:42:11,846
+the quantity and the source of funds for every trade is not tidiness.
 
 671
-00:42:51,602 --> 00:42:52,259
-And private limited company,
+00:42:11,946 --> 00:42:14,804
+It is your only answer when the question is put.
 
 672
-00:42:52,359 --> 00:42:54,450
-which is why the bank and the public limited company are carved out at the start.
+00:42:54,650 --> 00:42:58,230
+Sub-rule four of Rule 16 is the lending and borrowing rule,
 
 673
-00:42:54,550 --> 00:42:54,802
-Two provisos.
+00:42:58,330 --> 00:43:00,787
+and it is longer than most people expect.
 
 674
-00:42:54,902 --> 00:42:55,830
-A servant may give to, or accept from,
+00:43:00,887 --> 00:43:05,776
+Save in the ordinary course of business with a bank or a public limited company,
 
 675
-00:42:55,930 --> 00:42:58,021
-a relative or a personal friend a purely temporary loan of a small amount free of
+00:43:05,876 --> 00:43:10,079
+no servant shall - either himself, or through a member of his family,
 
 676
-00:42:58,121 --> 00:42:58,265
-interest;
+00:43:10,179 --> 00:43:14,133
+or through any other person acting on his behalf - do two things.
 
 677
-00:42:58,365 --> 00:42:59,779
-may operate a credit account with a bona fide tradesman;
+00:43:14,233 --> 00:43:18,499
+First, lend or borrow or deposit money, as a principal or as an agent,
 
 678
-00:42:59,879 --> 00:43:01,267
-and may make an advance of pay to his private employee.
+00:43:18,599 --> 00:43:20,370
+to or from or with any person,
 
 679
-00:43:01,367 --> 00:43:03,512
-And nothing in the sub-rule applies to a transaction entered into with the previous
+00:43:20,470 --> 00:43:24,923
+firm or private limited company within the local limits of his authority,
 
 680
-00:43:03,612 --> 00:43:04,243
-sanction of the Government.
+00:43:25,023 --> 00:43:28,166
+or with whom he is likely to have official dealings,
 
 681
-00:43:04,343 --> 00:43:04,676
-Then clause two:
+00:43:28,266 --> 00:43:32,719
+or otherwise place himself under a pecuniary obligation to such a person,
 
 682
-00:43:04,776 --> 00:43:06,921
-a servant appointed or transferred to a post which would involve him in a breach of
+00:43:32,819 --> 00:43:33,717
+firm or company.
 
 683
-00:43:07,021 --> 00:43:09,004
-sub-rule two or sub-rule four shall forthwith report the circumstances to the
+00:43:33,817 --> 00:43:36,523
+Second, lend money to any person at interest,
 
 684
-00:43:09,104 --> 00:43:10,167
-prescribed authority and act on its orders.
+00:43:36,623 --> 00:43:41,076
+or in any manner whereby a return in money or in kind is charged or paid.
 
 685
-00:43:10,267 --> 00:43:12,115
-Rule 17 is insolvency, and it has a NOTE that the summaries always drop.
+00:43:41,176 --> 00:43:43,196
+Notice the words that do the work.
 
 686
-00:43:12,215 --> 00:43:16,466
-A servant shall so manage his private affairs as to avoid habitual indebtedness or
+00:43:43,296 --> 00:43:47,749
+Deposit - which catches the fixed deposit with a private limited company,
 
 687
-00:43:16,566 --> 00:43:17,049
-insolvency,
+00:43:47,849 --> 00:43:49,246
+treated as a loan to it.
 
 688
-00:43:17,149 --> 00:43:21,347
-and if any legal proceeding is instituted against him for the recovery of a debt,
+00:43:49,346 --> 00:43:51,302
+Pecuniary obligation - which catches the friendly loan with no paper at all.
 
 689
-00:43:21,447 --> 00:43:23,151
-or for adjudging him an insolvent,
+00:43:51,402 --> 00:43:52,059
+And private limited company,
 
 690
-00:43:23,251 --> 00:43:27,290
-he shall forthwith report the full facts of that proceeding to the Government.
+00:43:52,159 --> 00:43:54,250
+which is why the bank and the public limited company are carved out at the start.
 
 691
-00:43:27,390 --> 00:43:31,482
-So far, a duty to report. But the NOTE puts the burden of proof on the servant:
+00:43:54,350 --> 00:43:54,602
+Two provisos.
 
 692
-00:43:31,582 --> 00:43:35,832
-to escape the rule he must show that the insolvency or indebtedness was the result
+00:43:54,702 --> 00:43:55,630
+A servant may give to, or accept from,
 
 693
-00:43:35,932 --> 00:43:39,228
-of circumstances which, with the exercise of ordinary diligence,
+00:43:55,730 --> 00:43:57,821
+a relative or a personal friend a purely temporary loan of a small amount free of
 
 694
-00:43:39,328 --> 00:43:42,412
-he could not have foreseen, or over which he had no control,
+00:43:57,921 --> 00:43:58,065
+interest;
 
 695
-00:43:42,512 --> 00:43:45,914
-and that it did not proceed from extravagant or dissipated habits.
+00:43:58,165 --> 00:43:59,579
+may operate a credit account with a bona fide tradesman;
 
 696
-00:43:46,014 --> 00:43:47,081
-That is a hard burden,
+00:43:59,679 --> 00:44:01,067
+and may make an advance of pay to his private employee.
 
 697
-00:43:47,181 --> 00:43:51,114
-and it is the reason a single payday loan is a file you want to write before
+00:44:01,167 --> 00:44:03,312
+And nothing in the sub-rule applies to a transaction entered into with the previous
 
 698
-00:43:51,214 --> 00:43:52,122
-somebody else does.
+00:44:03,412 --> 00:44:04,043
+sanction of the Government.
 
 699
-00:44:52,750 --> 00:44:56,266
-Rule 18 sub-rule 1, and the board carries the deadlines as a timeline,
+00:44:04,143 --> 00:44:04,476
+Then clause two:
 
 700
-00:44:56,366 --> 00:44:59,004
-because the dates are what people actually get wrong.
+00:44:04,576 --> 00:44:06,721
+a servant appointed or transferred to a post which would involve him in a breach of
 
 701
-00:44:59,104 --> 00:45:00,192
-First mark, on joining.
+00:44:06,821 --> 00:44:08,804
+sub-rule two or sub-rule four shall forthwith report the circumstances to the
 
 702
-00:45:00,292 --> 00:45:02,000
-Within three months of appointment,
+00:44:08,904 --> 00:44:09,967
+prescribed authority and act on its orders.
 
 703
-00:45:02,100 --> 00:45:05,203
-a return of all assets and liabilities in the prescribed form.
+00:44:10,067 --> 00:44:11,915
+Rule 17 is insolvency, and it has a NOTE that the summaries always drop.
 
 704
-00:45:05,303 --> 00:45:09,232
-The four heads are on the board under the line - immovable property inherited,
+00:44:12,015 --> 00:44:16,266
+A servant shall so manage his private affairs as to avoid habitual indebtedness or
 
 705
-00:45:09,332 --> 00:45:12,435
-owned, acquired or held on lease or mortgage, in his own name,
+00:44:16,366 --> 00:44:16,849
+insolvency,
 
 706
-00:45:12,535 --> 00:45:15,018
-a family member's name or any other person's name;
+00:44:16,949 --> 00:44:21,147
+and if any legal proceeding is instituted against him for the recovery of a debt,
 
 707
-00:45:15,118 --> 00:45:18,944
-shares, debentures and cash including bank deposits; other movable property;
+00:44:21,247 --> 00:44:22,951
+or for adjudging him an insolvent,
 
 708
-00:45:19,044 --> 00:45:22,250
-and debts and other liabilities incurred directly or indirectly.
+00:44:23,051 --> 00:44:27,090
+he shall forthwith report the full facts of that proceeding to the Government.
 
 709
-00:45:22,350 --> 00:45:24,420
-Second mark, the thirty first of December.
+00:44:27,190 --> 00:44:31,282
+So far, a duty to report. But the NOTE puts the burden of proof on the servant:
 
 710
-00:45:24,520 --> 00:45:28,707
-That is the date at which your holding of immovable property is frozen for the year
+00:44:31,382 --> 00:44:35,632
+to escape the rule he must show that the insolvency or indebtedness was the result
 
 711
-00:45:28,807 --> 00:45:31,600
-- the position on that date is the position you declare.
+00:44:35,732 --> 00:44:39,028
+of circumstances which, with the exercise of ordinary diligence,
 
 712
-00:45:31,700 --> 00:45:33,667
-Third mark, the thirty first of January.
+00:44:39,128 --> 00:44:42,212
+he could not have foreseen, or over which he had no control,
 
 713
-00:45:33,767 --> 00:45:37,386
-The annual immovable property return, the AIPR, for Group A and Group B,
+00:44:42,312 --> 00:44:45,714
+and that it did not proceed from extravagant or dissipated habits.
 
 714
-00:45:37,486 --> 00:45:38,471
-has to be in by then.
+00:44:45,814 --> 00:44:46,881
+That is a hard burden,
 
 715
-00:45:38,571 --> 00:45:41,109
-Miss it and the consequence is disciplinary, not clerical.
+00:44:46,981 --> 00:44:50,914
+and it is the reason a single payday loan is a file you want to write before
 
 716
-00:45:41,209 --> 00:45:42,883
-Fourth mark, the thirty first of March,
+00:44:51,014 --> 00:44:51,922
+somebody else does.
 
 717
-00:45:42,983 --> 00:45:45,612
-when a Group A officer's return goes into the public domain.
+00:45:52,550 --> 00:45:56,066
+Rule 18 sub-rule 1, and the board carries the deadlines as a timeline,
 
 718
-00:45:45,712 --> 00:45:49,388
-Fifth mark, within one month, for movable property - that is sub-rule 3 of Rule 18,
+00:45:56,166 --> 00:45:58,804
+because the dates are what people actually get wrong.
 
 719
-00:45:49,488 --> 00:45:51,753
-reported if the value exceeds two months' basic pay.
+00:45:58,904 --> 00:45:59,992
+First mark, on joining.
 
 720
-00:45:51,853 --> 00:45:54,073
-Note 1 to the rule keeps Group D ordinarily exempt;
+00:46:00,092 --> 00:46:01,800
+Within three months of appointment,
 
 721
-00:45:54,173 --> 00:45:57,849
-Note 2 allows items under ten thousand rupees to be lumped, with clothes, utensils,
+00:46:01,900 --> 00:46:05,003
+a return of all assets and liabilities in the prescribed form.
 
 722
-00:45:57,949 --> 00:45:59,122
-crockery and books left out;
+00:46:05,103 --> 00:46:09,032
+The four heads are on the board under the line - immovable property inherited,
 
 723
-00:45:59,222 --> 00:46:01,442
-Note 3 says no fresh return on another appointment.
+00:46:09,132 --> 00:46:12,235
+owned, acquired or held on lease or mortgage, in his own name,
 
 724
-00:46:01,542 --> 00:46:03,671
-The annual return covers immovable property only,
+00:46:12,335 --> 00:46:14,818
+a family member's name or any other person's name;
 
 725
-00:46:03,771 --> 00:46:06,173
-and Group C and Group D do not file it unless directed.
+00:46:14,918 --> 00:46:18,744
+shares, debentures and cash including bank deposits; other movable property;
 
 726
-00:46:06,273 --> 00:46:09,721
-And the return is a secret document - Rule 11 applies to it - while the Lokpal
+00:46:18,844 --> 00:46:22,050
+and debts and other liabilities incurred directly or indirectly.
 
 727
-00:46:09,821 --> 00:46:12,905
-return is in addition to, not in substitution for, the Rule 18 return.
+00:46:22,150 --> 00:46:24,220
+Second mark, the thirty first of December.
 
 728
-00:46:41,550 --> 00:46:45,250
-Rule 18 is property, and it splits into four sub-rules and a great deal of detail.
+00:46:24,320 --> 00:46:28,507
+That is the date at which your holding of immovable property is frozen for the year
 
 729
-00:46:45,350 --> 00:46:46,872
-Sub-rule two is immovable property.
+00:46:28,607 --> 00:46:31,400
+- the position on that date is the position you declare.
 
 730
-00:46:46,972 --> 00:46:50,626
-No servant shall, except with the previous KNOWLEDGE of the prescribed authority,
+00:46:31,500 --> 00:46:33,467
+Third mark, the thirty first of January.
 
 731
-00:46:50,726 --> 00:46:54,334
-acquire or dispose of any immovable property by lease, mortgage, purchase, sale,
+00:46:33,567 --> 00:46:37,186
+The annual immovable property return, the AIPR, for Group A and Group B,
 
 732
-00:46:54,434 --> 00:46:55,168
-gift or otherwise,
+00:46:37,286 --> 00:46:38,271
+has to be in by then.
 
 733
-00:46:55,268 --> 00:46:58,227
-either in his own name or in the name of any member of his family.
+00:46:38,371 --> 00:46:40,909
+Miss it and the consequence is disciplinary, not clerical.
 
 734
-00:46:58,327 --> 00:47:00,637
-Then the proviso, which is where the standard rises:
+00:46:41,009 --> 00:46:42,683
+Fourth mark, the thirty first of March,
 
 735
-00:47:00,737 --> 00:47:04,066
-the previous SANCTION of the prescribed authority shall be obtained if the
+00:46:42,783 --> 00:46:45,412
+when a Group A officer's return goes into the public domain.
 
 736
-00:47:04,166 --> 00:47:06,986
-transaction is with a person having official dealings with him.
+00:46:45,512 --> 00:46:49,188
+Fifth mark, within one month, for movable property - that is sub-rule 3 of Rule 18,
 
 737
-00:47:07,086 --> 00:47:08,376
-Knowledge is the ordinary bar;
+00:46:49,288 --> 00:46:51,553
+reported if the value exceeds two months' basic pay.
 
 738
-00:47:08,476 --> 00:47:11,296
-sanction is the bar when the other side deals with your office.
+00:46:51,653 --> 00:46:53,873
+Note 1 to the rule keeps Group D ordinarily exempt;
 
 739
-00:47:11,396 --> 00:47:14,818
-Sub-rule three is movable property, and it is a reporting rule with a clock.
+00:46:53,973 --> 00:46:57,649
+Note 2 allows items under ten thousand rupees to be lumped, with clothes, utensils,
 
 740
-00:47:14,918 --> 00:47:19,052
-Where a servant enters into a transaction in respect of movable property,
+00:46:57,749 --> 00:46:58,922
+crockery and books left out;
 
 741
-00:47:19,152 --> 00:47:22,068
-in his own name or in a member of his family's name,
+00:46:59,022 --> 00:47:01,242
+Note 3 says no fresh return on another appointment.
 
 742
-00:47:22,168 --> 00:47:26,417
-he shall within one month from the date of the transaction report it to the
+00:47:01,342 --> 00:47:03,471
+The annual return covers immovable property only,
 
 743
-00:47:26,517 --> 00:47:31,173
-prescribed authority if the value of the property exceeds two months' basic pay of
+00:47:03,571 --> 00:47:05,973
+and Group C and Group D do not file it unless directed.
 
 744
-00:47:31,273 --> 00:47:31,869
-the servant.
+00:47:06,073 --> 00:47:09,521
+And the return is a secret document - Rule 11 applies to it - while the Lokpal
 
 745
-00:47:31,969 --> 00:47:35,581
-Those words - two months' basic pay - were substituted by G.S.R.
+00:47:09,621 --> 00:47:12,705
+return is in addition to, not in substitution for, the Rule 18 return.
 
 746
-00:47:35,681 --> 00:47:38,597
-370(E) of the ninth of May 2011. Same proviso again:
+00:47:41,350 --> 00:47:45,050
+Rule 18 is property, and it splits into four sub-rules and a great deal of detail.
 
 747
-00:47:38,697 --> 00:47:42,540
-previous sanction if the other party has official dealings with him.
+00:47:45,150 --> 00:47:46,672
+Sub-rule two is immovable property.
 
 748
-00:47:42,640 --> 00:47:45,846
-Then the Explanation, which is what people actually need.
+00:47:46,772 --> 00:47:50,426
+No servant shall, except with the previous KNOWLEDGE of the prescribed authority,
 
 749
-00:47:45,946 --> 00:47:47,934
-Movable property includes jewellery;
+00:47:50,526 --> 00:47:54,134
+acquire or dispose of any immovable property by lease, mortgage, purchase, sale,
 
 750
-00:47:48,034 --> 00:47:51,994
-insurance policies whose annual premium exceeds two months' basic pay;
+00:47:54,234 --> 00:47:54,968
+gift or otherwise,
 
 751
-00:47:52,094 --> 00:47:53,966
-shares, securities and debentures;
+00:47:55,068 --> 00:47:58,027
+either in his own name or in the name of any member of his family.
 
 752
-00:47:54,066 --> 00:47:57,446
-all loans, secured or not, advanced or taken by the servant;
+00:47:58,127 --> 00:48:00,437
+Then the proviso, which is where the standard rises:
 
 753
-00:47:57,546 --> 00:48:01,273
-motor cars, motor cycles, horses or any other means of conveyance;
+00:48:00,537 --> 00:48:03,866
+the previous SANCTION of the prescribed authority shall be obtained if the
 
 754
-00:48:01,373 --> 00:48:03,941
-and refrigerators, radios and television sets.
+00:48:03,966 --> 00:48:06,786
+transaction is with a person having official dealings with him.
 
 755
-00:48:04,041 --> 00:48:07,620
-Sub-rule four is the power of the prescribed authority to call, at any time,
+00:48:06,886 --> 00:48:08,176
+Knowledge is the ordinary bar;
 
 756
-00:48:07,720 --> 00:48:11,396
-for a full and complete statement of movable or immovable property held by the
+00:48:08,276 --> 00:48:11,096
+sanction is the bar when the other side deals with your office.
 
 757
-00:48:11,496 --> 00:48:12,655
-servant, or on his behalf,
+00:48:11,196 --> 00:48:14,618
+Sub-rule three is movable property, and it is a reporting rule with a clock.
 
 758
-00:48:12,755 --> 00:48:15,559
-or by a member of his family - including the means by which,
+00:48:14,718 --> 00:48:18,852
+Where a servant enters into a transaction in respect of movable property,
 
 759
-00:48:15,659 --> 00:48:18,077
-or the source from which, the property was acquired.
+00:48:18,952 --> 00:48:21,868
+in his own name or in a member of his family's name,
 
 760
-00:48:18,177 --> 00:48:22,143
-And sub-rule five allows the Government to exempt Group C or Group D categories from
+00:48:21,968 --> 00:48:26,217
+he shall within one month from the date of the transaction report it to the
 
 761
-00:48:22,243 --> 00:48:24,418
-any provision of the rule except sub-rule four,
+00:48:26,317 --> 00:48:30,973
+prescribed authority if the value of the property exceeds two months' basic pay of
 
 762
-00:48:24,518 --> 00:48:28,388
-and only with the concurrence of the Cabinet Secretariat, Department of Personnel.
+00:48:31,073 --> 00:48:31,669
+the servant.
 
 763
-00:48:28,488 --> 00:48:30,276
-Rule 18-A is the foreign property rule.
+00:48:31,769 --> 00:48:35,381
+Those words - two months' basic pay - were substituted by G.S.R.
 
 764
-00:48:30,376 --> 00:48:33,471
-No servant shall, without the previous sanction of the Government,
+00:48:35,481 --> 00:48:38,397
+370(E) of the ninth of May 2011. Same proviso again:
 
 765
-00:48:33,571 --> 00:48:36,327
-acquire or dispose of any immovable property outside India,
+00:48:38,497 --> 00:48:42,340
+previous sanction if the other party has official dealings with him.
 
 766
-00:48:36,427 --> 00:48:39,958
-or enter into any transaction with a foreigner or a foreign concern for the
+00:48:42,440 --> 00:48:45,646
+Then the Explanation, which is what people actually need.
 
 767
-00:48:40,058 --> 00:48:41,942
-acquisition or disposal of such property.
+00:48:45,746 --> 00:48:47,734
+Movable property includes jewellery;
 
 768
-00:48:42,042 --> 00:48:45,283
-There is no threshold here - no two months' pay, no reporting ladder.
+00:48:47,834 --> 00:48:51,794
+insurance policies whose annual premium exceeds two months' basic pay;
 
 769
-00:48:45,383 --> 00:48:46,735
-Previous sanction, every time.
+00:48:51,894 --> 00:48:53,766
+shares, securities and debentures;
 
 770
-00:49:31,550 --> 00:49:33,571
-Rule 19 is vindication, and it divides your life in two.
+00:48:53,866 --> 00:48:57,246
+all loans, secured or not, advanced or taken by the servant;
 
 771
-00:49:33,671 --> 00:49:36,639
-Sub-rule one - no servant shall, without the previous sanction of the Government,
+00:48:57,346 --> 00:49:01,073
+motor cars, motor cycles, horses or any other means of conveyance;
 
 772
-00:49:36,739 --> 00:49:39,708
-have recourse to any Court or to the press to vindicate an official act which has
+00:49:01,173 --> 00:49:03,741
+and refrigerators, radios and television sets.
 
 773
-00:49:39,808 --> 00:49:42,018
-been the subject of adverse criticism or a defamatory attack.
+00:49:03,841 --> 00:49:07,420
+Sub-rule four is the power of the prescribed authority to call, at any time,
 
 774
-00:49:42,118 --> 00:49:43,609
-Notice the words: any Court, or the press.
+00:49:07,520 --> 00:49:11,196
+for a full and complete statement of movable or immovable property held by the
 
 775
-00:49:43,709 --> 00:49:46,412
-A writ petition is as much a recourse to a Court as a suit for defamation.
+00:49:11,296 --> 00:49:12,455
+servant, or on his behalf,
 
 776
-00:49:46,512 --> 00:49:47,435
-The proviso is a rare gift.
+00:49:12,555 --> 00:49:15,359
+or by a member of his family - including the means by which,
 
 777
-00:49:47,535 --> 00:49:50,617
-If no sanction is received within three months from the date on which the Government
+00:49:15,459 --> 00:49:17,877
+or the source from which, the property was acquired.
 
 778
-00:49:50,717 --> 00:49:53,572
-received the request, the servant may assume that permission has been granted.
+00:49:17,977 --> 00:49:21,943
+And sub-rule five allows the Government to exempt Group C or Group D categories from
 
 779
-00:49:53,672 --> 00:49:55,200
-Three months, then silence becomes consent.
+00:49:22,043 --> 00:49:24,218
+any provision of the rule except sub-rule four,
 
 780
-00:49:55,300 --> 00:49:56,147
-Keep the date of receipt,
+00:49:24,318 --> 00:49:28,188
+and only with the concurrence of the Cabinet Secretariat, Department of Personnel.
 
 781
-00:49:56,247 --> 00:49:58,648
-because the clock runs from receipt and not from your application.
+00:49:28,288 --> 00:49:30,076
+Rule 18-A is the foreign property rule.
 
 782
-00:49:58,748 --> 00:50:01,792
-Sub-rule two - nothing in this rule bars the vindication of your private character,
+00:49:30,176 --> 00:49:33,271
+No servant shall, without the previous sanction of the Government,
 
 783
-00:50:01,892 --> 00:50:03,307
-or of an act done in a private capacity,
+00:49:33,371 --> 00:49:36,127
+acquire or dispose of any immovable property outside India,
 
 784
-00:50:03,407 --> 00:50:05,996
-provided you submit a report of the action to the prescribed authority.
+00:49:36,227 --> 00:49:39,758
+or enter into any transaction with a foreigner or a foreign concern for the
 
 785
-00:50:06,096 --> 00:50:10,048
-So the private half needs no sanction at all, but it always needs a report.
+00:49:39,858 --> 00:49:41,742
+acquisition or disposal of such property.
 
 786
-00:50:10,148 --> 00:50:13,344
-The comparison on the board puts the two halves side by side,
+00:49:41,842 --> 00:49:45,083
+There is no threshold here - no two months' pay, no reporting ladder.
 
 787
-00:50:13,444 --> 00:50:16,855
-because the question in every real case is which half you are in.
+00:49:45,183 --> 00:49:46,535
+Previous sanction, every time.
 
 788
-00:50:16,955 --> 00:50:18,422
-Rule 20 is outside influence.
+00:50:31,350 --> 00:50:33,371
+Rule 19 is vindication, and it divides your life in two.
 
 789
-00:50:18,522 --> 00:50:20,799
-No servant shall bring, or attempt to bring,
+00:50:33,471 --> 00:50:36,439
+Sub-rule one - no servant shall, without the previous sanction of the Government,
 
 790
-00:50:20,899 --> 00:50:25,067
-any political or other outside influence to bear upon any superior authority to
+00:50:36,539 --> 00:50:39,508
+have recourse to any Court or to the press to vindicate an official act which has
 
 791
-00:50:25,167 --> 00:50:29,335
-further his interests in respect of matters pertaining to his service under the
+00:50:39,608 --> 00:50:41,818
+been the subject of adverse criticism or a defamatory attack.
 
 792
-00:50:29,435 --> 00:50:29,930
-Government.
+00:50:41,918 --> 00:50:43,409
+Notice the words: any Court, or the press.
 
 793
-00:50:30,030 --> 00:50:31,659
-Not bringing it - attempting it.
+00:50:43,509 --> 00:50:46,212
+A writ petition is as much a recourse to a Court as a suit for defamation.
 
 794
-00:50:31,759 --> 00:50:35,981
-A letter from a Member of Parliament asking for an out of turn allotment on your
+00:50:46,312 --> 00:50:47,235
+The proviso is a rare gift.
 
 795
-00:50:36,081 --> 00:50:37,656
-behalf is the standard example.
+00:50:47,335 --> 00:50:50,417
+If no sanction is received within three months from the date on which the Government
 
 796
-00:50:37,756 --> 00:50:41,816
-The Government's own decisions add that no notice is to be taken of a service
+00:50:50,517 --> 00:50:53,372
+received the request, the servant may assume that permission has been granted.
 
 797
-00:50:41,916 --> 00:50:43,923
-representation submitted by a relative.
+00:50:53,472 --> 00:50:55,000
+Three months, then silence becomes consent.
 
 798
-00:50:44,023 --> 00:50:45,813
-The lawful route is the only route:
+00:50:55,100 --> 00:50:55,947
+Keep the date of receipt,
 
 799
-00:50:45,913 --> 00:50:48,893
-in writing, through the controlling officer, on the file.
+00:50:56,047 --> 00:50:58,448
+because the clock runs from receipt and not from your application.
 
 800
-00:51:23,350 --> 00:51:25,977
-Rules 21 and 22, marriage and intoxicants, with Rule 22-A.
+00:50:58,548 --> 00:51:01,592
+Sub-rule two - nothing in this rule bars the vindication of your private character,
 
 801
-00:51:26,077 --> 00:51:29,550
-Take the tree on the board first, because Rule 21 looks absolute and is not.
+00:51:01,692 --> 00:51:03,107
+or of an act done in a private capacity,
 
 802
-00:51:29,650 --> 00:51:32,324
-First question: is a spouse already living, on either side?
+00:51:03,207 --> 00:51:05,796
+provided you submit a report of the action to the prescribed authority.
 
 803
-00:51:32,424 --> 00:51:34,815
-If no, Rule 21 does not bite - but Rule 3 still does,
+00:51:05,896 --> 00:51:09,848
+So the private half needs no sanction at all, but it always needs a report.
 
 804
-00:51:34,915 --> 00:51:38,764
-because a second marriage can be unbecoming conduct even where Rule 21 is out of the
+00:51:09,948 --> 00:51:13,144
+The comparison on the board puts the two halves side by side,
 
 805
-00:51:38,864 --> 00:51:38,952
-way.
+00:51:13,244 --> 00:51:16,655
+because the question in every real case is which half you are in.
 
 806
-00:51:39,052 --> 00:51:40,081
-If yes, second question:
+00:51:16,755 --> 00:51:18,222
+Rule 20 is outside influence.
 
 807
-00:51:40,181 --> 00:51:43,936
-is that marriage permissible under the personal law of the servant or of the other
+00:51:18,322 --> 00:51:20,599
+No servant shall bring, or attempt to bring,
 
 808
-00:51:44,036 --> 00:51:44,218
-party?
+00:51:20,699 --> 00:51:24,867
+any political or other outside influence to bear upon any superior authority to
 
 809
-00:51:44,318 --> 00:51:47,791
-If no, the bar holds and the proviso cannot be used. If yes, third question:
+00:51:24,967 --> 00:51:29,135
+further his interests in respect of matters pertaining to his service under the
 
 810
-00:51:47,891 --> 00:51:50,894
-do other grounds exist, and will the Central Government permit it?
+00:51:29,235 --> 00:51:29,730
+Government.
 
 811
-00:51:50,994 --> 00:51:54,514
-Both conditions are needed, so a no here takes you to the barred box as well.
+00:51:29,830 --> 00:51:31,459
+Not bringing it - attempting it.
 
 812
-00:51:54,614 --> 00:51:58,322
-Only a yes to all three reaches the permitted box - and there sub-rule 3 adds its
+00:51:31,559 --> 00:51:35,781
+A letter from a Member of Parliament asking for an out of turn allotment on your
 
 813
-00:51:58,422 --> 00:51:58,745
-own duty:
+00:51:35,881 --> 00:51:37,456
+behalf is the standard example.
 
 814
-00:51:58,845 --> 00:52:02,647
-a marriage with a person other than an Indian national must be intimated forthwith,
+00:51:37,556 --> 00:51:41,616
+The Government's own decisions add that no notice is to be taken of a service
 
 815
-00:52:02,747 --> 00:52:05,562
-and an undisclosed foreign spouse is a suppression charge too.
+00:51:41,716 --> 00:51:43,723
+representation submitted by a relative.
 
 816
-00:52:05,662 --> 00:52:07,783
-The decisions add that the bar applies equally to a woman servant,
+00:51:43,823 --> 00:51:45,613
+The lawful route is the only route:
 
 817
-00:52:07,883 --> 00:52:10,306
-that a new entrant must declare whether he has more than one spouse living,
+00:51:45,713 --> 00:51:48,693
+in writing, through the controlling officer, on the file.
 
 818
-00:52:10,406 --> 00:52:13,065
-and that the department punishes the servant while the validity of the marriage is
+00:52:23,150 --> 00:52:25,777
+Rules 21 and 22, marriage and intoxicants, with Rule 22-A.
 
 819
-00:52:13,165 --> 00:52:13,906
-left to the personal law.
+00:52:25,877 --> 00:52:29,350
+Take the tree on the board first, because Rule 21 looks absolute and is not.
 
 820
-00:52:14,006 --> 00:52:14,781
-Rule 22 lists five duties:
+00:52:29,450 --> 00:52:32,124
+First question: is a spouse already living, on either side?
 
 821
-00:52:14,881 --> 00:52:17,573
-abide strictly by any law on intoxicating drinks or drugs in force where he happens
+00:52:32,224 --> 00:52:34,615
+If no, Rule 21 does not bite - but Rule 3 still does,
 
 822
-00:52:17,673 --> 00:52:17,775
-to be;
+00:52:34,715 --> 00:52:38,564
+because a second marriage can be unbecoming conduct even where Rule 21 is out of the
 
 823
-00:52:17,875 --> 00:52:20,602
-not be under the influence during duty and take due care that his performance is not
+00:52:38,664 --> 00:52:38,752
+way.
 
 824
-00:52:20,702 --> 00:52:20,904
-affected;
+00:52:38,852 --> 00:52:39,881
+If yes, second question:
 
 825
-00:52:21,004 --> 00:52:22,990
-refrain from consuming such a drink or drug in a public place;
+00:52:39,981 --> 00:52:43,736
+is that marriage permissible under the personal law of the servant or of the other
 
 826
-00:52:23,090 --> 00:52:25,749
-not appear in a public place in a state of intoxication; and not use it to excess.
+00:52:43,836 --> 00:52:44,018
+party?
 
 827
-00:52:25,849 --> 00:52:27,936
-Public place means any place or premises, including a conveyance,
+00:52:44,118 --> 00:52:47,591
+If no, the bar holds and the proviso cannot be used. If yes, third question:
 
 828
-00:52:28,036 --> 00:52:30,527
-to which the public have or are permitted to have access, on payment or free.
+00:52:47,691 --> 00:52:50,694
+do other grounds exist, and will the Central Government permit it?
 
 829
-00:52:30,627 --> 00:52:32,411
-Drinking inside your own hotel room is outside the rule;
+00:52:50,794 --> 00:52:54,314
+Both conditions are needed, so a no here takes you to the barred box as well.
 
 830
-00:52:32,511 --> 00:52:35,204
-intoxicating drinks should still be avoided at parties arranged by foreign missions
+00:52:54,414 --> 00:52:58,122
+Only a yes to all three reaches the permitted box - and there sub-rule 3 adds its
 
 831
-00:52:35,304 --> 00:52:37,122
-or by government bodies where foreigners are entertained.
+00:52:58,222 --> 00:52:58,545
+own duty:
 
 832
-00:52:37,222 --> 00:52:39,342
-Rule 22-A: no servant shall employ any child below fourteen years.
+00:52:58,645 --> 00:53:02,447
+a marriage with a person other than an Indian national must be intimated forthwith,
 
 833
-00:52:39,442 --> 00:52:41,092
-It is a conduct rule and a criminal offence at once,
+00:53:02,547 --> 00:53:05,362
+and an undisclosed foreign spouse is a suppression charge too.
 
 834
-00:52:41,192 --> 00:52:43,413
-and it reaches the child employed in your house through a contractor.
+00:53:05,462 --> 00:53:07,583
+The decisions add that the bar applies equally to a woman servant,
 
 835
-00:53:26,850 --> 00:53:27,871
-Three closing rules. Rule 23 is interpretation.
+00:53:07,683 --> 00:53:10,106
+that a new entrant must declare whether he has more than one spouse living,
 
 836
-00:53:27,971 --> 00:53:29,612
-Any question on the interpretation of these rules goes to the Government,
+00:53:10,206 --> 00:53:12,865
+and that the department punishes the servant while the validity of the marriage is
 
 837
-00:53:29,712 --> 00:53:30,661
-and the decision of the Government is final.
+00:53:12,965 --> 00:53:13,706
+left to the personal law.
 
 838
-00:53:30,761 --> 00:53:31,662
-The same rule carries the relieving power,
+00:53:13,806 --> 00:53:14,581
+Rule 22 lists five duties:
 
 839
-00:53:31,762 --> 00:53:32,759
-and it is the one every hard case reaches for:
+00:53:14,681 --> 00:53:17,373
+abide strictly by any law on intoxicating drinks or drugs in force where he happens
 
 840
-00:53:32,859 --> 00:53:34,500
-where a rule causes undue hardship, the Central Government may, by order,
+00:53:17,473 --> 00:53:17,575
+to be;
 
 841
-00:53:34,600 --> 00:53:36,193
-relax or dispense with it, so long as the result is just and equitable.
+00:53:17,675 --> 00:53:20,402
+not be under the influence during duty and take due care that his performance is not
 
 842
-00:53:36,293 --> 00:53:37,243
-Hardship is not a defence to a charge-sheet.
+00:53:20,502 --> 00:53:20,704
+affected;
 
 843
-00:53:37,343 --> 00:53:38,912
-It is a reason to ask the Government to relax the rule before you act.
+00:53:20,804 --> 00:53:22,790
+refrain from consuming such a drink or drug in a public place;
 
 844
-00:53:39,012 --> 00:53:39,436
-Rule 24 is delegation.
+00:53:22,890 --> 00:53:25,549
+not appear in a public place in a state of intoxication; and not use it to excess.
 
 845
-00:53:39,536 --> 00:53:40,581
-The Government may, by general or special order,
+00:53:25,649 --> 00:53:27,736
+Public place means any place or premises, including a conveyance,
 
 846
-00:53:40,681 --> 00:53:42,203
-direct that any power exercisable by it, or by a Head of Department,
+00:53:27,836 --> 00:53:30,327
+to which the public have or are permitted to have access, on payment or free.
 
 847
-00:53:42,303 --> 00:53:43,610
-be exercised by a specified officer, subject to conditions.
+00:53:30,427 --> 00:53:32,211
+Drinking inside your own hotel room is outside the rule;
 
 848
-00:53:43,710 --> 00:53:45,613
-And then the exception - the powers under Rule 23 and under Rule 24 itself can never
+00:53:32,311 --> 00:53:35,004
+intoxicating drinks should still be avoided at parties arranged by foreign missions
 
 849
-00:53:45,713 --> 00:53:45,923
-be delegated.
+00:53:35,104 --> 00:53:36,922
+or by government bodies where foreigners are entertained.
 
 850
-00:53:46,023 --> 00:53:51,000
-The relaxation power and the power to delegate stay where they are.
+00:53:37,022 --> 00:53:39,142
+Rule 22-A: no servant shall employ any child below fourteen years.
 
 851
-00:53:51,100 --> 00:53:55,167
-Everything else can move. Rule 25 is repeal and saving.
+00:53:39,242 --> 00:53:40,892
+It is a conduct rule and a criminal offence at once,
 
 852
-00:53:55,267 --> 00:54:00,169
-The corresponding rules in force before commencement are repealed,
+00:53:40,992 --> 00:53:43,213
+and it reaches the child employed in your house through a contractor.
 
 853
-00:54:00,269 --> 00:54:01,533
-with two provisos.
+00:54:26,650 --> 00:54:27,671
+Three closing rules. Rule 23 is interpretation.
 
 854
-00:54:01,633 --> 00:54:07,671
-The first - anything done under a repealed rule is deemed to have been done under
+00:54:27,771 --> 00:54:29,412
+Any question on the interpretation of these rules goes to the Government,
 
 855
-00:54:07,771 --> 00:54:08,580
-these rules.
+00:54:29,512 --> 00:54:30,461
+and the decision of the Government is final.
 
 856
-00:54:08,680 --> 00:54:14,491
-The second - the repeal does not affect the previous operation of those rules,
+00:54:30,561 --> 00:54:31,462
+The same rule carries the relieving power,
 
 857
-00:54:14,591 --> 00:54:20,250
-and a contravention of them is punishable as a contravention of these rules.
+00:54:31,562 --> 00:54:32,559
+and it is the one every hard case reaches for:
 
 858
-00:54:20,350 --> 00:54:24,569
-So an old case keeps its old law. That is the whole book.
+00:54:32,659 --> 00:54:34,300
+where a rule causes undue hardship, the Central Government may, by order,
 
 859
-00:54:24,669 --> 00:54:28,888
-Rules one to twenty five, with 3-A, 3-B, 3-C, 13-A, 15-A,
+00:54:34,400 --> 00:54:35,993
+relax or dispense with it, so long as the result is just and equitable.
 
 860
-00:54:28,988 --> 00:54:31,464
-18-A and 22-A inserted in between.
+00:54:36,093 --> 00:54:37,043
+Hardship is not a defence to a charge-sheet.
 
 861
-00:54:31,564 --> 00:54:34,496
-Everything after this board is revision.
+00:54:37,143 --> 00:54:38,712
+It is a reason to ask the Government to relax the rule before you act.
 
 862
-00:55:20,050 --> 00:55:21,768
-Now the questions people actually ask.
+00:54:38,812 --> 00:54:39,236
+Rule 24 is delegation.
 
 863
-00:55:21,868 --> 00:55:25,308
-Can I accept a Diwali gift from a contractor who works with my office? No.
+00:54:39,336 --> 00:54:40,381
+The Government may, by general or special order,
 
 864
-00:55:25,408 --> 00:55:29,327
-Under Rule 13 sub-rule 1 clause b a gift from a person having official dealings with
+00:54:40,481 --> 00:54:42,003
+direct that any power exercisable by it, or by a Head of Department,
 
 865
-00:55:29,427 --> 00:55:33,250
-you is barred whatever its value, and sub-rule 5 bars it again for a foreign firm.
+00:54:42,103 --> 00:54:43,410
+be exercised by a specified officer, subject to conditions.
 
 866
-00:55:33,350 --> 00:55:37,269
-Return it, and note the return on the file. Can I accept one from my brother abroad?
+00:54:43,510 --> 00:54:45,413
+And then the exception - the powers under Rule 23 and under Rule 24 itself can never
 
 867
-00:55:37,369 --> 00:55:38,943
-A near relative is outside the bar,
+00:54:45,513 --> 00:54:45,723
+be delegated.
 
 868
-00:55:39,043 --> 00:55:41,288
-but report it if it crosses the prescribed limit,
+00:54:45,823 --> 00:54:50,800
+The relaxation power and the power to delegate stay where they are.
 
 869
-00:55:41,388 --> 00:55:43,393
-and check the Foreign Contribution position.
+00:54:50,900 --> 00:54:54,967
+Everything else can move. Rule 25 is repeal and saving.
 
 870
-00:55:43,493 --> 00:55:45,928
-My spouse wants a job with a vendor of my department.
+00:54:55,067 --> 00:54:59,969
+The corresponding rules in force before commencement are repealed,
 
 871
-00:55:46,028 --> 00:55:49,803
-Intimate the prescribed authority under Rule 4 sub-rule 2 clause 2 as soon as you
+00:55:00,069 --> 00:55:01,333
+with two provisos.
 
 872
-00:55:49,903 --> 00:55:51,526
-know, stop dealing with that vendor,
+00:55:01,433 --> 00:55:07,471
+The first - anything done under a repealed rule is deemed to have been done under
 
 873
-00:55:51,626 --> 00:55:54,109
-and refer his files to your superior under sub-rule 3.
+00:55:07,571 --> 00:55:08,380
+these rules.
 
 874
-00:55:54,209 --> 00:55:57,040
-Can I write a book or run a channel? A book is possible:
+00:55:08,480 --> 00:55:14,291
+The second - the repeal does not affect the previous operation of those rules,
 
 875
-00:55:57,140 --> 00:56:01,071
-Rule 8 sub-rule 2 protects publication in the bona fide discharge of official
+00:55:14,391 --> 00:55:20,050
+and a contravention of them is punishable as a contravention of these rules.
 
 876
-00:56:01,171 --> 00:56:03,321
-duties, sub-rule 3 requires the disclaimer,
+00:55:20,150 --> 00:55:24,369
+So an old case keeps its old law. That is the whole book.
 
 877
-00:56:03,421 --> 00:56:05,677
-Rule 9 restrains criticism of current policy,
+00:55:24,469 --> 00:55:28,688
+Rules one to twenty five, with 3-A, 3-B, 3-C, 13-A, 15-A,
 
 878
-00:56:05,777 --> 00:56:07,718
-and Rule 15 sub-rule 4 governs the fee.
+00:55:28,788 --> 00:55:31,264
+18-A and 22-A inserted in between.
 
 879
-00:56:07,818 --> 00:56:10,859
-A channel you own and manage is caught by Rule 8 sub-rule 1.
+00:55:31,364 --> 00:55:34,296
+Everything after this board is revision.
 
 880
-00:56:10,959 --> 00:56:12,690
-Can I join a party or campaign? No.
+00:56:19,850 --> 00:56:21,568
+Now the questions people actually ask.
 
 881
-00:56:12,790 --> 00:56:16,773
-Rule 5 sub-rule 1 bars membership and association, sub-rule 4 bars canvassing,
+00:56:21,668 --> 00:56:25,108
+Can I accept a Diwali gift from a contractor who works with my office? No.
 
 882
-00:56:16,873 --> 00:56:20,175
-and the explanation bars even an electoral symbol on your person,
+00:56:25,208 --> 00:56:29,127
+Under Rule 13 sub-rule 1 clause b a gift from a person having official dealings with
 
 883
-00:56:20,275 --> 00:56:21,275
-vehicle or residence.
+00:56:29,227 --> 00:56:33,050
+you is barred whatever its value, and sub-rule 5 bars it again for a foreign firm.
 
 884
-00:56:21,375 --> 00:56:23,002
-Can I strike, or sit on a dharna?
+00:56:33,150 --> 00:56:37,069
+Return it, and note the return on the file. Can I accept one from my brother abroad?
 
 885
-00:56:23,102 --> 00:56:26,666
-Rule 7 bars any form of strike and any abetment on any service matter,
+00:56:37,169 --> 00:56:38,743
+A near relative is outside the bar,
 
 886
-00:56:26,766 --> 00:56:30,644
-and for a demonstration it bars those prejudicial to the listed interests or
+00:56:38,843 --> 00:56:41,088
+but report it if it crosses the prescribed limit,
 
 887
-00:56:30,744 --> 00:56:34,517
-involving contempt, defamation or incitement, read with Rule 5 and Rule 3.
+00:56:41,188 --> 00:56:43,193
+and check the Foreign Contribution position.
 
 888
-00:56:34,617 --> 00:56:36,349
-Do I need permission to buy a flat?
+00:56:43,293 --> 00:56:45,728
+My spouse wants a job with a vendor of my department.
 
 889
-00:56:36,449 --> 00:56:38,652
-Previous knowledge under Rule 18 sub-rule 2,
+00:56:45,828 --> 00:56:49,603
+Intimate the prescribed authority under Rule 4 sub-rule 2 clause 2 as soon as you
 
 890
-00:56:38,752 --> 00:56:42,159
-and previous sanction if the seller has official dealings with you.
+00:56:49,703 --> 00:56:51,326
+know, stop dealing with that vendor,
 
 891
-00:56:42,259 --> 00:56:45,090
-Outside India, Rule 18-A always needs previous sanction.
+00:56:51,426 --> 00:56:53,909
+and refer his files to your superior under sub-rule 3.
 
 892
-00:57:15,450 --> 00:57:17,872
-The second set of questions, and then we close.
+00:56:54,009 --> 00:56:56,840
+Can I write a book or run a channel? A book is possible:
 
 893
-00:57:17,972 --> 00:57:19,857
-What is the property return deadline?
+00:56:56,940 --> 00:57:00,871
+Rule 8 sub-rule 2 protects publication in the bona fide discharge of official
 
 894
-00:57:19,957 --> 00:57:22,647
-The thirty first of January for Group A and Group B,
+00:57:00,971 --> 00:57:03,121
+duties, sub-rule 3 requires the disclaimer,
 
 895
-00:57:22,747 --> 00:57:25,276
-for the year ending the thirty first of December,
+00:57:03,221 --> 00:57:05,477
+Rule 9 restrains criticism of current policy,
 
 896
-00:57:25,376 --> 00:57:28,334
-with Group A returns public by the thirty first of March.
+00:57:05,577 --> 00:57:07,518
+and Rule 15 sub-rule 4 governs the fee.
 
 897
-00:57:28,434 --> 00:57:29,299
-Do I report a car?
+00:57:07,618 --> 00:57:10,659
+A channel you own and manage is caught by Rule 8 sub-rule 1.
 
 898
-00:57:29,399 --> 00:57:32,787
-Yes, within one month if the value exceeds two months' basic pay,
+00:57:10,759 --> 00:57:12,490
+Can I join a party or campaign? No.
 
 899
-00:57:32,887 --> 00:57:34,128
-under Rule 18 sub-rule 3,
+00:57:12,590 --> 00:57:16,573
+Rule 5 sub-rule 1 bars membership and association, sub-rule 4 bars canvassing,
 
 900
-00:57:34,228 --> 00:57:37,454
-and a vehicle is listed in the definition of movable property.
+00:57:16,673 --> 00:57:19,975
+and the explanation bars even an electoral symbol on your person,
 
 901
-00:57:37,554 --> 00:57:38,849
-Can I lend to a colleague?
+00:57:20,075 --> 00:57:21,075
+vehicle or residence.
 
 902
-00:57:38,949 --> 00:57:40,298
-Rule 16 sub-rule 4 applies,
+00:57:21,175 --> 00:57:22,802
+Can I strike, or sit on a dharna?
 
 903
-00:57:40,398 --> 00:57:43,732
-and the question is whether the loan is likely to embarrass you,
+00:57:22,902 --> 00:57:26,466
+Rule 7 bars any form of strike and any abetment on any service matter,
 
 904
-00:57:43,832 --> 00:57:46,092
-affect your impartiality or bring discredit;
+00:57:26,566 --> 00:57:30,444
+and for a demonstration it bars those prejudicial to the listed interests or
 
 905
-00:57:46,192 --> 00:57:48,453
-lending at interest needs previous sanction.
+00:57:30,544 --> 00:57:34,317
+involving contempt, defamation or incitement, read with Rule 5 and Rule 3.
 
 906
-00:57:48,553 --> 00:57:51,082
-Can I belong to a co operative society or a club?
+00:57:34,417 --> 00:57:36,149
+Do I need permission to buy a flat?
 
 907
-00:57:51,182 --> 00:57:53,603
-Ordinary membership is not a trade or business,
+00:57:36,249 --> 00:57:38,452
+Previous knowledge under Rule 18 sub-rule 2,
 
 908
-00:57:53,703 --> 00:57:58,056
-and a recognised service association is protected by Rule 6 and the proviso to Rule
+00:57:38,552 --> 00:57:41,959
+and previous sanction if the seller has official dealings with you.
 
 909
-00:57:58,156 --> 00:57:58,164
-9.
+00:57:42,059 --> 00:57:44,890
+Outside India, Rule 18-A always needs previous sanction.
 
 910
-00:57:58,264 --> 00:58:02,134
-An elective office in a co operative society needs sanction under Rule 15.
+00:58:15,250 --> 00:58:17,497
+The second set of questions, and then we close.
 
 911
-00:58:02,234 --> 00:58:03,342
-Do I need permission to depose in court?
+00:58:17,597 --> 00:58:19,345
+What is the property return deadline?
 
 912
-00:58:03,442 --> 00:58:05,698
-Rule 10 needs sanction for evidence before any person, committee or authority,
+00:58:19,445 --> 00:58:21,941
+The thirty first of January for Group A and Group B,
 
 913
-00:58:05,798 --> 00:58:06,634
-but not for a judicial enquiry,
+00:58:22,041 --> 00:58:24,388
+for the year ending the thirty first of December,
 
 914
-00:58:06,734 --> 00:58:08,386
-a departmental enquiry ordered by a subordinate authority,
+00:58:24,488 --> 00:58:27,235
+with Group A returns public by the thirty first of March.
 
 915
-00:58:08,486 --> 00:58:10,047
-or a body appointed by the Government or a legislature.
+00:58:27,335 --> 00:58:28,134
+Do I report a car?
 
 916
-00:58:10,147 --> 00:58:11,859
-Once sanctioned, do not criticise policy in the witness box.
+00:58:28,234 --> 00:58:31,380
+Yes, within one month if the value exceeds two months' basic pay,
 
 917
-00:58:11,959 --> 00:58:13,550
-Can I forward a circular on a group? Rule 11 governs it:
+00:58:31,480 --> 00:58:32,628
+under Rule 18 sub-rule 3,
 
 918
-00:58:13,650 --> 00:58:15,604
-an official document goes only to a person authorised to receive it,
+00:58:32,728 --> 00:58:35,724
+and a vehicle is listed in the definition of movable property.
 
 919
-00:58:15,704 --> 00:58:17,869
-directly or indirectly, alongside the Official Secrets Act and the RTI Act.
+00:58:35,824 --> 00:58:39,070
+Next question. Can a government servant give a loan to a colleague?
 
 920
-00:58:17,969 --> 00:58:18,805
-What happens if I break a rule?
+00:58:39,170 --> 00:58:40,568
+Rule 16 sub-rule 4 answers it.
 
 921
-00:58:18,905 --> 00:58:21,282
-It becomes misconduct under the CCS Classification, Control and Appeal Rules 1965,
+00:58:40,668 --> 00:58:43,914
+The rule bars lending, borrowing or depositing money with a person,
 
 922
-00:58:21,382 --> 00:58:23,275
-a separate rulebook with its own procedure, penalties and appeals,
+00:58:44,014 --> 00:58:46,760
+firm or private limited company within your local limits,
 
 923
-00:58:23,375 --> 00:58:25,268
-through which every conduct rule you have heard today is enforced.
+00:58:46,860 --> 00:58:49,107
+or with anyone you have official dealings with.
 
 924
-00:58:25,368 --> 00:58:25,993
-So the summary is short.
+00:58:49,207 --> 00:58:52,603
+Lending at interest is barred outright, and a small, purely temporary,
 
 925
-00:58:26,093 --> 00:58:28,500
-Sanction before the act, intimation within the time, disclaimer on the publication,
+00:58:52,703 --> 00:58:56,198
+interest-free loan between relatives or friends is the only thing saved.
 
 926
-00:58:28,600 --> 00:58:30,977
-previous knowledge for property, and the return in by the thirty first of January.
+00:58:56,298 --> 00:58:58,645
+Can I belong to a co operative society or a club?
 
 927
-00:58:31,077 --> 00:58:32,487
-These rules are not a trap for the honest officer,
+00:58:58,745 --> 00:59:00,992
+Ordinary membership is not a trade or business,
 
 928
-00:58:32,587 --> 00:58:33,665
-they are the fence that keeps him safe.
+00:59:01,092 --> 00:59:05,137
+and a recognised service association is protected by Rule 6 and the proviso to Rule
 
 929
-00:58:33,765 --> 00:58:35,175
-Now, before we close, the orders behind this film.
+00:59:05,237 --> 00:59:05,237
+9.
 
 930
-00:59:23,250 --> 00:59:24,488
-One table, every time-limit.
+00:59:05,337 --> 00:59:09,382
+Taking part in its management without holding an elective office is permitted under
 
 931
-00:59:24,588 --> 00:59:26,017
-This is the board to photograph,
+00:59:09,482 --> 00:59:11,979
+Rule 15(2)(e), subject to a report within one month;
 
 932
-00:59:26,117 --> 00:59:29,934
-because the periods are scattered across eleven rules and the rulebook never lists
+00:59:12,079 --> 00:59:15,075
+holding an elective office needs sanction under Rule 15(1)(c).
 
 933
-00:59:30,034 --> 00:59:30,603
-them together.
+00:59:15,175 --> 00:59:16,283
+Do I need permission to depose in court?
 
 934
-00:59:30,703 --> 00:59:31,224
-Three months.
+00:59:16,383 --> 00:59:18,639
+Rule 10 needs sanction for evidence before any person, committee or authority,
 
 935
-00:59:31,324 --> 00:59:35,094
-That is the period for your first return of assets and liabilities after joining,
+00:59:18,739 --> 00:59:19,575
+but not for a judicial enquiry,
 
 936
-00:59:35,194 --> 00:59:39,059
-and it is also the period you wait for sanction under Rule 19 before you may assume
+00:59:19,675 --> 00:59:21,327
+a departmental enquiry ordered by a subordinate authority,
 
 937
-00:59:39,159 --> 00:59:39,203
-it.
+00:59:21,427 --> 00:59:22,988
+or a body appointed by the Government or a legislature.
 
 938
-00:59:39,303 --> 00:59:39,680
-One month.
+00:59:23,088 --> 00:59:24,800
+Once sanctioned, do not criticise policy in the witness box.
 
 939
-00:59:39,780 --> 00:59:43,502
-That is the limit for reporting a movable property transaction above two months'
+00:59:24,900 --> 00:59:26,491
+Can I forward a circular on a group? Rule 11 governs it:
 
 940
-00:59:43,602 --> 00:59:46,799
-basic pay, for reporting an elective office in a society under 15(2),
+00:59:26,591 --> 00:59:28,545
+an official document goes only to a person authorised to receive it,
 
 941
-00:59:46,899 --> 00:59:49,570
-for applying for gift sanction after an unavoidable delay,
+00:59:28,645 --> 00:59:30,810
+directly or indirectly, alongside the Official Secrets Act and the RTI Act.
 
 942
-00:59:49,670 --> 00:59:52,341
-and for taking part in a trade along with a family member.
+00:59:30,910 --> 00:59:31,746
+What happens if I break a rule?
 
 943
-00:59:52,441 --> 00:59:53,392
-Thirty first December.
+00:59:31,846 --> 00:59:34,223
+It becomes misconduct under the CCS Classification, Control and Appeal Rules 1965,
 
 944
-00:59:53,492 --> 00:59:57,119
-That is the date on which your holding of immovable property is frozen for the
+00:59:34,323 --> 00:59:36,216
+a separate rulebook with its own procedure, penalties and appeals,
 
 945
-00:59:57,219 --> 00:59:57,787
-annual return.
+00:59:36,316 --> 00:59:38,209
+through which every conduct rule you have heard today is enforced.
 
 946
-00:59:57,887 --> 00:59:58,791
-Thirty first January.
+00:59:38,309 --> 00:59:38,934
+So the summary is short.
 
 947
-00:59:58,891 --> 01:00:02,708
-That is the date by which that return must actually be in - the enforced deadline.
+00:59:39,034 --> 00:59:41,441
+Sanction before the act, intimation within the time, disclaimer on the publication,
 
 948
-01:00:02,808 --> 01:00:06,291
-Thirty first March. That is when Group A returns go into the public domain.
+00:59:41,541 --> 00:59:43,917
+previous knowledge for property, and the return in by the thirty first of January.
 
 949
-01:00:06,391 --> 01:00:06,769
-Forthwith.
+00:59:44,017 --> 00:59:45,427
+These rules are not a trap for the honest officer,
 
 950
-01:00:06,869 --> 01:00:10,356
-Not a period, an obligation - insolvency or a legal proceeding for debt,
+00:59:45,527 --> 00:59:46,605
+they are the fence that keeps him safe.
 
 951
-01:00:10,456 --> 01:00:12,150
-a marriage to a non-Indian national,
+00:59:46,705 --> 00:59:48,115
+Now, before we close, the orders behind this film.
 
 952
-01:00:12,250 --> 01:00:15,736
-and a posting that puts you in breach of the investment or lending rule.
+01:00:40,750 --> 01:00:42,036
+One table, every time-limit.
 
 953
-01:00:15,836 --> 01:00:18,377
-And the last two rows are the ones that decide cases.
+01:00:42,136 --> 01:00:43,620
+This is the board to photograph,
 
 954
-01:00:18,477 --> 01:00:18,825
-Previous,
+01:00:43,720 --> 01:00:47,680
+because the periods are scattered across eleven rules and the rulebook never lists
 
 955
-01:00:18,925 --> 01:00:22,561
-for anything the rule says without previous sanction - that cannot be cured
+01:00:47,780 --> 01:00:48,373
+them together.
 
 956
-01:00:22,661 --> 01:00:23,109
-afterwards;
+01:00:48,473 --> 01:00:49,016
+Three months.
 
 957
-01:00:23,209 --> 01:00:27,244
-the Government's order of the twenty sixth of June 1961 says ex post facto sanction
+01:00:49,116 --> 01:00:53,026
+That is the period for your first return of assets and liabilities after joining,
 
 958
-01:00:27,344 --> 01:00:28,739
-is to be severely discouraged.
+01:00:53,126 --> 01:00:57,135
+and it is also the period you wait for sanction under Rule 19 before you may assume
 
 959
-01:00:28,839 --> 01:00:29,735
-And any time at all,
+01:00:57,235 --> 01:00:57,284
+it.
 
 960
-01:00:29,835 --> 01:00:33,721
-for a full statement of property and of the means and source of its acquisition,
+01:00:57,384 --> 01:00:57,779
+One month.
 
 961
-01:00:33,821 --> 01:00:36,311
-which can be called for under Rule 18 sub-rule four.
+01:00:57,879 --> 01:01:01,739
+That is the limit for reporting a movable property transaction above two months'
 
 962
-01:00:36,411 --> 01:00:39,151
-The note under the table is the shape of the whole thing:
+01:01:01,839 --> 01:01:02,828
+basic pay under 18(3);
 
 963
-01:00:39,251 --> 01:00:43,086
-only four things in this rulebook may be done first and reported afterwards - a
+01:01:02,928 --> 01:01:04,561
+and for reporting back under 15(2),
 
 964
-01:00:43,186 --> 01:00:46,673
-delayed gift, an urgent family employment, and the two property reports.
+01:01:04,661 --> 01:01:08,274
+after taking part in the management of a society or a co-operative society,
 
 965
-01:01:21,450 --> 01:01:25,904
-The way to use it. Read the Conduct Rules with the CCS Classification,
+01:01:08,374 --> 01:01:10,007
+without holding an elective office.
 
 966
-01:01:26,004 --> 01:01:28,051
-Control and Appeal Rules of 1965.
+01:01:10,107 --> 01:01:11,096
+Thirty first December.
 
 967
-01:01:28,151 --> 01:01:31,174
-The conduct rule tells you what you must not do;
+01:01:11,196 --> 01:01:14,957
+That is the date on which your holding of immovable property is frozen for the
 
 968
-01:01:31,274 --> 01:01:34,362
-the CCA Rules tell you what happens if you do it,
+01:01:15,057 --> 01:01:15,650
+annual return.
 
 969
-01:01:34,462 --> 01:01:39,631
-and they are the rules that govern the charge sheet, the inquiry and the penalty.
+01:01:15,750 --> 01:01:16,690
+Thirty first January.
 
 970
-01:01:39,731 --> 01:01:43,144
-Beyond those two, four statutes sit in the background:
+01:01:16,790 --> 01:01:20,749
+That is the date by which that return must actually be in - the enforced deadline.
 
 971
-01:01:43,244 --> 01:01:47,568
-Article 311 of the Constitution, the Lokpal and Lokayuktas Act 2013,
+01:01:20,849 --> 01:01:24,462
+Thirty first March. That is when Group A returns go into the public domain.
 
 972
-01:01:47,668 --> 01:01:50,040
-the Prevention of Corruption Act 1988,
+01:01:24,562 --> 01:01:24,957
+Forthwith.
 
 973
-01:01:50,140 --> 01:01:53,293
-and the Sexual Harassment Act 2013 with its rules.
+01:01:25,057 --> 01:01:28,544
+Not a period, an obligation - insolvency or a legal proceeding for debt,
 
 974
-01:01:53,393 --> 01:01:57,067
-The figures on these boards come from three orders. G.S.R.
+01:01:28,644 --> 01:01:30,338
+a marriage to a non-Indian national,
 
 975
-01:01:57,167 --> 01:02:00,450
-370 E of the ninth of May 2011 for movable property,
+01:01:30,438 --> 01:01:33,924
+and a posting that puts you in breach of the investment or lending rule.
 
 976
-01:02:00,550 --> 01:02:02,922
-which brought in two months basic pay.
+01:01:34,024 --> 01:01:36,565
+And the last two rows are the ones that decide cases.
 
 977
-01:02:03,022 --> 01:02:07,996
-G.S.R. 149 E of the fourth of March 2014 for the gift reporting limits. G.S.R.
+01:01:36,665 --> 01:01:37,013
+Previous,
 
 978
-01:02:08,096 --> 01:02:13,353
-823 E of the nineteenth of November 2014, which substituted Rule 3-C in full.
+01:01:37,113 --> 01:01:40,749
+for anything the rule says without previous sanction - that cannot be cured
 
 979
-01:02:13,453 --> 01:02:14,744
-Two notes on method.
+01:01:40,849 --> 01:01:41,297
+afterwards;
 
 980
-01:02:14,844 --> 01:02:15,649
-Rule numbers,
+01:01:41,397 --> 01:01:45,432
+the Government's order of the twenty sixth of June 1961 says ex post facto sanction
 
 981
-01:02:15,749 --> 01:02:20,727
-sub-rules and provisos are quoted as they stand in the consolidated text;
+01:01:45,532 --> 01:01:46,927
+is to be severely discouraged.
 
 982
-01:02:20,827 --> 01:02:23,858
-where an order has since superseded a figure,
+01:01:47,027 --> 01:01:47,923
+And any time at all,
 
 983
-01:02:23,958 --> 01:02:27,962
-the order is named on the board rather than the old figure.
+01:01:48,023 --> 01:01:51,909
+for a full statement of property and of the means and source of its acquisition,
 
 984
-01:02:28,062 --> 01:02:31,371
-And this is a teaching film, not a legal opinion.
+01:01:52,009 --> 01:01:54,499
+which can be called for under Rule 18 sub-rule four.
 
 985
-01:02:31,471 --> 01:02:36,449
-If you are facing a live case, read the rule, then the latest DoPT order,
+01:01:54,599 --> 01:01:57,339
+The note under the table is the shape of the whole thing:
 
 986
-01:02:36,549 --> 01:02:38,675
-then ask your vigilance section.
+01:01:57,439 --> 01:02:01,274
+only four things in this rulebook may be done first and reported afterwards - a
 
 987
-01:02:38,775 --> 01:02:44,241
-That is the rulebook - Rules one to twenty five, with 3-A, 3-B, 3-C, 13-A, 15-A,
+01:02:01,374 --> 01:02:04,861
+delayed gift, an urgent family employment, and the two property reports.
 
 988
-01:02:44,341 --> 01:02:45,215
-18-A and 22-A.
+01:02:34,950 --> 01:02:39,404
+The way to use it. Read the Conduct Rules with the CCS Classification,
 
 989
-01:02:45,315 --> 01:02:48,554
+01:02:39,504 --> 01:02:41,551
+Control and Appeal Rules of 1965.
+
+990
+01:02:41,651 --> 01:02:44,674
+The conduct rule tells you what you must not do;
+
+991
+01:02:44,774 --> 01:02:47,862
+the CCA Rules tell you what happens if you do it,
+
+992
+01:02:47,962 --> 01:02:53,131
+and they are the rules that govern the charge sheet, the inquiry and the penalty.
+
+993
+01:02:53,231 --> 01:02:56,644
+Beyond those two, four statutes sit in the background:
+
+994
+01:02:56,744 --> 01:03:01,068
+Article 311 of the Constitution, the Lokpal and Lokayuktas Act 2013,
+
+995
+01:03:01,168 --> 01:03:03,540
+the Prevention of Corruption Act 1988,
+
+996
+01:03:03,640 --> 01:03:06,793
+and the Sexual Harassment Act 2013 with its rules.
+
+997
+01:03:06,893 --> 01:03:10,567
+The figures on these boards come from three orders. G.S.R.
+
+998
+01:03:10,667 --> 01:03:13,950
+370 E of the ninth of May 2011 for movable property,
+
+999
+01:03:14,050 --> 01:03:16,422
+which brought in two months basic pay.
+
+1000
+01:03:16,522 --> 01:03:21,496
+G.S.R. 149 E of the fourth of March 2014 for the gift reporting limits. G.S.R.
+
+1001
+01:03:21,596 --> 01:03:26,853
+823 E of the nineteenth of November 2014, which substituted Rule 3-C in full.
+
+1002
+01:03:26,953 --> 01:03:28,244
+Two notes on method.
+
+1003
+01:03:28,344 --> 01:03:29,149
+Rule numbers,
+
+1004
+01:03:29,249 --> 01:03:34,227
+sub-rules and provisos are quoted as they stand in the consolidated text;
+
+1005
+01:03:34,327 --> 01:03:37,358
+where an order has since superseded a figure,
+
+1006
+01:03:37,458 --> 01:03:41,462
+the order is named on the board rather than the old figure.
+
+1007
+01:03:41,562 --> 01:03:44,871
+And this is a teaching film, not a legal opinion.
+
+1008
+01:03:44,971 --> 01:03:49,949
+If you are facing a live case, read the rule, then the latest DoPT order,
+
+1009
+01:03:50,049 --> 01:03:52,175
+then ask your vigilance section.
+
+1010
+01:03:52,275 --> 01:03:57,741
+That is the rulebook - Rules one to twenty five, with 3-A, 3-B, 3-C, 13-A, 15-A,
+
+1011
+01:03:57,841 --> 01:03:58,715
+18-A and 22-A.
+
+1012
+01:03:58,815 --> 01:04:02,054
 Thank you for watching, and keep the file clean.
 
