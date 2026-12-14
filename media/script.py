@@ -32,6 +32,10 @@ kept tight so it stays legible; the detail is carried by the narration.
 
 """Board content for the CCS (Conduct) Rules 1964 explainer."""
 
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
+"""Board content for the CCS (Conduct) Rules 1964 explainer."""
+
 SCENES = [
     # -- 0
 {'chapter': 0,
@@ -226,15 +230,15 @@ SCENES = [
              'text': "'Continue to be a member' bites - if the association changes character, the duty is to resign. "
                      'Recognised service associations and trade unions are permissible.'},
             {'kind': 'k',
-             'text': '7(1) No participation in any demonstration prejudicial to the sovereignty and integrity of '
+             'text': '7(i) No participation in any demonstration prejudicial to the sovereignty and integrity of '
                      'India, the security of the State, friendly relations with foreign States, public order, '
                      'decency or morality, or involving contempt of court, defamation or incitement.'},
             {'kind': 'k',
-             'text': '7(2) No servant shall resort to, or in any way ABET, any form of strike, or coercion, or '
+             'text': '7(ii) No servant shall resort to, or in any way ABET, any form of strike, or coercion, or '
                      'physical force, in connection with any matter pertaining to his service or that of any other '
                      'servant.'},
             {'kind': 'b',
-             'text': 'Caught by 7(2) - token strike, pen-down strike, mass casual leave as a weapon, coercive '
+             'text': 'Caught by 7(ii) - token strike, pen-down strike, mass casual leave as a weapon, coercive '
                      'work-to-rule, gherao, and picketing that obstructs entry.'},
             {'kind': 'n',
              'text': "'Any form' catches agitations not labelled strikes; 'abet' catches the officer who speaks, "
@@ -426,30 +430,40 @@ SCENES = [
             {'kind': 'c', 'text': 'The office goes, the plaque needs sanction, the purse is not yours to take.'}]},
     # -- 15
 {'chapter': 6,
- 'title': 'Rule 15(1) and 15(2) - private trade, and permitted activities',
+ 'title': 'Rule 15(1) - six limbs of private trade',
  'icon': 'coin',
  'blocks': [{'kind': 'k',
-             'text': '15(1) No servant shall, without previous sanction, engage in any trade or business, or '
-                     'negotiate for or undertake any employment other than his official duties.'},
+             'text': '15(1) Subject to sub-rule (2), no servant shall, without previous sanction of the Government - '
+                     '(a) engage directly or indirectly in any trade or business; (b) negotiate for, or undertake, '
+                     'any other employment; (c) hold an elective office, or canvass for a candidate for an elective '
+                     'office, in any body, incorporated or not; (d) canvass in support of the insurance or '
+                     'commission agency business of any member of his family; (e) take part, except in the discharge '
+                     'of his official duties, in the registration, promotion or management of any bank or other '
+                     'company registered under the Companies Act, or of any co-operative society for commercial '
+                     'purposes; (f) participate in or associate himself with the making of a sponsored radio or '
+                     'television programme, a programme commissioned by Government media but produced by a private '
+                     'agency, or a privately produced media programme.'},
+            {'kind': 'n',
+             'text': 'Proviso to 15(1)(f) - no previous permission is necessary where he participates in a programme '
+                     'produced or commissioned by Government media in his official capacity.'},
             {'kind': 'b',
-             'text': "'Trade or business' - your shop, consultancy, partnership or firm. The second limb catches any "
-                     'other work, even honorary.'},
-            {'kind': 'n',
-             'text': 'Without sanction he may - do honorary social or charitable work; literary, artistic or '
-                     'scientific work; observe strict personal privacy; and act as guardian, executor or trustee of '
-                     'a private trust.'},
-            {'kind': 'n',
-             'text': 'What the proviso does not permit is a fee for that work - fees are governed by sub-rule (4).'},
+             'text': 'Limb (c) is the elective office, limb (d) the family insurance agency, limb (e) the bank or '
+                     'company or commercial co-operative society. Limb (f) is the media programme - the one people '
+                     'are surprised to find here.'},
             {'kind': 'k',
-             'text': '15(2) No servant shall, without previous sanction, permit his son, daughter or other dependent '
-                     'to accept employment in a company or firm having official dealings with him or with the '
-                     'Government.'},
-            {'kind': 'b',
-             'text': 'GIDs - a family business run by the spouse is caught if the servant manages it or draws income '
-                     'from it; a silent partnership is still a partnership.'},
+             'text': '15(2) Without previous sanction a servant may - (a) undertake honorary work of a social or '
+                     'charitable nature; (b) occasional work of a literary, artistic or scientific character; (c) '
+                     'participate in sports as an amateur; (d) take part, without holding elective office, in the '
+                     'registration, promotion or management of a literary, scientific or charitable society or a '
+                     'club; or (e) do so for a co-operative society substantially for the benefit of Government '
+                     'servants.'},
+            {'kind': 'n',
+             'text': 'Proviso to 15(2) - he shall discontinue the activity if the Government so directs; and in a '
+                     'case under (d) or (e) his official duties shall not suffer, and he shall report to the '
+                     'Government within ONE MONTH giving the nature of his participation.'},
             {'kind': 'c',
-             'text': 'Shares in a public limited company are permissible - but not in a company having official '
-                     'dealings with you, and not as a director.'}]},
+             'text': 'Six limbs need sanction. Five activities do not. The dividing line is an elective office, a '
+                     'commercial purpose, and a fee - 15(4) governs the fee.'}]},
     # -- 16
 {'chapter': 6,
  'title': '15(3) family in business, 15(4) fees, and 15-A accommodation',
@@ -699,12 +713,14 @@ SCENES = [
                      '(18(2)), and sanction if the seller deals with your office.'},
             {'kind': 'q', 'text': 'May I lend to a colleague, or depose in a court case?'},
             {'kind': 'b',
-             'text': 'Rule 16(4) - sanction if the loan may embarrass you, affect impartiality or bring discredit. '
-                     'Rule 10 - no sanction for a judicial or departmental enquiry.'},
+             'text': 'Rule 16(4) - no lending, borrowing or depositing with anyone you deal with or who is within '
+                     'your local limits, and lending at interest is barred outright; a small, temporary, '
+                     'interest-free loan between relatives or friends is saved. Rule 10 - no sanction for a judicial '
+                     'or departmental enquiry.'},
             {'kind': 'q', 'text': 'May I forward an office circular on a WhatsApp group?'},
             {'kind': 'b',
-             'text': 'Rule 11 - an official document or classified information goes only to a person authorised to '
-                     'receive it, directly or indirectly.'},
+             'text': 'Rule 11 - an official document, a part of it, or classified information goes only to a person '
+                     'authorised to receive it, directly or indirectly.'},
             {'kind': 'c',
              'text': 'Sanction before the act; intimation within the time; disclaimer on the publication; previous '
                      'knowledge for property; return in by 31 January.'}]},
