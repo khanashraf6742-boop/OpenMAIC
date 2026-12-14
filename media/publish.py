@@ -242,11 +242,19 @@ def cmd_card():
     fnote = font("k", 44)
     notes = [
         "Two months' basic pay - G.S.R. 370(E), 09.05.2011.  Gift reporting - G.S.R. 149(E), 04.03.2014.",
-        "Gift sanction - 13(3), unchanged.  Rule 3-C - G.S.R. 823(E), 19.11.2014.",
+        "Gift sanction - 13(3), unchanged.  Rule 3-C - G.S.R. 823(E), 19.11.2014.  Rule 3 code - G.S.R. 845(E), 27.11.2014.",
         "Read with the CCA Rules, 1965 for procedure and penalty. A teaching aid, not a legal opinion.",
     ]
-    for n in notes:
-        for line in wrap(n, fnote, W_ - 300, d):
+    wrapped = [wrap(n, fnote, W_ - 300, d) for n in notes]
+    need = y + 70 + sum(len(w) for w in wrapped) * 62 + 80
+    if need > H_:
+        taller = Image.new("RGB", (W_, need), PAPER)
+        taller.paste(img, (0, 0))
+        img = taller
+        d = ImageDraw.Draw(img)
+    y += 70
+    for lines in wrapped:
+        for line in lines:
             d.text((120, y), line, font=fnote, fill=INK)
             y += 62
 
