@@ -1,0 +1,399 @@
+[
+ {
+  "key": "d01_part_d",
+  "kicker": "Part d · Rules 11-30",
+  "title": "The Retirement Engine, Rules 11-30",
+  "bullets": [
+   "Rule 11: superannuation exit — benefits per PFRDA Exit Regulations",
+   "Rule 12: voluntary retirement after 20 years regular service (3 months notice)",
+   "Rule 13: FR 56(j) / Special Voluntary Retirement Scheme cases",
+   "Rule 14: resignation — 90-day bar + forfeiture unless withdrawn in public interest",
+   "Rules 15-20: absorption / invalidation / boarding out / compulsory retirement / family",
+   "Rules 21-30: paperwork relay, retirement notification, interpretation, relaxation"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 11-30"
+  ],
+  "narration": "Part d walks the rules that move you from serving to exited. Rule eleven is the front door most of us use — superannuation, with benefits per the exit regulations. Rule twelve lets you leave after twenty years on three months' notice. Rule thirteen covers premature retirement under Fundamental Rule 56(j) and the surplus-employees scheme. Rule fourteen governs resignation — with a ninety-day bar and strict conditions to withdraw it. Rules fifteen to twenty handle absorption, invalidation, boarding out, compulsory retirement and the family. Rules twenty-one to thirty are the paperwork relay and the backstops. We take them in order."
+ },
+ {
+  "key": "d02_rule11",
+  "kicker": "Part d · Rule 11",
+  "title": "Rule 11: Retirement at Superannuation",
+  "bullets": [
+   "Age of superannuation (60, or 65 for special appointments) governs",
+   "Extended service beyond superannuation — benefits on expiry of extension",
+   "Benefits are those admissible under the PFRDA Exit Regulations (Part e)",
+   "Rule 10 option decides if pension-rules benefits apply instead",
+   "Claim due on retirement date — exit claim processed at 60 / superannuation"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 11"
+  ],
+  "narration": "Rule eleven is one sentence with one reference, and both matter. On superannuation — or the end of any extension beyond superannuation — you take the benefits admissible under the PFRDA Exit Regulations, which is Part e of this film. The rule does not promise a rupee amount; it points at the exit lawbook. The Rule 10 option you filed at joining still decides whether, in a specific case, the pension rules can pay you instead. And the claim clock starts ticking from the retirement date itself — the offices notify your date of retirement within a week, per Rule 26."
+ },
+ {
+  "key": "d03_rule12",
+  "kicker": "Part d · Rule 12",
+  "title": "Rule 12: 20 Years In, Three Months' Notice Out",
+  "bullets": [
+   "After 20 years regular service: retire on notice of not less than 3 months",
+   "Notice needs acceptance by appointing authority; deemed accepted if not refused",
+   "Short notice possible on merits; withdrawal of notice needs approval — 15 days before intended date",
+   "ITEC/foreign/specified foreign-contract postings excluded from this rule",
+   "'Regular service' = substantive Central/State/body service with proper permission counted",
+   "Casual/ad-hoc/contract service does NOT count toward the 20 years"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 12(1)-(5)"
+  ],
+  "narration": "Twenty years in, you may knock. Rule 12 lets any subscriber with twenty years of regular service give at least three months' notice and walk to retirement. 'Regular service' means substantive posts — including past service counted with proper permission from states or bodies — and it counts deputation and all sanctioned leave, including study and extraordinary leave. Casual, ad-hoc and contract periods never count. The appointing authority must accept the notice; silence past the notice period means the retirement takes effect as notified. You may ask for less notice on merits, and you may withdraw the notice — but only with approval, at least fifteen days before the intended date."
+ },
+ {
+  "key": "d04_rule12_practice",
+  "kicker": "Part d · Rule 12",
+  "title": "Rule 12: Regular Service, Carefully Counted",
+  "type": "table",
+  "columns": ["Counts?", "Service type", "Why"],
+  "col_fracs": [0.8, 1.7, 1.9],
+  "rows": [
+   ["YES", "Substantive Central Government post", "Rule 12(1) Explanation (a)"],
+   ["YES", "Past substantive service counted with proper permission (State / body)", "Counted toward gratuity by Government orders"],
+   ["YES", "All sanctioned leave; deputation; foreign service", "Rule 12(1) Explanation (b)"],
+   ["NO", "Casual / ad-hoc / contract before regular appointment", "Rule 12(1) Explanation (c)"],
+   ["NO", "Service in ITEC / foreign-based offices posts listed (Rule 12(1) proviso)", "Excluded unless specified conditions met"]
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 12(1) Explanation (a)-(c), proviso"
+  ],
+  "narration": "Regular service is the unit of account for voluntary retirement. Substantive service anywhere in Central government counts. Past substantive service elsewhere — state government, autonomous bodies — counts only if the Government counted it as qualifying service for gratuity under its orders. Every sanctioned leave counts. Deputation and foreign service count. Casual, ad-hoc and contract spells do not. And the ITEC, foreign-based and specified contract-assignment carve-outs pause the rule entirely for those postings. Count your own service before you count on Rule 12 — your DDO's certificate, not your diary, decides."
+ },
+ {
+  "key": "d05_fr56",
+  "kicker": "Part d · Rule 13",
+  "title": "Rule 13: Early Retirement the Official Way",
+  "bullets": [
+   "FR 56(j): retired/premature retirement in advance of compulsory age — not a penalty",
+   "Special Voluntary Retirement Scheme (DoP&T OM 25013/6/2001-Estt(A), 28.02.2002, as amended)",
+   "SVRS retirees get ex-gratia IN ADDITION to NPS exit benefits",
+   "Benefits = same Exit Regulations as superannuation (Part e)",
+   "Deferral option in writing per Exit Regulations — see Rule 12(7) and Rule 13(2)"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 12(7), 13"
+  ],
+  "narration": "Rule 13 covers two official early exits. First, retiring under Fundamental Rule 56(j) — the administration's right to retire you in public interest before the normal age, expressly not a penalty. Second, retiring surplus-declared under the Special Voluntary Retirement Scheme — the Sofia of voluntary leavers, with an ex-gratia on top of your exit benefits. In both cases, the rupees come under the PFRDA Exit Regulations, exactly as at superannuation. And if you would rather park the corpus and take it later — deferred annuity or deferred lump sum — the deferral option is exercised in writing, under the exit regulations, not under the service rules."
+ },
+ {
+  "key": "d06_resignation",
+  "kicker": "Part d · Rule 14",
+  "title": "Rule 14: Resignation — the Ninety-Day Bar",
+  "bullets": [
+   "Resignation => lump sum + annuity per pre-superannuation exit regulations",
+   "Mandatory 90-day wait from effective date before payment",
+   "Nominee may be paid immediately if you die within the 90 days",
+   "Nominee may continue NPS as non-Government subscriber — same PRAN",
+   "Proper permission + immediate appointment in NPS-covered department => PRAN continues",
+   "No NPS in new post => superannuation-style exit or non-Government subscriber option"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 14(1)-(2)"
+  ],
+  "narration": "Resignation is the most expensive way out. On resignation, your lump sum and annuity are paid per the pre-superannuation exit rules — worse arithmetic than superannuation — and the law inserts a ninety-day quarantine: no payment before ninety days from the effective date. If you die inside the ninety days, the money goes to your nominee immediately — and your nominee may even continue the PRAN as a non-government subscriber. If you resign to take another NPS-covered Central or State post, the same PRAN continues — provided the department actually runs NPS. If it does not, you take the exit benefit once, or continue the account privately."
+ },
+ {
+  "key": "d07_withdraw_resignation",
+  "kicker": "Part d · Rule 14",
+  "title": "Withdrawing Your Resignation",
+  "bullets": [
+   "Appointing authority may permit withdrawal in public interest — conditions:",
+   "(a) you were not temporary at acceptance; (b) compelling reasons; conduct clean",
+   "(c) request due to material change in circumstances; (d) absence <= 90 days",
+   "(e) the vacated/comparable post is available",
+   "Not permitted if you resigned to join a private commercial company / a govt-owned corp or company",
+   "Order allowing withdrawal = deemed condonation of interruption in service"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 14(3)-(5)"
+  ],
+  "narration": "Rule 14 lets the door be re-opened, but barely. The appointing authority can permit you to withdraw a resignation in the public interest — if you were not temporary when it was accepted, the reasons were compelling and conduct spotless, circumstances materially changed, the gap stayed under ninety days, and the post — or a comparable one — still exists. One hard no: you cannot withdraw a resignation you resigned to join a private commercial company or a government-owned corporation or company. Get these conditions in writing before you plan a re-entry — and know that a withdrawal order also condones the service gap automatically."
+ },
+ {
+  "key": "d08_absorption",
+  "kicker": "Part d · Rule 15",
+  "title": "Rule 15: Absorption in PSU / Autonomous Body",
+  "bullets": [
+   "Absorption in govt-controlled/aided Corp/Company/Body => deemed to have retired",
+   "Benefits = exit regulations as on superannuation — payable on exit from new body (not at absorption)",
+   "New organisation runs NPS => same PRAN continues; no benefit at absorption",
+   "New body not on NPS => optional non-Government subscriber continuation, same PRAN",
+   "Applies equally to department-to-PSU conversion and joint-sector undertakings",
+   "Date of absorption = actual join / unqualified-resignation acceptance / option acceptance"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 15(1)-(3), Explanations (1)-(2)"
+  ],
+  "narration": "Rule 15 covers the common government exit west: your department becomes a PSU, or you are absorbed into a corporation. You are deemed to have retired on the date of absorption — but the NPS money is not paid then. It follows you into the new body: if the new organisation runs NPS, you keep the PRAN and claim only when you leave it; if it does not, you may continue the account as a non-government subscriber or take the exit benefit once, at absorption, at superannuation rates. The rule also covers department-to-PSU conversion and joint-sector entities — and the date of absorption is defined precisely: joining date, unqualified-resignation date, or option-acceptance date, as applicable."
+ },
+ {
+  "key": "d09_invalidation",
+  "kicker": "Part d · Rule 16",
+  "title": "Rule 16: Invalidation — The Rule With the Most Moving Parts",
+  "bullets": [
+   "Section 20, Rights of Persons with Disabilities Act, 2016 governs disability cases",
+   "Certificate from competent authority under RPWD Rules, 2017",
+   "Other infirmity cases: apply to Head of Department — spouse/family may apply on your behalf",
+   "HoO/HoD requests medical examination within 15 days — actually done in 30 days",
+   "Medical Board (Gazetted / pay > Rs 54,000) / Civil Surgeon-equivalent otherwise",
+   "Medical Certificate in Form 3; lady doctor in Board for women candidates"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 16(1)-(7)"
+  ],
+  "narration": "Rule 16 is the longest track in the NPS code, because disability is not a formula, it is a process. If your disability falls under section 20 of the Rights of Persons with Disabilities Act, 2016, that section and its 2017 Rules govern — with a certificate from the competent authority. Other bodily or mental infirmity cases: you, your spouse or your family apply to the Head of Department; the office must request a medical examination within fifteen days of your application, and the examination happens within thirty days — a Medical Board if you are Gazetted or earn above fifty-four thousand a month, otherwise the Civil Surgeon or equivalent district medical officer. Form 3 is the certificate that unlocks everything downstream."
+ },
+ {
+  "key": "d10_invalidation_paths",
+  "kicker": "Part d · Rule 16",
+  "title": "Invalidation: The Three Outcomes",
+  "bullets": [
+   "Found unfit for further service => benefits on retirement on invalidation",
+   "Fit for less laborious service only => lower post if willing; else invalidation benefits",
+   "Unfit for further service => though Rule 20 advice about continuing stays live option under RPWD s.20",
+   "Rule 10 / Rule 16(9): if option was for CCS Pension Rules => pension rules benefits disburse; IPA closed",
+   "Value in IPA closed and transferred per the relevant rules when pension path is taken",
+   "Invalid pension or family pension under CCS (Pension) Rules also possible for opted cases"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 16(8)-(10)"
+  ],
+  "narration": "Three doors out. The Board may find you unfit for further service — invalidation benefits follow. It may find you fit only for less laborious work — you may be employed on a lower post, and if no such post exists, invalidation benefits again. And if your Rule 10 option was for the pension rules, the pension path pays — your invalid pension or, far ahead, family pension — and the individual pension account is closed and processed accordingly. Which rule set pays you is still anchored in the option you filed at joining. Disability at discharge gives you the right to a final fresh option — the one moment the file reopens."
+ },
+ {
+  "key": "d11_boarding_out",
+  "kicker": "Part d · Rule 17",
+  "title": "Rule 17: Boarding Out on Disablement",
+  "bullets": [
+   "Medically boarded out (armed / defence or similar) is handled at parity with invalidation",
+   "RPWD Act s.20 and Rule 16 procedure apply with equal force",
+   "Rules 10/16(9): pension-rules path => pension benefits disburse; IPA closed",
+   "Exact Rule 17 text pending verbatim read — flagged on-slide; verify the notification",
+   "Family nomination (Form 2) governs who is paid and in what order"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 17 (verbatim pending); cross-read Rule 16"
+  ],
+  "narration": "Rule 17 is the boarding-out case — discharge on disablement grounds where the nature of the disability or force makes continued service impossible. The mechanics shadow Rule 16: the RPWD section 20 pathway, the medical board, Form 3, the option you filed at joining. I am flagging this rule because we have not read its full text verbatim in this build — the draft follows the Invalid pension branch of Rule 16 and should be read against the Gazette before you rely on it. If you are boarding out, your office owes you the option to continue in service under the RPWD scheme first — that choice belongs to you, not the medical board."
+ },
+ {
+  "key": "d12_compulsory_retirement",
+  "kicker": "Part d · Rule 18",
+  "title": "Rule 18: Compulsory Retirement / Removal",
+  "bullets": [
+   "Compulsory retirement as a penalty vs FR 56(j) — two different worlds",
+   "Removal/dismissal as penalty — no benefits till proceedings conclude",
+   "Corpus remains in your account; you may keep PRAN and exit later",
+   "Exit regulations govern the final payout — worse math than superannuation (premature-exit table)",
+   "Flag: exact text pending verbatim read — always verify the notification",
+   "Departmental/judicial proceedings pending at retirement — see next slide"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 18 (verbatim pending); cross-read Exit Regs 2015 reg. 3-5"
+  ],
+  "narration": "Two different roads both get labelled compulsory retirement. Fundamental Rule 56(j) is administrative — not a penalty — and Rule 13 gives you exit-at-superannuation arithmetic. A compulsory retirement imposed as a penalty is Rule 18 territory: your corpus does not vanish, it stays yours inside the PRAN, but every benefit you draw later is premature-exit arithmetic from the exit regulations — lower annuity access, poorer lump-sum math. Removal or dismissal as a penalty is harsher still: no immediate benefit at all, and the final payout follows the premature-exit table when it is eventually claimed. In both cases, the safest next step is the exit regulations and a consultation with your PAO — not assumptions."
+ },
+ {
+  "key": "d13_proceedings",
+  "kicker": "Part d · Rule 19",
+  "title": "Rule 19: Proceedings Still Running at Retirement",
+  "bullets": [
+   "Departmental/judicial proceedings instituted while in service",
+   "Final orders decide what you get — provisional benefits may apply",
+   "Family pension not blocked by pending proceedings unless otherwise ordered",
+   "Flag: exact text and current OMs on provisional payment pending verbatim read",
+   "Principle: corpus is yours; benefit timing waits for final orders"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 19 (verbatim pending); OMs on provisional benefits"
+  ],
+  "narration": "The catalogue of retirement delays includes this one: you retire while proceedings are still open. The corpus itself is never confiscated — what awaits the final orders is the form and timing of the benefit. You may receive provisional payments in some cases, nothing at all in others, and full benefits once the orders close. Family pension generally continues regardless — it is the family's right, not your sanction. This is the one chapter where I cannot honestly give you a number without reading your file — and neither can your DDO. What you can do now is keep every proceeding document, and insist on a monthly status note from the controlling officer."
+ },
+ {
+  "key": "d14_family_death",
+  "kicker": "Part d · Rule 20",
+  "title": "Rule 20: Family on Death in Service",
+  "bullets": [
+   "Death in service: family benefits flow per Rule 10 option — NPS exit regs or pension rules",
+   "No option exercised + service < 15 years or within 3 years of notification => pension rules family pension by default",
+   "Otherwise => PFRDA Exit Regulations by default (lump sum + annuity to family/nominee)",
+   "Option for pension rules becomes infructuous if no eligible family member — then Exit Regs kick in",
+   "Form 2 is the script the office plays from — keep it current",
+   "Last option exercised before death is final — family cannot revise it"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 10(5)-(7), 20 (verbatim pending for rule body)"
+  ],
+  "narration": "Rule 20 is the saddest chapter and the most consequential. On death in service, the last Form 1 oxygen-mask you signed decides everything: pension-rules benefits or exit-regulation benefits. No option, and it depends on your service left: with less than fifteen years or the notification inside three years, your family takes the pension rules by default — family pension and gratuity. After that, the exit regulations take over — lump sum and annuity to the nominee or family. And if the pension-rules option collapses because no eligible member remains, the exit regulations catch the case automatically. Families rarely know this page exists — print it for yours."
+ },
+ {
+  "key": "d15_retirement_list",
+  "kicker": "Part d · Rule 21",
+  "title": "Rule 21: The List of Those About to Retire",
+  "bullets": [
+   "HoO prepares annual list of subscribers retiring during the year",
+   "List reproduced and communicated to PAO and DDO well in advance",
+   "Purpose: paperwork begins 6-12 months before the date",
+   "You: verify your entry — errors surface here, cheaply; or at NDC time, expensively",
+   "Flag: exact list format & dates pending verbatim read"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 21 (verbatim pending)"
+  ],
+  "narration": "Rule 21 is the quiet pre-retirement housekeeping: your office must keep an annual list of every subscriber retiring that year, sent ahead to the PAO and DDO. The whole point is to start the paperwork six to twelve months early — statements, deductions reconciliation, gratuity computation, no-demand certificates. If your name is missing or your date of birth is wrong, this is the cheapest moment in your career to fix it. A retirement dispute found at the list stage costs a week; found at the exit-claim stage it costs months."
+ },
+ {
+  "key": "d16_ndc",
+  "kicker": "Part d · Rule 22",
+  "title": "Rule 22: The No Demand Certificate — Eight Months Early",
+  "bullets": [
+   "HoO intimates the retiring subscriber to the Directorate of Estates",
+   "No Demand Certificate for government accommodation — sought months ahead",
+   "Pending rent, license fee, damages or maintenance can block gratuity sanction",
+   "Subscriber answers directly — rent dues do not vanish; they wait for you",
+   "Flag: exact timeline OMs pending verbatim read"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 22 (verbatim pending); Directorate of Estates practice"
+  ],
+  "narration": "Rule 22 is the reminder nobody wants: eight months before retirement, your HoO tells the Directorate of Estates you are coming — and the Estate office starts asking whether you still owe for the government quarter, the license fee, the maintenance. An unpaid no-demand certificate can hold up gratuity sanction even when everything else is clean. Ask for your dues statement a year before the date; if something looks wrong, dispute it immediately. The Estate office moves on paper, and paper moves slowly when money is owed."
+ },
+ {
+  "key": "d17_claim",
+  "kicker": "Part d · Rules 23-24",
+  "title": "Rules 23-24: Claim Submission and Forwarding",
+  "bullets": [
+   "Subscriber submits claim for NPS benefits on superannuation — prescribed form",
+   "Forms 4-A…4-E cover: superannuation/VRS/premature retirement; absorption; resignation/compulsory retirement; death",
+   "Papers must be complete: PRAN details, service records, option (Form 1), family (Form 2)",
+   "HoO completes and forwards — through DDO to PAO — for onward claim to CRA",
+   "Incomplete papers are returned — every return costs weeks; ask for a checklist first"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 23-24; Forms 4-A to 4-E"
+  ],
+  "narration": "Rules 23 and 24 are the claims engine. You submit your superannuation claim on the prescribed form; the office wraps it with your PRAN details, option, family details, qualifying service and deduction reconciliation; the HoO checks, the DDO forwards, the PAO onward to the CRA. The annexures map one-to-one to lifecycle cases: 4-A for superannuation and voluntary retirement, 4-B for absorption into an autonomous body or PSU, 4-C for resignation and compulsory retirement, 4-D for dismissal or removal, 4-E for death. Every returned file costs weeks — ask your HoO for the current checklist before you file, and do not submit on a guess."
+ },
+ {
+  "key": "d18_deputation",
+  "kicker": "Part d · Rule 25",
+  "title": "Rule 25: Deputation Away, Account Alive",
+  "bullets": [
+   "Deputation in India — service stays continuous; emoluments = pay actually drawn",
+   "Foreign service — notional pay governs contribution basis; DoPT instructions apply",
+   "Contributions continue uninterrupted on same PRAN — always",
+   "UN / IMF / World Bank / ADB / Commonwealth Secretariat — DoPT instructions govern",
+   "Repatriation — back to substantive post; accounts reconcile on return"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 6(4), (7); Rule 25"
+  ],
+  "narration": "Rule 25 says deputed service is living service. In India you keep contributing on the pay actually drawn; abroad you keep contributing on the notional Indian pay you would have drawn at home — your corpus does not freeze while you serve the UN or an international bank. The PRAN continues throughout deputation, with the DoPT instructions governing the mechanics. What you must not do is leave your home department blind while you are posted out: inform the HoO in writing when you join and when you return, and reconcile deductions on both ends. Deputation is where PANs quietly stop matching PRANs — check yours."
+ },
+ {
+  "key": "d19_retirement_notify",
+  "kicker": "Part d · Rule 26",
+  "title": "Rule 26: One Week to Notify Your Exit",
+  "bullets": [
+   "When a subscriber retires: gazette notification (gazetted) / office order (non-gazetted)",
+   "Date of retirement specified — copy forwarded immediately to PAO",
+   "Why it matters: remittance and claim clocks start from this notification",
+   "Umbrella for superannuation / VRS / FR 56(j) / resignation / removal cases"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 26"
+  ],
+  "narration": "Rule 26 is twenty-eight words long and quietly critical. When a subscriber retires, the department must notify the date — in the Gazette for gazetted subscribers, by office order otherwise — within a week, with a copy to the PAO immediately. That notification is the anchor every downstream clock holds onto: last salary, gratuity, exit claim, arrears, jewelry on the table. If your office is slow to issue it, nudge immediately in writing — an unrecorded exit is an unpayable pension, and every day of silence compounds the delay."
+ },
+ {
+  "key": "d20_interpretation_relax",
+  "kicker": "Part d · Rules 27-29",
+  "title": "Rules 27-29: Interpretation, Relaxation, Residual",
+  "bullets": [
+   "Rule 27: doubts referred to DoPPW — decision is final",
+   "No order except with DoPPW concurrence — rule text is explicit",
+   "Rule 28: power to relax in deserving cases — file reason in writing",
+   "Rule 29: Government may make provisions for residual matters",
+   "Practical: ask your HoO to write to DoPPW, not to you — they are the applicant"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 27-29"
+  ],
+  "narration": "Rules 27 to 29 are the backstops. If the rules are ambiguous, the doubt goes to the Department of Pension and Pensioners Welfare, whose decision binds. Nothing in this film is a decision — only the Department decides. Rule 28 lets the government relax a requirement in a deserving case, but relaxation is reasoned, written and rare. Rule 29 lets the government fill residual gaps by order — that is how OMs keep appearing, each one a plug for a hole the rules could not foresee. The safest habit this film can teach you: when a rule is unclear, the answer is a DoPPW reference, not an office legend."
+ },
+ {
+  "key": "d21_repeal",
+  "kicker": "Part d · Rule 30",
+  "title": "Rule 30: What the 2021 Rules Replaced",
+  "bullets": [
+   "On commencement, earlier notification ceases to operate — in so far as it covered these matters",
+   "Savings: anything done under earlier notification stays valid",
+   "Option Form 1 already exercised under the 2004 arrangement stands",
+   "2021 Rules are the current text — the 2004 notification is history, not law",
+   "Always quote G.S.R. 227(E) when writing to your office"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 30"
+  ],
+  "narration": "Rule 30 is the broom: on commencement, the earlier notification stops operating to the extent it covered the same ground. What was done under it — registrations, contributions, options, PRANs — stands saved. What applies from 31 March 2021 onwards is this text. When you write to your office or the PAO, cite G.S.R. 227(E) — not web pages, not this film, not memory. The Gazette number is the language the system understands, and offices obey what they recognise."
+ },
+ {
+  "key": "d22_checklist",
+  "kicker": "Part d · Checklist",
+  "title": "The Pre-Retirement Checklist (Your File, Not Memory)",
+  "bullets": [
+   "PRAN in service book? Form 1 filed? Form 2 updated (marriage, births, deaths)?",
+   "Deduction reconciliation — any missing months? Interest claimed under Rule 8?",
+   "Higher studies leave / medical leave — notional 14% credited?",
+   "Foreign service / deputation papers — DoPT clearances in file?",
+   "Suspension reinstated as duty — top-up contribution + interest received?",
+   "Directorate of Estates NDC — dues reconciled, certificate in hand?"
+  ],
+  "sources": [
+   "G.S.R. 227(E), Rules 4-25; Directorate of Estates practice"
+  ],
+  "narration": "One slide to print. Check the PRAN is in your service book — and that it is right. Check Form 1 and Form 2 — everything in Form 2 must match your life today, not at joining. Reconcile every deduction month by month against the CRA statement; claim interest for any month that missed. Medical leave and higher-studies leave need the notional fourteen percent credited — verify it did. Foreign service and deputation need the clearances. Any period of suspension treated as duty must show a top-up, with interest. And the Directorate of Estates must have your no-dues certificate in hand before gratuity sanctions move. If you do this one slide six months before retirement, you will never need this film again."
+ },
+ {
+  "key": "d23_traps",
+  "kicker": "Part d · Traps",
+  "title": "Six Traps in Rules 11-30",
+  "bullets": [
+   "Assuming 20 years' regular service includes contract period — it does not",
+   "Resigning to join another govt office believing NPS just 'continues' — it does, same PRAN; but not into a private company",
+   "VRS notice withdrawn informally — without written approval, retirement proceeds as notified",
+   "Ignoring Form 4 returns — every resubmission costs 3-6 weeks",
+   "Leaving Form 2 stale — family pension goes to wrong people, slowly",
+   "Letting the 90-day resignation window lapse before pay starts"
+  ],
+  "sources": [
+   "G.S.R. 227(E), Rules 12-25"
+  ],
+  "narration": "Traps again. Twenty years of regular service is substantive service — your contract years before confirmation do not count. Resigning to join another government post in NPS keeps the same PRAN — but a resignation to join a private company is irreversible and the payout waits ninety days. A VRS notice withdrawn informally is not withdrawn at all — the paper decides. An incomplete exit claim returned by the PAO costs three to six weeks, twice. A stale Form 2 pays the wrong family years later. And the ninety-day resignation quarantine is absolute — mark the date; nothing moves before it."
+ },
+ {
+  "key": "d24_handoff",
+  "kicker": "Part d · Wrap-up",
+  "title": "What Part d Taught You",
+  "bullets": [
+   "Rule 11: superannuation exit — exit regulations payable",
+   "Rule 12: 20 years + 3 months' notice => planned exit",
+   "Rule 14: resignation is the costliest exit — 90-day bar, worse math",
+   "Rule 16 & 20: invalidation and death — the option you filed decides everything",
+   "Rule 22 & 26: NDC and retirement notification — eight months and one week"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 11-30"
+  ],
+  "narration": "Part d in five lines. Superannuation: exit regulations apply, period. Twenty years and three months' notice: a planned exit on your terms. Resignation: the costliest exit in the book — ninety days of silence and worse arithmetic. Invalidation and death in service: the Form 1 oxygen-mask you signed at joining decides which rulebook pays your family. And the housekeeping — no-demand certificate eight months out, retirement notified within a week. Next, Part e: the Exit Regulations themselves — the money-out rulebook behind Rules 11 to 25."
+ }
+]
