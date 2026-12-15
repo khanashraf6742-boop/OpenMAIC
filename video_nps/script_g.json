@@ -1,0 +1,592 @@
+[
+ {
+  "key": "g01_part_g",
+  "kicker": "Part g · UPS",
+  "title": "The Unified Pension Scheme, In Full",
+  "bullets": [
+   "A defined-payout umbrella INSIDE NPS — not OPS, not plain NPS",
+   "Five-document stack: Cabinet (24.08.2024) -> DFS Notification (24.01.2025) -> PFRDA Regs (19.03.2025) -> CCS Rules (G.S.R. 599(E), 02.09.2025) -> PFRDA Amendment (23.12.2025)",
+   "Benefit: assured payout = 50% of 12-month average basic, after 25 years QS",
+   "Family payout: 60% to legally wedded spouse after your death",
+   "Option window: CLOSED 30.11.2025 — this film records the law, not a live window"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR (24.01.2025); G.S.R. 599(E) (02.09.2025); PFRDA UPS Regs (19.03.2025)"
+  ],
+  "narration": "Part g is the heart of this film: the Unified Pension Scheme. UPS is a defined assured payout riding inside the NPS plumbing — not the old pension scheme, not plain NPS. It came through a five-document stack: the Cabinet approved it on 24 August 2024, the Department of Financial Services notified it on 24 January 2025, PFRDA operationalised it from 1 April 2025, the UPS service rules landed on 2 September 2025, and PFRDA amended the operational regulations on 23 December 2025. Fifty percent assured of your last-year average basic after twenty-five qualifying years — that is the headline. The option window closed on 30 November 2025. What follows is the law as it stands — not a sign-up sheet."
+ },
+ {
+  "key": "g02_stack",
+  "kicker": "Part g · Five documents",
+  "title": "The UPS Stack, Layer by Layer",
+  "type": "table",
+  "columns": ["Layer", "Instrument", "Date / No."],
+  "col_fracs": [1.15, 2.35, 1.5],
+  "rows": [
+   ["1 - Policy", "Cabinet approval (approx 23 lakh employees; approx Rs 6,250 cr/yr)", "24.08.2024"],
+   ["2 - Notification", "DFS Notification, FX-1/3/2024-PR — assured payout architecture", "24.01.2025"],
+   ["3 - Operationalisation", "PFRDA (Operationalisation of UPS under NPS) Regulations, 2025; eff. 01.04.2025", "19.03.2025"],
+   ["4 - Service rules", "CCS (Implementation of UPS under NPS) Rules, 2025 — G.S.R. 599(E)", "02.09.2025"],
+   ["5 - Amendment", "PFRDA (Operationalisation of UPS under NPS) (Amendment) Regulations, 2025 [scope flagged]", "23.12.2025"]
+  ],
+  "sources": [
+   "PIB 24.08.2024; DFS FX-1/3/2024-PR; PFRDA 19.03.2025; G.S.R. 599(E); RBE No. 20/2026 (flagged)"
+  ],
+  "narration": "Five layers, five papers. Layer one is policy: the Cabinet gave in-principle approval on 24 August 2024 — about twenty-three lakh central government employees, roughly six thousand two hundred fifty crore a year, plus about eight hundred crore in arrears for pre-April 2025 retirees. Layer two, the notification: Department of Financial Services, F-X one slash three slash 2024 hyphen P-R, 24 January 2025. Layer three: PFRDA operationalised the scheme from 1 April 2025. Layer four: the CCS UPS service rules on 2 September 2025. Layer five: PFRDA's amendment of 23 December 2025 — scope not yet verified line-by-line."
+ },
+ {
+  "key": "g03_contributions",
+  "kicker": "Part g · Contributions",
+  "title": "10 + 10 + 8.5 — The Three Streams",
+  "bullets": [
+   "Employee: 10% of (basic + DA) into individual PRAN — same deduction as NPS",
+   "Government into your PRAN: 10% of (basic + DA) — NOT the 14% NPS share",
+   "Government into the pool corpus: 8.5% of (basic + DA) — aggregate, NOT credited to your PRAN",
+   "Pool corpus = the buffer that funds assured payouts at exit",
+   "Your payslip shows employee 10%; your PRAN shows 10% govt; the 8.5% lives in the pool",
+   "On exit: shortfall funded by pool transfer; excess individual corpus is yours"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR (24.01.2025) para on contributions"
+  ],
+  "narration": "Three money streams feed UPS, and only two ever touch your payslip. You contribute ten percent of basic plus DA. The government contributes ten percent into your own PRAN — deliberately lower than the fourteen percent NPS rate, the delta being diverted. And the government pays an additional eight-point-five percent into a common pool corpus — an aggregate fund, administered for the whole UPS population, never credited to your individual account. That pool is what buys you the assurance. On exit, if your individual corpus falls short of the benchmark, the pool tops it up; if it exceeds the benchmark, the excess is yours to keep."
+ },
+ {
+  "key": "g04_assured",
+  "kicker": "Part g · Assured payout",
+  "title": "50% of Your Last-Year Average Basic",
+  "bullets": [
+   "Qualifying service >= 25 years: assured payout = 50% of average basic pay (incl. NPA) of last 12 months",
+   "10-25 years QS: proportionate — A = (1/2 x P) x (Q/300), Q in months, cap 300",
+   "Below 10 years QS: NO assured payout — plain NPS arithmetic applies",
+   "Payout floor: Rs 10,000/month minimum, where QS >= 10 years and contributions timely, no withdrawals",
+   "P = avg of basic (and NPA) for last 12 months before superannuation / VRS / FR 56(j) — certified by HoO",
+   "No NPA? Basic alone. No DA in P — DA enters only through the floor and DR"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025, reg. 3-6; DFS Notification FX-1/3/2025-PR"
+  ],
+  "narration": "The assured payout is the reason UPS exists. Twenty-five qualifying years and more: half of the average basic of your final twelve months — certified by your head of office. Between ten and twenty-five years, the payout tapers proportionately — the formula halves P, multiplies by Q over three hundred. Below ten years, there is no assured payout at all — you are in plain NPS arithmetic. One more line: even proportionate payouts bottom out at ten thousand rupees a month, provided your contributions came in on time and you never dipped into partial withdrawals. Discipline in, assurance out."
+ },
+ {
+  "key": "g05_formula",
+  "kicker": "Part g · Formula",
+  "title": "A = (1/2 P) x (Q/300) — Live Computation",
+  "type": "compare",
+  "left_title": "Worked: 18 years QS, P = Rs 80,000",
+  "right_title": "Worked: 30 years QS, P = Rs 1,20,000",
+  "rows": [
+   ["Q (months)", "216", "300 (capped at 300)"],
+   ["1/2 x P", "Rs 40,000", "Rs 60,000"],
+   ["Q/300", "0.72", "1.00"],
+   ["A (assured payout/month)", "Rs 28,800", "Rs 60,000"],
+   ["Above floor?", "Rs 28,800 > Rs 10,000 OK", "Rs 60,000 OK"]
+  ],
+  "sources": [
+   "PFRDA (Operationalisation of UPS under NPS) Regulations, 2025, formula A=(1/2 P) x (Q/300)"
+  ],
+  "narration": "The formula on paper, then in flesh. A equals half P times Q over three hundred. Eighteen years in service — Q is two hundred sixteen months; half of eighty thousand is forty thousand; times zero-point-seven-two — twenty-eight thousand eight hundred a month, above the floor, payable. Thirty years — Q caps at three hundred; half of one lakh twenty thousand is sixty thousand; times one — sixty thousand a month. No bonus for year thirty-one; the cap is absolute. This is arithmetic you can re-do on an envelope — bring it to your office when the computation sheet arrives."
+ },
+ {
+  "key": "g06_admissible",
+  "kicker": "Part g · Admissible payout",
+  "title": "Admissible Payout = A x (IC/BC) x (1 - FW%)",
+  "bullets": [
+   "IC = your individual corpus at exit; BC = benchmark corpus for your service pattern",
+   "IC > BC => admissible payout = A (capped at A), surplus corpus paid to you",
+   "IC < BC => admissible payout reduced proportionately: A x (IC/BC)",
+   "FW = final withdrawal as % of min(IC, BC); cap 60%; reduces payout proportionately",
+   "You may replenish the FW amount back into the account to restore full assured payout",
+   "Delivering this formula correctly is the PAO computation sheet's whole job"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025, reg. 7-8 (admissible payout); DFS Notification para 4"
+  ],
+  "narration": "The heart of UPS is one multiplication. A — your assured amount — is scaled by how healthy your individual corpus is against the benchmark. If your corpus beats the benchmark, you are paid A and handed the surplus as well. If it trails, the payout haircuts proportionately — A times IC over BC. And one more bite: if you chose a final withdrawal, FW percent of the lesser of IC and BC comes off the top, reducing the monthly payout by the same proportion — sixty percent being the outer cap. The only escape hatch: replenish the withdrawn amount, and your payout heals back to A."
+ },
+ {
+  "key": "g07_worked_admissible",
+  "kicker": "Part g · Worked example",
+  "title": "When Your Corpus Trails the Benchmark",
+  "bullets": [
+   "A = Rs 40,000 (25+ yrs, P = Rs 80,000); BC = Rs 1,00,00,000",
+   "Scenario 1: IC = Rs 1,10,00,000 => admissible = Rs 40,000 + surplus Rs 10L paid to you",
+   "Scenario 2: IC = Rs 75,00,000 => admissible = Rs 40,000 x 0.75 = Rs 30,000/month",
+   "Scenario 3: IC = Rs 75,00,000 + FW of 30% of min(IC,BC) = Rs 22.5L taken => payout = Rs 30,000 x 0.70 = Rs 21,000/month",
+   "Replenish Rs 22.5L before payout starts => payout restored to Rs 30,000 (not Rs 40,000 — IC still below BC)"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025, worked mechanics of admissible payout"
+  ],
+  "narration": "Three scenarios, one envelope. Assured amount forty thousand; benchmark one crore; our corpus runs at seventy-five lakh three years' worth of DA later. Scenario one — corpus beats benchmark: you take forty thousand plus the surplus. Scenario two — IC is three-quarters of BC: payout is thirty thousand, proportionate haircut, no pool top-up drama because the pool covers only what the formula says. Scenario three — you also pulled a thirty-percent final withdrawal: that is twenty-two-and-a-half lakhs gone, and the remaining monthly payout drops to twenty-one thousand. Replenish the twenty-two-and-a-half lakhs, and you heal back to thirty thousand — not forty. The benchmark never forgives."
+ },
+ {
+  "key": "g08_family",
+  "kicker": "Part g · Family payout",
+  "title": "60% to the Legally Wedded Spouse — Then Nothing",
+  "bullets": [
+   "On death of UPS subscriber (during service or after payout starts): family payout = 60% of admissible payout immediately before death",
+   "Payable to the LAWFULLY WEDDED spouse at the time of death (legally wedded spouse)",
+   "Children are NOT separately entitled to UPS family payout if a spouse survives [Lok Sabha answer, Dec 2025]",
+   "Spouse-less cases: no family payout — corpus and unpaid dues follow nomination / legal heirs",
+   "Dearness relief on family payout — payable in DA manner from payout commencement",
+   "Widow remarries -> family payout continues to her? [F — verify rule text]"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR para 6; Lok Sabha Q., Dec 2025 (UPS family payout)"
+  ],
+  "narration": "The family payout is deliberately narrow. On your death — in service or after the payout begins — your legally wedded spouse receives sixty percent of the admissible payout you were getting or would have got. Children have no independent claim while a spouse lives. If you died unmarried or pre-deceased by your spouse, there is no UPS family pension at all — the corpus flows to nomination and legal heirs instead. DR runs on the family payout in the DA manner from the date the payout started. This is not old-pension-style widower coverage with multiple beneficiaries — it is one spouse, sixty percent, dependent DR."
+ },
+ {
+  "key": "g09_dr",
+  "kicker": "Part g · Dearness relief",
+  "title": "Dearness Relief: From Payout, Not Before",
+  "bullets": [
+   "DR on assured payout and family payout — paid in DA manner, AICPI-IW driven",
+   "DR starts only from the date the payout commences — not from retirement date, not from notification",
+   "No DR arrears for the gap between retirement and first payout? [F — verify O.M. 18.06.2025 / notification]",
+   "Lump-sum component never attracts DR — DR is annuity-indexed only",
+   "NPS subscribers get no DR at all — NPS is inflation-blind by design"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR para 7; DoPPW DR O.Ms (e.g., 04.11.2026, DR 63% w.e.f. 01.07.2026)"
+  ],
+  "narration": "Dearness relief in UPS is a live-wire benefit with one gate: it starts when your payout starts, not a day earlier. DR runs in the DA manner — same index, same half-yearly rhythm, currently pegged to the DA announcement cadence. The lump-sum component never attracts DR; it is a one-time payment. If DR is announced between your retirement and your first payout, the arrears question is unsettled in the material I have — flagged on-slide, not asserted. NPS subscribers get no DR at all; their corpus merely appreciates or doesn't. DR is the true dividing line between UPS and NPS."
+ },
+ {
+  "key": "g10_lumpsum",
+  "kicker": "Part g · Lump sum",
+  "title": "1/10 x (Basic + DA) Per Completed 6 Months",
+  "bullets": [
+   "Lump sum = 1/10th of (basic pay + DA) for each completed 6 months of qualifying service",
+   "Illustration: 30 yrs QS, basic+DA = Rs 1,50,000 -> 60 half-periods -> 60 x Rs 15,000 = Rs 9,00,000",
+   "Paid on superannuation, VRS, or FR 56(j) non-penalty retirement",
+   "Does NOT reduce the assured payout — additive to A x (IC/BC)",
+   "Not payable on removal/dismissal/resignation/invalidation? [F — verify exclusion scope]",
+   "Separate from gratuity under G.S.R. 658(E) — both payable together"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR para 5"
+  ],
+  "narration": "The UPS lump sum is the retirement sweetener the NPS never had. One-tenth of basic plus DA, per completed six months of qualifying service — thirty years is sixty half-periods; at one lakh fifty thousand basic plus DA, that is nine lakh, paid in one go. Crucially, it never reduces your assured payout — it is additive, over and above the annuity. It is payable at superannuation, at voluntary retirement with twenty-five-plus qualifying years, and at Fundamental Rule 56(j) retirement not imposed as a penalty. It is also separate from gratuity — on a UPS file you can collect both."
+ },
+ {
+  "key": "g11_dr_link",
+  "kicker": "Part g · DR orders",
+  "title": "DR 63% from 01.07.2026 — and the 50% Gate Again",
+  "bullets": [
+   "DA/DR reached 63% w.e.f. 01.07.2026 (DoPPW O.M., 04.11.2026)",
+   "DA/DR at 50%+ has statutory triggers attached — e.g., gratuity ceiling raise 01.01.2024",
+   "8th Central Pay Commission constituted 03.11.2025; report expected ~2027",
+   "UPS payouts will re-anchor to 8CPC fitment once implemented — not before",
+   "DR applies only to UPS assured + family payouts (and pensions); not to NPS corpus"
+  ],
+  "sources": [
+   "DoPPW O.M. (04.11.2026) - DR 63% w.e.f. 01.07.2026; 8CPC constitution (03.11.2025)"
+  ],
+  "narration": "The money-movement timeline. Dearness relief hit sixty-three percent with effect from 1 July 2026, as announced in November 2026. The fifty-percent crossing earlier this decade already triggered the gratuity ceiling raise — and future crossings will likely do the same for other heads. The eighth Central Pay Commission was constituted on 3 November 2025 and will re-anchor every UPS number once its award is implemented — not before. Until then, DR rides the old grid. And remember: none of this touches an NPS corpus directly — DR is a UPS-and-pension instrument, not an NPS one."
+ },
+ {
+  "key": "g12_vrs_fr56",
+  "kicker": "Part g · Case triggers",
+  "title": "When the Assured Payout Actually Starts",
+  "type": "table",
+  "columns": ["Scenario", "Payout starts", "Condition"],
+  "col_fracs": [1.6, 1.5, 1.75],
+  "rows": [
+   ["Superannuation at service-rule age", "From date of superannuation", "QS >= 10 yrs"],
+   ["Voluntary retirement (VRS) with QS >= 25", "From notional superannuation date (60th year) — NOT from VRS date", "25+ yrs QS at VRS"],
+   ["FR 56(j) premature retirement (non-penalty)", "From actual retirement date", "Not imposed as penalty"],
+   ["Removal / dismissal / resignation", "NEVER — no assured payout", "Exclusion clause"],
+   ["Past retirees (on/before 31.03.2025)", "Arrears + DR + PPF-rate simple interest from their date", "Form B2/B6; QS >= 10; no penalty"]
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR para 8-9; PFRDA UPS Regs 2025, reg. 15-18"
+  ],
+  "narration": "The start date is where disputes live. Superannuation — payout from your superannuation date. Voluntary retirement with twenty-five or more qualifying years — payout waits: it runs from the notional superannuation date, the day you would have turned sixty, not from your VRS date. Fundamental Rule 56(j) premature retirement — not as a penalty — starts from the actual retirement date. Removal, dismissal, resignation — the assured payout never exists. And past retirees, those who left on or before 31 March 2025 with ten-plus years and no penalty — they get arrears plus DR plus simple interest at PPF rates, retro-fitted onto their old files."
+ },
+ {
+  "key": "g13_exclusions",
+  "kicker": "Part g · Exclusions",
+  "title": "Who Gets Nothing: The Exclusion Clause",
+  "bullets": [
+   "Removal or dismissal as penalty — UPS assured payout: nil",
+   "Resignation (voluntary exit) — UPS assured payout: nil (NPS-style exit arithmetic instead)",
+   "Voluntary retirement with < 25 yrs QS — no UPS assurance (proportionate 10-25 band applies if >= 10 yrs)",
+   "< 10 years QS — plain NPS; no floor guarantee",
+   "Rule 10 CCS UPS Rules — option for pension rules on death/invalidation/disability remains available instead"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR para 8; G.S.R. 599(E), Rule 4-10"
+  ],
+  "narration": "Exclusions are where the fine print bites. Removal and dismissal as penalty — zero assured payout; what remains is your NPS corpus under the exit regulations. Resignation — same: NPS arithmetic, no UPS safety net. Voluntary retirement below twenty-five years — the ten-to-twenty-five proportionate band applies if you have a decade in; below ten years, plain NPS with no floor. But hold on to Rule 10 of the CCS UPS Rules — even in UPS, you retain the desperate-case option files: death, invalidation, disability can still route you to the parent pension rules instead. The exclusion clause was never meant to extinguish family dignity."
+ },
+ {
+  "key": "g14_past_retirees",
+  "kicker": "Part g · Past retirees",
+  "title": "Left Before 01.04.2025? The B2/B6 Door",
+  "bullets": [
+   "Applies: superannuated / VRS / FR 56(j) on or before 31.03.2025; QS >= 10; no penalty",
+   "Form B2 (subscriber) / Form B6 (spouse of deceased) claim",
+   "Paid: assured payout (proportionate if 10-25) + DR from their date + arrears",
+   "Simple interest at PPF rates on arrears from the due date",
+   "Representative annuity concept: net of what was already drawn under NPS exit? [F — verify]",
+   "CGA O.M. 31.08.2026 — disposal of ~1,190 pending claims (1,026 migration / 131 B2 / 33 registration) — NOT an extension"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR para 10-11; CGA O.M. TA-3-07001/3/2025-TA-CGA/e-19475/389 (31.08.2026) [31.08.2026 flagged — before today's 09.12.2026]"
+  ],
+  "narration": "If you retired before UPS itself existed, you are not stranded. Superannuated, voluntarily retired, or 56(j)-retired on or before 31 March 2025, with at least ten qualifying years and no penalty in your discharge order — you can claim under Form B2, or your spouse under Form B6. The claim pays you the assured payout that would have been payable on your actual retirement date, plus dearness relief from that date, plus arrears with simple interest at PPF rates. The CGA's August 2026 memorandum merely processed about eleven hundred ninety pending files — one thousand twenty-six migrations, one hundred thirty-one B2 claims, thirty-three registrations — that is disposal, not re-opening. Time-bound claims only."
+ },
+ {
+  "key": "g15_option_window",
+  "kicker": "Part g · Option window",
+  "title": "The Option Window — CLOSED 30.11.2025",
+  "bullets": [
+   "Notification opened window 01.04.2025 — initial 3 months (to 30.06.2025)",
+   "Extended to 30.09.2025 (6 months total) — DFS 11/14/2025-PR (30.09.2025)",
+   "Extended again to 30.11.2025 — final, per PFRDA circular PFRDA/2025/14/SUP-CG-SG/06 (06.10.2025)",
+   "Approx 1,22,123 subscribers opted (Lok Sabha, 30.11.2025)",
+   "CLOSED. New joinees on/after 01.04.2025: Form A1 within 30 days — default remains NPS",
+   "Switch UPS->NPS one-way: >= 1 yr before superannuation / >= 3 months before VRS / at resignation or FR 56(j) non-penalty"
+  ],
+  "sources": [
+   "DFS File 11/14/2025-PR (30.09.2025); PFRDA circular 06.10.2025; Lok Sabha, 30.11.2025"
+  ],
+  "narration": "The window is closed — burn this in. UPS opened 1 April 2025 for three months; it stretched to September; it ended on 30 November 2025, full stop. About one lakh twenty-two thousand one hundred twenty-three employees opted in — the Lok Sabha was told so on the closing day itself. CGA's August 2026 order merely cleared the pending backlog. If you are a new recruit on or after 1 April 2025, you file Form A1 within thirty days of joining — and the default is NPS; UPS comes only if you opt, and your option is final. One-way switch UPS to NPS exists — a year before superannuation, three months before VRS — but there is no road back the other way."
+ },
+ {
+  "key": "g16_switch_cases",
+  "kicker": "Part g · One-way switch",
+  "title": "The UPS -> NPS Door: One-Way, Deadline-Bound",
+  "bullets": [
+   "Once in UPS, you may switch to NPS ONE TIME ONLY and never back",
+   "Timings: >= 1 year before superannuation / >= 3 months before VRS / at resignation / FR 56(j) non-penal",
+   "Barred: removal, dismissal, penalty-compulsory-retirement, pending proceedings",
+   "Effect: Govt contribution returns to NPS 14%; assured payout extinguished; NPS Exit Regs at superannuation apply",
+   "Differential 4% Govt contribution treatment per notification — [F verify]",
+   "Switch filed with nodal officer; processed to CRA; irrevocable on acceptance"
+  ],
+  "sources": [
+   "PIB 15.09.2025 (No. 2166789); DFS Notification FX-1/3/2024-PR paras on switching"
+  ],
+  "narration": "The exit ramp FROM UPS is narrow and one-directional. One time only, never back: one year or more before your superannuation, three months or more before your VRS date, or at resignation or 56(j) retirement — provided it is not a penalty. Removal, dismissal, penal compulsory retirement, pending proceedings — no switch. Post-switch: the government contribution reverts to the fourteen-percent NPS rate, the assured payout dies, and at superannuation you exit on plain NPS Exit Regulation terms — forty percent annuity and tiers. The door swings one way. Choose it with eyes open — there is no second frame."
+ },
+ {
+  "key": "g17_benchmark",
+  "kicker": "Part g · Benchmark corpus",
+  "title": "Benchmark Corpus: The Invisible Yardstick",
+  "bullets": [
+   "BC = a PFRDA-defined reference corpus for a given entry age, salary path & defaulted contribution pattern",
+   "Computed on default investment pattern assumptions — not your actual choices",
+   "IC vs BC comparison on exit day decides full vs haircut payout",
+   "Benchmark insulates UPS from market timing luck — not from bad investment",
+   "PFRDA publishes benchmark parameters; HoO certifies Q; PAO computes IC/BC",
+   "If default pattern changed after entry, BC uses pattern at major milestones? [F — mechanics pending]"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025; DFS Notification FX-1/3/2024-PR para 3"
+  ],
+  "narration": "The benchmark corpus is the yardstick nobody sees till audit day. PFRDA defines, for a given entry age and salary curve, what a default-pattern account should hold — that is the BC. On exit day, your actual individual corpus is measured against it. Beat it, and the surplus is yours. Trail it, and the assured payout shrinks proportionately. The design is deliberate: UPS does not reward luck or punish its absence — it rewards the default path. HoO certifies your service months; PAO computes IC over BC; nothing is approximate."
+ },
+ {
+  "key": "g18_investment",
+  "kicker": "Part g · Investment",
+  "title": "Yours to Choose vs The Government's Pool",
+  "type": "compare",
+  "left_title": "Individual corpus (your PRAN)",
+  "right_title": "Pool corpus (Government)",
+  "rows": [
+   ["Who invests?", "You pick pension fund + pattern (PFRDA-regulated)", "Government / NPST — not your choice"],
+   ["What goes in?", "Employee 10% + Govt 10%", "Govt 8.5% aggregate"],
+   ["Withdrawal", "At exit, per UPS rules", "Never yours — assurance backstop only"],
+   ["Risk bearer", "You — IC vs BC haircut", "Government — absorbs shortfall"]
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR para 2-3; PFRDA UPS Regs 2025, reg. 10-12"
+  ],
+  "narration": "Two pots, two philosophies. Your individual corpus — ten plus ten — is yours to steward inside the PFRDA fence: choose your pension fund, choose your pattern, live with the outcome measured against the benchmark. The pool corpus — the government's eight-point-five — is nobody's to steer; it is the collective buffer that makes one assured payout possible when someone's IC trails. You never touch the pool. You influence IC every year with one decision: how you invest, or let default. Select silently, regret loudly — except this film says: check your statement annually, at least."
+ },
+ {
+  "key": "g19_form1",
+  "kicker": "Part g · Rule 10",
+  "title": "Rule 10: UPS vs Pension Rules — The Option at the Edge",
+  "bullets": [
+   "CCS (UPS under NPS) Rules 2025, Rule 10 + O.M. 57/01/2025-P&PW(B)/UPS/10498 (18.06.2025)",
+   "Form 1 — death / invalidation / disability: UPS subscriber may opt for CCS (Pension) Rules 2021 / CCS (Extraordinary Pension) Rules 2023 instead",
+   "The option is revisable before retirement (and at discharge on invalidation)",
+   "Mirror of Rule 10 of CCS (NPS) Rules 2021 — same architecture, UPS skin",
+   "Form 2 under these Rules = family declaration (unchanged concept)",
+   "Verify O.M. text before quoting details — flagged [F] until gazette read"
+  ],
+  "sources": [
+   "G.S.R. 599(E), Rule 10; DoPPW O.M. 57/01/2025-P&PW(B)/UPS/10498 (18.06.2025) [text unverified — flagged F]"
+  ],
+  "narration": "Rule 10 of the UPS service rules is the escape hatch for tragedy. Even inside UPS, at the extremes — death, invalidation, disability — you or your family may opt instead for the parent pension rules: the CCS Pension Rules of 2021, or the Extraordinary Pension Rules of 2023, the battlefield and disablement cases. The option sits on Form 1, is revisable before retirement, and mirrors exactly the Rule 10 architecture of the NPS rules you already know. The specific O.M. governing mechanics is flagged on-slide — the gazette text is the authority; this film is the map."
+ },
+ {
+  "key": "g20_forms",
+  "kicker": "Part g · Forms",
+  "title": "The UPS Form Cabinet",
+  "type": "table",
+  "columns": ["Form", "Who / when", "Purpose"],
+  "col_fracs": [0.85, 1.75, 2.0],
+  "rows": [
+   ["A1", "New joinee (on/after 01.04.2025), within 30 days of joining", "Opt for UPS instead of default NPS — optional, irrevocable"],
+   ["A2", "Serving subscriber (opt-in within window)", "Migrate NPS -> UPS during option window (closed 30.11.2025)"],
+   ["B2", "Past retiree (superannuated/VRS/56(j) <= 31.03.2025)", "Claim UPS payout + arrears + PPF-rate simple interest"],
+   ["B6", "Spouse of deceased past retiree", "Same claim on behalf of the estate"],
+   ["1", "Any UPS subscriber (death/invalidation/disability)", "Rule 10 election: UPS vs CCS (Pension)/Extraordinary Pension Rules"],
+   ["2", "Any UPS subscriber", "Family declaration (equivalent of NPS Form 2)"]
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025, Forms A1/A2/B2/B6; G.S.R. 599(E), Rule 10 Forms 1-2"
+  ],
+  "narration": "Six forms, six jobs. A1 — the new recruit's thirty-day door into UPS. A2 — the serving subscriber's migration claim during the window. B2 — the past retiree's arrears claim. B6 — the widow's version of B2. Form 1 — the tragedy election between UPS and the old pension rules. Form 2 — the family declaration, refreshed for life events. Every one of them routes through your head of office, then PAO, then CRA. Every one of them can be derailed by one stale field — names, dates, PRAN, bank IFS, nomination. Check your file today, not at the claim counter."
+ },
+ {
+  "key": "g21_migration_flow",
+  "kicker": "Part g · Migration",
+  "title": "Migration NPS -> UPS in Six Steps",
+  "type": "flow",
+  "steps": [
+   "Subscriber files A2 (window) / A1 (new joinee, 30 days) with HoO",
+   "HoO verifies QS, identity, contributions; forwards via DDO to PAO",
+   "PAO verifies; uploads online to CRA (UPS flag set on PRAN)",
+   "CRA converts account to UPS; pool corpus share tracked from next contribution",
+   "Confirmation of migration issued to subscriber (UPS acknowledgement)",
+   "On exit: IC vs BC computed; admissible payout order issued by PAO (reg. 20 UPS Payout Order)"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025, reg. 4-9; G.S.R. 599(E), UPS Payout Order process"
+  ],
+  "narration": "The migration pipeline, end to end. Step one — you file A1 or A2 with your head of office. Step two — HoO verifies your qualifying service, contributions and identity, routes it through DDO. Step three — PAO validates and flips the UPS flag on your PRAN in the CRA. Step four — the account converts; from the next salary the eight-point-five pool contribution flows alongside your ten and the government's ten. Five — you get a migration acknowledgement; if it never arrives, the UPS flag never got set, and your exit will compute as plain NPS. Six — at exit, the PAO computes IC against BC and issues the UPS Payout Order — the single most important document in your retirement file."
+ },
+ {
+  "key": "g22_ups_vs_ops",
+  "kicker": "Part g · Compare",
+  "title": "UPS Is Not OPS. Not Even Close.",
+  "type": "compare",
+  "left_title": "OPS (abolished 2004)",
+  "right_title": "UPS (2025)",
+  "rows": [
+   ["Nature", "Defined benefit — 50% last pay, unfunded", "Assured payout — formula-bound, funded contributory"],
+   ["Contributions", "Employee nil", "Employee 10% + Govt 10% + pool 8.5%"],
+   ["Corpus", "None — treasury paid", "Individual PRAN + pool corpus"],
+   ["Family coverage", "Multiple family pensioners, heirs", "Spouse only, 60%, on legally wedded spouse"],
+   ["Dearness", "DR in full DA manner", "DR from payout commencement, DA manner"],
+   ["Commutation", "40% commutable", "No commutation; lump sum 1/10 per 6 months instead"]
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR; DFS FAQ (financialservices.gov.in)"
+  ],
+  "narration": "Anchor this comparison, because the headlines keep missing it. OPS was a promise paid from general revenue — no contributions, no corpus, lifelong inflation protection, commutation available. UPS is contributory, formula-bound, and corpus-dependent at the edges — you pay in, you partially own the risk, the pool cushions the rest. The fifty percent apples-to-apples headline hides the geometry: OPS pays on last pay drawn; UPS pays on twelve-month average basic with an IC-over-BC haircut. And the sixty-percent spouse rule is half a family pension — no children's share, no dependency test, just the legally wedded spouse. Neither scheme is a gift; both are arithmetic."
+ },
+ {
+  "key": "g23_ups_vs_nps",
+  "kicker": "Part g · Compare",
+  "title": "UPS Is Not NPS Either — The Real Differences",
+  "type": "compare",
+  "left_title": "Plain NPS (CCS Rules 2021)",
+  "right_title": "UPS (2025)",
+  "rows": [
+   ["Assured payout", "None — market-linked", "50% avg basic (25+ yrs), tapering 10-25, floor Rs 10,000"],
+   ["Govt contribution", "14% of basic+DA", "10% PRAN + 8.5% pool"],
+   ["Annuity at exit", "Mandatory 40% (default annuity)", "Built-in assured payout — no separate annuity purchase"],
+   ["DR", "None", "From payout commencement, DA manner"],
+   ["Lump sum", "Balance of corpus after 40% annuity, tiers 8/12L", "1/10 x (basic+DA) x completed 6 months + corpus balance? [verify]"],
+   ["Switch", "N/A (default)", "One-way UPS->NPS, time-boxed"]
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025 vs PFRDA Exit Regs 2015; DFS Notification FX-1/3/2024-PR"
+  ],
+  "narration": "Against plain NPS, UPS trades four things. It trades the fourteen-percent government share for ten plus the eight-and-a-half pool — you get less monthly money compounded for you, but you get a contract. You trade the exit-regulation annuity roulette for an assured payout formula. You trade zero dearness relief for DR from day one of payout. And you trade reversibility for finality — A1 or A2, and the choice is set in stone, subject only to the one-way UPS-to-NPS door. Whether UPS beats NPS for you depends on your salary curve, your service length, your fund manager, and your risk appetite — nobody's honest answer is universal."
+ },
+ {
+  "key": "g24_crore_math",
+  "kicker": "Part g · Numbers desk",
+  "title": "The Rs 6,250 Crore Backstory",
+  "bullets": [
+   "Cabinet note (Aug 2024): approx Rs 6,250 crore annual Budget impact for UPS",
+   "Arrears for pre-Apr-2025 retirees: approx Rs 800 crore one-time",
+   "23 lakh employees estimated eligible; opt-outs 1,22,123",
+   "Pool corpus seeded and funded from consolidated fund — annual top-up as required",
+   "8th CPC award may reset these numbers — 2027 horizon, not today's fact"
+  ],
+  "sources": [
+   "PIB 24.08.2024; Lok Sabha, 30.11.2025 (opt-out count)"
+  ],
+  "narration": "Why the government paid for this: about six thousand two hundred fifty crore a year in steady-state, plus a one-time eight hundred crore in arrears for past retirees retrofitted into the scheme. The math assumes the entire eligible universe migrates — about twenty-three lakh employees — but only a lakh-odd actually did. Fiscal caution kept the pool solvent; political caution kept it popular. Whether the eight-and-a-half percent pool top-up suffices across decades is an actuarial question the Comptroller will answer in twenty years — today it is policy, not prophecy. This film takes no position on whether the price was worth it."
+ },
+ {
+  "key": "g25_conflicts",
+  "kicker": "Part g · Conflicts",
+  "title": "When UPS Meets Other Service Events",
+  "bullets": [
+   "Deputation: UPS contributions continue on substantive/notional pay — same NPS mechanics",
+   "Foreign service: DoPT/DoP&T instructions apply; pool share apportioned? [F — verify]",
+   "Suspension: contribution optional on subsistence — payout math uses notional pay? [F]",
+   "Study leave: notional pay counts for QS and contributions — same as NPS",
+   "Deputation to state govt / autonomous body: no UPS protection if new post outside Central NPS",
+   "Long leaves without pay: no contribution months — Q frozen accordingly"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR; G.S.R. 599(E); cross-apply CCS NPS Rules 2021, Rule 6"
+  ],
+  "narration": "UPS does not pause because your career detours. Deputation keeps contributions running on your notional basic plus DA — the same mechanics as NPS. Foreign service follows the DoPT instructions, and the pool mechanics there are flagged for text verification. Suspension months are nil-contribution unless you elect otherwise — Q simply stands still, and the formula multiplies by what actually got served. Study leave counts, unpaid long leaves do not. And the sharpest edge: deputation to a state government or autonomous body outside Central NPS can sever the UPS pipeline entirely. Ask before you accept the offer — not after."
+ },
+ {
+  "key": "g26_gratiuity_ups",
+  "kicker": "Part g · Gratuity under UPS",
+  "title": "Gratuity Still Applies — Same G.S.R. 658(E)",
+  "bullets": [
+   "UPS retirees receive gratuity under the same 2021 Rules — no UPS-specific gratuity statute",
+   "Ceiling Rs 25,00,000 w.e.f. 01.01.2024 continues to bind",
+   "Same formula: 1/4 emoluments per completed 6 months",
+   "UPS lump sum (1/10 per 6 months) is ADDITIONAL to gratuity — both payable",
+   "Combined terminal payout can exceed Rs 34 lakh — plan Form 2 nominations twice"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021; DFS Notification FX-1/3/2024-PR para 5"
+  ],
+  "narration": "One myth to kill immediately: UPS does not replace gratuity. The gratuity rules for NPS-covered servants — same G.S.R. 658(E), same twenty-five lakh ceiling, same formula — continue to apply to UPS retirees. The UPS lump sum — one-tenth of basic plus DA per half-year — stacks on top of gratuity as a separate, additional terminal payment. A thirty-year retiree can lawfully collect gratuity near the cap plus a UPS lump sum near nine lakhs — thirty-four-plus lakhs before the first UPS payout lands. File Form 2 for gratuity and Form 2 for UPS separately — both exist, both matter, neither replaces the other."
+ },
+ {
+  "key": "g27_past_service",
+  "kicker": "Part g · Past service",
+  "title": "Counting Past Service Into UPS",
+  "bullets": [
+   "Past regular service (with proper permission) counts toward Q — same principles as NPS Rule 12",
+   "Casual/ad-hoc before regular appointment — does NOT count",
+   "Deputation/foreign service — counts per service-rule mechanics",
+   "Suspension regularised — counts; otherwise not",
+   "Q certification by HoO is authoritative for the formula",
+   "Disputes over QS -> DoPPW interpretation route (Rule on interpretation)"
+  ],
+  "sources": [
+   "G.S.R. 599(E); CCS (NPS) Rules 2021, Rule 12 Explanation; cross-apply"
+  ],
+  "narration": "Q is the multiplier everything rides on, so its content matters. Past substantive service counts when it was counted for gratuity under government orders. Casual and ad-hoc spells do not ride along. Deputation and foreign service count with the usual paper trail. Suspension settled as duty counts; suspension held otherwise, does not. Your head of office certifies Q — a certificate with legal effect, because every downstream number multiplies by it. If your QS certificate is short by a year, your admissible payout shrinks for life — dispute it in writing within thirty days, with the service book open on the table."
+ },
+ {
+  "key": "g28_nps_ups_tax",
+  "kicker": "Part g · Tax",
+  "title": "Tax: The Honest, Flagged Overview",
+  "bullets": [
+   "NPS: 80CCD(1) 10% wage cap; 80CCD(1B) extra Rs 50,000; 80CCD(2) employer 14%",
+   "UPS contributions — same deduction heads? [F — confirm Finance Act treatment of pool 8.5%]",
+   "Assured payout — taxed as salary/pension in payout years? [F — verify CBDT position]",
+   "Lump sum & gratuity exemptions: s.10(10)(i) for gratuity; UPS lump sum treatment [F]",
+   "Annuity portion from NPS at exit — exempt? no; pension payout taxable as salary/ pension",
+   "This film is not a CA — verify with a chartered accountant before filing"
+  ],
+  "sources": [
+   "Income-tax Act 1961, ss. 80CCD, 10(10); CBDT notifications — all flagged F at delivery"
+  ],
+  "narration": "Tax, briefly — and everything flagged. NPS enjoys the standard 80CCD triplet: one, self contribution up to ten percent of salary; one-B, an extra fifty thousand; two, the employer share, fourteen percent. UPS contributions ride the same family of heads, with the pool share's deduction mechanics still maturing in orders — flagged. The assured payout and DR read as pension income in the payout years; the gratuity remains fully exempt for government servants; and the UPS lump-sum's exact section is not asserted here. Every figure on this slide is a working pointer, not tax advice — a good CA with the UPS notification open will do this properly in one sitting."
+ },
+ {
+  "key": "g29_state",
+  "kicker": "Part g · State uptake",
+  "title": "States and UPS: Patchwork, Not Uniformity",
+  "bullets": [
+   "UPS is a Central Government scheme; states need separate adoption decisions",
+   "Some states aligned / are examining (as of late 2026) — verify your state's notification [F]",
+   "State employees under NPS remain under NPS unless state notifies adoption",
+   "Autonomous bodies: parent-department orders decide — no automatic cover",
+   "Railways: separate RBE instructions (RBE No. 20/2026, 13.03.2026) [scope unverified — flagged F]"
+  ],
+  "sources": [
+   "DFS UPS Notification; Ministry of Railways RBE No. 20/2026 [flagged F]; state gazettes"
+  ],
+  "narration": "A warning against assuming national uniformity. UPS is a Central scheme; every state gets its own switch, and several are still studying. If you are a state employee under NPS, nothing in this film changes your file until your state gazettes its own adoption — watch your state's finance department orders, not Delhi's. Autonomous bodies ride their parent department's notifications. Railways march to separate Railway Board letters. The UPS manual you read online is the Central one; your version wears your state's letterhead, or it is not law for you."
+ },
+ {
+  "key": "g30_ups_myths",
+  "kicker": "Part g · Myths",
+  "title": "Six UPS Myths That Never Die",
+  "bullets": [
+   "'UPS restores OPS' — false; UPS is contributory, formulaic, corpus-checked",
+   "'Assured 50% means like OPS 50% of last pay' — false; it is average basic of last 12 months, haircut by IC/BC",
+   "'Everyone got UPS automatically' — false; you had to opt in by 30.11.2025",
+   "'UPS DR starts at retirement' — false; DR starts at payout commencement",
+   "'UPS covers children pension' — false; legally wedded spouse only, 60%",
+   "'The window may reopen' — not indicated; treat 30.11.2025 as final"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR; PFRDA circulars; Lok Sabha, 30.11.2025"
+  ],
+  "narration": "Myth autopsy, six bodies. One: UPS is not OPS returned — it is OPS aspiration with a spreadsheet skeleton. Two: fifty percent means fifty percent of average basic of the final twelve months — literally never your last-drawn salary. Three: nobody got UPS by post — you had to opt in, and the window closed on 30 November 2025. Four: DR begins when payout begins, not at retirement. Five: children inherit nothing while a spouse lives — the sixty percent is exclusive to the legally wedded spouse. Six: expect no reopening of the window — every official document treats 30 November 2025 as final."
+ },
+ {
+  "key": "g31_checklist",
+  "kicker": "Part g · Checklist",
+  "title": "The UPS Pre-Retirement Checklist",
+  "bullets": [
+   "Form 1/2 (if any) current — marriage/death/birth updated?",
+   "PRAN active; KYC re-validated; nomination recorded at CRA?",
+   "QS certification from HoO obtained in writing (months, not years)?",
+   "IC statement downloaded (last 3 FYs) — IC < BC risk quantified?",
+   "Form 1 (Rule 10) election assessed if any family-risk scenario exists?",
+   "DR entitlement verified against latest DoPPW O.M. (63% w.e.f. 01.07.2026)?",
+   "Lump-sum computation sheet requested in advance (1/10 x 6 months logic)?",
+   "Form 2 for gratuity filed separately from UPS papers?"
+  ],
+  "sources": [
+   "G.S.R. 599(E); PFRDA UPS Regs 2025; CCS Gratuity Rules 2021"
+  ],
+  "narration": "Print this slide. PRAN live and KYC-fresh? Nomination logged at the CRA, not just in your drawer? Qualifying service certified by your head of office in writing — months counted, not vibes? Your last three years of IC statements downloaded, with the benchmark gap quantified? Rule 10 election assessed if your family carries disability risk? DR checked against the latest order — sixty-three percent from 1 July 2026? Lump-sum sheet requested early? And gratuity Form 2 filed apart from UPS papers? If every box is ticked six months before D-day, UPS is arithmetic — not anxiety."
+ },
+ {
+  "key": "g32_timeline",
+  "kicker": "Part g · Timeline",
+  "title": "UPS in Dates: 2024 to 2026",
+  "type": "flow",
+  "steps": [
+   "24.08.2024 — Cabinet approves UPS framework",
+   "24.01.2025 — DFS Notification FX-1/3/2024-PR notified",
+   "19.03.2025 — PFRDA Operationalisation Regs; 01.04.2025 — effective",
+   "02.09.2025 — CCS UPS Rules G.S.R. 599(E)",
+   "15.09.2025 — PIB one-way UPS->NPS switch details",
+   "30.11.2025 — Option window CLOSES; 1,22,123 opted",
+   "23.12.2025 — PFRDA amendment (scope flagged)",
+   "31.08.2026 — CGA O.M.: backlog disposal only"
+  ],
+  "sources": [
+   "Cabinet 24.08.2024; DFS 24.01.2025; PFRDA 19.03.2025; G.S.R. 599(E); PIB 15.09.2025; Lok Sabha 30.11.2025; PFRDA 23.12.2025; CGA 31.08.2026"
+  ],
+  "narration": "One slide, the whole calendar. August 2024 — Cabinet nod. January 2025 — the notification. March 2025 — PFRDA rules, live from 1 April. September 2025 — the service rules gazette, then the one-way switch door details. November 2025 — the window slams shut with about one lakh twenty-two thousand inside. December 2025 — PFRDA's amendment, scope not fully public. August 2026 — the CGA emptied the pending tray, not the opt-in counter. Any later date you hear quoted as window reopening — verify or discard. The law moves in gazette notifications, never in whispers."
+ },
+ {
+  "key": "g33_faq",
+  "kicker": "Part g · FAQ",
+  "title": "Five UPS Questions Offices Actually Get",
+  "bullets": [
+   "Q: I opted in — can I undo? A: one-way switch only, time-boxed; no UNDO",
+   "Q: My IC is short — will pool always save me? A: pool funds assured payout formula, not your preferences",
+   "Q: Retired March 2025 — can I still claim? A: Form B2/B6, yes — arrears + DR + PPF interest",
+   "Q: Spouse dies — does payout stop? A: on spouse's death, family payout ends; corpus to heirs? [F — verify]",
+   "Q: Do I get both UPS and gratuity? A: yes — 1/10 lump sum and 658(E) gratuity are additive"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR; PFRDA UPS Regs 2025; G.S.R. 658(E)"
+  ],
+  "narration": "Five questions from actual claim counters. I opted in — can I undo? Only through the one-way, time-boxed UPS-to-NPS switch. My corpus trails — will the pool bail me out? The pool pays the formula, not your preferences. I retired in March 2025 — too late? No — Form B2, or your spouse on B6, with arrears, DR and PPF-rate interest. My spouse predeceases me — does the family payout stop? On her death the sixty percent ends with her; the remainder follows nomination — flagged for text verification. And can I hold both UPS and gratuity? Yes — the lump sum and the 658(E) gratuity stack, plus your own PRAN corpus excess at exit."
+ },
+ {
+  "key": "g34_handoff",
+  "kicker": "Part g · Wrap-up",
+  "title": "What Part g Taught You",
+  "bullets": [
+   "UPS = NPS chassis + assured payout (A = 1/2 P x Q/300), floor Rs 10,000",
+   "Admissible payout = A x (IC/BC) x (1 - FW%); IC vs BC decides haircut",
+   "Family: 60% to legally wedded spouse; DR from payout commencement",
+   "Window CLOSED 30.11.2025; one-way UPS to NPS switch only",
+   "Gratuity 658(E) + UPS lump sum + DR — additive, not either/or"
+  ],
+  "sources": [
+   "DFS FX-1/3/2024-PR; PFRDA UPS Regs 2025; G.S.R. 599(E); G.S.R. 658(E)"
+  ],
+  "narration": "Part g, distilled. UPS rides the NPS chassis but delivers an assured payout by formula — half your final-year average basic times Q over three hundred, floored at ten thousand. The admissible payout is A times IC over BC times one minus the final-withdrawal fraction. The family gets sixty percent to the legally wedded spouse alone, with dearness relief from the day the payout starts. The window closed on 30 November 2025 forever; the only lawful exit runs one way, toward NPS, on a deadline. And gratuity stacks on top of all of it. Next, Part h: NPS versus UPS side by side, the decision desk every mid-career officer secretly wanted."
+ }
+]
