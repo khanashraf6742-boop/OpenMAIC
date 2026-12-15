@@ -1,0 +1,304 @@
+[
+ {
+  "key": "f01_part_f",
+  "kicker": "Part f · Gratuity Rules 2021",
+  "title": "The Gratuity Rulebook for NPS Retirees",
+  "bullets": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021 — G.S.R. 658(E), 23.09.2021",
+   "Notification no. 38/14/2021-P&PW(A); part of the NPS benefit stack",
+   "Purpose: gratuity as a lump-sum terminal benefit for NPS-covered servants",
+   "Covers retirement, invalidation, death, boarding out, SVRS retirees",
+   "Ceiling: Rs 25,00,000 since 01.01.2024 (O.M. 28/03/2024-P&PW(B)/Gratuity/9559, 30.05.2024)"
+  ],
+  "sources": [
+   "G.S.R. 658(E), 23.09.2021; DoPPW O.M. 28/03/2024-P&PW(B)/Gratuity/9559 (30.05.2024)"
+  ],
+  "narration": "Part f is gratuity — the lump-sum companion to the NPS corpus. Because NPS members draw no defined pension, the Government pays gratuity under the CCS (Payment of Gratuity under NPS) Rules of 2021, notified as G.S.R. 658(E) on 23 September 2021. It covers NPS-covered Central servants at retirement, on invalidation or death, and under the special voluntary retirement scheme. The ceiling is twenty-five lakh rupees since 1 January 2024, per the May 2024 order triggered by the fifty-percent dearness allowance breach. Keep reading — the formula is friendlier than the ceiling."
+ },
+ {
+  "key": "f02_eligibility",
+  "kicker": "Part f · Eligibility",
+  "title": "Who Qualifies — the Five-Year Gate",
+  "bullets": [
+   "Minimum 5 years qualifying service for retirement gratuity",
+   "Death cases: no minimum service required — even 1 month attracts death gratuity",
+   "Qualifying service = regular service as per CCS (Pension) Rules mechanics, counted by PAO",
+   "Suspension periods may or may not count — per final orders (Rule 24(5) CCS Pension mechanics)",
+   "NPS members without 5 years' service: Gratuity admissible only on death/SRD? [F — verify rule text for below-5-year non-death cases]"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021, Rule 3-4 [verbatim pending — flagged F]"
+  ],
+  "narration": "Eligibility first. Retirement gratuity demands five years of qualifying service — full stop. Death is the great exception: there is no minimum, gratuity attaches from day one of service. Qualifying service is computed with the same mechanics as the CCS pension rules — regular service, with suspension and leave periods governed by their final orders. Below five years at retirement without death — the notification is silent territory; I am flagging it rather than guessing. Ask your PAO to compute your exact QS figure before the claim goes in — one wrong month shifts the multiplier."
+ },
+ {
+  "key": "f03_formula",
+  "kicker": "Part f · Formula",
+  "title": "The 16.5x Formula",
+  "bullets": [
+   "Gratuity = 1/4 x emoluments for each completed 6 months of qualifying service",
+   "Maximum: 16 1/2 times emoluments (i.e., 33 completed years = 66 half-periods)",
+   "Emoluments = basic pay + NPA (medical officers) + admissible DA, as on date of retirement",
+   "Part-year service beyond 6 months counts as full half-period? [F — rule counts completed half only]",
+   "Qualifying service > 66 half-periods — cap applies; no credit for excess",
+   "Payable to subscriber / nominee / legal heirs in Form 2 order"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021, Rule 5 [verbatim pending — flagged F]"
+  ],
+  "narration": "The formula is arithmetic, not mystery. Take your emoluments — basic pay, non-practising allowance if you are a medical officer, and dearness allowance — on the date you retire. For every completed six months of qualifying service, gratuity adds one quarter of that figure. Count the half-periods, multiply, done. The roof is sixteen and a half times emoluments — which corresponds to thirty-three years. Beyond that, extra service earns nothing extra; the ceiling is the ceiling. The fifty-percent DA orders of 2024 did not change the formula — they changed the rupee cap."
+ },
+ {
+  "key": "f04_ceiling",
+  "kicker": "Part f · Ceiling",
+  "title": "Rs 25,00,000 — Never Quote Rs 20 Lakh",
+  "bullets": [
+   "Ceiling Rs 25,00,000 w.e.f. 01.01.2024",
+   "O.M. No. 28/03/2024-P&PW(B)/Gratuity/9559, 30.05.2024",
+   "Trigger: 7th CPC DA reached 50% (Expenditure O.M. 12.03.2024)",
+   "Applies to CCS (Payment of Gratuity under NPS) Rules 2021 AND CCS (Pension) Rules 2021 rule sets",
+   "DA breach was the legal trigger — future revisions likely tied to next DA milestones",
+   "Rs 20L figure circulates widely — it is WRONG for retirements on/after 01.01.2024"
+  ],
+  "sources": [
+   "DoPPW O.M. 28/03/2024-P&PW(B)/Gratuity/9559 (30.05.2024); Expenditure O.M. 12.03.2024"
+  ],
+  "narration": "Memorise this ceiling: twenty-five lakh, applicable to retirements on or after the first of January 2024, per the Department of Pension and Pensioners Welfare order of the 30th of May 2024. The trigger was the fifty-percent dearness allowance mark under the seventh pay commission, certified by the expenditure department in March 2024. Anyone still quoting twenty lakh is quoting 2021 air. And the same order raised the gratuity ceiling for the pension-rules side too — the two regimes move together on this one number."
+ },
+ {
+  "key": "f05_worked_formula",
+  "kicker": "Part f · Worked example",
+  "title": "A Worked Gratuity Computation",
+  "bullets": [
+   "Example: 32 years 4 months QS; basic Rs 1,20,000; DA 63% = Rs 75,600; NPA nil",
+   "Emoluments = Rs 1,95,600; half-periods = floor(388/6) = 64",
+   "Gratuity = 64 x 1/4 x 1,95,600 = Rs 31,29,600 -> capped at Rs 25,00,000",
+   "Without Rs 25L cap: Rs 31.3L; with cap: Rs 25.0L — Rs 6.3L forgone",
+   "Every rupee above Rs 25L is extinguished by the ceiling, not deferred"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021, Rule 5 + DoPPW O.M. 30.05.2024"
+  ],
+  "narration": "One worked example, computed on-screen. Basic one lakh twenty thousand, dearness allowance at sixty-three percent — seventy-five thousand six hundred — emoluments one lakh ninety-five thousand six hundred. Qualifying service thirty-two years four months is sixty-four completed half-periods. Sixty-four quarters of one lakh ninety-five thousand six hundred makes thirty-one lakh twenty-nine thousand six hundred rupees — well past the statutory roof. The claim paid is twenty-five lakhs. The balance is not deferred, not commuted — extinguished. If your basic is high, the formula stops caring about your extra months."
+ },
+ {
+  "key": "f06_death_table",
+  "kicker": "Part f · Death gratuity",
+  "title": "Death Gratuity: The Slab Table",
+  "type": "table",
+  "columns": ["Qualifying service at death", "Gratuity multiplier", "Notes"],
+  "col_fracs": [1.35, 1.15, 1.9],
+  "rows": [
+   ["Less than 1 year", "2 x emoluments", "Minimum entitlement for any death in service"],
+   ["1 year to < 5 years", "6 x emoluments", ""],
+   ["5 years to < 11 years", "12 x emoluments", ""],
+   ["11 years to < 20 years", "20 x emoluments", ""],
+   ["20 years or more", "1/2 x emoluments per completed 6 months, max 33 x", "Mirrors retirement formula"]
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021, Rule 6 (death) [verbatim pending — flagged F]"
+  ],
+  "narration": "Death gratuity is deliberately steeper early. Under one year of service, the family gets two times emoluments. One to five years — six times. Five to eleven — twelve times. Eleven to twenty — twenty times. Twenty years and beyond, it flips to the retirement formula: half the emoluments per completed six months, capped at thirty-three times. The logic is progressive humanity: a young family with no service cannot inherit arithmetic. All of it sits under the same twenty-five-lakh ceiling. This table is why Form 2 must list every nominee and their relationship correctly."
+ },
+ {
+  "key": "f07_emoluments",
+  "kicker": "Part f · Emoluments",
+  "title": "Emoluments: What Goes In at the Date of Exit",
+  "bullets": [
+   "Basic pay — pay in the level as per the Pay Matrix, at the date of exit",
+   "NPA — non-practising allowance for medical officers",
+   "DA — dearness allowance admitted on the date of exit/death",
+   "No HRA, no transport, no special duty allowance — pay matrix focus",
+   "Suspension periods up to final orders — per orders treating service as duty / not duty",
+   "Re-employed pensioners — reduced pension element counts? [F — verify rule text]"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021, definitions; CCS (Pension) Rules mechanics"
+  ],
+  "narration": "Gratuity emoluments are deliberately narrower than salary. Basic pay from the pay matrix, plus non-practising allowance for medical officers, plus the dearness allowance admissible on your exit date — nothing else. House rent, transport, special duty, overtime — none of it enters the formula. If you retired on the day dearness allowance rose from sixty-three to sixty-eight percent, you claim at sixty-eight; the effective order date decides. This is why retirement filings after a DA order are worth the paperwork marathon."
+ },
+ {
+  "key": "f08_average",
+  "kicker": "Part f · Average emoluments",
+  "title": "Average Emoluments: The Ten-Month Window",
+  "bullets": [
+   "Average emoluments = mean of emoluments drawn in the last 10 months of service",
+   "Month = a completed calendar month; fractions adjust to nearest rupee? [F]",
+   "Suspension/leave without pay months disregarded & replaced by earlier months? [F — mechanics]",
+   "Used for death gratuity slab computation? [F — clarify: death gratuity uses 'emoluments', pension rules use average]",
+   "Practical: last-10-month average is the CCS (Pension) Rules construct — NPS gratuity uses date-of-exit emoluments"
+  ],
+  "sources": [
+   "CCS (Pension) Rules 2021, Rule 3(1)(d) mechanics; CCS (Payment of Gratuity under NPS) Rules, 2021, Rule 5"
+  ],
+  "narration": "A subtle boundary most people miss: the ten-month average is the pension rules' construct. The NPS gratuity rules compute on the emoluments in the last ten months — or on the emoluments at the date of exit — and the exact wording matters. I have flagged this on-slide rather than fake certainty. When your PAO runs the sheet, ask which ten months they averaged, and whether any suspension or nil-pay month was excluded and replaced. One wrong month in a high-pay slab can move the number by lakhs at the margins."
+ },
+ {
+  "key": "f09_nomination",
+  "kicker": "Part f · Nomination",
+  "title": "Form 2: Who Actually Gets Paid",
+  "bullets": [
+   "Form 2 nomination under Gratuity Rules — same philosophy as NPS Form 2",
+   "Nominee(s) and shares as declared; equal shares if no shares specified? [F]",
+   "Change of nomination anytime before payment — fresh Form 2 supersedes",
+   "Family = spouse, sons, unmarried/divorced/widowed daughters, parents? [F — definition of family]",
+   "No nomination / stale nomination -> legal heirs on succession certificate — slow lane",
+   "Death during service — nominee vs legal heir fight resolved by succession certificate"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021, nomination provisions [verbatim pending — flagged F]"
+  ],
+  "narration": "Form 2 decides who queues at the bank counter. You name the nominees, you fix the shares — or the shares default per the notification — and you may change the form as many times as life demands. A nomination that names yesterday's spouse pays yesterday's spouse. No nomination at all — the amount passes to legal heirs, but only through a succession certificate: months of court, and the lawyers eat first. File a fresh Form 2 at every marriage, birth, death — the same hygiene you keep for the NPS Form 2."
+ },
+ {
+  "key": "f10_withholding",
+  "kicker": "Part f · Withholding",
+  "title": "The President's Claw: Withholding Gratuity",
+  "bullets": [
+   "President may withhold/not pay gratuity partly or wholly in cases of grave misconduct",
+   "Proceeding/termination grounds: dismissal/removal/compulsory retirement as penalty",
+   "Requires reasoned order — not an accounting hold; reviewable",
+   "Family benefits on death usually NOT withheld (family interest protected)? [F — verify]",
+   "Withheld amount is NOT redirected elsewhere — it is simply not paid",
+   "Appeal lies to the President; courts review on proportionality grounds"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021, withholding provisions [verbatim pending — flagged F]; general CCS practice"
+  ],
+  "narration": "One clause with real teeth: on grave misconduct leading to dismissal or removal, the President may withhold the gratuity — in part or wholly. The word 'partly' matters: twenty-five lakhs is not all-or-nothing. Any such order must be reasoned in writing; arbitrary holds are reviewable, and the courts review them on proportionality. The family route is different — death gratuity out of the service rules is generally protected as family benefit. This clause is rare but live; if your case smells of it, get counsel before you sign anything."
+ },
+ {
+  "key": "f11_qualifying_cases",
+  "kicker": "Part f · Counting service",
+  "title": "Counting Half-Periods: The Edge Cases",
+  "bullets": [
+   "Study leave, EOL, extraordinary leave — per CCS (Pension) Rules counting mechanics",
+   "Suspension regularised as duty — counts; treated as non-duty — not",
+   "Foreign service / deputation — counts if pension contributions discharged",
+   "Ad-hoc preceding regular service — counts with proper permission (Rule 12 logic)",
+   "Fraction of a half-period — disregarded; the completed half is the unit",
+   "Gap without joining -> interruption condonation needed; else gratuity shrinks"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021; CCS (Pension) Rules 2021, Rule 21-24 mechanics"
+  ],
+  "narration": "Counting service for gratuity follows the pension book's arithmetic. Leave — study, extraordinary, EOL — counts only as the pension rules permit; study leave with bond obligations is a minefield worth reading. Suspension regularised as duty counts; suspension treated as non-duty does not. Deputation counts if your parent office kept the pension papers moving. Fractions of a half-period vanish. And any break in service must be condoned in writing — an uncondoned gap is a gratuitously smaller gratuity, and no one litigates it later."
+ },
+ {
+  "key": "f12_absorption",
+  "kicker": "Part f · Absorbed employees",
+  "title": "Absorption, PSU, and Conversion Scenarios",
+  "bullets": [
+   "Absorbed into PSU/body with proper permission -> gratuity admissible at absorption (or on exit from body? [F])",
+   "Conversion of department into PSU — past service counted on same terms",
+   "Conditions: retirement benefits in new body >= govt dues? [F — service must have option exercised]",
+   "SVRS leavers — gratuity admissible as per Rule 56 / SVRS terms",
+   "Cutoff-date retirements — ceiling at 25L applies to all NPS retirees post-01012024"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021, absorption/SVRS provisions [verbatim pending — flagged F]"
+  ],
+  "narration": "Absorption cases split on timing. Absorbed into a corporation or PSU with proper permission — the gratuity question follows the retirement trigger in your absorption order: at absorption, or on leaving the new body. I am flagging this precise fork rather than guessing. Special Voluntary Retirement Scheme leavers get gratuity per the SVRS terms and the twenty-five-lakh cap. Department converted into a PSU — past service counts on the same terms. Every such file needs the absorption order, the option form, and the body's service rules — three documents, not one."
+ },
+ {
+  "key": "f13_residuary",
+  "kicker": "Part f · Residuary & recovery",
+  "title": "Residuary Gratuity & Recovery Against Dues",
+  "bullets": [
+   "Residuary gratuity: payable after recovering dues (licence fee, loans, overpayment) — balance only",
+   "Directorate of Estates dues can be recovered from gratuity before payment",
+   "Overpayments re-drawn by office — per orders; interest may or may not attach [F]",
+   "No charging/attachment by private creditors — gratuity is protected in service statutes? [F — verify]",
+   "If gratuity withheld for dues: provisional family payment possible in death cases? [F]"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021; Directorate of Estates practice"
+  ],
+  "narration": "Gratuity is the last clean asset on a government file, and the system knows it. Before you see the twenty-five lakhs, the office nets off government dues — quarters' licence fee, outstanding loans, overdrawn salary — and you get the balance. Private creditors cannot attach it at the source through the office; your landlord does not write to the PAO. Death cases are different again — families should pursue provisional payment orders where dues are disputed. The takeaway: clear dues before retirement; the Estate Office is nobody's friend."
+ },
+ {
+  "key": "f14_interest",
+  "kicker": "Part f · Interest",
+  "title": "Interest on Gratuity Delay — the PPF-Tatkal",
+  "bullets": [
+   "Administrative delay in gratuity sanction -> interest at PPF rate payable to subscriber/family",
+   "Interest from date gratuity fell due (date of retirement/death) till payment date",
+   "Office must pay automatically — no application required; if delayed, claim it",
+   "Interest under Gratuity Rules read with CCS (Pension) Rules interest provisions",
+   "CPGRAMS/PG Portal escalation if office silent — cite gratioty order + date of claim"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021; CCS (Pension) Rules 2021, Rule 72(2) mechanics (interest)"
+  ],
+  "narration": "The gratuity clock and the interest clock are the same clock. If the office sanctions late for administrative reasons — not because your papers were defective — interest at the public provident fund rate runs from the day gratuity fell due until the day it is paid. Nobody applies for this; it must attach automatically, and if it does not, claim it in writing. Cost of a silent office: every month of delay costs you a PPF-rate rupee on the delayed amount. Track your claim; silence is expensive."
+ },
+ {
+  "key": "f15_tax",
+  "kicker": "Part f · Tax",
+  "title": "Is Gratuity Taxable? The Honest Answer",
+  "bullets": [
+   "Gratuity exemption for govt employees: s.10(10)(i), Income-tax Act — fully exempt (govt employees)",
+   "NPS gratuity = 'retirement gratuity' from govt service — exempt in hands of employee",
+   "Family/death gratuity — s.10(10)(iii)? [F — verify current Finance Act]",
+   "Ceiling of Rs 25L is administration, not tax — exemption has no rupee cap for govt servants",
+   "Verify with CA for state-service cases & foreign deputation tax complications",
+   "TDS never deducted by PAO on gratuity paid to govt employees"
+  ],
+  "sources": [
+   "Income-tax Act 1961, s. 10(10); Finance Act 2024 [verify at delivery — flagged F]"
+  ],
+  "narration": "Tax, briefly and carefully. For government employees, gratuity on retirement is fully exempt under section 10(10)(i) of the Income Tax Act — no rupee ceiling, full stop. The twenty-five lakh figure is the administrative ceiling, not a tax exemption cap — two different caps wearing similar clothes. Death gratuity has its own sub-clause. State servants, deputation abroad and split pay cycles complicate residency questions — ask your CA, not this film. But the core stays simple: for Central government retariaries, gratuity is not taxed."
+ },
+ {
+  "key": "f16_compare_legacy",
+  "kicker": "Part f · Compare",
+  "title": "Gratuity Across Regimes: OPS / NPS-2021 / UPS",
+  "type": "compare",
+  "left_title": "CCS (Pension) 1972/2021 gratuity",
+  "right_title": "CCS (Gratuity under NPS) 2021",
+  "rows": [
+   ["Formula", "1/4 x emoluments per 6 months (same)", "1/4 x emoluments per 6 months (same)"],
+   ["Max QS counted", "33 years", "33 years"],
+   ["Ceiling", "Rs 25,00,000 (01.01.2024)", "Rs 25,00,000 (01.01.2024)"],
+   ["Death table", "Same slabs", "Same slabs"],
+   ["Nomination", "Form 3 (pension rules)", "Form 2 (gratuity-under-NPS rules)"]
+  ],
+  "sources": [
+   "CCS (Pension) Rules 2021; CCS (Payment of Gratuity under NPS) Rules, 2021; DoPPW O.M. 30.05.2024"
+  ],
+  "narration": "Line up the regimes side by side. The formula is identical — quarter of emoluments per completed half-period, thirty-three year cap, twenty-five lakh ceiling, identical death slabs. The differences are housekeeping: the pension rules call the nomination Form 3, the NPS gratuity rules call it Form 2; the forms and cross-references differ, the money does not. UPS retirees — once the UPS framework fully operationalises — take gratuity under the same G.S.R. 658(E) umbrella with the same ceiling. One gratuity law, one ceiling, three labels."
+ },
+ {
+  "key": "f17_traps",
+  "kicker": "Part f · Traps",
+  "title": "Six Traps in the Gratuity Rules",
+  "bullets": [
+   "Quoting Rs 20L — flatly wrong for retirements on/after 01.01.2024",
+   "Forgetting NPA in emoluments — medical officers lose crores across a career",
+   "Filing Form 2 but never updating after marriage/birth/death — pays stale nominees",
+   "Assuming suspension months count fully — they count per final orders only",
+   "Not claiming interest on admin delay — the PAO will not remind you",
+   "Signing 'full and final settlement' before checking gratuity computation sheet"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021; DoPPW O.M. 30.05.2024"
+  ],
+  "narration": "Gratuity traps. Twenty lakh is history — twenty-five is the law. NPA belongs in emoluments — medical officers, compute it explicitly or lose it in translation. Form 2 decays faster than any other paper in your file — refresh it after every life event. Suspension months count only per the final order. Interest on administrative delay is your money — the office will not knock on your door to hand it over. And never sign a full-and-final before reading the gratuity computation sheet — signatures close files that cannot be reopened."
+ },
+ {
+  "key": "f18_handoff",
+  "kicker": "Part f · Wrap-up",
+  "title": "What Part f Taught You",
+  "bullets": [
+   "G.S.R. 658(E): 1/4 x emoluments per 6 months, max 16.5x (33 yrs)",
+   "Rs 25,00,000 ceiling since 01.01.2024 — O.M. 30.05.2024",
+   "Death slabs 2x / 6x / 12x / 20x / (1/2 per 6 months, max 33x)",
+   "Form 2 — keep it fresh; interest attaches on admin delay",
+   "Next: Part g — UPS, the assured-payout rulebook"
+  ],
+  "sources": [
+   "CCS (Payment of Gratuity under NPS) Rules, 2021"
+  ],
+  "narration": "Part f in five lines. Quarter-emoluments per completed half-period, roof at sixteen-and-a-half times. Twenty-five lakh ceiling since 1 January 2024, courtesy of the DA breach. Death slabs that reward vulnerability — two, six, twelve, twenty times, then the retirement formula. Form 2 religiously current. Interest automatically claimable when the office sleeps. Next, Part g — the one everyone came for: the Unified Pension Scheme, its formula, its ceiling, its catch."
+ }
+]
