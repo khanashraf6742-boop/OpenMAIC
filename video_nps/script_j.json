@@ -1,0 +1,308 @@
+[
+ {
+  "key": "j01_part_j",
+  "kicker": "Part j · Numbers desk",
+  "title": "Every Formula, Live Numbers",
+  "bullets": [
+   "UPS: A = (1/2 x P) x (Q/300); admissible = A x (IC/BC) x (1 - FW%)",
+   "Lump sum: 1/10 x (basic+DA) per completed 6 months of QS",
+   "Gratuity: 1/4 x emoluments per completed 6 months; cap Rs 25,00,000",
+   "NPS: 40% annuity purchase; annuity rate set by ASP at purchase",
+   "All computations on-slide; all inputs stated; all assumptions flagged"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025; CCS (Gratuity under NPS) Rules, 2021; Exit Regs 2015"
+  ],
+  "narration": "Part j is arithmetic hour. Every formula from the previous nine parts returns here with worked numbers — UPS payout, admissible fraction, lump sum, gratuity, NPS annuity, comparisons, arrears. Each slide shows the inputs, the steps, the answer and the assumption flags. Nothing here is a quote for your file — your PAO's worksheet, signed and dated, remains the only number that counts. But by the end of this part, no formula in this film can hide behind algebra again."
+ },
+ {
+  "key": "j02_ups_a25",
+  "kicker": "Part j · UPS computation",
+  "title": "25+ Years: The Full Assured Payout",
+  "bullets": [
+   "Inputs: P (avg basic incl NPA, last 12 months) = Rs 1,00,000; QS = 28 years",
+   "Q = 336 months -> capped at 300",
+   "A = (1/2 x 1,00,000) x (300/300) = Rs 50,000/month assured",
+   "Floor check: Rs 50,000 > Rs 10,000 — floor satisfied",
+   "DR from payout date: +63% on Rs 50,000 => Rs 81,500/month cash (if opted & entiteled)",
+   "Family: 60% = Rs 30,000 + DR at commencement"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025, formula; DoPPW DR O.M. 04.11.2026"
+  ],
+  "narration": "Full-throttle UPS computation. Average basic of your final twelve months is one lakh; qualifying service twenty-eight years — call it three hundred thirty-six months, but the formula caps at three hundred. Half of one lakh is fifty thousand; times one — fifty thousand rupees assured, every month, from payout commencement. With DR at sixty-three percent as of July 2026, the cash-in-hand is roughly eighty-one thousand five hundred. On your death, your legally wedded spouse receives sixty percent — thirty thousand, plus DR. No annuity purchase, no corpus haircut if your IC holds up — just the formula."
+ },
+ {
+  "key": "j03_ups_a15",
+  "kicker": "Part j · UPS computation",
+  "title": "15 Years: The Proportionate Band",
+  "bullets": [
+   "Inputs: P = Rs 80,000; QS = 15 years -> Q = 180 months",
+   "A = (1/2 x 80,000) x (180/300) = Rs 24,000/month assured (proportionate)",
+   "Floor check: Rs 24,000 > Rs 10,000 — holds even though Q < 300",
+   "Lump sum: 30 completed 6-month periods x Rs (basic+DA)/10",
+   "Gratuity on top per 658(E); UPS assurance NOT reduced by lump sum",
+   "Admissible payout still subject to IC/BC haircut — see next slides"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025; DFS Notification FX-1/3/2024-PR para 5"
+  ],
+  "narration": "Proportionate band, fifteen years in. P is eighty thousand; Q is one hundred eighty months; half of eighty is forty; times zero-point-six — twenty-four thousand assured. The ten-thousand-rupee floor is safe. Your lump sum stacks separately — thirty half-periods at basic plus DA divided by ten. Gratuity arrives too. The only silent variable — the one that bites — is the corpus ratio; we do that one next, because A is never the whole story."
+ },
+ {
+  "key": "j04_ups_a10",
+  "kicker": "Part j · UPS computation",
+  "title": "Exactly 10 Years QS: The Floor Kicks In",
+  "bullets": [
+   "Inputs: P = Rs 60,000; QS = 10 years -> Q = 120 months",
+   "A = (1/2 x 60,000) x (120/300) = Rs 12,000/month",
+   "Floor: Rs 12,000 > Rs 10,000 — OK",
+   "Edge case: if A computed were Rs 8,000 -> payout raised to Rs 10,000 ONLY IF contributions timely and NO partial withdrawals",
+   "Below 10 years: no assurance — plain NPS arithmetic",
+   "Timely contributions + zero withdrawals = the two hidden conditions"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025, reg. 5-6 (floor conditions)"
+  ],
+  "narration": "The ten-year edge — where UPS either exists or doesn't. P sixty thousand; Q one twenty; half of sixty is thirty; times zero-point-four — twelve thousand, above the floor. Push P lower — say forty thousand — and the formula gives eight thousand, but the floor lifts you to ten thousand. Two hidden conditions govern that lift: every contribution must have landed on time, and you must not have taken a single partial withdrawal. One late remittance letter on file and the floor vanishes — the computation reverts to eight thousand. Ten years is not just a number; it is an audit of your discipline."
+ },
+ {
+  "key": "j05_ic_bc",
+  "kicker": "Part j · Admissible payout",
+  "title": "IC vs BC — The Five Scenarios",
+  "type": "table",
+  "columns": ["Scenario", "IC vs BC", "Admissible payout"],
+  "col_fracs": [1.15, 1.35, 2.2],
+  "rows": [
+   ["IC > BC", "Surplus; payout = A + surplus paid out", "Full A; surplus lump sum"],
+   ["IC = BC", "Parity", "Full A"],
+   ["IC = 90% BC", "Haircut 10%", "0.90 x A"],
+   ["IC = 75% BC", "Haircut 25%", "0.75 x A"],
+   ["IC = 50% BC + FW 40%", "Deep haircut + withdrawal", "0.60 x 0.50 x A = 0.30 x A"]
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025, reg. 7-8 worked mechanics"
+  ],
+  "narration": "Five corpus outcomes, five payout lives. IC beating BC — you collect full A and the surplus corpus as a separate payout. Parity — full A. Ten percent below — zero-point-nine times A forever. Twenty-five percent below — zero-point-seven-five. And the compounding disaster: IC at half the benchmark, plus a forty-percent final withdrawal — A x zero-point-five times zero-point-six — thirty percent of the assured payout, for life. This table is why every WhatsApp debate about UPS versus OPS misses the mechanism. The corpus ratio is destiny."
+ },
+ {
+  "key": "j06_fw",
+  "kicker": "Part j · Final withdrawal",
+  "title": "FW = 60%: The Maximum Withdrawal Scenario",
+  "bullets": [
+   "Inputs: A = Rs 40,000; min(IC, BC) = Rs 1,00,00,000; FW = 60%",
+   "FW amount = Rs 60,00,000 taken at exit (max permitted)",
+   "Payout after FW: A x (1 - 0.60) = Rs 16,000/month (before IC/BC haircut!)",
+   "Combined with IC=0.75BC: 40,000 x 0.75 x 0.40 = Rs 12,000/month",
+   "Replenish Rs 60,00,000 at any time -> payout heals (FW reversed) per reg. 8? [F]",
+   "Decision: Rs 60L now vs Rs 28,000/month for life — compute your own horizon"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025, reg. 8 (final withdrawal mechanics) [replenish detail flagged F]"
+  ],
+  "narration": "The sixty-percent final withdrawal — the most expensive word in UPS. Assured forty thousand; minimum-corpus side exactly one crore; you take sixty lakhs at exit. Your monthly payout collapses to sixteen thousand even before any haircut. Stack a seventy-five-percent corpus ratio on top: forty thousand times zero-point-seven-five times zero-point-four — twelve thousand a month for the rest of your life. Sixty lakhs today against twenty-eight thousand per month lost forever. Replenishing, if available under your terms, restores the payout — flagged for exact mechanics. For most households, the right FW is zero."
+ },
+ {
+  "key": "j07_lump_sum",
+  "kicker": "Part j · Lump sum",
+  "title": "The UPS Lump Sum, Exactly",
+  "bullets": [
+   "Formula: LS = (1/10) x (basic + DA) x n, where n = completed 6 months of QS",
+   "Example: QS 32 yrs (64 half-years), basic+DA = Rs 1,60,000 -> LS = 16,000 x 64 = Rs 10,24,000",
+   "Example: QS 20 yrs (40 half-years), basic+DA = Rs 1,20,000 -> LS = 12,000 x 40 = Rs 4,80,000",
+   "Not paid on resignation / removal / dismissal",
+   "Paid on superannuation, VRS (25+ QS), FR 56(j) non-penalty — NOT an annuity",
+   "Separate & additional to gratuity + assured payout"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR para 5"
+  ],
+  "narration": "The lump sum, unambiguous at last. One-tenth of basic plus DA for each completed half-year of qualifying service. Thirty-two years in, basic plus DA one lakh sixty — ten thousand sixteen thousand rupees per half-year, sixty-four of them: ten lakh twenty-four thousand, paid once. Twenty years, one twenty: four-point-eight lakhs. Resignation, removal, dismissal — not payable. Superannuation, VRS with twenty-five-plus, FR 56(j) non-penalty — payable. It never reduces your assured payout and it never merges with gratuity. Three separate cheques, one signature each — that is the UPS terminal trifecta."
+ },
+ {
+  "key": "j08_gratuity_32",
+  "kicker": "Part j · Gratuity computation",
+  "title": "Gratuity at 32 Years — The Full Walk-Through",
+  "bullets": [
+   "Inputs: basic Rs 1,20,000; NPA nil; DA 63% => DA Rs 75,600; emoluments Rs 1,95,600",
+   "QS = 32 yrs 4 months => 64 completed half-periods",
+   "Formula: 64 x 1/4 x 1,95,600 = Rs 31,29,600",
+   "Ceiling applies => payable Rs 25,00,000",
+   "Excess Rs 6,29,600 — extinguished, not deferred",
+   "Family death slab for comparison: 20x = Rs 39,12,000 -> capped Rs 25,00,000 too"
+  ],
+  "sources": [
+   "CCS (Gratuity under NPS) Rules, 2021, Rule 5; O.M. 30.05.2024"
+  ],
+  "narration": "Gratuity, fully walked through. Basic one twenty, DA sixty-three percent — seventy-five six hundred — emoluments one ninety-five six hundred. Thirty-two years four months is sixty-four completed half-periods. Sixty-four quarters of one-nine-five-six gives thirty-one lakh twenty-nine six hundred — but the cap slices six lakh twenty-nine six hundred into the void. Twenty-five lahks is the cheque. And for comparison, the eleven-to-twenty-year death slab at twenty times emoluments would compute thirty-nine lakh — capped identically. The ceiling is a wall, not a hill."
+ },
+ {
+  "key": "j09_gratuity_12",
+  "kicker": "Part j · Gratuity computation",
+  "title": "Gratuity at 12 Years — Below the Cap",
+  "bullets": [
+   "Inputs: basic Rs 70,000; DA 63% => DA Rs 44,100; emoluments Rs 1,14,100",
+   "QS = 12 years => 24 completed half-periods",
+   "Formula: 24 x 1/4 x 1,14,100 = Rs 6,84,600",
+   "No cap bite — Rs 6,84,600 fully payable",
+   "Death slab comparison: 12 yrs falls in 11-<20 band => 20x = Rs 22,82,000 (capped 25L OK)",
+   "Moral: cap matters most for high-pay long-service cohorts"
+  ],
+  "sources": [
+   "CCS (Gratuity under NPS) Rules, 2021, Rule 5-6"
+  ],
+  "narration": "Below the cap, the arithmetic breathes freely. Basic seventy, DA sixty-three — forty-four one hundred; emoluments one-fourteen one hundred. Twelve years is twenty-four half-periods; twenty-four quarters of that is six lakh eighty-four thousand six hundred — paid in full, no wall. The death-slab equivalent — twelve years sits in the eleven-to-twenty band at twenty times — would be twenty-two lakh eighty-two thousand, still under the ceiling. The cap bites exactly where you'd expect: the highly paid long-server. Everyone else just multiplies by a quarter."
+ },
+ {
+  "key": "j10_nps_annuity",
+  "kicker": "Part j · NPS computation",
+  "title": "NPS at Exit: The 40% Annuity, Computed",
+  "bullets": [
+   "Corpus Rs 1,80,00,000 at 60; mandatory 40% => Rs 72,00,000 annuity purchase",
+   "Assume ASP rate 4% payout => Rs 24,000/month for life (joint-life variant lower)",
+   "Balance Rs 1,08,00,000 -> lump / SLW / SUR at your choice",
+   "If corpus <= Rs 8L: 100% lump sum; Rs 8-12L: up to Rs 6L free",
+   "Annuity quote is on purchase date — rate not guaranteed; get 3 ASP quotes",
+   "DR: none — annuity is flat nominal forever (inflation-eroded)"
+  ],
+  "sources": [
+   "PFRDA Exit Regs 2015, Reg. 3(1)(a); ASP empanelment"
+  ],
+  "narration": "NPS at sixty, line by line. Corpus one-eight crore. Forty percent — seventy-two lakhs — buys the annuity; at a four-percent ASP payout rate, that is twenty-four thousand a month, for life, flat. No dearness relief, ever. The remaining one-eight-lakh-odd — one-point-oh-eight crore — is yours in lump, SLW or SUR. Under eight lakh corpus, you keep everything; eight-to-twelve, up to six lakh free. The annuity rate is whatever today's ASPs bid — it is not a promise; get three quotes, read the return-of-purchase-price clause, then sign."
+ },
+ {
+  "key": "j11_dr_projection",
+  "kicker": "Part j · DR projection",
+  "title": "DR Compounding — 20 Years Out",
+  "bullets": [
+   "UPS payout Rs 50,000 at 60; DR grows 4% p.a. for 20 yrs => Rs 1,09,556/month at 80",
+   "Total DR receipts over 20 yrs approx Rs 3.4 Cr cumulative excess vs flat payout",
+   "NPS flat annuity Rs 24,000 over same 20 yrs => Rs 57,600,000 cumulative (no DR)",
+   "UPS payout cumulative Rs 9.0 Cr (with DR) vs NPS Rs 5.76 Cr + corpus withdrawal flexibility",
+   "Inflation eats nominal rupees — DR is the only shield in both schemes"
+  ],
+  "sources": [
+   "Illustrative 4% DR growth; DoPPW DR O.Ms"
+  ],
+  "narration": "Twenty years of DR, compounded. Fifty thousand a month at sixty, growing four percent a year — at eighty, the cheque reads one lakh nine thousand. Cumulative dearness relief alone crosses three-point-four crore over two decades — money plain NPS never pays, because NPS has no DR at all. NPS's counter-argument is the lump-sum flexibility and any corpus upside you managed to grow — which is real, and personal. But inflation is compound interest working against you while DR is compound interest working for you. Over a long retirement, that asymmetry decides more files than any formula."
+ },
+ {
+  "key": "j12_past_retiree",
+  "kicker": "Part j · Past retiree top-up",
+  "title": "Past-Retiree Top-Up With PPF Interest",
+  "bullets": [
+   "Retired 01.09.2024 (pre-UPS); QS 30 yrs; P(last 12m) Rs 90,000; A = Rs 45,000",
+   "Representative annuity already drawn: Rs 30,000/month (NPS exit, 4% on Rs 90L)",
+   "Top-up = A - representative annuity = Rs 15,000/month from 01.04.2025",
+   "Arrears Apr 2025 - Oct 2026 (19 months) = Rs 2,85,000 + DR + PPF simple interest (~7.1% p.a.)",
+   "PPF interest approx Rs 34,000; total arrears approx Rs 3.2L",
+   "Form B2 route; disbursing PAO computes; CRA adjusts annuity purchase? [F]"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR para 10-11; PPF rates as notified"
+  ],
+  "narration": "Past retirees, the retro pot. You retired 1 September 2024 — before UPS existed. Thirty qualifying years, final-year average basic ninety thousand, assured would-be payout forty-five thousand. Your NPS exit already bought representative annuity at thirty thousand a month. From 1 April 2025 — the top-up is the difference, fifteen thousand, running forward forever. Arrears from April 2025 to your claim date — nineteen months here — two lakh eighty-five thousand, plus DR on it, plus simple PPF-rate interest around seven percent, another thirty-four thousand or so. Form B2, through your PAO — the office computes, the CRA re-keys. It is money already yours; claim it carefully."
+ },
+ {
+  "key": "j13_side_compare",
+  "kicker": "Part j · Compare",
+  "title": "Three Scenarios, Same Officer — Summary Table",
+  "type": "table",
+  "columns": ["Head", "Plain NPS", "UPS (IC=BC)"],
+  "col_fracs": [1.35, 2.2, 2.2],
+  "rows": [
+   ["Monthly at 60", "Rs 24,000 (40% annuity @4%)", "Rs 50,000 + DR"],
+   ["Lump at 60", "Rs 1.08 Cr (SLW/SUR/lump)", "Lump sum Rs 9.6L + surplus (if IC>BC)"],
+   ["Gratuity", "Rs 25,00,000", "Rs 25,00,000"],
+   ["DR over 20 yrs", "Nil", "Rs 3.4 Cr cumulative (4% p.a.)"],
+   ["Family after death", "Corpus balance to nominee", "Spouse 60% + DR for life"]
+  ],
+  "sources": [
+   "Synthesis of Parts e-j computations (illustrative)"
+  ],
+  "narration": "The same officer, both ledgers, one table. NPS: twenty-four thousand a month flat, one-point-oh-eight crore discretionary at sixty, twenty-five lakh gratuity, zero DR ever, corpus-to-nominee after death. UPS: fifty thousand a month with DR compounding, a nine-point-six lakh lump sum, the same twenty-five lakh gratuity, three-point-four crore of cumulative DR over twenty years, and a bereaved spouse holding sixty percent plus DR for life. Neither row dominates absolutely — the lump-sum flexibility, the annuity choice, the DR certainty — but laid side by side, the weighting becomes personal. Bring this table to your PAO."
+ },
+ {
+  "key": "j14_partial_math",
+  "kicker": "Part j · Partial withdrawal cost",
+  "title": "The Real Cost of One Partial Withdrawal",
+  "bullets": [
+   "Say own contributions Rs 12,00,000 at age 45; withdraw 25% = Rs 3,00,000",
+   "Opportunity cost @10% p.a. for 15 yrs => Rs 12,53,000 foregone at 60",
+   "40% of that was annuity-locked anyway; 60% was discretionary — Rs 7.5L flexible loss",
+   "UPS tick: 1 of 3 instances used; 25% cap consumed; floor Rs 10,000 risk if timeliness breaks",
+   "Use only for specified purposes; emergencies first, aspirations never"
+  ],
+  "sources": [
+   "PFRDA Exit Regs 2015 (partial withdrawals); UPS Regs 2025; compound math illustrative"
+  ],
+  "narration": "One partial withdrawal, fully costed. Your own contributions total twelve lakhs at forty-five; you pull the twenty-five-percent cap — three lakhs. At ten percent compound for fifteen years, that three lakhs would have become twelve-point-five at sixty. Sixty percent of the damage lands on your discretionary lump; forty percent lands on the annuity you didn't buy. And under UPS, you also burn one of your three lifetime instances. The rule is old pension wisdom: partial withdrawals are for sickness, education, marriage and housing — never for aspiration. Aspiration purchases compound against you."
+ },
+ {
+  "key": "j15_tax_worked",
+  "kicker": "Part j · Tax worked",
+  "title": "Tax on the Exit Year — A Worked Pass",
+  "bullets": [
+   "NPS exit: 60% lump exempt u/s 10(12A)? [F — verify]; annuity taxable as pension",
+   "UPS exit: assured payout taxable as pension; DR taxable; lump sum head [F]",
+   "Gratuity: exempt (govt) s.10(10)(i) — no cap",
+   "80TTB-style senior interest? N/A for salary heads",
+   "New regime: pension income slabs normal; standard deduction Rs 75,000? [F — verify AY2027]",
+   "CA mandatory for the exit-year return — this slide is a map, not advice"
+  ],
+  "sources": [
+   "Income-tax Act 1961; Finance Act 2025/2026 [all flagged F]"
+  ],
+  "narration": "Tax on the exit year — mapped, flagged, and deliberately not advice. NPS: the sixty-percent lump is exempt — verify the section against your assessment year; the annuity stream is pension income. UPS: the assured payout is pension income; DR rides the same head; the lump sum's exact classification lives in orders still being litigated in drafting rooms. Gratuity: exempt, full stop. The exit year also hands you 80CCD mechanics for one last filing. Bring a CA — costs in thousands, saves in lakhs. No video — mine included — substitutes for the return your CA signs."
+ },
+ {
+  "key": "j16_arrears_worked",
+  "kicker": "Part j · Arrears",
+  "title": "Computing Arrears + PPF Interest by Hand",
+  "bullets": [
+   "Monthly top-up Rs 15,000; 19 months arrears = Rs 2,85,000",
+   "DR on arrears: each month's arrear x applicable DR% for that month — varies by month",
+   "PPF rate 7.1% p.a. simple interest on arrear from respective due dates",
+   "Approx interest = 2,85,000 x 7.1% x (9.5/12 avg) approx Rs 16,000-34,000",
+   "PAO computes exact figure — your job: log claim date in writing",
+   "Late payment of top-up also draws interest under Rule 8 logic (PPF rate)"
+  ],
+  "sources": [
+   "DFS Notification FX-1/3/2024-PR; PPF rate notifications; CCS NPS Rules 2021 Rule 8 analog"
+  ],
+  "narration": "The arrears computation you can do on a kitchen table. Top-up fifteen thousand a month; a nineteen-month lag; two lakh eighty-five thousand base. DR accrues month by month at that month's rate — not one flat percentage. PPF-rate simple interest runs from each month's due date — call the weighted average nine-and-a-half months: sixteen to thirty-four thousand depending on exact timing. Your PAO will produce the authoritative sheet; your discipline is logging the claim in writing so the interest clock is provably running. Every unclaimed week quietly gifts rupees back to the treasury."
+ },
+ {
+  "key": "j17_sanity_table",
+  "kicker": "Part j · Sanity table",
+  "title": "Order-of-Magnitude Sanity Checks",
+  "bullets": [
+   "UPS payout after 25+ QS: Rs 40,000 - Rs 1,25,000/month range at FY26-27 salaries",
+   "Gratuity: Rs 2L - Rs 25L range (cap-bound)",
+   "UPS lump: Rs 3L - Rs 12L typical",
+   "NPS annuity: 3.5%-5.5% payout of purchase price (ASP market)",
+   "Exit-year tax outgo: usually lowest slab year of your career",
+   "Any single number far outside these bands => ask WHY before you sign"
+  ],
+  "sources": [
+   "Synthesis; Gazette formulas; pay-matrix FY26-27 illustration"
+  ],
+  "narration": "Sanity bands — the immune system for bad computations. UPS monthly payout for typical Class-One and Class-Two careers lives between forty thousand and one-twenty-five-thousand. Gratuity between two and twenty-five lahks. The UPS lump between three and twelve. ASPs bid three-and-a-half to five-and-a-half percent payout factors. And your exit year is almost always your lowest-slab tax year — plan harvestings of exempt income there. If your sheet shows numbers outside these bands, do not celebrate and do not despair — demand the working. Errors concentrate at the margins, and margins live exactly there."
+ },
+ {
+  "key": "j18_handoff",
+  "kicker": "Part j · Wrap-up",
+  "title": "What Part j Taught You",
+  "bullets": [
+   "Every number in this film now has a worked example behind it",
+   "UPS: A, admissible, FW, lump sum, DR projection — all computed on-slide",
+   "Gratuity & NPS annuity — walked through with ceilings",
+   "Past retiree top-up & PPF interest — claimable, compute and claim",
+   "Next: Part k — the close: every trap, checklist and helpline in one tray"
+  ],
+  "sources": [
+   "Parts e-j synthesis"
+  ],
+  "narration": "Part j, complete. Every formula in the film has now been walked with live numbers — UPS assured, admissible, withdrawal, lump, DR; gratuity both sides of the cap; NPS annuity; the retroactive past-retiree top-up with interest. If a formula appears in a government order tomorrow that this film never saw, the method still transfers: inputs, steps, answer, flags. Finally, Part k — the closing tray: the complete trap inventory across all ten parts, the one master checklist, the grievance helplines, and the disclaimer read out loud one last time."
+ }
+]
