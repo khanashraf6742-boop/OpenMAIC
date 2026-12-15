@@ -114,5 +114,45 @@
  {
   "key": "c05_registration_clocks",
   "file": "audio/c05_registration_clocks_p1.mp3"
+ },
+ {
+  "key": "c06_emoluments",
+  "file": "audio/c06_emoluments_p1.mp3"
+ },
+ {
+  "key": "c07_subscriber",
+  "file": "audio/c07_subscriber_p1.mp3"
+ },
+ {
+  "key": "c08_government",
+  "file": "audio/c08_government_p1.mp3"
+ },
+ {
+  "key": "c09_interest_rule8",
+  "file": "audio/c09_interest_rule8_p1.mp3"
+ },
+ {
+  "key": "c10_investment",
+  "file": "audio/c10_investment_p1.mp3"
+ },
+ {
+  "key": "c11_rule10_option",
+  "file": "audio/c11_rule10_option_p1.mp3"
+ },
+ {
+  "key": "c12_rule10_family",
+  "file": "audio/c12_rule10_family_p1.mp3"
+ },
+ {
+  "key": "c13_clocks_table",
+  "file": "audio/c13_clocks_table_p1.mp3"
+ },
+ {
+  "key": "c14_traps",
+  "file": "audio/c14_traps_p1.mp3"
+ },
+ {
+  "key": "c15_worked",
+  "file": "audio/c15_worked_p1.mp3"
  }
 ]
