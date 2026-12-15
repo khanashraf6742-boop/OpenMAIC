@@ -37,9 +37,9 @@
   "title": "Superannuation Exit: Stay Till 85, Then Choose",
   "bullets": [
    "On attaining superannuation / retirement age: remains in NPS till age 85 until exit exercised",
-   "On exit: at least 40% of accumulated pension wealth -> default annuity",
-   "Balance -> lump sum, or Systematic Lump Sum Withdrawal / Systematic Unit Redemption (SLW/SUR), or Authority-approved options",
-   "Default annuity: life of subscriber + spouse, return of purchase price, re-issued mother -> father -> children -> legal heirs",
+   "On exit: at least 40% of accumulated pension wealth to default annuity",
+   "Balance to lump sum, or Systematic Lump Sum Withdrawal / Systematic Unit Redemption (SLW/SUR), or Authority-approved options",
+   "Default annuity: life of subscriber + spouse, return of purchase price, re-issued mother to father to children to legal heirs",
    "If default annuity unavailable / opted out: subscriber picks any empanelled ASP annuity type",
    "Post-superannuation account fees borne by subscriber"
   ],
@@ -96,8 +96,8 @@
   "title": "Resignation, Dismissal, Removal: 80% Annuity",
   "bullets": [
    "On permitted resignation / dismissal / removal orders: voluntary closure of account",
-   "At least 80% of accumulated pension wealth mandatorily -> default annuity (or provider-made available)",
-   "Balance -> lump sum / SLW / SUR / Authority-approved options",
+   "At least 80% of accumulated pension wealth mandatorily to default annuity (or provider-made available)",
+   "Balance to lump sum / SLW / SUR / Authority-approved options",
    "Wealth <= Rs 5,00,000 (or Authority-approved limit): 100% lump sum / SLW / SUR - no annuity",
    "Cessation of employment is not, by itself, an 'exit' event until claim is initiated"
   ],
@@ -111,12 +111,12 @@
   "kicker": "Part e · Reg. 3(1)(c)",
   "title": "Death Before Superannuation: 80% for the Family",
   "bullets": [
-   "At least 80% mandatorily -> default annuity for nominee(s) / legal heir(s)",
+   "At least 80% mandatorily to default annuity for nominee(s) / legal heir(s)",
    "Default annuity: life annuity for spouse (if any) + return of purchase price",
-   "Re-issued mother -> father -> children -> legal heirs, in order",
-   "Balance -> lump sum / SLW / SUR to nominee(s) or legal heir(s)",
-   "Wealth <= Rs 8,00,000 -> nominee/heir may withdraw 100% lump sum",
-   "Wealth > Rs 8,00,000 and <= Rs 12,00,000 -> up to Rs 6,00,000 lump sum; balance SUR >= 6 years or annuity"
+   "Re-issued mother to father to children to legal heirs, in order",
+   "Balance to lump sum / SLW / SUR to nominee(s) or legal heir(s)",
+   "Wealth <= Rs 8,00,000 to nominee/heir may withdraw 100% lump sum",
+   "Wealth > Rs 8,00,000 and <= Rs 12,00,000 to up to Rs 6,00,000 lump sum; balance SUR >= 6 years or annuity"
   ],
   "sources": [
    "PFRDA Exit Regulations 2015, Reg. 3(1)(c), provisos, as amended 16.12.2025"
@@ -131,7 +131,7 @@
    "Nodal office identifies subscriber as missing (FIR + police report not traced)",
    "Indemnity bond from nominee(s)/legal heir(s) to NPS Trust",
    "20% of accumulated wealth paid as interim relief in lump sum immediately",
-   "Remaining 80% -> default annuity after determination as missing & presumed dead (Indian Evidence Act 1872)",
+   "Remaining 80% to default annuity after determination as missing & presumed dead (Indian Evidence Act 1872)",
    "All payments adjusted against future claims if subscriber reappears"
   ],
   "sources": [
@@ -162,8 +162,8 @@
   "bullets": [
    "Annuity or lump-sum purchase may be deferred till age 85",
    "Submit request to NPS Trust / intermediary - any time before exit; exit option available any time during deferral",
-   "Death during deferral of annuity -> default annuity mandatorily purchased by family (spouse first, then mother/father/children/heirs)",
-   "Death during deferral of lump sum -> deferred amount to nominee(s) / legal heir(s)",
+   "Death during deferral of annuity to default annuity mandatorily purchased by family (spouse first, then mother/father/children/heirs)",
+   "Death during deferral of lump sum to deferred amount to nominee(s) / legal heir(s)",
    "Account charges continue through deferral - corpus keeps moving"
   ],
   "sources": [
@@ -213,9 +213,9 @@
   "title": "Rs 1.2 Crore Corpus at Superannuation - the Arithmetic",
   "bullets": [
    "Accumulated pension wealth = Rs 1,20,00,000 (illustrative)",
-   "40% minimum annuity = Rs 48,00,000 -> monthly annuity at ASP rate (assumed ~6-7% payout)",
-   "Balance Rs 72,00,000 -> lump sum / SLW / SUR at your option",
-   "If wealth were <= Rs 8L -> 100% could be withdrawn; <= Rs 12L -> up to Rs 6L free",
+   "40% minimum annuity = Rs 48,00,000 to monthly annuity at ASP rate (assumed ~6-7% payout)",
+   "Balance Rs 72,00,000 to lump sum / SLW / SUR at your option",
+   "If wealth were <= Rs 8L to 100% could be withdrawn; <= Rs 12L to up to Rs 6L free",
    "Deflation guard: annuity demand fixed at purchase - rate set by ASP on purchase date",
    "Numbers illustrative - actual annuity rates are declared by ASPs, not by this film"
   ],
@@ -231,7 +231,7 @@
   "type": "flow",
   "steps": [
    "Subscriber + spouse, life annuities, return of purchase price",
-   "On both deaths -> mother (living, dependent)",
+   "On both deaths to mother (living, dependent)",
    "Then father (living, dependent)",
    "Then children (surviving)",
    "Then legal heir(s) / residuary"
@@ -314,7 +314,7 @@
    "Exit age cap extended to 85 years (from 75)",
    "SLW/SUR removed for govt superannuation exit? No - SLW/SUR available for balance over mandatory annuity",
    "Corpus tiers Rs 8L / Rs 12L introduced; Rs 5L for resignation cases; Rs 2.5L legacy proviso",
-   "Deferment now till 85; death during deferral -> family default annuity",
+   "Deferment now till 85; death during deferral to family default annuity",
    "All sectors aligned on SUR for 6-year redemption route"
   ],
   "sources": [
@@ -402,7 +402,7 @@
    "Regulation 3(1)(a): 40% annuity, stay till 85, tiers at 8/12L",
    "Reg. 3(1)(b): resignation 80% annuity, 5L full-withdrawal floor",
    "Reg. 3(1)(c): family - 80% default annuity; 8/12L tiers for death",
-   "Default annuity: self+spouse, return of purchase price, mother->father->children->heirs",
+   "Default annuity: self+spouse, return of purchase price, mothertofathertochildrentoheirs",
    "Dec-2025 amendment governs all of the above - read the consolidated text"
   ],
   "sources": [
