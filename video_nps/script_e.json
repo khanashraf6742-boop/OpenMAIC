@@ -19,17 +19,17 @@
   "key": "e02_structure",
   "kicker": "Part e · Map",
   "title": "Regulation 3, Sub-Regulation (1) - the Four Exits",
-  "type": "flow",
-  "steps": [
+  "type": "flowchart",
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(a)-(d), as amended 16.12.2025"
+  ],
+  "narration": "Regulation 3 sub-regulation 1 gives you four doors. Clause a: superannuation or service-rule retirement - you stay in NPS till eighty-five, then exercise the exit choice. Clause b: resignation, dismissal or removal - voluntary account closure with eighty percent mandatory annuity. Clause c: death before superannuation - eighty percent mandatory annuity for your nominee or legal heirs. Clause d: invalidation, disability, or premature retirement as the service rules allow - treated as a clause a exit, meaning superannuation arithmetic. Remember which door applies to your file - every number downstream hangs on it.",
+  "nodes": [
    "(a) Superannuation / service-rule retirement / age 60+ - stay to 85, then exit",
    "(b) Resignation / dismissal / removal - voluntary closure, 80% annuity",
    "(c) Death before superannuation - 80% mandatory annuity for family",
    "(d) Invalidation / disability / premature retirement per service rules - exit as (a)"
-  ],
-  "sources": [
-   "PFRDA Exit Regulations 2015, Reg. 3(1)(a)-(d), as amended 16.12.2025"
-  ],
-  "narration": "Regulation 3 sub-regulation 1 gives you four doors. Clause a: superannuation or service-rule retirement - you stay in NPS till eighty-five, then exercise the exit choice. Clause b: resignation, dismissal or removal - voluntary account closure with eighty percent mandatory annuity. Clause c: death before superannuation - eighty percent mandatory annuity for your nominee or legal heirs. Clause d: invalidation, disability, or premature retirement as the service rules allow - treated as a clause a exit, meaning superannuation arithmetic. Remember which door applies to your file - every number downstream hangs on it."
+  ]
  },
  {
   "key": "e03_superannuation",
@@ -175,17 +175,17 @@
   "key": "e10_claim_process",
   "kicker": "Part e · Process",
   "title": "From CRA Claim-ID to Bank Account",
-  "type": "flow",
-  "steps": [
+  "type": "flowchart",
+  "sources": [
+   "PFRDA/CRA process; PFRDA exit process note (protean-cra.com), consolidated with Reg. 3(1)"
+  ],
+  "narration": "The machine behind the claim: the CRA pre-generates a claim ID as you near superannuation. You submit the exit form - online or through your nodal office - with PRAN, PAN, cancelled cheque, passbook copy, ID proof, residence proof, annuity application and, for death claims, the death certificate and legal-heir certificate. DDO or PAO verifies and authorises online; physical copies follow for record-keeping. The CRA then fires two payment instructions: the lump sum to your account, the annuity funds to your empanelled ASP. Track the claim ID weekly till it settles.",
+  "nodes": [
    "CRA generates Claim-ID before age 60 / superannuation (or on exit event)",
    "Nodal office (DDO/PAO) verifies the online exit request; documents forwarded to CRA",
    "CRA executes: lump sum to bank mandate; annuity form to ASP; annuity purchase funds to ASP",
    "ASP settles annuity; PIA remains frozen at exit"
-  ],
-  "sources": [
-   "PFRDA/CRA process; PFRDA exit process note (protean-cra.com), consolidated with Reg. 3(1)"
-  ],
-  "narration": "The machine behind the claim: the CRA pre-generates a claim ID as you near superannuation. You submit the exit form - online or through your nodal office - with PRAN, PAN, cancelled cheque, passbook copy, ID proof, residence proof, annuity application and, for death claims, the death certificate and legal-heir certificate. DDO or PAO verifies and authorises online; physical copies follow for record-keeping. The CRA then fires two payment instructions: the lump sum to your account, the annuity funds to your empanelled ASP. Track the claim ID weekly till it settles."
+  ]
  },
  {
   "key": "e11_docs",
@@ -228,18 +228,18 @@
   "key": "e13_family_cases",
   "kicker": "Part e · Family",
   "title": "The Default Annuity Family Order",
-  "type": "flow",
-  "steps": [
+  "type": "flowchart",
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(a) Explanation (i), as amended 16.12.2025"
+  ],
+  "narration": "The default annuity is a family annuity wearing a single name. It pays for you and your spouse, lifelong, and returns the purchase price at the end. Then it re-issues to your living dependent mother, then your living dependent father. After coverage of parents, it returns to your surviving children - and in absence of children, to your legal heirs. Everyone in that order matters, because the contract never lapses: it keeps paying, or keeps holding purchase price, until the chain ends. Nomination does not override this sequence - it is the law's default, and opting out requires specific written choice.",
+  "nodes": [
    "Subscriber + spouse, life annuities, return of purchase price",
    "On both deaths to mother (living, dependent)",
    "Then father (living, dependent)",
    "Then children (surviving)",
    "Then legal heir(s) / residuary"
-  ],
-  "sources": [
-   "PFRDA Exit Regulations 2015, Reg. 3(1)(a) Explanation (i), as amended 16.12.2025"
-  ],
-  "narration": "The default annuity is a family annuity wearing a single name. It pays for you and your spouse, lifelong, and returns the purchase price at the end. Then it re-issues to your living dependent mother, then your living dependent father. After coverage of parents, it returns to your surviving children - and in absence of children, to your legal heirs. Everyone in that order matters, because the contract never lapses: it keeps paying, or keeps holding purchase price, until the chain ends. Nomination does not override this sequence - it is the law's default, and opting out requires specific written choice."
+  ]
  },
  {
   "key": "e14_sw",
@@ -293,17 +293,17 @@
   "key": "e17_complaints",
   "kicker": "Part e · Grievance",
   "title": "Exit Claim Stuck? The Escalation Ladder",
-  "type": "flow",
-  "steps": [
+  "type": "flowchart",
+  "sources": [
+   "PFRDA grievance mechanism; CRA claim processing practice"
+  ],
+  "narration": "When the claim stalls, escalate in staircases, not shouts. Step one: your nodal office - DDO or PAO - with the claim ID in writing; most stalls are document gaps they alone can close. Step two: the CRA grievance cell, Protean or KFintech, quoting the claim ID - they run the register. Step three: PFRDA via the grievance portal - CPGRAMS PG-portal or PFRDA's own concern channel - quoting the same ID. Step four: the NPS Trust or PFRDA's appellate route for persistent failure. Thirty days per rung is a fair working assumption. Never let the claim ID sleep.",
+  "nodes": [
    "Nodal officer (DDO/PAO) - first 15-30 days",
    "CRA grievance cell (Protean / KFintech) - claim-ID ticket",
    "PFRDA grievance (PG Portal / PFRDA concern) - 30 days typical",
    "NPS Trust / PFRDA Ombudsman-equivalent escalation - persistent failure"
-  ],
-  "sources": [
-   "PFRDA grievance mechanism; CRA claim processing practice"
-  ],
-  "narration": "When the claim stalls, escalate in staircases, not shouts. Step one: your nodal office - DDO or PAO - with the claim ID in writing; most stalls are document gaps they alone can close. Step two: the CRA grievance cell, Protean or KFintech, quoting the claim ID - they run the register. Step three: PFRDA via the grievance portal - CPGRAMS PG-portal or PFRDA's own concern channel - quoting the same ID. Step four: the NPS Trust or PFRDA's appellate route for persistent failure. Thirty days per rung is a fair working assumption. Never let the claim ID sleep."
+  ]
  },
  {
   "key": "e18_dec2025",
@@ -326,9 +326,16 @@
   "key": "e19_comparing",
   "kicker": "Part e · Compare",
   "title": "Superannuation vs Resignation vs Death - the 40/80 Grid",
-  "type": "compare",
-  "left_title": "Superannuation (clause a)",
-  "right_title": "Resignation / death (b & c)",
+  "type": "table",
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(a)-(c), as amended 16.12.2025"
+  ],
+  "narration": "Pin the grid to your notice board. Superannuation: forty percent mandatory annuity, tiers at eight and twelve lakh. Resignation or dismissal: eighty percent mandatory annuity, full freedom only below five lakh. Death before superannuation: eighty percent for the family, tiers at eight and twelve. The default annuity differs in who it serves - you and spouse on your exit; your spouse on your death. And on resignation you carry no gratuity entitlement - the gratuity rules under 658(E) demand five years minimum and a service-rule retirement, which resignation is not. Exit door first, entitlement second.",
+  "columns": [
+   "",
+   "Superannuation (clause a)",
+   "Resignation / death (b & c)"
+  ],
   "rows": [
    [
     "Mandatory annuity",
@@ -356,10 +363,11 @@
     "No gratuity on resignation; family may get ex-gratia"
    ]
   ],
-  "sources": [
-   "PFRDA Exit Regulations 2015, Reg. 3(1)(a)-(c), as amended 16.12.2025"
-  ],
-  "narration": "Pin the grid to your notice board. Superannuation: forty percent mandatory annuity, tiers at eight and twelve lakh. Resignation or dismissal: eighty percent mandatory annuity, full freedom only below five lakh. Death before superannuation: eighty percent for the family, tiers at eight and twelve. The default annuity differs in who it serves - you and spouse on your exit; your spouse on your death. And on resignation you carry no gratuity entitlement - the gratuity rules under 658(E) demand five years minimum and a service-rule retirement, which resignation is not. Exit door first, entitlement second."
+  "col_fracs": [
+   1.0,
+   2.1,
+   2.1
+  ]
  },
  {
   "key": "e20_schedule1",

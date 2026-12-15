@@ -88,18 +88,18 @@
   "key": "k06_ladder",
   "kicker": "Part k · Grievance ladder",
   "title": "Stuck? The Ladder, Again — In Order",
-  "type": "flow",
-  "steps": [
+  "type": "flowchart",
+  "sources": [
+   "PFRDA practice; CPGRAMS; CAT/writ jurisprudence (general)"
+  ],
+  "narration": "The ladder, restated for the last time. Step one — your own office, in writing, with the claim ID. Step two — the CRA's grievance desk, quoting the ticket. Step three — CPGRAMS for pension-side files, PFRDA for NPS or UPS files. Step four — the Trust or the department's appellate cell. Step five — the legal rungs, where the typewriter is replaced by a vakil's brief. Most files resolve at steps one and two because most problems are paper. The ladder exists because the system's memory is failable — your persistence is the fix.",
+  "nodes": [
    "1. HoO / DDO / PAO — written, with claim ID / PPO number",
    "2. CRA grievance cell (Protean / KFintech) — ticket + escalation ID",
    "3. CPGRAMS / PG Portal (pension-side) / PFRDA concern (NPS/UPS)",
    "4. NPS Trust / DoPPW appellate escalation — persistent failure",
    "5. CAT / High Court writ — legal stage; engage counsel"
-  ],
-  "sources": [
-   "PFRDA practice; CPGRAMS; CAT/writ jurisprudence (general)"
-  ],
-  "narration": "The ladder, restated for the last time. Step one — your own office, in writing, with the claim ID. Step two — the CRA's grievance desk, quoting the ticket. Step three — CPGRAMS for pension-side files, PFRDA for NPS or UPS files. Step four — the Trust or the department's appellate cell. Step five — the legal rungs, where the typewriter is replaced by a vakil's brief. Most files resolve at steps one and two because most problems are paper. The ladder exists because the system's memory is failable — your persistence is the fix."
+  ]
  },
  {
   "key": "k07_sources",

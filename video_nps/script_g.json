@@ -20,14 +20,42 @@
   "kicker": "Part g · Five documents",
   "title": "The UPS Stack, Layer by Layer",
   "type": "table",
-  "columns": ["Layer", "Instrument", "Date / No."],
-  "col_fracs": [1.15, 2.35, 1.5],
+  "columns": [
+   "Layer",
+   "Instrument",
+   "Date / No."
+  ],
+  "col_fracs": [
+   1.15,
+   2.35,
+   1.5
+  ],
   "rows": [
-   ["1 - Policy", "Cabinet approval (approx 23 lakh employees; approx Rs 6,250 cr/yr)", "24.08.2024"],
-   ["2 - Notification", "DFS Notification, FX-1/3/2024-PR — assured payout architecture", "24.01.2025"],
-   ["3 - Operationalisation", "PFRDA (Operationalisation of UPS under NPS) Regulations, 2025; eff. 01.04.2025", "19.03.2025"],
-   ["4 - Service rules", "CCS (Implementation of UPS under NPS) Rules, 2025 — G.S.R. 599(E)", "02.09.2025"],
-   ["5 - Amendment", "PFRDA (Operationalisation of UPS under NPS) (Amendment) Regulations, 2025 [scope flagged]", "23.12.2025"]
+   [
+    "1 - Policy",
+    "Cabinet approval (approx 23 lakh employees; approx Rs 6,250 cr/yr)",
+    "24.08.2024"
+   ],
+   [
+    "2 - Notification",
+    "DFS Notification, FX-1/3/2024-PR — assured payout architecture",
+    "24.01.2025"
+   ],
+   [
+    "3 - Operationalisation",
+    "PFRDA (Operationalisation of UPS under NPS) Regulations, 2025; eff. 01.04.2025",
+    "19.03.2025"
+   ],
+   [
+    "4 - Service rules",
+    "CCS (Implementation of UPS under NPS) Rules, 2025 — G.S.R. 599(E)",
+    "02.09.2025"
+   ],
+   [
+    "5 - Amendment",
+    "PFRDA (Operationalisation of UPS under NPS) (Amendment) Regulations, 2025 [scope flagged]",
+    "23.12.2025"
+   ]
   ],
   "sources": [
    "PIB 24.08.2024; DFS FX-1/3/2024-PR; PFRDA 19.03.2025; G.S.R. 599(E); RBE No. 20/2026 (flagged)"
@@ -72,20 +100,48 @@
   "key": "g05_formula",
   "kicker": "Part g · Formula",
   "title": "A = (1/2 P) x (Q/300) — Live Computation",
-  "type": "compare",
-  "left_title": "Worked: 18 years QS, P = Rs 80,000",
-  "right_title": "Worked: 30 years QS, P = Rs 1,20,000",
-  "rows": [
-   ["Q (months)", "216", "300 (capped at 300)"],
-   ["1/2 x P", "Rs 40,000", "Rs 60,000"],
-   ["Q/300", "0.72", "1.00"],
-   ["A (assured payout/month)", "Rs 28,800", "Rs 60,000"],
-   ["Above floor?", "Rs 28,800 > Rs 10,000 OK", "Rs 60,000 OK"]
-  ],
+  "type": "table",
   "sources": [
    "PFRDA (Operationalisation of UPS under NPS) Regulations, 2025, formula A=(1/2 P) x (Q/300)"
   ],
-  "narration": "The formula on paper, then in flesh. A equals half P times Q over three hundred. Eighteen years in service — Q is two hundred sixteen months; half of eighty thousand is forty thousand; times zero-point-seven-two — twenty-eight thousand eight hundred a month, above the floor, payable. Thirty years — Q caps at three hundred; half of one lakh twenty thousand is sixty thousand; times one — sixty thousand a month. No bonus for year thirty-one; the cap is absolute. This is arithmetic you can re-do on an envelope — bring it to your office when the computation sheet arrives."
+  "narration": "The formula on paper, then in flesh. A equals half P times Q over three hundred. Eighteen years in service — Q is two hundred sixteen months; half of eighty thousand is forty thousand; times zero-point-seven-two — twenty-eight thousand eight hundred a month, above the floor, payable. Thirty years — Q caps at three hundred; half of one lakh twenty thousand is sixty thousand; times one — sixty thousand a month. No bonus for year thirty-one; the cap is absolute. This is arithmetic you can re-do on an envelope — bring it to your office when the computation sheet arrives.",
+  "columns": [
+   "",
+   "Worked: 18 years QS, P = Rs 80,000",
+   "Worked: 30 years QS, P = Rs 1,20,000"
+  ],
+  "rows": [
+   [
+    "Q (months)",
+    "216",
+    "300 (capped at 300)"
+   ],
+   [
+    "1/2 x P",
+    "Rs 40,000",
+    "Rs 60,000"
+   ],
+   [
+    "Q/300",
+    "0.72",
+    "1.00"
+   ],
+   [
+    "A (assured payout/month)",
+    "Rs 28,800",
+    "Rs 60,000"
+   ],
+   [
+    "Above floor?",
+    "Rs 28,800 > Rs 10,000 OK",
+    "Rs 60,000 OK"
+   ]
+  ],
+  "col_fracs": [
+   1.0,
+   2.1,
+   2.1
+  ]
  },
  {
   "key": "g06_admissible",
@@ -191,14 +247,42 @@
   "kicker": "Part g · Case triggers",
   "title": "When the Assured Payout Actually Starts",
   "type": "table",
-  "columns": ["Scenario", "Payout starts", "Condition"],
-  "col_fracs": [1.6, 1.5, 1.75],
+  "columns": [
+   "Scenario",
+   "Payout starts",
+   "Condition"
+  ],
+  "col_fracs": [
+   1.6,
+   1.5,
+   1.75
+  ],
   "rows": [
-   ["Superannuation at service-rule age", "From date of superannuation", "QS >= 10 yrs"],
-   ["Voluntary retirement (VRS) with QS >= 25", "From notional superannuation date (60th year) — NOT from VRS date", "25+ yrs QS at VRS"],
-   ["FR 56(j) premature retirement (non-penalty)", "From actual retirement date", "Not imposed as penalty"],
-   ["Removal / dismissal / resignation", "NEVER — no assured payout", "Exclusion clause"],
-   ["Past retirees (on/before 31.03.2025)", "Arrears + DR + PPF-rate simple interest from their date", "Form B2/B6; QS >= 10; no penalty"]
+   [
+    "Superannuation at service-rule age",
+    "From date of superannuation",
+    "QS >= 10 yrs"
+   ],
+   [
+    "Voluntary retirement (VRS) with QS >= 25",
+    "From notional superannuation date (60th year) — NOT from VRS date",
+    "25+ yrs QS at VRS"
+   ],
+   [
+    "FR 56(j) premature retirement (non-penalty)",
+    "From actual retirement date",
+    "Not imposed as penalty"
+   ],
+   [
+    "Removal / dismissal / resignation",
+    "NEVER — no assured payout",
+    "Exclusion clause"
+   ],
+   [
+    "Past retirees (on/before 31.03.2025)",
+    "Arrears + DR + PPF-rate simple interest from their date",
+    "Form B2/B6; QS >= 10; no penalty"
+   ]
   ],
   "sources": [
    "DFS Notification FX-1/3/2024-PR para 8-9; PFRDA UPS Regs 2025, reg. 15-18"
@@ -293,19 +377,43 @@
   "key": "g18_investment",
   "kicker": "Part g · Investment",
   "title": "Yours to Choose vs The Government's Pool",
-  "type": "compare",
-  "left_title": "Individual corpus (your PRAN)",
-  "right_title": "Pool corpus (Government)",
-  "rows": [
-   ["Who invests?", "You pick pension fund + pattern (PFRDA-regulated)", "Government / NPST — not your choice"],
-   ["What goes in?", "Employee 10% + Govt 10%", "Govt 8.5% aggregate"],
-   ["Withdrawal", "At exit, per UPS rules", "Never yours — assurance backstop only"],
-   ["Risk bearer", "You — IC vs BC haircut", "Government — absorbs shortfall"]
-  ],
+  "type": "table",
   "sources": [
    "DFS Notification FX-1/3/2024-PR para 2-3; PFRDA UPS Regs 2025, reg. 10-12"
   ],
-  "narration": "Two pots, two philosophies. Your individual corpus — ten plus ten — is yours to steward inside the PFRDA fence: choose your pension fund, choose your pattern, live with the outcome measured against the benchmark. The pool corpus — the government's eight-point-five — is nobody's to steer; it is the collective buffer that makes one assured payout possible when someone's IC trails. You never touch the pool. You influence IC every year with one decision: how you invest, or let default. Select silently, regret loudly — except this film says: check your statement annually, at least."
+  "narration": "Two pots, two philosophies. Your individual corpus — ten plus ten — is yours to steward inside the PFRDA fence: choose your pension fund, choose your pattern, live with the outcome measured against the benchmark. The pool corpus — the government's eight-point-five — is nobody's to steer; it is the collective buffer that makes one assured payout possible when someone's IC trails. You never touch the pool. You influence IC every year with one decision: how you invest, or let default. Select silently, regret loudly — except this film says: check your statement annually, at least.",
+  "columns": [
+   "",
+   "Individual corpus (your PRAN)",
+   "Pool corpus (Government)"
+  ],
+  "rows": [
+   [
+    "Who invests?",
+    "You pick pension fund + pattern (PFRDA-regulated)",
+    "Government / NPST — not your choice"
+   ],
+   [
+    "What goes in?",
+    "Employee 10% + Govt 10%",
+    "Govt 8.5% aggregate"
+   ],
+   [
+    "Withdrawal",
+    "At exit, per UPS rules",
+    "Never yours — assurance backstop only"
+   ],
+   [
+    "Risk bearer",
+    "You — IC vs BC haircut",
+    "Government — absorbs shortfall"
+   ]
+  ],
+  "col_fracs": [
+   1.0,
+   2.1,
+   2.1
+  ]
  },
  {
   "key": "g19_form1",
@@ -329,15 +437,47 @@
   "kicker": "Part g · Forms",
   "title": "The UPS Form Cabinet",
   "type": "table",
-  "columns": ["Form", "Who / when", "Purpose"],
-  "col_fracs": [0.85, 1.75, 2.0],
+  "columns": [
+   "Form",
+   "Who / when",
+   "Purpose"
+  ],
+  "col_fracs": [
+   0.85,
+   1.75,
+   2.0
+  ],
   "rows": [
-   ["A1", "New joinee (on/after 01.04.2025), within 30 days of joining", "Opt for UPS instead of default NPS — optional, irrevocable"],
-   ["A2", "Serving subscriber (opt-in within window)", "Migrate NPS -> UPS during option window (closed 30.11.2025)"],
-   ["B2", "Past retiree (superannuated/VRS/56(j) <= 31.03.2025)", "Claim UPS payout + arrears + PPF-rate simple interest"],
-   ["B6", "Spouse of deceased past retiree", "Same claim on behalf of the estate"],
-   ["1", "Any UPS subscriber (death/invalidation/disability)", "Rule 10 election: UPS vs CCS (Pension)/Extraordinary Pension Rules"],
-   ["2", "Any UPS subscriber", "Family declaration (equivalent of NPS Form 2)"]
+   [
+    "A1",
+    "New joinee (on/after 01.04.2025), within 30 days of joining",
+    "Opt for UPS instead of default NPS — optional, irrevocable"
+   ],
+   [
+    "A2",
+    "Serving subscriber (opt-in within window)",
+    "Migrate NPS -> UPS during option window (closed 30.11.2025)"
+   ],
+   [
+    "B2",
+    "Past retiree (superannuated/VRS/56(j) <= 31.03.2025)",
+    "Claim UPS payout + arrears + PPF-rate simple interest"
+   ],
+   [
+    "B6",
+    "Spouse of deceased past retiree",
+    "Same claim on behalf of the estate"
+   ],
+   [
+    "1",
+    "Any UPS subscriber (death/invalidation/disability)",
+    "Rule 10 election: UPS vs CCS (Pension)/Extraordinary Pension Rules"
+   ],
+   [
+    "2",
+    "Any UPS subscriber",
+    "Family declaration (equivalent of NPS Form 2)"
+   ]
   ],
   "sources": [
    "PFRDA UPS Regs 2025, Forms A1/A2/B2/B6; G.S.R. 599(E), Rule 10 Forms 1-2"
@@ -348,59 +488,123 @@
   "key": "g21_migration_flow",
   "kicker": "Part g · Migration",
   "title": "Migration NPS -> UPS in Six Steps",
-  "type": "flow",
-  "steps": [
+  "type": "flowchart",
+  "sources": [
+   "PFRDA UPS Regs 2025, reg. 4-9; G.S.R. 599(E), UPS Payout Order process"
+  ],
+  "narration": "The migration pipeline, end to end. Step one — you file A1 or A2 with your head of office. Step two — HoO verifies your qualifying service, contributions and identity, routes it through DDO. Step three — PAO validates and flips the UPS flag on your PRAN in the CRA. Step four — the account converts; from the next salary the eight-point-five pool contribution flows alongside your ten and the government's ten. Five — you get a migration acknowledgement; if it never arrives, the UPS flag never got set, and your exit will compute as plain NPS. Six — at exit, the PAO computes IC against BC and issues the UPS Payout Order — the single most important document in your retirement file.",
+  "nodes": [
    "Subscriber files A2 (window) / A1 (new joinee, 30 days) with HoO",
    "HoO verifies QS, identity, contributions; forwards via DDO to PAO",
    "PAO verifies; uploads online to CRA (UPS flag set on PRAN)",
    "CRA converts account to UPS; pool corpus share tracked from next contribution",
    "Confirmation of migration issued to subscriber (UPS acknowledgement)",
    "On exit: IC vs BC computed; admissible payout order issued by PAO (reg. 20 UPS Payout Order)"
-  ],
-  "sources": [
-   "PFRDA UPS Regs 2025, reg. 4-9; G.S.R. 599(E), UPS Payout Order process"
-  ],
-  "narration": "The migration pipeline, end to end. Step one — you file A1 or A2 with your head of office. Step two — HoO verifies your qualifying service, contributions and identity, routes it through DDO. Step three — PAO validates and flips the UPS flag on your PRAN in the CRA. Step four — the account converts; from the next salary the eight-point-five pool contribution flows alongside your ten and the government's ten. Five — you get a migration acknowledgement; if it never arrives, the UPS flag never got set, and your exit will compute as plain NPS. Six — at exit, the PAO computes IC against BC and issues the UPS Payout Order — the single most important document in your retirement file."
+  ]
  },
  {
   "key": "g22_ups_vs_ops",
   "kicker": "Part g · Compare",
   "title": "UPS Is Not OPS. Not Even Close.",
-  "type": "compare",
-  "left_title": "OPS (abolished 2004)",
-  "right_title": "UPS (2025)",
-  "rows": [
-   ["Nature", "Defined benefit — 50% last pay, unfunded", "Assured payout — formula-bound, funded contributory"],
-   ["Contributions", "Employee nil", "Employee 10% + Govt 10% + pool 8.5%"],
-   ["Corpus", "None — treasury paid", "Individual PRAN + pool corpus"],
-   ["Family coverage", "Multiple family pensioners, heirs", "Spouse only, 60%, on legally wedded spouse"],
-   ["Dearness", "DR in full DA manner", "DR from payout commencement, DA manner"],
-   ["Commutation", "40% commutable", "No commutation; lump sum 1/10 per 6 months instead"]
-  ],
+  "type": "table",
   "sources": [
    "DFS Notification FX-1/3/2024-PR; DFS FAQ (financialservices.gov.in)"
   ],
-  "narration": "Anchor this comparison, because the headlines keep missing it. OPS was a promise paid from general revenue — no contributions, no corpus, lifelong inflation protection, commutation available. UPS is contributory, formula-bound, and corpus-dependent at the edges — you pay in, you partially own the risk, the pool cushions the rest. The fifty percent apples-to-apples headline hides the geometry: OPS pays on last pay drawn; UPS pays on twelve-month average basic with an IC-over-BC haircut. And the sixty-percent spouse rule is half a family pension — no children's share, no dependency test, just the legally wedded spouse. Neither scheme is a gift; both are arithmetic."
+  "narration": "Anchor this comparison, because the headlines keep missing it. OPS was a promise paid from general revenue — no contributions, no corpus, lifelong inflation protection, commutation available. UPS is contributory, formula-bound, and corpus-dependent at the edges — you pay in, you partially own the risk, the pool cushions the rest. The fifty percent apples-to-apples headline hides the geometry: OPS pays on last pay drawn; UPS pays on twelve-month average basic with an IC-over-BC haircut. And the sixty-percent spouse rule is half a family pension — no children's share, no dependency test, just the legally wedded spouse. Neither scheme is a gift; both are arithmetic.",
+  "columns": [
+   "",
+   "OPS (abolished 2004)",
+   "UPS (2025)"
+  ],
+  "rows": [
+   [
+    "Nature",
+    "Defined benefit — 50% last pay, unfunded",
+    "Assured payout — formula-bound, funded contributory"
+   ],
+   [
+    "Contributions",
+    "Employee nil",
+    "Employee 10% + Govt 10% + pool 8.5%"
+   ],
+   [
+    "Corpus",
+    "None — treasury paid",
+    "Individual PRAN + pool corpus"
+   ],
+   [
+    "Family coverage",
+    "Multiple family pensioners, heirs",
+    "Spouse only, 60%, on legally wedded spouse"
+   ],
+   [
+    "Dearness",
+    "DR in full DA manner",
+    "DR from payout commencement, DA manner"
+   ],
+   [
+    "Commutation",
+    "40% commutable",
+    "No commutation; lump sum 1/10 per 6 months instead"
+   ]
+  ],
+  "col_fracs": [
+   1.0,
+   2.1,
+   2.1
+  ]
  },
  {
   "key": "g23_ups_vs_nps",
   "kicker": "Part g · Compare",
   "title": "UPS Is Not NPS Either — The Real Differences",
-  "type": "compare",
-  "left_title": "Plain NPS (CCS Rules 2021)",
-  "right_title": "UPS (2025)",
-  "rows": [
-   ["Assured payout", "None — market-linked", "50% avg basic (25+ yrs), tapering 10-25, floor Rs 10,000"],
-   ["Govt contribution", "14% of basic+DA", "10% PRAN + 8.5% pool"],
-   ["Annuity at exit", "Mandatory 40% (default annuity)", "Built-in assured payout — no separate annuity purchase"],
-   ["DR", "None", "From payout commencement, DA manner"],
-   ["Lump sum", "Balance of corpus after 40% annuity, tiers 8/12L", "1/10 x (basic+DA) x completed 6 months + corpus balance? [verify]"],
-   ["Switch", "N/A (default)", "One-way UPS->NPS, time-boxed"]
-  ],
+  "type": "table",
   "sources": [
    "PFRDA UPS Regs 2025 vs PFRDA Exit Regs 2015; DFS Notification FX-1/3/2024-PR"
   ],
-  "narration": "Against plain NPS, UPS trades four things. It trades the fourteen-percent government share for ten plus the eight-and-a-half pool — you get less monthly money compounded for you, but you get a contract. You trade the exit-regulation annuity roulette for an assured payout formula. You trade zero dearness relief for DR from day one of payout. And you trade reversibility for finality — A1 or A2, and the choice is set in stone, subject only to the one-way UPS-to-NPS door. Whether UPS beats NPS for you depends on your salary curve, your service length, your fund manager, and your risk appetite — nobody's honest answer is universal."
+  "narration": "Against plain NPS, UPS trades four things. It trades the fourteen-percent government share for ten plus the eight-and-a-half pool — you get less monthly money compounded for you, but you get a contract. You trade the exit-regulation annuity roulette for an assured payout formula. You trade zero dearness relief for DR from day one of payout. And you trade reversibility for finality — A1 or A2, and the choice is set in stone, subject only to the one-way UPS-to-NPS door. Whether UPS beats NPS for you depends on your salary curve, your service length, your fund manager, and your risk appetite — nobody's honest answer is universal.",
+  "columns": [
+   "",
+   "Plain NPS (CCS Rules 2021)",
+   "UPS (2025)"
+  ],
+  "rows": [
+   [
+    "Assured payout",
+    "None — market-linked",
+    "50% avg basic (25+ yrs), tapering 10-25, floor Rs 10,000"
+   ],
+   [
+    "Govt contribution",
+    "14% of basic+DA",
+    "10% PRAN + 8.5% pool"
+   ],
+   [
+    "Annuity at exit",
+    "Mandatory 40% (default annuity)",
+    "Built-in assured payout — no separate annuity purchase"
+   ],
+   [
+    "DR",
+    "None",
+    "From payout commencement, DA manner"
+   ],
+   [
+    "Lump sum",
+    "Balance of corpus after 40% annuity, tiers 8/12L",
+    "1/10 x (basic+DA) x completed 6 months + corpus balance? [verify]"
+   ],
+   [
+    "Switch",
+    "N/A (default)",
+    "One-way UPS->NPS, time-boxed"
+   ]
+  ],
+  "col_fracs": [
+   1.0,
+   2.1,
+   2.1
+  ]
  },
  {
   "key": "g24_crore_math",
@@ -541,8 +745,12 @@
   "key": "g32_timeline",
   "kicker": "Part g · Timeline",
   "title": "UPS in Dates: 2024 to 2026",
-  "type": "flow",
-  "steps": [
+  "type": "flowchart",
+  "sources": [
+   "Cabinet 24.08.2024; DFS 24.01.2025; PFRDA 19.03.2025; G.S.R. 599(E); PIB 15.09.2025; Lok Sabha 30.11.2025; PFRDA 23.12.2025; CGA 31.08.2026"
+  ],
+  "narration": "One slide, the whole calendar. August 2024 — Cabinet nod. January 2025 — the notification. March 2025 — PFRDA rules, live from 1 April. September 2025 — the service rules gazette, then the one-way switch door details. November 2025 — the window slams shut with about one lakh twenty-two thousand inside. December 2025 — PFRDA's amendment, scope not fully public. August 2026 — the CGA emptied the pending tray, not the opt-in counter. Any later date you hear quoted as window reopening — verify or discard. The law moves in gazette notifications, never in whispers.",
+  "nodes": [
    "24.08.2024 — Cabinet approves UPS framework",
    "24.01.2025 — DFS Notification FX-1/3/2024-PR notified",
    "19.03.2025 — PFRDA Operationalisation Regs; 01.04.2025 — effective",
@@ -551,11 +759,7 @@
    "30.11.2025 — Option window CLOSES; 1,22,123 opted",
    "23.12.2025 — PFRDA amendment (scope flagged)",
    "31.08.2026 — CGA O.M.: backlog disposal only"
-  ],
-  "sources": [
-   "Cabinet 24.08.2024; DFS 24.01.2025; PFRDA 19.03.2025; G.S.R. 599(E); PIB 15.09.2025; Lok Sabha 30.11.2025; PFRDA 23.12.2025; CGA 31.08.2026"
-  ],
-  "narration": "One slide, the whole calendar. August 2024 — Cabinet nod. January 2025 — the notification. March 2025 — PFRDA rules, live from 1 April. September 2025 — the service rules gazette, then the one-way switch door details. November 2025 — the window slams shut with about one lakh twenty-two thousand inside. December 2025 — PFRDA's amendment, scope not fully public. August 2026 — the CGA emptied the pending tray, not the opt-in counter. Any later date you hear quoted as window reopening — verify or discard. The law moves in gazette notifications, never in whispers."
+  ]
  },
  {
   "key": "g33_faq",

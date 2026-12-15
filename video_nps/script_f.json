@@ -86,14 +86,42 @@
   "kicker": "Part f · Death gratuity",
   "title": "Death Gratuity: The Slab Table",
   "type": "table",
-  "columns": ["Qualifying service at death", "Gratuity multiplier", "Notes"],
-  "col_fracs": [1.35, 1.15, 1.9],
+  "columns": [
+   "Qualifying service at death",
+   "Gratuity multiplier",
+   "Notes"
+  ],
+  "col_fracs": [
+   1.35,
+   1.15,
+   1.9
+  ],
   "rows": [
-   ["Less than 1 year", "2 x emoluments", "Minimum entitlement for any death in service"],
-   ["1 year to < 5 years", "6 x emoluments", ""],
-   ["5 years to < 11 years", "12 x emoluments", ""],
-   ["11 years to < 20 years", "20 x emoluments", ""],
-   ["20 years or more", "1/2 x emoluments per completed 6 months, max 33 x", "Mirrors retirement formula"]
+   [
+    "Less than 1 year",
+    "2 x emoluments",
+    "Minimum entitlement for any death in service"
+   ],
+   [
+    "1 year to < 5 years",
+    "6 x emoluments",
+    ""
+   ],
+   [
+    "5 years to < 11 years",
+    "12 x emoluments",
+    ""
+   ],
+   [
+    "11 years to < 20 years",
+    "20 x emoluments",
+    ""
+   ],
+   [
+    "20 years or more",
+    "1/2 x emoluments per completed 6 months, max 33 x",
+    "Mirrors retirement formula"
+   ]
   ],
   "sources": [
    "CCS (Payment of Gratuity under NPS) Rules, 2021, Rule 6 (death) [verbatim pending — flagged F]"
@@ -253,20 +281,48 @@
   "key": "f16_compare_legacy",
   "kicker": "Part f · Compare",
   "title": "Gratuity Across Regimes: OPS / NPS-2021 / UPS",
-  "type": "compare",
-  "left_title": "CCS (Pension) 1972/2021 gratuity",
-  "right_title": "CCS (Gratuity under NPS) 2021",
-  "rows": [
-   ["Formula", "1/4 x emoluments per 6 months (same)", "1/4 x emoluments per 6 months (same)"],
-   ["Max QS counted", "33 years", "33 years"],
-   ["Ceiling", "Rs 25,00,000 (01.01.2024)", "Rs 25,00,000 (01.01.2024)"],
-   ["Death table", "Same slabs", "Same slabs"],
-   ["Nomination", "Form 3 (pension rules)", "Form 2 (gratuity-under-NPS rules)"]
-  ],
+  "type": "table",
   "sources": [
    "CCS (Pension) Rules 2021; CCS (Payment of Gratuity under NPS) Rules, 2021; DoPPW O.M. 30.05.2024"
   ],
-  "narration": "Line up the regimes side by side. The formula is identical — quarter of emoluments per completed half-period, thirty-three year cap, twenty-five lakh ceiling, identical death slabs. The differences are housekeeping: the pension rules call the nomination Form 3, the NPS gratuity rules call it Form 2; the forms and cross-references differ, the money does not. UPS retirees — once the UPS framework fully operationalises — take gratuity under the same G.S.R. 658(E) umbrella with the same ceiling. One gratuity law, one ceiling, three labels."
+  "narration": "Line up the regimes side by side. The formula is identical — quarter of emoluments per completed half-period, thirty-three year cap, twenty-five lakh ceiling, identical death slabs. The differences are housekeeping: the pension rules call the nomination Form 3, the NPS gratuity rules call it Form 2; the forms and cross-references differ, the money does not. UPS retirees — once the UPS framework fully operationalises — take gratuity under the same G.S.R. 658(E) umbrella with the same ceiling. One gratuity law, one ceiling, three labels.",
+  "columns": [
+   "",
+   "CCS (Pension) 1972/2021 gratuity",
+   "CCS (Gratuity under NPS) 2021"
+  ],
+  "rows": [
+   [
+    "Formula",
+    "1/4 x emoluments per 6 months (same)",
+    "1/4 x emoluments per 6 months (same)"
+   ],
+   [
+    "Max QS counted",
+    "33 years",
+    "33 years"
+   ],
+   [
+    "Ceiling",
+    "Rs 25,00,000 (01.01.2024)",
+    "Rs 25,00,000 (01.01.2024)"
+   ],
+   [
+    "Death table",
+    "Same slabs",
+    "Same slabs"
+   ],
+   [
+    "Nomination",
+    "Form 3 (pension rules)",
+    "Form 2 (gratuity-under-NPS rules)"
+   ]
+  ],
+  "col_fracs": [
+   1.0,
+   2.1,
+   2.1
+  ]
  },
  {
   "key": "f17_traps",
