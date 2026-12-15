@@ -1,0 +1,267 @@
+[
+ {
+  "key": "h01_part_h",
+  "kicker": "Part h · Decision desk",
+  "title": "NPS or UPS — How to Think, Not What to Think",
+  "bullets": [
+   "Same salary path, two outcomes — compute both before you feel anything",
+   "Break-even framing: where NPS annuity overtakes UPS assured payout",
+   "Inputs that decide: QS length, pay trajectory, corpus performance, FW choice, family shape",
+   "Portability: NPS follows change of job (private/state/CG); UPS is Central-govt-specific",
+   "Tax: flagged complexities; both schemes taxed largely as pension income",
+   "Not commutation: neither NPS nor UPS commutation exists — gratuity fills that gap"
+  ],
+  "sources": [
+   "DFS FX-1/3/2024-PR; PFRDA Exit Regs 2015; PFRDA UPS Regs 2025; CCS Gratuity Rules 2021"
+  ],
+  "narration": "Part h makes no choices for you — it gives you the arithmetic to choose. Take one salary path from joining to sixty. Route it through NPS: corpus, forty percent annuity, tiers, done. Route it through UPS: A from the formula, haircut by your IC over BC, floored at ten thousand. Compare monthly payouts and the terminal lump sums side by side. The decision hinges on five inputs: your qualifying service length, your pay trajectory's steepness, your corpus's actual performance, whether you take a final withdrawal, and the shape of your family. One rule before the math: neither scheme is better in the abstract; each is better under a scenario."
+ },
+ {
+  "key": "h02_side_by_side",
+  "kicker": "Part h · Compare",
+  "title": "The Master Comparison Grid",
+  "type": "table",
+  "columns": ["Dimension", "Plain NPS", "UPS"],
+  "col_fracs": [1.15, 2.2, 2.2],
+  "rows": [
+   ["Government share", "14% of basic+DA", "10% PRAN + 8.5% pooled"],
+   ["Exit vehicle", "40% mandatory annuity + lump sum/SLW/SUR", "Assured payout (no separate annuity purchase)"],
+   ["Certainty", "Market-linked; no assurance", "Formula assurance, corpus-haircut"],
+   ["Dearness relief", "None", "From payout commencement, DA manner"],
+   ["Family after you", "Corpus to nominee/heirs; 80% annuity on death-in-service", "60% of admissible payout to spouse only"],
+   ["Lump sum at 60", "Balance tiers (8L/12L)", "1/10 x (basic+DA) x completed 6 months + corpus rules"],
+   ["Switch", "N/A", "One-way to NPS (time-boxed)"],
+   ["Portability", "All India, any sector", "Central govt only"]
+  ],
+  "sources": [
+   "DFS FX-1/3/2024-PR; Exit Regs 2015; UPS Regs 2025; G.S.R. 599(E)"
+  ],
+  "narration": "The full grid on one slide — screenshot it. Government share: NPS fourteen straight to your PRAN; UPS ten plus eight-and-a-half pooled. Exit vehicle: NPS forces forty percent mandatory annuity; UPS builds the assurance into the payout itself. Certainty, NPS markets give you none; UPS gives you the formula with the haircut. Dearness relief exists only in UPS, and only after payout starts. Family after you: NPS corpus to nominee, UPS sixty percent to spouse alone. Portability: NPS is all-India, all-sector; UPS is Central-only. This grid is the whole film condensed to nine rows."
+ },
+ {
+  "key": "h03_salary_path",
+  "kicker": "Part h · Worked path",
+  "title": "One Career, Two Fates — Illustration A",
+  "bullets": [
+   "Entry age 26; superannuation at 60; QS = 34 years; basic grows Rs 25,000 -> Rs 1,20,000",
+   "NPS: corpus approx Rs 2.0-2.6 Cr (12% p.a. vs 9% p.a. illustrative); 40% = Rs 80-104L annuity; 4% payout => Rs 27-35k/month + 65% lump",
+   "UPS: P = Rs 1,10,000 (avg last 12 months); A = Rs 55,000; IC vs BC decides haircut",
+   "UPS lump sum: 68 half-periods x Rs 11,000 = Rs 7.5L + gratuity Rs 25L",
+   "Illustration only — corpus returns vary; ASP annuity rates vary; not advice"
+  ],
+  "sources": [
+   "Illustrative computation; formulas per UPS Regs 2025; ASP rates indicative"
+  ],
+  "narration": "Illustration A, round numbers, honest assumptions. A twenty-six-year-old joiner retires at sixty with thirty-four years in. NPS path: final basic one lakh twenty thousand, corpus somewhere between two and two-point-six crore depending on fund performance; forty percent locks into annuity paying roughly four percent; the monthly cheque lands around twenty-seven to thirty-five thousand, plus a lump of sixty-five percent. UPS path: twelve-month average basic one lakh ten thousand, A is fifty-five thousand, and your IC-versus-BC fight decides whether you actually see fifty-five or less. Plus seven-and-a-half lakh lump sum and twenty-five lakh gratuity either way. Ignore either column at your peril."
+ },
+ {
+  "key": "h04_late_career",
+  "kicker": "Part h · Worked path",
+  "title": "Joining at 35 With 20 Years Done — Illustration B",
+  "bullets": [
+   "Entry age 35 under NPS (post-2004); 25 yrs QS at 60; steep pay path Rs 40,000 -> Rs 1,40,000",
+   "NPS: corpus approx Rs 1.6-2.1 Cr; annuity Rs 40% => Rs 64-84L => Rs 21-28k/month",
+   "UPS (if opted): P = Rs 1,25,000; A = Rs 62,500 (25 yrs, Q=300) — no haircut if IC>=BC",
+   "UPS vs NPS monthly gap: Rs 34-41k — but IC haircut can erase it: 0.8 x 62,500 = Rs 50,000 still beats NPS",
+   "Family size 3+ (no spouse issue): UPS 60% spouse-only payout vs NPS corpus-to-children — payout narrows"
+  ],
+  "sources": [
+   "Illustrative; UPS Regs 2025 formula; PFRDA Exit Regs 2015"
+  ],
+  "narration": "Illustration B — the mid-career analyst's dilemma. Twenty-five years' service, steep pay climb to one-forty basic. NPS path: corpus about one-point-six to two-point-one crore, forty percent annuity, twenty-one to twenty-eight thousand a month for life — no dearness relief, but no haircut either, just markets and mortality. UPS path: A is sixty-two-and-a-half; even if IC trails BC to eighty percent, you still hold fifty thousand a month — beating NPS. If you value certainty of rupee terms and DR indexation, UPS wins. If your corpus is a rocket and your family is large with multiple heirs, NPS corpus flexibility wins. Run your own numbers."
+ },
+ {
+  "key": "h05_breakeven",
+  "kicker": "Part h · Break-even",
+  "title": "The Break-Even Corpus — Where NPS Overtakes UPS",
+  "bullets": [
+   "UPS payout is fixed by formula; NPS depends on corpus size & annuity rate",
+   "Rule of thumb: when expected corpus > approx Rs 2.5-3.2 Cr with 4% annuity payout rate, NPS monthly > UPS 50% path (for comparable P)",
+   "Sensitivity: annuity rate (ASP dependent), fund performance, haircut risk",
+   "Conversely small corpus + long life => UPS assurance wins decisively",
+   "No universal answer — run three scenarios with your PAO worksheet"
+  ],
+  "sources": [
+   "Illustrative breakeven analysis; ASP annuity rates as declared"
+  ],
+  "narration": "Break-even, honestly framed. UPS gives a fixed formula payout; NPS pays from the corpus. With a four-percent annuity payout factor on forty percent of corpus — call it one-point-six percent of total corpus per year — the corpus must touch roughly two-and-a-half to three-point-two crore to match a UPS payout anchored on a one-lakh-twenty-five average basic. Above that, plain NPS wins on pure rupee flow. Below it, UPS wins on certainty. The breakeven moves with annuity rates — which move with bond yields — and with your fund's discipline. There is no spreadsheet that substitutes for three honest scenarios from your own statement."
+ },
+ {
+  "key": "h06_family_shape",
+  "kicker": "Part h · Family",
+  "title": "Family Shape Changes the Answer",
+  "bullets": [
+   "Legally wedded spouse at superannuation: UPS family payout 60% kicks in on death",
+   "No spouse / widowed before exit: UPS family payout nil — NPS corpus flows to children/heirs",
+   "Multiple children, no spouse: NPS nomination splits corpus freely; UPS gives nothing beyond corpus",
+   "Disabled child (Rule 54(6) CCS Pension mechanics): Rule 10 option — pension rules may pay child pension",
+   "Form 2 (both regimes) and Rule 10 election are family-protection tools, not paperwork"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025; CCS (NPS) Rules 2021, Rule 10 & 54(6) cross-ref; Form 2 nominations"
+  ],
+  "narration": "Family demographics decide this quietly. If your spouse outlives you — and most spouses do — UPS keeps her at sixty percent of your payout, forever, with DR riding along. But if your spouse predeceases you, or you are unmarried, the UPS family payout simply does not exist — and the corpus, not the assurance, is all that remains. Multiple children and no spouse: NPS's free split of the corpus to nominees beats UPS's narrow design. And if a child is disabled, the Rule 10 election — not the UPS assurance — may route the whole file to the parent pension rules. Nomination forms are not formality; they are the will of your pension file."
+ },
+ {
+  "key": "h07_job_change",
+  "kicker": "Part h · Mobility",
+  "title": "Changing Jobs: Where Each Scheme Survives",
+  "bullets": [
+   "CG -> PSU/autonomous body on deputation: NPS continues (same PRAN); UPS continues? [F — verify UPS on deputation]",
+   "CG -> State Govt: NPS portable instantly; UPS requires state adoption else reverts to NPS-style exit",
+   "CG -> private sector: NPS continues as private subscriber (Tier I stays); UPS lapses — UPS is Central-service only",
+   "Resignation mid-path: both regimes pay plain exit math — no assurance in UPS either",
+   "Foreign posting (deputation abroad): contributions continue notionally — both regimes"
+  ],
+  "sources": [
+   "DFS FX-1/3/2024-PR; PFRDA Exit Regs 2015; G.S.R. 599(E)"
+  ],
+  "narration": "Mobility kills more assumptions than markets do. Central to a PSU on deputation — NPS sails on; UPS mechanics there are flagged for verification, not asserted. Central to a state government — NPS is instantly portable with the same PRAN; UPS survives only if that state has adopted UPS itself, otherwise you are back in NPS logic. Central to the private sector — NPS follows you as a private subscriber, PRAN intact; UPS simply evaporates, because UPS is a Central-service construct and the pool is Central money. Resign mid-path — both regimes hand you plain exit arithmetic. And foreign deputations keep the contributions alive on notional pay regardless of regime."
+ },
+ {
+  "key": "h08_switch_trap",
+  "kicker": "Part h · Trap",
+  "title": "'Switch != Return' — The Irreversibility Trap",
+  "bullets": [
+   "UPS -> NPS allowed once per subscriber, on deadline conditions only",
+   "NPS -> UPS window is CLOSED since 30.11.2025 — no return ticket",
+   "Switching out of UPS forgoes assured payout forever — corpus alone remains",
+   "Deadline miss = irreversible default; calendar reminders are your friend",
+   "Regret stories circulate — most opted in emotionally, not arithmetically"
+  ],
+  "sources": [
+   "PIB 15.09.2025; PFRDA circular 06.10.2025; DFS 30.11.2025"
+  ],
+  "narration": "The single most expensive misunderstanding in the UPS story: people think switching is a toggle. It is a valve welded half-shut. From UPS you may switch to NPS once, on deadline conditions — a year before superannuation, three months before VRS, or at resignation or non-penal 56(j). From NPS back into UPS — the door closed forever on 30 November 2025. Every regret story I have audited traces to opting in at the eleventh hour with a slogan instead of a spreadsheet. If you switched out in 2026, the assured payout is gone for good — corpus arithmetic only, no floor, no DR."
+ },
+ {
+  "key": "h09_decision_matrix",
+  "kicker": "Part h · Matrix",
+  "title": "The Decision Matrix — Five Questions",
+  "bullets": [
+   "1. Will you definitely complete 25+ QS? If <10 certain — stop, choose NPS math",
+   "2. Is your corpus historic performance < benchmark? Then UPS haircut risk is real",
+   "3. Spouse younger by 5+ years? UPS 60% spousal tail gets valuable — long DR horizon",
+   "4. Debt-averse, income-stable temperament? Assured beats market for peace of mind",
+   "5. Exit risk from service (disciplinary)? Neither saves you — check Rule 10 instead"
+  ],
+  "sources": [
+   "Synthesis of UPS Regs 2025, Exit Regs 2015, CCS NPS Rules 2021"
+  ],
+  "narration": "Five questions, honest answers. Will you definitely finish twenty-five years? If you'd bet your career on less, stop — UPS arithmetic punishes early exits. Is your historic corpus trailing the benchmark? Then the haircut is not hypothetical for you — IC over BC is your personal discount rate. Spouse more than five years younger? UPS's spousal tail, compounding DR, is worth serious money. Debt-averse mindset? The assurance is medicine, not investment. And disciplinary-exit risk — neither scheme rescues you; that is Rule 10 and the parent pension rules territory. Answer five, not one."
+ },
+ {
+  "key": "h10_ups_sweet_spots",
+  "kicker": "Part h · Sweet spots",
+  "title": "Where UPS Wins Cleanly",
+  "bullets": [
+   "Long-service officers (30+ yrs) with steady incremental pay and mediocre corpus returns",
+   "Spouses expecting long widowhood with DR compounding for 15-25 years",
+   "Risk-averse profiles unwilling to review fund performance annually",
+   "Low-corpus cohorts where IC<BC haircut still leaves Rs 10k+/month floor intact",
+   "Those nearing superannuation when DR compounding outruns corpus growth"
+  ],
+  "sources": [
+   "Synthesis; UPS Regs 2025 mechanics"
+  ],
+  "narration": "UPS wins cleanly in identifiable corners. The thirty-plus-year officer with steady increments but a lazy corpus — the formula doesn't care about your returns, it cares about your average basic. The widow trailing a long DR horizon fifteen to twenty-five years of dearness relief on sixty percent of an assured payout outguns flat corpus annuity math. The constitutionally conservative — the person who reads fund statements once and never again — UPS forgives neglect that NPS punishes. And late-career DR compounding beats late-career market luck more often than not. Know your corner before you choose."
+ },
+ {
+  "key": "h11_nps_sweet_spots",
+  "kicker": "Part h · Sweet spots",
+  "title": "Where Plain NPS Wins Cleanly",
+  "bullets": [
+   "Hightrajectory performers whose corpus will beat a conservative benchmark decisively",
+   "Unmarried / no-spouse profiles — UPS family payout nil; corpus flows better under NPS",
+   "Those planning mobility to state/PSU/private — NPS portability is decisive",
+   "Early-exit or career-break risk — NPS pays per Exit Regs without notice penalties",
+   "Large-corpus accumulators aiming for full lump-sum flexibility at exit"
+  ],
+  "sources": [
+   "Synthesis; PFRDA Exit Regs 2015; DFS FX-1/3/2024-PR"
+  ],
+  "narration": "NPS wins cleanly in the mirror corners. The genuinely high-return investor whose corpus runs well past the benchmark — your surplus is paid to you, both schemes reward performance, but NPS never haircuts you beyond the forty-percent annuity wall. The single filer — UPS's spousal payout is worth zero on your death; the corpus is all your children or heirs will see. The mobility planner — NPS follows you anywhere in India and every sector; UPS does not survive a sector change. The career-break risk — NPS pays the exit regulations without UPS's three-month-VRS geometry. And the big accumulator — the eight-and-twelve-lakh tiers unlock full flexibility plain NPS never offers under UPS's assurance frame."
+ },
+ {
+  "key": "h12_numbers_together",
+  "kicker": "Part h · Side-by-side",
+  "title": "Same Officer, Both Ledgers — Full Worked Example",
+  "bullets": [
+   "Entry 26; exit 60; P(avg last 12m) Rs 1,10,000; 34 yrs QS; corpus built Rs 1.9 Cr",
+   "NPS path: 40% Rs 76L annuity -> Rs 25,333/mo (4% rate); 60% Rs 1.14 Cr lump/SLW/SUR",
+   "UPS path: A = Rs 55,000; IC/BC haircut 0.9 => Rs 49,500/mo + DR from payout start",
+   "UPS lump sum: 68 x Rs 11,000 = Rs 7.48L; gratuity Rs 25L — same in both",
+   "10-year outlook: UPS beats NPS by approx Rs 30L (DR compounding at 4% p.a.) — illustrative"
+  ],
+  "sources": [
+   "Illustrative; UPS Regs 2025; Exit Regs 2015; ASP rates as indicative"
+  ],
+  "narration": "Full ledger, both pages, same officer. Entry twenty-six, average basic one-ten, thirty-four years in, corpus built one-point-nine crore. NPS: forty percent locked — seventy-six lakh — at four percent giving twenty-five-three-three-three a month for life, and one-point-one-four crore discretionary. UPS: A is fifty-five; if your IC over BC runs at zero-point-nine, payout is forty-nine-five-hundred a month plus DR from payout — roughly doubling NPS's monthly cheque after the haircut, while surrendering the one-point-one-four crore flexibility. Lump sum seven-and-a-half lakh and gratuity twenty-five lakh are identical both paths. Over ten years with DR compounding at four percent, UPS pulls ahead by roughly thirty lakhs — illustration, not promise."
+ },
+ {
+  "key": "h13_tax_desk",
+  "kicker": "Part h · Tax",
+  "title": "Tax Treatment — What Is Known & Flagged",
+  "bullets": [
+   "NPS at exit: annuity portion taxable as pension income; lump sum u/s 10(12A) exempt up to 60% [F — verify current Finance Act]",
+   "UPS assured payout: pension income per CBDT? [F — verify]; lump sum: exempt/taxable? [F]",
+   "DR on UPS: taxable as pension increment — no exemption",
+   "Gratuity: exempt s.10(10)(i) both regimes",
+   "80CCD deductions during service: identical framework (1/1B/2)"
+  ],
+  "sources": [
+   "Income-tax Act ss. 80CCD, 10(10), 10(12A); CBDT circulars — all flagged F until CA confirms"
+  ],
+  "narration": "Tax, checklist-style with flags on everything unsettled. NPS at exit — the annuity portion is pension income, taxable; the lump sum up to sixty percent is exempt under ten-twelve-A — verify against the current Finance Act, because this is the single most litigated section. UPS assured payout — read as pension income by default; the lump sum's exact head is disputed in drafting orders; DR increments are plain taxable pension. Gratuity identical and exempt. During service, both regimes deduct under the same 80CCD triplet. Everything on this slide is a pointer, not advice — the minute your own figures matter, a chartered accountant with the UPS notification open beats any video ever made."
+ },
+ {
+  "key": "h14_checklist_decide",
+  "kicker": "Part h · Pre-decision",
+  "title": "Before You Sign Anything — The Decision Packet",
+  "bullets": [
+   "Download 36 months of CRA statements; compute CAGR & compare vs default pattern",
+   "Ask PAO for the UPS IC/BC worksheet — both paths computed, signed",
+   "Verify spouse DOB, nomination, Form 2, KYC — all current",
+   "Model DR at 4%, 5%, 6% — check regret at each level for 20 years",
+   "If Rule 10 disabiliity style election is relevant — read CCS Pension path too",
+   "One page summary to spouse — the payout belongs to the household, not the officer"
+  ],
+  "sources": [
+   "Synthesis; workflow best practice"
+  ],
+  "narration": "The packet you assemble before committing. Thirty-six months of statements, CAGR computed honestly — not the brochure number, yours. The PAO worksheet with both legs computed and signed — fifty-five-thousand UPS versus twenty-five-three-three-three NPS, haircut scenarios at zero-point-seven, zero-point-nine, one-point-oh. Spouse date of birth verified — UPS family coverage hinges on it. DR modelled at three rates over twenty years — pick your regret threshold. Rule 10 option considered if your family carries disability-risk exposure. And one handwritten page for your spouse — the payout belongs to the household; the signature is merely its custody mechanism."
+ },
+ {
+  "key": "h15_traps",
+  "kicker": "Part h · Traps",
+  "title": "Six Decision Desk Traps",
+  "bullets": [
+   "Comparing UPS to NPS on monthly payout only — terminal wealth ignored",
+   "Assuming DR continues forever at announced rates — revisions follow 8CPC",
+   "Ignoring the IC<BC haircut scenario — it is a tail risk with teeth",
+   "Choosing UPS for family coverage without checking spouse-health math",
+   "Not re-checking after 8CPC — the entire matrix may flip post-2027",
+   "Believing the switch door is always open — it shut on 30.11.2025"
+  ],
+  "sources": [
+   "PFRDA UPS Regs 2025; Exit Regs 2015; 8CPC constituted 03.11.2025"
+  ],
+  "narration": "Six traps at the decision desk. Comparing only monthly payouts — terminal wealth ignored; run the full twenty-year ledger. DR forever at sixty-three percent — no, the eighth Central Pay Commission will re-peg everything in 2027. IC-below-BC dismissed as tail risk — it is a live risk for the bottom half of the salary distribution. Choosing UPS for family without modelling spouse longevity — the sixty percent dies with your spouse. Failing to revisit after the eighth commission lands — the whole comparison can flip. And the switch door is shut — forever. Decide on arithmetic, not appetite."
+ },
+ {
+  "key": "h16_handoff",
+  "kicker": "Part h · Wrap-up",
+  "title": "What Part h Taught You",
+  "bullets": [
+   "No universal winner — IC/BC, DR horizon, family, Q length decide",
+   "Break-even corpus approx Rs 2.5-3.2 Cr (illustrative, 4% annuity)",
+   "UPS wins: long QS, spouse-longevity, risk-averse, DR-focused",
+   "NPS wins: high corpus, mobility, single/large family corpus split",
+   "Next: Part i — the orders desk: circulars, O.Ms, myths & checklists"
+  ],
+  "sources": [
+   "Parts e-g synthesis"
+  ],
+  "narration": "Part h, distilled. There is no universal winner — IC over BC, your dearness horizon, your family shape, and your qualifying-service length decide it. The rough break-even for NPS overtaking UPS sits near two-point-five to three-point-two crore of corpus at a four-percent annuity factor — indicative, not statutory. UPS wins long-service-risk-averse-DR plays; NPS wins corpus-heavy mobile single-family plays. And the answer changes with every DA announcement and one eighth Central Pay Commission from now. Next, Part i: the orders desk — the O.Ms, the circulars, the myths, the document packet — everything that lives outside the notifications but governs your Monday morning."
+ }
+]
