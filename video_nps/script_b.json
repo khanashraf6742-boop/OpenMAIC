@@ -1,0 +1,246 @@
+[
+ {
+  "key": "b01_2004_notification",
+  "kicker": "Origin story",
+  "title": "The 2003 Notification That Changed Everything",
+  "bullets": [
+   "F.No. 5/7/2003-ECB&PR, 22.12.2003 — NPS announced for appointees on/after 01.01.2004",
+   "Mandatory from day one — no opting out for covered recruits",
+   "Contributory model: subscriber pays, government matches (10/10 initially)",
+   "Investment-linked corpus; pension becomes an annuity problem",
+   "Unified for all new Central recruits — defence civilians included, arms forces not"
+  ],
+  "sources": [
+   "F.No. 5/7/2003-ECB&PR, 22.12.2003; ibid. cited in CCS (UPS) Rules 2025 and FAQs"
+  ],
+  "narration": "The modern NPS begins here. On the twenty-second of December 2003, the Finance Ministry notified that anyone joining Central Government service on or after the first of January 2004 would be covered by the National Pension System — defined contribution, market-linked, no defined benefit. It was the single biggest reset of government retirement in fifty years. Every rule and form you will meet in this film traces back to that notification — and to the 2021 implementation rules that finally codified the machinery around it."
+ },
+ {
+  "key": "b02_decade_gap",
+  "kicker": "History",
+  "title": "Ten Years Without a Statute",
+  "bullets": [
+   "2004-2013: NPS ran on executive resolutions, not an Act",
+   "Interim PFRDA set up by resolution — powers borrowed, not granted",
+   "NPS Trust established (2008) as trustee of subscriber assets",
+   "PFRDA Act, 2013 (23 of 2013) finally creates the statutory authority",
+   "Gap explains why 2021 Implementation Rules read like instructions, not statutes"
+  ],
+  "sources": [
+   "PFRDA Act, 2013 (23 of 2013); history — PIB/PFRDA releases"
+  ],
+  "narration": "Between 2004 and 2013 the NPS ran on borrowed authority: an interim regulator created by government resolution, a trustee set up in 2008, and service rules that acted as instructions to offices rather than law. That is why early practice was messy — PRAN delays, contribution arrears, no disciplined exit law. The PFRDA Act in 2013 fixed the legal foundation, the exit regulations in 2015 fixed the money-out rules, and the 2021 implementation rules finally wired the service-side machinery into one Gazette text."
+ },
+ {
+  "key": "b03_act_table",
+  "kicker": "Statute map",
+  "title": "PFRDA Act 2013: The Sections That Matter",
+  "type": "table",
+  "columns": ["Section", "What it does", "Why you care"],
+  "col_fracs": [0.8, 2.1, 1.7],
+  "rows": [
+   ["s.3(1)", "Establishes PFRDA as the statutory regulator", "The body you approach when nothing else works"],
+   ["s.14", "PFRDA may issue circulars & directions", "Deadlines and procedural instructions land here"],
+   ["s.16", "National Pension System Trust — trustee of assets", "Your units sit with the Trust, not the PFM"],
+   ["s.20", "The NPS referred to as a s.20 scheme", "The legal hook the service rules hang off"],
+   ["s.27", "Central Recordkeeping Agencies must register", "PRAN allotment and ledger live here"],
+   ["s.52", "PFRDA may frame regulations", "Exit regs 2015 and UPS regs 2025 are s.52 creations"]
+  ],
+  "sources": [
+   "PFRDA Act, 2013 (23 of 2013); CCS (UPS) Rules 2025; PFRDA publications"
+  ],
+  "narration": "You do not need the whole Act — you need six sections. Section 3(1) makes PFRDA a creature of statute. Section 14 lets it issue circulars and directions, which is how deadlines and operational instructions are issued. Section 16 creates the National Pension System Trust that holds your units. Section 20 is the hook the service rules attach to. Section 27 registers the record keepers who allot PRANs. Section 52 lets PFRDA write regulations — and both the exit rules and the UPS rules are regulations. Miss s.52 and you cannot find the exit rules."
+ },
+ {
+  "key": "b04_trust_cra",
+  "kicker": "Architecture",
+  "title": "The Trust and the Ledger",
+  "bullets": [
+   "NPS Trust (s.16) holds all subscriber funds as trustee — no PFM holds your money",
+   "Two CRAs run the ledger: Protean eGov Technologies (NSDL heritage) and KFintech",
+   "CRA allots PRAN, records contributions, computes NAV-linked units",
+   "Your PRAN never closes while you are alive and in NPS — even on transfer",
+   "Trust deed and CRA regulations govern the flows end to end"
+  ],
+  "sources": [
+   "PFRDA Act ss. 16, 27; NPS Trust; PFRDA CRA regulations"
+  ],
+  "narration": "Two institutions sit between you and the market. The National Pension System Trust, created under section 16, is the legal owner of the pooled assets — a firewall between your savings and any single fund manager. The Central Recordkeeping Agencies — Protean and KFintech — run the ledger: they allot your PRAN at joining, post every contribution unit against NAV, and process exits. When you change station or get promoted, the PRAN follows you untouched. Only at exit does the ledger do something new: it converts units to rupees and moves them per the exit rules."
+ },
+ {
+  "key": "b05_flow",
+  "kicker": "Money flow",
+  "title": "Where Your Contribution Actually Goes",
+  "type": "flowchart",
+  "nodes": [
+   "Payslip: 10% basic + DA deducted from your salary every month",
+   "Government adds 14% of basic + DA (UPS optants: 10% match + ~8.5% pool corpus)",
+   "DDO draws it; PAO or CDDO verifies and forwards to CRA within 3 working days",
+   "CRA allots units at the PFM's NAV of the date of credit",
+   "PFM invests per notified investment pattern (default or your choice)",
+   "You can switch PFM or pattern later — within PFRDA limits, with charges"
+  ],
+  "sources": [
+   "CCS (Implementation of NPS) Rules, 2021, Rules 6-9; PFRDA investment guidelines"
+  ],
+  "narration": "Trace one deduction end to end. Your payslip loses ten percent of basic pay plus DA each month; the government adds fourteen percent for ordinary NPS, or for UPS a ten percent match to your individual corpus plus roughly eight-point-five to the common pool. The DDO draws the money, the PAO or CDDO checks and forwards it within three working days, the CRA posts the contribution as units at that day's NAV, and the pension fund manager invests those units per the investment pattern you chose — or the default pattern if you chose nothing. Every leg has a clock on it; most complaints are about a leg that missed its clock."
+ },
+ {
+  "key": "b06_tiers",
+  "kicker": "Accounts",
+  "title": "Tier I vs Tier II, Up Close",
+  "type": "compare",
+  "left": {
+   "title": "TIER I — THE PENSION JAR",
+   "rows": [
+    "Mandatory for NPS-covered Central staff",
+    "Contributions: 10% you + 14% govt (UPS: +8.5% pool)",
+    "No withdrawals except under exit rules / partial withdrawals",
+    "Tax benefit on contributions (80CCD(1)/(1B)/(2))",
+    "Transfers with you across departments and cities"
+   ]
+  },
+  "right": {
+   "title": "TIER II — THE EXTRA JAR",
+   "rows": [
+    "Optional; needs an active Tier I first",
+    "Any amount, any frequency; taxed like normal savings",
+    "Fully withdrawable any time — before or after exit",
+    "No extra tax deduction (generally — verify before relying)",
+    "Not part of pension computation — ignore for gratuity/UPS math"
+   ]
+  },
+  "sources": [
+   "PFRDA Tier II guidelines; Income Tax Act s.80CCD"
+  ],
+  "narration": "Tier I is the sacred jar: mandatory, matched by government, locked to the exit rules, and tax-deductible. Tier II is a voluntary piggy bank bolted onto the same PRAN: open it only after Tier I exists, drop in what you like, withdraw what you like — no pension consequence either way. Every rupee in Tier II is invisible to the UPS assured payout, to the annuity calculation, to gratuity — everything. Keep them mentally separated in every calculation you see in this film; confuse them and you will double count your wealth."
+ },
+ {
+  "key": "b07_default_choice",
+  "kicker": "Investment choice",
+  "title": "Fund Choice and the Default Pattern",
+  "bullets": [
+   "PFRDA-licensed PFMs offer schemes across asset classes (equity, corporate bonds, govt)",
+   "You may choose a PFM and an investment pattern once a year (fees apply)",
+   "If you never choose: PFRDA's default pattern applies — currently auto/lifecycle style",
+   "Government sector investment ceilings differ from private NPS — follow PFRDA circulars",
+   "Flag: exact default-pattern composition changes by circular — verify at npstrust.org.in"
+  ],
+  "sources": [
+   "PFRDA investment guidelines; NPS Trust circulars (composition changes over time)"
+  ],
+  "narration": "You get to pick who invests your corpus and how much risk they may take — or you can ignore the whole question and accept the default pattern set by PFRDA, which is deliberately boring and automatically de-risks as you approach retirement. One switch per year, small charges, and ceilings tighter than the open NPS world. I have not pinned the current default composition on-screen deliberately: PFRDA revises it by circular, and if this film quoted yesterday's percentages it would mislead you. Check npstrust.org.in before you bet a decade of savings on it."
+ },
+ {
+  "key": "b08_contribution_math",
+  "kicker": "Arithmetic",
+  "title": "Contributions: The 2019 Reset",
+  "bullets": [
+   "Since 01.04.2019: employee 10% of (basic + DA); government 14% of (basic + DA)",
+   "Before 01.04.2019: both sides 10%",
+   "UPS optants: 10% + 10% individual, plus ~8.5% government pool corpus",
+   "Contribution is on basic + DA only — not HRA, not allowances, not NPA for pension",
+   "Suspension: subscriber contribution not payable; employer also paused (rule 6/7)"
+  ],
+  "sources": [
+   "CCS (Implementation of NPS) Rules, 2021, Rules 6, 7; UPS Notification para (contributing 18.5%)"
+  ],
+  "narration": "The maths that matters. From April 2019 the government pays fourteen percent of your core pay — basic plus dearness allowance — while you keep paying ten. That matched a recommendation successive expert committees kept making, and it is still the highest employer match in the NPS ecosystem outside UPS. UPS would add roughly eight-and-a-half more to a pooled corpus on top. Contributions ride only basic pay plus DA — your HRA and other allowances never enter the formula. During suspension, neither side contributes, which is also why Rule 25's resumption mechanics exist."
+ },
+ {
+  "key": "b09_arrears_interest",
+  "kicker": "Delay costs",
+  "title": "Late Deposit, Real Cost",
+  "bullets": [
+   "Rule 8 CCS NPS Rules 2021: delay in crediting => interest at PFRDA-determined rate",
+   "Interest is payable from when the contribution should have been credited",
+   "Departments pay on nodal failure — claim through PAO / DDO with salary slip proof",
+   "Interest on delayed interim contributions must be verified at PRAN statement level",
+   "Long gaps (>3 months unexplained) — escalate to controller of accounts"
+  ],
+  "sources": [
+   "CCS (Implementation of NPS) Rules, 2021, Rule 8 (interest on delayed deposit)"
+  ],
+  "narration": "Rule 8 exists because the system keeps missing its own timelines. If your contribution is not credited on time, interest accrues from the date it should have landed — not from the date the office wakes up. This is not a favour; it is an enforceable right, and PAOs pay it when files establish the delay was administrative. Pull your PRAN statement yearly: missing units four years back are far harder to resurrect than ones found early. If the gap is systemic, escalate to the controller of accounts — PFRDA wants nodal offices fast, not sorry."
+ },
+ {
+  "key": "b10_payslip",
+  "kicker": "Practical",
+  "title": "Reading Your Payslip Like a Ledger",
+  "bullets": [
+   "Payslip deduction line: 'NPS contribution' — 10% of (basic + DA)",
+   "Form 16 and AIS show the same flows for tax; PRAN statement shows units",
+   "Mismatch between slip and PRAN statement is your first red flag",
+   "Transfer of unit statements annually to your service book — do it",
+   "Ask for a consolidated statement if you have multiple DDO postings"
+  ],
+  "sources": [
+   "CCS (Implementation of NPS) Rules, 2021, Rules 23-24; Income Tax Act; CRA"
+  ],
+  "narration": "Three documents describe the same money. The payslip shows the deduction; Form 16 and the AIS show it as taxed income relief; the PRAN statement shows it as units allotted. When the three disagree, believe the PRAN statement last — it is the ledger the law trusts. Every April, print your statement and staple it to your service book; when you are verifying qualifying service before retirement, those staples become the proof that the government actually deposited its share. Do not leave your retirement to memory and mercy."
+ },
+ {
+  "key": "b11_nomination_kyc",
+  "kicker": "Housekeeping",
+  "title": "Nominations and KYC: Do Them Once, Do Them Right",
+  "bullets": [
+   "Nomination for NPS is separate from gratuity nomination (Form 2)",
+   "Nomination through CRA: e-NPS / POP / Form S2 (verify current form)",
+   "KYC must match service book exactly — name spellings, DOB, father's name",
+   "Bank account: prefer salary-linked savings account; keep IFS certificate handy",
+   "Flag: nomination forms change by circular — confirm current form at cra-nsdl / KFintech"
+  ],
+  "sources": [
+   "PFRDA KYC guidelines; CRA subscriber forms (subject to circular revision)"
+  ],
+  "narration": "Two separate nominations will cross this film twice: one for NPS corpus, one for gratuity. They are on different forms, sent to different places, and reconciled by different offices on your death — which is exactly why families lose weeks untangling them. Fix both now. Your KYC must match your service book exactly — one letter of difference costs months of verification. Keep a salary-account IFS certificate in the same file as your PRAN card, and re-check both after every transfer, marriage, birth or death in the family."
+ },
+ {
+  "key": "b12_grievance",
+  "kicker": "If stuck",
+  "title": "Grievance Path: Office to PFRDA",
+  "bullets": [
+   "Level 1: DDO / PAO — nodal officer solves 80% of issues",
+   "Level 2: CRA helpdesk (Protean: 1800-222-080; KFintech: 1800-309-4001) — verify numbers",
+   "Level 3: PFRDA Grievance Redressal Mechanism via portal/email (PFRDA grievances)",
+   "Level 4: SCORES/PGportal where consumer-like failure persists",
+   "Keep everything in writing — email trail beats phone calls every time"
+  ],
+  "sources": [
+   "PFRDA grievance circulars; DoPPW/PGportal practice; numbers subject to revision — flag"
+  ],
+  "narration": "If your contribution, PRAN or statement is stuck, the ladder is short. First your DDO or PAO — they hold the nodal password and the authority to verify; most unit reconciliations die there happily. Second the CRA helpdesk — log a ticket and keep the number; they see patterns your office does not. Third, PFRDA's own grievance mechanism — use it when the CRA or nodal office goes quiet beyond their declared turn-around time. And keep every email, because the single strongest force in Indian administration is a reply marked for the next level up."
+ },
+ {
+  "key": "b13_pointers",
+  "kicker": "Cross-links",
+  "title": "Where Each Path Lives in This Film",
+  "bullets": [
+   "Death or invalidation during service: Part c (Rule 10) and Part d (Rules 16-20)",
+   "Normal exit, annuity, deferral: Part e (PFRDA Exit Regulations)",
+   "Gratuity claim on retirement: Part f (G.S.R. 658(E) + Rs 25 L ceiling)",
+   "UPS enrolment/claims/leave rules: Part g (G.S.R. 599(E) + 2025 regs)",
+   "Worked numbers: Part j; cross-cutting orders: Part i"
+  ],
+  "sources": [
+   "video_nps/OUTLINE.md"
+  ],
+  "narration": "Bookmark this page mentally. If you want the service-side rules — who is in, who is out, when you retire, who forwards what — that is Part c and d. If you want the money-out rules at exit — annuity, deferral, partial withdrawals — that is Part e. If you want gratuity, that is Part f. If you want the whole UPS machine — option, formula, claims — that is Part g. And if you want to see actual arithmetic, that is Part j. Every chapter cites its source at the bottom; follow the citations, never my voice, when the stakes are personal."
+ },
+ {
+  "key": "b14_handoff",
+  "kicker": "Summary",
+  "title": "Part b, Distilled",
+  "bullets": [
+   "2003 notification created NPS; 2013 Act created the referee; 2015 regs created the exit",
+   "CRA runs the ledger; Trust holds the units; PFM invests; ASP pays annuity",
+   "10% you + 14% govt (from 2019); UPS adds ~8.5% govt pool",
+   "Rule 8 buys you interest on delayed credit — use it or lose it",
+   "KYC and nomination discipline now = two months saved later"
+  ],
+  "sources": [
+   "F.No. 5/7/2003-ECB&PR; PFRDA Act 2013; PFRDA Exit Regs 2015; CCS NPS Rules 2021"
+  ],
+  "narration": "So: December 2003 made NPS; 2013 made it statutory; 2015 made it exitable; 2019 made it generous; 2021 made it serviceable; 2025 gave it an assured-payout option. The ledger is the CRA's, the assets are the Trust's, the investment is the PFM's, the payment at the end is the annuity provider's — and the door you walk through at retirement is opened by your own office. Next, we go line by line through the Implementation Rules, because every later computation inherits their definitions."
+ }
+]

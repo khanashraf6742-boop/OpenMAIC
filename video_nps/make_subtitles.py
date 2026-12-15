@@ -5,7 +5,7 @@ Timing model matches assemble.py exactly: each segment is (clip duration + 1.2s)
 and speech begins 0.4s into each segment (adelay=400). Requires imageio-ffmpeg
 (the same bundled binary assemble.py uses).
 
-Outputs (tracked in git): CCS_Pension_Rules_2021_Explainer.srt, chapters.txt,
+Outputs (tracked in git): CCS_NPS_UPS_Explainer.srt, chapters.txt,
 chapters_parts.txt.
 """
 import glob, json, os, re, subprocess, sys
@@ -91,7 +91,7 @@ def main():
             srt_lines.append("")
             cue_idx += 1
         offset += seg
-    with open(os.path.join(ROOT, 'CCS_Pension_Rules_2021_Explainer.srt'), 'w') as f:
+    with open(os.path.join(ROOT, 'CCS_NPS_UPS_Explainer.srt'), 'w') as f:
         f.write("\n".join(srt_lines))
     with open(os.path.join(ROOT, 'chapters.txt'), 'w') as f:
         for off, title in chapters:

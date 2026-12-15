@@ -209,7 +209,7 @@ except ImportError:
     warn("imageio_ffmpeg unavailable — audio checks skipped")
 
 # ---------- 4) SRT ----------
-srt_path = os.path.join(ROOT, "CCS_Pension_Rules_2021_Explainer.srt")
+srt_path = os.path.join(ROOT, "CCS_NPS_UPS_Explainer.srt")
 if os.path.exists(srt_path):
     text = open(srt_path, encoding="utf-8").read().strip()
     blocks = [b for b in text.split("\n\n") if b.strip()]

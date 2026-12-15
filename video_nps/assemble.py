@@ -49,7 +49,7 @@ def main():
     cfg = os.path.join(TMP, 'all_concat.txt')
     with open(cfg, 'w') as f:
         for seg in segs: f.write(f"file '{seg}'\n")
-    out = os.path.join(ROOT, 'CCS_Pension_Rules_2021_Explainer.mp4') if not partial else os.path.join(ROOT, 'preview_partial_UNVERIFIED.mp4')
+    out = os.path.join(ROOT, 'CCS_NPS_UPS_Explainer.mp4') if not partial else os.path.join(ROOT, 'preview_partial_UNVERIFIED.mp4')
     subprocess.check_call([FFMPEG, '-y', '-f', 'concat', '-safe', '0', '-i', cfg, '-c', 'copy', '-movflags', '+faststart', out], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     print('draft:', out)
 

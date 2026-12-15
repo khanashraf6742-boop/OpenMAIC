@@ -1,0 +1,188 @@
+[
+ {
+  "key": "01_rebuild_title",
+  "kicker": "Whiteboard explainer",
+  "title": "NPS, UPS, PFRDA & NPS Gratuity: The Honest Map",
+  "bullets": [
+   "For Central Government civil servants covered by the NPS",
+   "Where your money goes, how it exits, and what you are paid",
+   "Built from Gazette notifications, PFRDA regulations and DoPPW orders",
+   "This is a guide, not legal advice — verify official documents"
+  ],
+  "sources": [
+   "NPS: F.No. 5/7/2003-ECB&PR (22.12.2003); G.S.R. 227(E) (31.03.2021); UPS: F.No. FX-1/3/2024-PR (24.01.2025); PFRDA Ops Regs (19.03.2025); G.S.R. 599(E) (02.09.2025); Gratuity: G.S.R. 658(E) (23.09.2021)"
+  ],
+  "narration": "Welcome. This is a whiteboard explainer of the retirement framework that applies to Central Government civil servants who joined on or after the first of January 2004. We cover the National Pension System, the new Unified Pension Scheme that sits inside it, the PFRDA rules that govern exits and withdrawals, and the gratuity rules for NPS subscribers. Everything here is built from the Gazette text and the latest DoPPW and PFRDA orders, with anything we could not verify marked plainly as unverified. This is educational, not a legal opinion on your service."
+ },
+ {
+  "key": "02_three_roads",
+  "kicker": "Big picture",
+  "title": "The Three Retirement Roads",
+  "type": "table",
+  "columns": ["Road", "What it is", "Backbone", "Typical payout"],
+  "col_fracs": [1.1, 1.6, 1.3, 1.5],
+  "rows": [
+   ["OPS — old rules", "Defined benefit; govt pays 50% of last-drawn pay", "CCS (Pension) Rules, 2021", "50% + DR"],
+   ["NPS — 2004 onwards", "Defined contribution; you invest, corpus pays", "G.S.R. 227(E) 2021; PFRDA Act 2013", "Corpus-linked"],
+   ["UPS — 2025 option", "Assured payout option inside NPS; fund-based", "F.No. FX-1/3/2024-PR; G.S.R. 599(E) 2025", "50% cap formula or corpus"]
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021; DFS notification F.No. FX-1/3/2024-PR, 24.01.2025; CCS (Pension) Rules, 2021"
+  ],
+  "narration": "There are three roads on the map. The old defined-benefit pension pays half of last-drawn pay and is now limited to those covered before 2004 or exempted. The National Pension System is a defined-contribution market-linked road that every appointee from 2004 rides by default. The Unified Pension Scheme, operational from the first of April 2025, is an assured-payout option inside the NPS: same account, same contributions, but with a backstop formula designed by the Finance Ministry and regulated by PFRDA. Which road you are on changes everything that follows."
+ },
+ {
+  "key": "03_who_covered",
+  "kicker": "Coverage",
+  "title": "Who Is In, Who Is Out",
+  "bullets": [
+   "Appointed substantively to a civil post on or after 01.01.2004: NPS (or UPS) applies",
+   "Civilian Defence Services personnel are covered too (arms-act staff are not)",
+   "Out: Railways, AIS, casual/daily-rated, contingency-paid, contract, local foreign recruits",
+   "Out: persons to whom CCS (Pension) Rules apply by special/general order",
+   "Appointed before 01.01.2004: pension rules continue to apply"
+  ],
+  "sources": [
+   "CCS (Implementation of NPS) Rules, 2021, Rule 2; CCS (UPS) Rules, 2025, Rule 2"
+  ],
+  "narration": "The gateway rule is appointment date. If you were appointed substantively to a Central Government civil post on or after the first of January 2004, you are inside the NPS — and if you opted for it, the UPS. Civilian defence employees are covered; uniformed forces are not. Railways, all-India services, casual and daily-rated staff, contract workers, contingency-paid staff and locally recruited foreign-post staff are all outside. And anyone to whom the pension rules apply by a special or general order is outside too. Permanent coverage follows your service, not the label on the file."
+ },
+ {
+  "key": "04_timeline",
+  "kicker": "How we got here",
+  "title": "Timeline: From 1998 to Today",
+  "type": "flowchart",
+  "nodes": [
+   "1998 OASIS — Old Age Income Security report asks for defined-contribution reform",
+   "22.12.2003 DEA notification F.No. 5/7/2003-ECB&PR — NPS announced for 01.01.2004 recruits",
+   "01.01.2004 NPS goes live for new Central Government appointees",
+   "2013 PFRDA Act, 2013 (Act 23 of 2013) gives the framework a statutory home",
+   "2015 PFRDA (Exits and Withdrawals under NPS) Regulations notified (11.05.2015)",
+   "01.04.2019 Government contribution up from 10% to 14%; 10% employee stays",
+   "31.03.2021 CCS (Implementation of NPS) Rules, 2021 — G.S.R. 227(E)",
+   "23.09.2021 CCS (Payment of Gratuity under NPS) Rules, 2021 — G.S.R. 658(E)",
+   "01.01.2024 Gratuity ceiling raised Rs 20 L -> Rs 25 L (O.M. 30.05.2024)",
+   "24.08.2024 Cabinet approves Unified Pension Scheme; 24.01.2025 DFS notification; 01.04.2025 UPS operational; 02.09.2025 CCS (UPS) Rules, 2025 — G.S.R. 599(E)"
+  ],
+  "sources": [
+   "F.No. 5/7/2003-ECB&PR 22.12.2003; PFRDA Act 2013; PFRDA/12/RGL/139/8; G.S.R. 227(E); G.S.R. 658(E); O.M. 28/03/2024-P&PW(B); FX-1/3/2024-PR; G.S.R. 599(E)"
+  ],
+  "narration": "The road here started with the 1998 OASIS report, which said defined-benefit pensions were unaffordable and proposed defined-contribution savings. In December 2003 the Finance Ministry notified the new pension system for anyone joining on or after 2004. It took a decade to give it a statute — the PFRDA Act in 2013 — then exit rules in 2015, a contribution hike to fourteen percent in 2019, proper NPS implementation rules in 2021, gratuity parity the same year, and a ceiling rise to twenty-five lakh in 2024. In 2025 the Unified Pension Scheme arrived as an assured-payout option inside the NPS. Each layer sits on the last."
+ },
+ {
+  "key": "05_act_anatomy",
+  "kicker": "Statute",
+  "title": "What the PFRDA Act Actually Does",
+  "bullets": [
+   "Act 23 of 2013 — statutory home for pension regulation (not a pension scheme by itself)",
+   "Section 3(1): PFRDA established — the regulator you will actually deal with",
+   "Section 20: the NPS referenced — contributions -> individual pension account",
+   "Section 27: Central Recordkeeping Agencies must register with PFRDA",
+   "Section 52: PFRDA may make regulations — the exit rules and UPS rules live here",
+   "Section 14: circulars and directions to intermediaries and nodal offices"
+  ],
+  "sources": [
+   "PFRDA Act, 2013 (23 of 2013), ss. 3(1), 5, 14, 20, 27, 52"
+  ],
+  "narration": "The PFRDA Act did not create your pension; it created the referee. Section 3(1) establishes the Authority that regulates pension funds, record keepers and points of presence. Section 20 is where the NPS itself is referenced as a section-twenty scheme feeding individual pension accounts. Section 27 forces every Central Recordkeeping Agency to register. Section 52 is the engine: it lets PFRDA write regulations — and that is exactly where the exit and withdrawal regulations of 2015, and the UPS Operationalisation Regulations of 2025, were made. When in doubt about which document governs, start from s.52 regulations."
+ },
+ {
+  "key": "06_who_does_what",
+  "kicker": "Who does what",
+  "title": "The Cast of Characters",
+  "type": "table",
+  "columns": ["Body", "Role", "You will meet them for"],
+  "col_fracs": [1.15, 1.9, 1.6],
+  "rows": [
+   ["PFRDA", "Statute-loomed regulator — licences PFMs, CRAs, POPs; writes regulations", "Claims stalled, exit paper issues, scheme queries"],
+   ["NPS Trust", "Trustee of subscriber assets; holds units in trust", "Fund-unit level issues; trustee approvals"],
+   ["CRA (Protean / KFintech)", "Record keeper — allots PRAN, runs units ledger, moves your money", "Registration, statements, exit/claim processing"],
+   ["POP / Nodal office (HoO, DDO, PAO)", "Point of presence for govt staff — forwards forms, agrees documents", "New joinee enrolment, exit verification, NDC issues"],
+   ["PFM / APF", "Pension fund managers invest the corpus in notified patterns", "Fund choice, NAV, investment-pattern questions"],
+   ["ASP (Annuity Service Provider)", "Life insurer empanelled to pay your annuity", "Annuity quote, purchase, payout disputes"]
+  ],
+  "sources": [
+   "PFRDA Act ss. 3, 16, 27; PFRDA (Exits & Withdrawals) Regulations 2015 reg 2 & 8; NPS Trust"
+  ],
+  "narration": "Six bodies run this show. PFRDA is the referee. The National Pension System Trust holds the assets — your units are held in trust, never by PFRDA itself. The Central Recordkeeping Agencies, Protean and KFintech, keep the ledger: they allot your PRAN, record every unit, and process exits. Your own office — Head of Office, DDO and PAO — is your point of presence for verification and signatures. Pension fund managers invest the corpus; annuity providers pay you if you annuitise. Keep this cast straight: most delays are nodal-office delays, most corrections are CRA corrections, and PFRDA looks after the rules, not your file."
+ },
+ {
+  "key": "07_tiers",
+  "kicker": "Accounts",
+  "title": "Tier I and Tier II",
+  "type": "compare",
+  "left": {
+   "title": "TIER I",
+   "rows": [
+    "The pension account — contributions land here",
+    "Locked till 60 / superannuation / exit rules",
+    "10% employee + 14% government (UPS: 18.5% govt)",
+    "Tax deduction available on contributions",
+    "Exit governed by PFRDA 2015 Regulations"
+   ]
+  },
+  "right": {
+   "title": "TIER II",
+   "rows": [
+    "Voluntary savings account — add any amount",
+    "Fully withdrawable any time before exit",
+    "Only NPS subscribers can open one",
+    "No fresh tax deduction for it (generally)",
+    "Not needed for pension — skip if in doubt"
+   ]
+  },
+  "sources": [
+   "PFRDA (NPS) Tier II guidelines; Income Tax Act s. 80CCD"
+  ],
+  "narration": "Two accounts live under one PRAN. Tier I is the pension account: your salary contribution and the government match land here, it is locked to exit rules, and it carries the tax benefits. Tier II is a plain voluntary savings jar you can open only if you hold a Tier I account, withdraw from any time, and carry no special pension benefit. Most Central Government subscribers never need Tier II, and many CRA dashboards default to offering one — think twice before adding clutter and asset-allocation decisions you did not plan for."
+ },
+ {
+  "key": "08_film_map",
+  "kicker": "This film",
+  "title": "How This Explainer Is Built",
+  "bullets": [
+   "Part c — CCS (Implementation of NPS) Rules, 2021 rule by rule",
+   "Part d — the same rules, service to exit, table by table",
+   "Part e — PFRDA exit and withdrawal regulations, with Dec 2025 amendments flagged",
+   "Part f — gratuity for NPS subscribers: G.S.R. 658(E) + the Rs 25 lakh ceiling",
+   "Part g — UPS end to end: DFS notification, PFRDA 2025 regs, G.S.R. 599(E)",
+   "Parts h, i, j — worked computations, orders desk, common traps"
+  ],
+  "sources": [
+   "video_nps/OUTLINE.md — full build plan"
+  ],
+  "narration": "Here is the shape of the next two hours. First the 2021 implementation rules, rule by rule, because your service-side obligations are written there. Then the exit rules, because that is where your money becomes a payout. Then gratuity — the one defined-benefit benefit NPS subscribers still keep, with its twenty-five-lakh ceiling. Then the Unified Pension Scheme in full: what it is, who can claim it, the formula behind the assured payout, and the paperwork. Finally, worked examples and the orders desk — the traps, the circulars, the fine print."
+ },
+ {
+  "key": "09_reading_rules",
+  "kicker": "Ground rules",
+  "title": "How To Read What Comes Next",
+  "bullets": [
+   "A Gazette notification trumps an advertisement, circular or this film",
+   "An O.M. explains the notification; where they clash, the notification stands",
+   "Rule numbers here follow the 31.03.2021 NPS Rules text (G.S.R. 227(E))",
+   "Flagged items: correct as of Dec 2026, not yet verbatim-verified or unsettled",
+   "DR figures move every January and July — re-check before acting"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021; O.M. hierarchy — DoPPW practice"
+  ],
+  "narration": "Before we dive in, three discipline points. One, the Gazette notification is supreme — if this film and the Gazette ever disagree, the Gazette wins, and we will say so where we are paraphrasing it. Two, office memorandums are the government explaining itself; they operationalise the rules and occasionally amend ceilings, like the twenty-five-lakh gratuity order, but they never rewrite the parent rule. Three, where we have not read a clause verbatim, or where a date is genuinely disputed — we flag it rather than invent it. Accuracy over polish, every time."
+ },
+ {
+  "key": "10_not_advice",
+  "kicker": "Disclaimer",
+  "title": "Not Legal Advice — Read This First",
+  "bullets": [
+   "Explainer only — your service book and the Gazette govern",
+   "Dates in Gazette notifications vs O.M. applicability can differ (8th CPC reset pending)",
+   "If your service book, option form or PRAN is wrong, fix it before relying on this",
+   "Family, disability and invalidation paths have special rules — flagged where needed",
+   "Consult your PAO / nodal office for any claim-specific decision"
+  ],
+  "sources": [
+   "G.S.R. 227(E) r.27; CCS (UPS) Rules 2025 r.29 — interpretation by DoPPW"
+  ],
+  "narration": "Final ground rule before we start. This film explains the law; it does not apply it to you. Your service book, your PRAN, your option forms and your department's nodal guidance are the operative documents. If anything here seems to clash with your file, your file wins for your case — and the Gazette wins for the law. Claims involving disability, invalidation, family pension or missing persons carry special provisions we flag as we go. Every chapter ends with the exact source for what it claimed, so you can check me, not trust me."
+ }
+]

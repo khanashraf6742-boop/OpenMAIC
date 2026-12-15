@@ -30,71 +30,6 @@ F_SMALL= lambda s: ImageFont.truetype(os.path.join(FONTS, "PatrickHand-Regular.t
 
 CALLOUTS = {
  "01_rebuild_title": None,
- "02_bigpicture": ("13", "chapters in one\nretirement file"),
- "03_chapter_map": ("87", "rules across\n13 chapters"),
- "04_eligibility": ("31.12.2003", "the coverage\ndate line"),
- "05_qualifying_service": ("18 y / 5 y", "verification\nmilestones"),
- "06_pension_formula": ("50 %", "of emoluments or\navg. emoluments"),
- "07_gratuity": ("Rs 25 L", "gratuity ceiling\nfrom 01.01.2024"),
- "08_family_pension": ("30 / 50 %", "ordinary / enhanced\nfamily pension"),
- "09_procedure": ("T − 6 mo", "Form 6-A\nfiling deadline"),
- "10_faq_closing": ("40 %", "max commuted\n(restored in 15 yrs)"),
- "11_ch1_definition": ("Rule 2", "the gate that\ndecides coverage"),
- "12_ch2_conduct": ("Rule 8", "provisional only;\ngratuity stays frozen"),
- "13_ch3_counting": ("Rule 26", "verification ~\n18 yrs of service"),
- "14_suspension_resign": ("Rule 25", "past service revives\non reinstatement"),
- "15_ch4_emoluments": ("FR 9(21)", "what ‘emoluments’\nactually means"),
- "16_ch5_superannuation": ("R. 33 / 34", "superannuation vs\nvoluntary retirement"),
- "17_invalid_family_election": ("Rule 2(5)", "the NPS carve-out —\nverify the option"),
- "18_pension_types": ("Rule 44", "pension classes:\nordinary to invalid"),
- "19_gratuity_formula": ("Rs 25 L", "cap on gratuity\n(from 01.01.2024)"),
- "20_death_gratuity": ("33×", "max multiple —\ndeath gratuity"),
- "21_residuary_gratuity": ("12 ×", "emoluments shortfall\nwithin 5 years"),
- "22_family_priority": ("Form 3", "gratuity nomination —\n≠ Form A / Form 6-A"),
- "23_family_basics": ("Rs 9,000–\nRs 75,000", "ordinary family\npension band"),
- "24_family_priority_order": ("50(8)(a)", "multiple wives —\nequal shares"),
- "25_enhanced_family_pension": ("67", "fixed age — enhanced\nFP stops here"),
- "26_missing_person": ("Rule 51", "missing person —\n6-month bar"),
- "27_commutation": ("40 %", "max commuted\n+ DR on full pension"),
- "28_ndr_and_dues": ("~ 8 mo", "No Demand Certificate\nto the Directorate"),
- "29_form6a_deepdive": ("15.10.2024", "Form 6-A live on\nBhavishya / e-HRMS"),
- "30_accounts_ppons": ("21 days", "CPAO Special Seal\nof Authority"),
- "31_death_claims": ("15 days", "provisional family\npension — Rule 75(1)"),
- "32_appeals_review": ("2 years", "no adverse revision\nwithout DoPPW"),
- "33_osm_dr_other_benefits": ("63 %", "DR from 01.07.2026\n+ 8th CPC due ~ May ’27"),
- "34_common_myths": ("5", "costly mix-ups\nto avoid"),
- "c01_notification": ("868(E)", "the Gazette that\nstarted it — 20.12.2021"),
- "c02_application_h": ("(a)-(h)", "who these rules\nare NOT for"),
- "c03_explanations": ("6", "explanation categories\nthat extend coverage"),
- "c04_definitions": ("Rule 3", "the dictionary —\nevery term defined"),
- "c05_transfer_in": ("Rule 4", "transfer in +\nwritten election"),
- "c06_claims_double": ("Rule 5 / 6", "claims at entitlement\nno double pensions"),
- "c07_good_conduct": ("Rule 7", "future good conduct —\nan implied condition"),
- "c08_rule8_flow": ("1/3", "max monthly recovery\nfrom pension"),
- "c09_provisional": ("Rule 8(4)", "provisional pension —\ngratuity frozen meanwhile"),
- "c10_commercial_flow": ("1 year", "bar on post-retirement\ncommercial employment"),
- "c11_commercial_parts": ("(i)-(ii)", "what ‘commercial\nemployment’ means"),
- "c12_foreign_govt": ("Rule 10", "employment under a\nforeign Government"),
- "c13_forms_map": ("Form map", "every form and format\nin one place"),
- "c14_handoff": ("Ch III", "next — qualifying\nservice, Rules 11-30"),
- "d01_chapter3_map": ("11-30", "Chapter III —\nthe counting house"),
- "d02_rule11_commencement": ("18 yrs", "age bar for\nthe count"),
- "d03_rule12_conditions": ("Rule 12", "consolidated\nor local fund"),
- "d04_rule13_state_govt": ("31.12.2003", "the cut-off —\nstate service"),
- "d05_rule14_autonomous": ("PSU", "never counts\nas qualifying"),
- "d06_rule15_casual": ("50 %", "of temporary-status\nservice counts"),
- "d07_rule16_17_probation": ("Rule 17", "apprentice —\nno count"),
- "d08_rule18_contract": ("CPF", "refund the employer\nshare to convert"),
- "d09_rule19_reemployed": ("36", "monthly instalments\nto refund"),
- "d10_rule20_military": ("Rule 20", "military -> civil —\nrefund & count"),
- "d11_rule21_leave": ("EOL", "only the certified\nkind counts"),
- "d12_rule22_training": ("Rule 22(4)", "regularised gaps\ncount"),
- "d13_rule23_suspension": ("Rule 23", "vindication unlocks\nthe count"),
- "d14_rules24_26_forfeit": ("Rule 26(8)", "absorption resignations\nnot forfeited"),
- "d15_rules27_28_interruption": ("Rule 28", "condonation is\nautomatic by default"),
- "d16_rule29_un": ("Rule 29", "contribute, or\ncarry the gap"),
- "d17_rule30_verification": ("Format 4", "two audits —\nfinal thereafter"),
- "d18_handoff": ("Ch IV", "next — emoluments\n& average, Rules 31-32"),
 }
 
 def dot_grid(d):
@@ -161,7 +96,7 @@ def draw_doc(d, x, y, s=1.0):
 
 def top_bar(d, slide, idx, total):
     # brand chip (left)
-    brand = "CCS (PENSION) RULES 2021"
+    brand = "NPS · UPS · PFRDA · NPS GRATUITY"
     f = F_KICK(23)
     tw = d.textlength(brand, font=f)
     d.rounded_rectangle([64, 46, 64 + tw + 44, 96], radius=12, fill=TEAL)
@@ -173,7 +108,7 @@ def top_bar(d, slide, idx, total):
     d.rounded_rectangle([W - 64 - pw - 40, 46, W - 64, 96], radius=12, outline=INK, width=3)
     d.text((W - 64 - pw - 20, 52), page, font=fp, fill=INK)
     # kicker
-    kick = slide.get("kicker", "CCS (Pension) Rules, 2021").upper()
+    kick = slide.get("kicker", "NPS · UPS · PFRDA").upper()
     d.text((66, 112), kick, font=F_SMALL(22), fill=BLUE)
 
 def title_block(d, slide, idx):
@@ -237,7 +172,7 @@ def footer(d, total=0):
             break
         size -= 1
     f = F_SMALL(size)
-    d.text((66, H - 84), "CCS (Pension) Rules 2021  ·  whiteboard explainer", font=f, fill=GRAY)
+    d.text((66, H - 84), "NPS · UPS · PFRDA · NPS GRATUITY  ·  whiteboard explainer", font=f, fill=GRAY)
     d.text((66, H - 61), "not legal advice — verify before acting", font=f, fill=GRAY)
 
 def hero_slide(slide, idx, total):
@@ -247,7 +182,7 @@ def hero_slide(slide, idx, total):
     d.rounded_rectangle([24, 24, W-24, H-24], radius=3, outline=INK, width=4)
     d.rounded_rectangle([40, 40, W-40, H-40], radius=2, outline=(168, 165, 154), width=1)
     # top brand strip
-    brand = "CCS (PENSION) RULES 2021"
+    brand = "NPS · UPS · PFRDA · NPS GRATUITY"
     f = F_KICK(26); tw = d.textlength(brand, font=f)
     d.rounded_rectangle([(W-tw)/2 - 30, 52, (W+tw)/2 + 30, 108], radius=14, fill=TEAL)
     d.text(((W-tw)/2, 64), brand, font=f, fill=(255, 255, 255))
@@ -261,11 +196,11 @@ def hero_slide(slide, idx, total):
     yline = y + len(lines)*88 + 8
     brush_underline(d, (W - 680)/2, (W + 680)/2, yline, seed=42)
     sub = F_BODY(34)
-    subline = "the honest map — from coverage to calculation, filing to retirement"
+    subline = "the honest map — three roads, exits, gratuity and the fine print"
     sw = d.textlength(subline, font=sub)
     d.text(((W - sw)/2, yline + 46), subline, font=sub, fill=BLUE)
     # feature chips
-    chips = ["SOURCE-VERIFIED", "ELIGIBILITY -> GRATUITY -> FAMILY PENSION", "PROCEDURE & TIMELINES"]
+    chips = ["SOURCE-VERIFIED", "NPS -> UPS -> EXITS", "GRATUITY & FORMS"]
     cf = F_SMALL(22)
     widths = [d.textlength(c, font=cf) + 54 for c in chips]
     total_w = sum(widths) + 20*(len(chips)-1)
