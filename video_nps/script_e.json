@@ -1,0 +1,369 @@
+[
+ {
+  "key": "e01_part_e",
+  "kicker": "Part e · Exit Regulations",
+  "title": "The Money-Out Rulebook",
+  "bullets": [
+   "PFRDA (Exits & Withdrawals under NPS) Regulations, 2015 — notified 11.05.2015",
+   "Consolidated, last amended 16.12.2025 (published 02.02.2026)",
+   "Government sector = Regulation 3 (as substituted); non-govt = Regulation 4",
+   "CCS NPS Rules 2021 point here for every benefit computation",
+   "Dec-2025 amendment: deferral till 85; corpus tiers Rs 8L / Rs 12L / Rs 5L / Rs 2.5L"
+  ],
+  "sources": [
+   "PFRDA (Exits and Withdrawals under NPS) Regulations, 2015, consolidated 16.12.2025"
+  ],
+  "narration": "Part e is the rulebook that converts your corpus into rupees. The PFRDA Exit and Withdrawal Regulations of 2015 — notified 11 May 2015 — were consolidated with everything up to the 16 December 2025 amendment, published on 2 February 2026. Government-sector exit is Regulation 3 as substituted; non-government sector is Regulation 4. Every rupee figure in the 2021 service rules funnels through here — superannuation, voluntary retirement, absorption, invalidation, resignation, death. The December 2025 amendment rewrote the tiers and pushed deferral to age eighty-five. Read this part before you read any NPS brochure."
+ },
+ {
+  "key": "e02_structure",
+  "kicker": "Part e · Map",
+  "title": "Regulation 3, Sub-Regulation (1) — the Four Exits",
+  "type": "flow",
+  "steps": [
+   "(a) Superannuation / service-rule retirement / age 60+ — stay to 85, then exit",
+   "(b) Resignation / dismissal / removal — voluntary closure, 80% annuity",
+   "(c) Death before superannuation — 80% mandatory annuity for family",
+   "(d) Invalidation / disability / premature retirement per service rules — exit as (a)"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(a)-(d), as amended 16.12.2025"
+  ],
+  "narration": "Regulation 3 sub-regulation 1 gives you four doors. Clause a: superannuation or service-rule retirement — you stay in NPS till eighty-five, then exercise the exit choice. Clause b: resignation, dismissal or removal — voluntary account closure with eighty percent mandatory annuity. Clause c: death before superannuation — eighty percent mandatory annuity for your nominee or legal heirs. Clause d: invalidation, disability, or premature retirement as the service rules allow — treated as a clause a exit, meaning superannuation arithmetic. Remember which door applies to your file — every number downstream hangs on it."
+ },
+ {
+  "key": "e03_superannuation",
+  "kicker": "Part e · Reg. 3(1)(a)",
+  "title": "Superannuation Exit: Stay Till 85, Then Choose",
+  "bullets": [
+   "On attaining superannuation / retirement age: remains in NPS till age 85 until exit exercised",
+   "On exit: at least 40% of accumulated pension wealth → default annuity",
+   "Balance → lump sum, or Systematic Lump Sum Withdrawal / Systematic Unit Redemption (SLW/SUR), or Authority-approved options",
+   "Default annuity: life of subscriber + spouse, return of purchase price, re-issued mother → father → children → legal heirs",
+   "If default annuity unavailable / opted out: subscriber picks any empanelled ASP annuity type",
+   "Post-superannuation account fees borne by subscriber"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(a), Explanation (i)-(iii), as amended 16.12.2025"
+  ],
+  "narration": "Clause a is the normal door. You reach superannuation — or service-rule retirement — and you remain in NPS till eighty-five, until you exercise the exit choice. Then at least forty percent of your accumulated pension wealth mandatorily buys the default annuity: for life, for you and your spouse if any, with return of purchase price, re-issued to your mother, then father, then children, then legal heirs in order. The balance comes out as lump sum, or SLW, or SUR, or another Authority-approved option. If the default annuity is unavailable or you opt out, you pick any annuity type from empanelled providers. Fees on a post-superannuation account are yours."
+ },
+ {
+  "key": "e04_tiers",
+  "kicker": "Part e · Reg. 3(1)(a)",
+  "title": "The Corpus Tiers — Rs 8L and Rs 12L",
+  "type": "table",
+  "columns": ["Wealth", "Government-sector exit rule", "Note"],
+  "col_fracs": [1.05, 2.6, 1.35],
+  "rows": [
+   ["Up to Rs 8,00,000", "100% lump sum (or SLW/SUR) — no annuity required", "Option, not obligation"],
+   ["Rs 8,00,001 - Rs 12,00,000", "Up to Rs 6,00,000 lump sum/SLW; balance SUR for at least 6 years or annuity", "Partial annuity-free band"],
+   ["Above Rs 12,00,000", "Default: >= 40% annuity; balance lump sum/SLW/SUR", "Standard clause (a)"],
+   ["Defer drawing", "Deferral of annuity purchase / lump sum till age 85", "Death in deferral: annuity bought by family default sequence"]
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(a) provisos, as amended 16.12.2025"
+  ],
+  "narration": "The December 2025 amendment tiered the lump-sum freedom. If your corpus is eight lakh or below, you may take all of it — no annuity. Between eight and twelve lakh, you may pull out up to six lakh as lump sum or SLW, and the balance must serve at least six years of systematic unit redemption, or buy an annuity. Above twelve lakh, the default rule holds: forty percent to annuity, rest free. And whatever your tier, you can defer the annuity purchase or the lump sum till eighty-five — with the protection that on death during deferral, the family default annuity kicks in automatically."
+ },
+ {
+  "key": "e05_resignation_exit",
+  "kicker": "Part e · Reg. 3(1)(b)",
+  "title": "Resignation, Dismissal, Removal: 80% Annuity",
+  "bullets": [
+   "On permitted resignation / dismissal / removal orders: voluntary closure of account",
+   "At least 80% of accumulated pension wealth mandatorily → default annuity (or provider-made available)",
+   "Balance → lump sum / SLW / SUR / Authority-approved options",
+   "Wealth <= Rs 5,00,000 (or Authority-approved limit): 100% lump sum / SLW / SUR — no annuity",
+   "Cessation of employment is not, by itself, an 'exit' event until claim is initiated"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(b) and (k) definition proviso, as amended 16.12.2025"
+  ],
+  "narration": "Clause b is the resignation math. Permitted resignation, dismissal or removal — you may voluntarily close the account, but at least eighty percent of the corpus must mandatorily buy a default annuity, or another annuity made available by empanelled providers. The rest comes as lump sum or SLW or SUR. Only if your wealth is five lakh or less can you take everything in one go. One nuance: ceasing employment is not itself an exit — the exit crystallises when the claim is initiated and processed. So account fees and units keep moving until the closure actually settles."
+ },
+ {
+  "key": "e06_death",
+  "kicker": "Part e · Reg. 3(1)(c)",
+  "title": "Death Before Superannuation: 80% for the Family",
+  "bullets": [
+   "At least 80% mandatorily → default annuity for nominee(s) / legal heir(s)",
+   "Default annuity: life annuity for spouse (if any) + return of purchase price",
+   "Re-issued mother → father → children → legal heirs, in order",
+   "Balance → lump sum / SLW / SUR to nominee(s) or legal heir(s)",
+   "Wealth <= Rs 8,00,000 → nominee/heir may withdraw 100% lump sum",
+   "Wealth > Rs 8,00,000 and <= Rs 12,00,000 → up to Rs 6,00,000 lump sum; balance SUR >= 6 years or annuity"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(c), provisos, as amended 16.12.2025"
+  ],
+  "narration": "Clause c is the hardest slide. On death before superannuation, at least eighty percent of the corpus mandatorily buys the default annuity — for your spouse's life, then re-issued to your mother, your father, your children. The balance goes to your nominee or legal heirs. And the December 2025 tiers reach even here: eight lakh or below, the family takes everything as lump sum; between eight and twelve lakh, up to six lakh free, rest over six-plus years of SUR; above that, eighty percent annuity. If no default annuity exists, the nominee chooses from empanelled providers — the law protects the family, but the paperwork decides who actually gets paid."
+ },
+ {
+  "key": "e07_missing",
+  "kicker": "Part e · Reg. 3(1)(d)",
+  "title": "Missing Person: 20% Now, 80% Later",
+  "bullets": [
+   "Nodal office identifies subscriber as missing (FIR + police report not traced)",
+   "Indemnity bond from nominee(s)/legal heir(s) to NPS Trust",
+   "20% of accumulated wealth paid as interim relief in lump sum immediately",
+   "Remaining 80% → default annuity after determination as missing & presumed dead (Indian Evidence Act 1872)",
+   "All payments adjusted against future claims if subscriber reappears"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(d), as amended"
+  ],
+  "narration": "One clause almost nobody quotes: the missing-person route. Nodal offices certify a disappearance from an FIR plus a police no-trace report, the nominee signs an indemnity bond, and twenty percent of the wealth pays out immediately as interim relief. The remaining eighty percent converts to the default annuity only after determination as missing and presumed dead under the Indian Evidence Act, 1872. Every interim rupee is adjustable if the subscriber reappears. If someone in your office is missing, the family's first call is the nodal office, not the CRA — the sequence starts there."
+ },
+ {
+  "key": "e08_invalidation_path",
+  "kicker": "Part e · Reg. 3(1)(d) + Explanation (iv)",
+  "title": "Invalidated? Treated as Superannuation",
+  "bullets": [
+   "Invalidated / disabled / prematurely retired as per service rules => exit per clause (a)",
+   "Central Govt list: 20 years regular service; FR 56(j) / SVRS; invalidation; boarding out; absorption (no NPS in new org)",
+   "Meaning: >= 40% mandatory annuity — NOT the 80% resignation tier",
+   "For absorption: exit payable only when you finally leave the new body",
+   "Table 1 of Schedule I lists all exit benefits in tabular form"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(d), Explanation; Schedule I Table 1"
+  ],
+  "narration": "Invalidation is where service law meets exit law. If your discharge certificate cites invalidation, disablement, premature retirement under the service rules — twenty years' regular service, Fundamental Rule 56(j), the surplus-employees scheme, boarding out, absorption where the new organisation has no NPS — then your exit is computed on clause a terms: at least forty percent to annuity, not eighty. That is deliberate policy: these exits are not faults. The Explanation to Regulation 3 lists the five Central Government grounds verbatim. If your discharge order uses any of them, the exit goes through clause a — demand it in writing from your DDO."
+ },
+ {
+  "key": "e09_deferral",
+  "kicker": "Part e · Deferral",
+  "title": "Defer Till 85 — The Longest Default",
+  "bullets": [
+   "Annuity or lump-sum purchase may be deferred till age 85",
+   "Submit request to NPS Trust / intermediary — any time before exit; exit option available any time during deferral",
+   "Death during deferral of annuity → default annuity mandatorily purchased by family (spouse first, then mother/father/children/heirs)",
+   "Death during deferral of lump sum → deferred amount to nominee(s) / legal heir(s)",
+   "Account charges continue through deferral — corpus keeps moving"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(a) provisos, as amended 16.12.2025"
+  ],
+  "narration": "Deferral is a choice to stay invested past retirement. You may postpone the annuity purchase or the lump sum until eighty-five — and switch to actual exit at any time inside that window by submitting a request to the NPS Trust. The family is protected during deferral: on death, the annuity goes to the default family sequence automatically, and a deferred lump sum goes to your nominee or heirs. But the meter never stops — maintenance charges apply through the deferral period. Deferral is not a pause button; it is a longer strategy with the same rules."
+ },
+ {
+  "key": "e10_claim_process",
+  "kicker": "Part e · Process",
+  "title": "From CRA Claim-ID to Bank Account",
+  "type": "flow",
+  "steps": [
+   "CRA generates Claim-ID before age 60 / superannuation (or on exit event)",
+   "Nodal office (DDO/PAO) verifies the online exit request; documents forwarded to CRA",
+   "CRA executes: lump sum to bank mandate; annuity form to ASP; annuity purchase funds to ASP",
+   "ASP settles annuity; PIA remains frozen at exit"
+  ],
+  "sources": [
+   "PFRDA/CRA process; PFRDA exit process note (protean-cra.com), consolidated with Reg. 3(1)"
+  ],
+  "narration": "The machine behind the claim: the CRA pre-generates a claim ID as you near superannuation. You submit the exit form — online or through your nodal office — with PRAN, PAN, cancelled cheque, passbook copy, ID proof, residence proof, annuity application and, for death claims, the death certificate and legal-heir certificate. DDO or PAO verifies and authorises online; physical copies follow for record-keeping. The CRA then fires two payment instructions: the lump sum to your account, the annuity funds to your empanelled ASP. Track the claim ID weekly till it settles."
+ },
+ {
+  "key": "e11_docs",
+  "kicker": "Part e · Documents",
+  "title": "The Nine Documents You Will Actually Be Asked For",
+  "bullets": [
+   "Exit/withdrawal application form (SLW/SUR/annuity choice marked)",
+   "PRAN card — original / notarised affidavit if lost",
+   "Photo ID + residence proof (self-attested)",
+   "Cancelled cheque / bank certificate / passbook with photo, IFS code",
+   "Direct-credit mandate (bank account for lump sum)",
+   "Annuity application form — duly filled & signed",
+   "Death certificate (death cases) + legal heir certificate / succession certificate",
+   "Relieving letter / NOC where applicable",
+   "114-day rule-of-thumb: papers at PAO at least a month before retirement date"
+  ],
+  "sources": [
+   "CRA/PFRDA claim documentation practice; Reg. 3(1)"
+  ],
+  "narration": "Here is the document list your drawer needs twelve months before D-Day: the exit form with your SLW/SUR/annuity choice; the PRAN card — or a notarised affidavit if it lives under a sofa; photo ID and residence proof, self-attested; cancelled cheque or passbook with photo and IFS code; the direct-credit mandate; the annuity application, signed; and for death cases, the death certificate plus the legal heir or succession certificate. Retiring with a missing PRAN card adds a fortnight, guaranteed. Build the folder now — it is boring, and it is everything."
+ },
+ {
+  "key": "e12_worked_example",
+  "kicker": "Part e · Worked example",
+  "title": "Rs 1.2 Crore Corpus at Superannuation — the Arithmetic",
+  "bullets": [
+   "Accumulated pension wealth = Rs 1,20,00,000 (illustrative)",
+   "40% minimum annuity = Rs 48,00,000 → monthly annuity at ASP rate (assumed ~6-7% payout)",
+   "Balance Rs 72,00,000 → lump sum / SLW / SUR at your option",
+   "If wealth were <= Rs 8L → 100% could be withdrawn; <= Rs 12L → up to Rs 6L free",
+   "Deflation guard: annuity demand fixed at purchase — rate set by ASP on purchase date",
+   "Numbers illustrative — actual annuity rates are declared by ASPs, not by this film"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(a); ASP empanelment lists (PFRDA/IRDAI)"
+  ],
+  "narration": "Worked example, deliberately round numbers. Corpus of one crore twenty lakhs at superannuation. Forty percent — forty-eight lakhs — must buy the annuity, delivering whatever monthly pension the empanelled provider quotes on purchase day. The remaining seventy-two lakhs is lumpy yours: one withdrawal, or a six-year systematic unit redemption, or your mix. Had the corpus been eight lakhs, you could have walked away entirely; twelve lakhs, you could have taken six free. The annuity itself is a contract for life — the rate is set on the purchase date, not forever. PFRDA does not guarantee a percentage; the ASP does. Ask for three quotes before you sign."
+ },
+ {
+  "key": "e13_family_cases",
+  "kicker": "Part e · Family",
+  "title": "The Default Annuity Family Order",
+  "type": "flow",
+  "steps": [
+   "Subscriber + spouse, life annuities, return of purchase price",
+   "On both deaths → mother (living, dependent)",
+   "Then father (living, dependent)",
+   "Then children (surviving)",
+   "Then legal heir(s) / residuary"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(a) Explanation (i), as amended 16.12.2025"
+  ],
+  "narration": "The default annuity is a family annuity wearing a single name. It pays for you and your spouse, lifelong, and returns the purchase price at the end. Then it re-issues to your living dependent mother, then your living dependent father. After coverage of parents, it returns to your surviving children — and in absence of children, to your legal heirs. Everyone in that order matters, because the contract never lapses: it keeps paying, or keeps holding purchase price, until the chain ends. Nomination does not override this sequence — it is the law's default, and opting out requires specific written choice."
+ },
+ {
+  "key": "e14_sw",
+  "kicker": "Part e · Swavalamban",
+  "title": "Swavalamban & NPS-Lite — The Poverty Floor",
+  "bullets": [
+   "Swavalamban: govt co-contribution scheme for unorganised sector",
+   "Annuity must yield >= Rs 1,000/month; else entire wealth annuitised to reach Rs 1,000/month",
+   "Wealth <= Rs 1,00,000 => 100% lump sum option, no annuity",
+   "Completely separate ladder from Government sector NPS",
+   "Not applicable to CCS subscribers — included for completeness of the Regulations"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 4-6 (Swavalamban/NPS-Lite), as amended"
+  ],
+  "narration": "Context for completeness, one minute only. Swavalamban and NPS-Lite are the unorganised-sector ladder with government co-contribution — a different world from your PRAN. There the rule is a floor, not a ceiling: your annuity must touch one thousand rupees a month or your entire corpus is annuitised to reach it, and below one lakh of wealth the whole amount pays out as lump sum. Government servants do not touch this ladder — but it exists, and it explains why the Regulations say exit paths differ by category. Category first, numbers second."
+ },
+ {
+  "key": "e15_partial",
+  "kicker": "Part e · Partial withdrawals",
+  "title": "Partial Withdrawals Before Exit: The 25% Rule",
+  "bullets": [
+   "Allowed only for specified purposes (children's higher education/marriage, specified illness, disability, house) — after 3 years from joining",
+   "Cap: up to 25% of own contributions (employee share), not employer share",
+   "Max limited instances over the subscription life — [F] exact count per current text; highly restrictive",
+   "Each partial withdrawal reduces the final corpus — and feeds straight into UPS computation",
+   "UPS counts partial withdrawals against its own cap of 3 (including prior NPS ones)"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Chapter on partial withdrawals [verbatim pending — flagged F]; UPS Regs 2025"
+  ],
+  "narration": "Before exit, money can leave the account only for specified doors: children's education or marriage, specified critical illness, disability, sometimes housing — and only after three years in the scheme, capped at twenty-five percent of your own contributions, not the employer's. It is deliberately miserly, because every rupee out is a rupee smaller at exit. Two warnings: counting your instances matters doubly under UPS, which caps partial withdrawals at three including any taken in NPS; and each early withdrawal shrinks the IC numerator in the UPS admissible-payout formula you will meet in Part g."
+ },
+ {
+  "key": "e16_tier2",
+  "kicker": "Part e · Tier II",
+  "title": "Tier II: Your Side Account, Free to Leave",
+  "bullets": [
+   "Tier II is a voluntary savings layer on top of Tier I",
+   "No lock-in; exit/withdrawal any time — not constrained by the exit matrix",
+   "Tax treatment differs (no 80CCD benefit parity with Tier I) — verify before investing",
+   "Salaried central govt auto-enrolled in Tier I only; Tier II opened separately",
+   "Do not confuse the two when reading your CRA statement"
+  ],
+  "sources": [
+   "PFRDA Act 2013, s. 20; CRA practice; Income-tax s. 80CCD — verify on slide"
+  ],
+  "narration": "Tier II is the sibling almost nobody needs and everybody asks about. It is a voluntary savings account riding on your PRAN with no lock-in — you exit whenever you like, fully free, unlike Tier I with its gates and percentages. Government staff are auto-enrolled in Tier I only; Tier II is opened on request. The tax breaks differ — do not assume Tier II enjoys Tier I's Section 80CCD treatment; check the current Finance Act before touching it. On your CRA statement, read the two tiers as two separate ledgers wearing one number."
+ },
+ {
+  "key": "e17_complaints",
+  "kicker": "Part e · Grievance",
+  "title": "Exit Claim Stuck? The Escalation Ladder",
+  "type": "flow",
+  "steps": [
+   "Nodal officer (DDO/PAO) — first 15-30 days",
+   "CRA grievance cell (Protean / KFintech) — claim-ID ticket",
+   "PFRDA grievance (PG Portal / PFRDA concern) — 30 days typical",
+   "NPS Trust / PFRDA Ombudsman-equivalent escalation — persistent failure"
+  ],
+  "sources": [
+   "PFRDA grievance mechanism; CRA claim processing practice"
+  ],
+  "narration": "When the claim stalls, escalate in staircases, not shouts. Step one: your nodal office — DDO or PAO — with the claim ID in writing; most stalls are document gaps they alone can close. Step two: the CRA grievance cell, Protean or KFintech, quoting the claim ID — they run the register. Step three: PFRDA via the grievance portal — CPGRAMS PG-portal or PFRDA's own concern channel — quoting the same ID. Step four: the NPS Trust or PFRDA's appellate route for persistent failure. Thirty days per rung is a fair working assumption. Never let the claim ID sleep."
+ },
+ {
+  "key": "e18_dec2025",
+  "kicker": "Part e · The December 2025 package",
+  "title": "What Changed on 16 December 2025",
+  "bullets": [
+   "Consolidated text last amended 16.12.2025 (published 02.02.2026)",
+   "Exit age cap extended to 85 years (from 75)",
+   "SLW/SUR removed for govt superannuation exit? No — SLW/SUR available for balance over mandatory annuity",
+   "Corpus tiers Rs 8L / Rs 12L introduced; Rs 5L for resignation cases; Rs 2.5L legacy proviso",
+   "Deferment now till 85; death during deferral → family default annuity",
+   "All sectors aligned on SUR for 6-year redemption route"
+  ],
+  "sources": [
+   "PFRDA (Exits and Withdrawals ... ) (Amendment) Regulations, 2025, 16.12.2025; consolidated PDF 02.02.2026"
+  ],
+  "narration": "The December 2025 amendment deserves its own slide because it rewired the exit math. The upper age for staying in NPS and for deferral moved from seventy-five to eighty-five. The lump-sum freedom tiers — eight lakh, twelve lakh for most exits; five lakh for resignation — now apply across categories, including government. Systematic unit redemption for at least six years is the bridge instrument where a partial lump sum sits next to an annuity. If your adviser is quoting pre-2026 numbers — five lakh total, seventy-five years — show them the 16 December 2025 gazette. Old tables cost new money."
+ },
+ {
+  "key": "e19_comparing",
+  "kicker": "Part e · Compare",
+  "title": "Superannuation vs Resignation vs Death — the 40/80 Grid",
+  "type": "compare",
+  "left_title": "Superannuation (clause a)",
+  "right_title": "Resignation / death (b & c)",
+  "rows": [
+   ["Mandatory annuity", ">= 40% of wealth", ">= 80% of wealth"],
+   ["Trivial full-withdrawal floor", "Rs 8L / Rs 12L tiers", "Rs 5L (resignation) / Rs 8L-12L (death)"],
+   ["Default annuity", "Self + spouse; return of purchase price", "Spouse (death); self+spouse (resignation)"],
+   ["Entitlement after exit", "Partial: lump sum + annuity", "Partial: lump sum + annuity"],
+   ["Retirement extras", "Gratuity under G.S.R. 658(E)", "No gratuity on resignation; family may get ex-gratia"]
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Reg. 3(1)(a)-(c), as amended 16.12.2025"
+  ],
+  "narration": "Pin the grid to your notice board. Superannuation: forty percent mandatory annuity, tiers at eight and twelve lakh. Resignation or dismissal: eighty percent mandatory annuity, full freedom only below five lakh. Death before superannuation: eighty percent for the family, tiers at eight and twelve. The default annuity differs in who it serves — you and spouse on your exit; your spouse on your death. And on resignation you carry no gratuity entitlement — the gratuity rules under 658(E) demand five years minimum and a service-rule retirement, which resignation is not. Exit door first, entitlement second."
+ },
+ {
+  "key": "e20_schedule1",
+  "kicker": "Part e · Schedule I",
+  "title": "Schedule I, Table 1: The Master Table",
+  "bullets": [
+   "Every admissible exit benefit is tabulated in Table 1, Schedule I of the Regulations",
+   "Rows = exit events (clauses a-d); columns = wealth tiers & family status",
+   "Your PAO's computation sheet mirrors this table — ask to see it",
+   "If the office computes differently, cite the table — it is annexed to the gazette",
+   "Table 2 covers annuity service providers? [verify Schedule structure before quoting]"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, Schedule I (Table 1), as amended 16.12.2025"
+  ],
+  "narration": "If you remember one page of the Regulations for your life, it is Schedule I, Table 1 — the master grid pairing every exit event with every wealth tier and what is admissible. The PAO's computation worksheet is nothing but this table with your numbers inserted. When the office's arithmetic disagrees with yours, the gazette-annexed table wins — cite it. Structure of Table 2 is less certain from our read; never quote it without the consolidated text in front of you. Ask your PAO for the worksheet at the claim stage, not after settlement."
+ },
+ {
+  "key": "e21_traps",
+  "kicker": "Part e · Traps",
+  "title": "Six Traps in the Exit Regulations",
+  "bullets": [
+   "Confusing pre-superannuation 'voluntary exit' (10-yr lock-in) with VRS under service rules — different doors",
+   "Assuming gratuity survives resignation — it does not; 658(E) needs service-rule retirement",
+   "Letting the 15-day deferral intimation lapse under old practice — now till 85 by request anytime",
+   "Claiming the Rs 8L/₹12L tiers at the 'old' corpus value — corpus as on date of exit applies",
+   "Ignoring account charges during continuation after 60 — they erode the corpus silently",
+   "Not registering nomination after marriage/childbirth — death claims default to legal heirs, slower"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, as amended 16.12.2025; CCS Gratuity Rules 2021"
+  ],
+  "narration": "Six traps from the trenches. A voluntary exit before superannuation needs ten years in the system — it is not the same door as a service-rule voluntary retirement. Gratuity dies with resignation. The old fifteen-day deferral intimation is history; requests can land any time before exit now. The eight-and-twelve-lakh tiers apply on the corpus value at the date of exit, not on whatever your deduction chart last said. Charges during continuation after sixty quietly nibble the corpus — track them. And an unregistered nomination after every life event forces your family onto the legal-heir route — slower, costlier, angrier."
+ },
+ {
+  "key": "e22_handoff",
+  "kicker": "Part e · Wrap-up",
+  "title": "What Part e Taught You",
+  "bullets": [
+   "Regulation 3(1)(a): 40% annuity, stay till 85, tiers at 8/12L",
+   "Reg. 3(1)(b): resignation 80% annuity, 5L full-withdrawal floor",
+   "Reg. 3(1)(c): family — 80% default annuity; 8/12L tiers for death",
+   "Default annuity: self+spouse, return of purchase price, mother→father→children→heirs",
+   "Dec-2025 amendment governs all of the above — read the consolidated text"
+  ],
+  "sources": [
+   "PFRDA Exit Regulations 2015, consolidated 16.12.2025"
+  ],
+  "narration": "Part e in five lines. Clause a: forty percent annuity, stay till eighty-five, tiers at eight and twelve. Clause b: resign with eighty percent annuity, five lakh buys freedom. Clause c: on death, the family gets eighty percent as default annuity, eight and twelve lakh tiers included. The default annuity itself is the contract you never signed: you and your spouse, return of purchase price, re-issued mother to father to children to heirs. All of it changed on 16 December 2025 — read the consolidated gazette, never a summary. Next, Part f: the gratuity rulebook that sits on top of all this — G.S.R. 658(E)."
+ }
+]
