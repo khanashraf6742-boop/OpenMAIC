@@ -78,5 +78,41 @@
  {
   "key": "b10_payslip",
   "file": "audio/b10_payslip_p1.mp3"
+ },
+ {
+  "key": "b11_nomination_kyc",
+  "file": "audio/b11_nomination_kyc_p1.mp3"
+ },
+ {
+  "key": "b12_grievance",
+  "file": "audio/b12_grievance_p1.mp3"
+ },
+ {
+  "key": "b13_pointers",
+  "file": "audio/b13_pointers_p1.mp3"
+ },
+ {
+  "key": "b14_handoff",
+  "file": "audio/b14_handoff_p1.mp3"
+ },
+ {
+  "key": "c01_gate",
+  "file": "audio/c01_gate_p1.mp3"
+ },
+ {
+  "key": "c02_exclusions",
+  "file": "audio/c02_exclusions_p1.mp3"
+ },
+ {
+  "key": "c03_definitions",
+  "file": "audio/c03_definitions_p1.mp3"
+ },
+ {
+  "key": "c04_registration_flow",
+  "file": "audio/c04_registration_flow_p1.mp3"
+ },
+ {
+  "key": "c05_registration_clocks",
+  "file": "audio/c05_registration_clocks_p1.mp3"
  }
 ]
