@@ -1,0 +1,82 @@
+[
+ {
+  "key": "01_rebuild_title",
+  "file": "audio/01_rebuild_title_p1.mp3"
+ },
+ {
+  "key": "02_three_roads",
+  "file": "audio/02_three_roads_p1.mp3"
+ },
+ {
+  "key": "03_who_covered",
+  "file": "audio/03_who_covered_p1.mp3"
+ },
+ {
+  "key": "04_timeline",
+  "file": "audio/04_timeline_p1.mp3"
+ },
+ {
+  "key": "05_act_anatomy",
+  "file": "audio/05_act_anatomy_p1.mp3"
+ },
+ {
+  "key": "06_who_does_what",
+  "file": "audio/06_who_does_what_p1.mp3"
+ },
+ {
+  "key": "07_tiers",
+  "file": "audio/07_tiers_p1.mp3"
+ },
+ {
+  "key": "08_film_map",
+  "file": "audio/08_film_map_p1.mp3"
+ },
+ {
+  "key": "09_reading_rules",
+  "file": "audio/09_reading_rules_p1.mp3"
+ },
+ {
+  "key": "10_not_advice",
+  "file": "audio/10_not_advice_p1.mp3"
+ },
+ {
+  "key": "b01_2004_notification",
+  "file": "audio/b01_2004_notification_p1.mp3"
+ },
+ {
+  "key": "b02_decade_gap",
+  "file": "audio/b02_decade_gap_p1.mp3"
+ },
+ {
+  "key": "b03_act_table",
+  "file": "audio/b03_act_table_p1.mp3"
+ },
+ {
+  "key": "b04_trust_cra",
+  "file": "audio/b04_trust_cra_p1.mp3"
+ },
+ {
+  "key": "b05_flow",
+  "file": "audio/b05_flow_p1.mp3"
+ },
+ {
+  "key": "b06_tiers",
+  "file": "audio/b06_tiers_p1.mp3"
+ },
+ {
+  "key": "b07_default_choice",
+  "file": "audio/b07_default_choice_p1.mp3"
+ },
+ {
+  "key": "b08_contribution_math",
+  "file": "audio/b08_contribution_math_p1.mp3"
+ },
+ {
+  "key": "b09_arrears_interest",
+  "file": "audio/b09_arrears_interest_p1.mp3"
+ },
+ {
+  "key": "b10_payslip",
+  "file": "audio/b10_payslip_p1.mp3"
+ }
+]
