@@ -1,0 +1,324 @@
+[
+ {
+  "key": "c01_gate",
+  "kicker": "Part c · Rules 1-4",
+  "title": "Rules 1 to 4: Commencement and Coverage",
+  "bullets": [
+   "Rule 1: CCS (Implementation of NPS) Rules, 2021 — in force from publication (31.03.2021)",
+   "Rule 2: civilian government servants appointed substantively on/after 01.01.2004",
+   "Rule 2(a): Railway servants excluded — Railways run their own scheme",
+   "Rule 2(e)-(h): contract/casual/daily-rated/contingency/local foreign recruits out",
+   "Rule 2(h): persons to whom CCS (Pension) Rules apply by special/general order — out"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 1-2"
+  ],
+  "narration": "Start at the gate. Rule 1 says these rules are the Central Civil Services Implementation of NPS Rules, 2021, in force from the date of publication, the thirty-first of March 2021. Rule 2 defines the perimeter: any Central Government servant, including civilian defence civilians, appointed substantively on or after the first of January 2004 is inside — unless a named exception applies. Railways, casual staff, contract staff, contingency-paid staff, local foreign recruits and constitutional posts are outside, and so is anyone covered by a pension-rules order. Coverage is a documentary question, not a feeling; read your appointment order."
+ },
+ {
+  "key": "c02_exclusions",
+  "kicker": "Part c · Rule 2",
+  "title": "The Exclusion List, Line by Line",
+  "type": "table",
+  "columns": ["Rule 2", "Excluded class", "Governing framework"],
+  "col_fracs": [0.6, 2.0, 1.9],
+  "rows": [
+   ["(a)", "Railway servants", "Railway Services pension rules / NPS (Railways)"],
+   ["(b)-(c)", "Casual, daily-rated, contingency-paid persons", "None (daily wage) — no pension"],
+   ["(d)", "Members of All India Services (IAS/IPS/IFoS)", "AIS (Death-cum-Retirement Benefits) Rules"],
+   ["(e)", "Locally recruited foreign-post staff", "Local service terms + pension/ex-gratia rules"],
+   ["(f)", "Persons employed on contract", "Contract terms — no NPS unless notified"],
+   ["(g)", "Statutory/Constitutional service terms", "Respective statute/Constitution — own rules"],
+   ["(h)", "Persons to whom CCS (Pension) Rules apply by special/general order", "CCS (Pension) Rules, 2021"]
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 2"
+  ],
+  "narration": "The exclusions are exact because the stakes are exact. Railways run a parallel scheme. All India Services run theirs under the AIS retirement rules. Casual and daily-rated staff have no pension entitlement at all. Foreign recruits are governed by local terms. Contract staff have nothing unless specifically notified. Statutory posts fall under their own statute. And any servant to whom the pension rules apply by special or general order — think of the rare exception windows — stays under the pension rules. If your file does not name you, say so loudly at the DDO's window, not silently at retirement."
+ },
+ {
+  "key": "c03_definitions",
+  "kicker": "Part c · Rule 3",
+  "title": "Rule 3: The Words That Do the Heavy Lifting",
+  "bullets": [
+   "Accredited Bank — RBI or a bank appointed to handle ministry funds for the Trustee Bank path",
+   "Accumulated Pension Corpus — the monetary value of investments in your IPA",
+   "Annuity / ASP — periodic payment by a life insurer registered with IRDAI + empanelled by PFRDA",
+   "Authority = PFRDA — established under PFRDA Act 2013, s.3(1)",
+   "Central Recordkeeping Agency = registered under s.27 — Protean / KFintech",
+   "PRAN / IPA — your permanent number and individual pension account"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 3"
+  ],
+  "narration": "Six words unlock every clause ahead. Accredited bank is the channel the payment flows through. Your accumulated pension corpus is the rule-speak for the market value of your units at any moment. An annuity is a periodic payment from a licensed insurer — an annuity service provider — that you buy at exit. The Authority is PFRDA, the statutory referee. The Central Recordkeeping Agency is the ledger keeper registered under section 27. And the PRAN — your permanent retirement account number — is the thread that ties the service book, the ledger, the fund manager and your claim together. Quote these words precisely when you write it down."
+ },
+ {
+  "key": "c04_registration_flow",
+  "kicker": "Part c · Rule 4",
+  "title": "Registration: The Statutory Relay Race",
+  "type": "flowchart",
+  "nodes": [
+   "Day 0 — you join; submit Common Subscriber Registration Form + Rule 10 option (Form 1) + family details (Form 2)",
+   "Head of Office — ensure complete, countersign with date of receipt — within 3 working days",
+   "DDO — forwards to PAO/CDDO — within 3 working days",
+   "PAO/CDDO — processes, forwards to CRA through online system — within 3 working days",
+   "CRA — completes registration; allots PRAN; communicates to PAO/DDO",
+   "HoO — intimates PRAN to you; records in service book + CSRF; within 5 working days",
+   "Rule 4(9) — first contribution credited within 20 days of application, or by last day of joining month, whichever later",
+   "Rule 4(10) — registration not done in time? Salary paid with contribution withheld; credited with interest later",
+   "Rule 4(11) — option form action — in accordance with Rule 10 (see c10-c12)"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 4(1)-(11)"
+  ],
+  "narration": "Rule 4 is a relay, not a suggestion. You hand the registration form to the Head of Office with the Rule 10 option and your family details. The HoO countersigns within three working days, the DDO forwards within three, the PAO processes within three — nine working days to the CRA, roughly. The CRA completes registration and allots your PRAN. Five days later the service book carries it. And the first contribution must land within twenty days of your application or the last day of your joining month, whichever is later. Miss any baton pass and the money still comes, with interest — but your Form 2 family details might not be in the book, and that matters enormously later."
+ },
+ {
+  "key": "c05_registration_clocks",
+  "kicker": "Part c · Rule 4",
+  "title": "The Four Clocks in Rule 4",
+  "bullets": [
+   "Clock 1 — HoO countersigns within 3 working days of receipt",
+   "Clock 2 — DDO forwards within 3 working days of HoO receipt",
+   "Clock 3 — PAO/CDDO forwards to CRA within 3 working days of DDO receipt",
+   "Clock 4 — HoO intimates PRAN to subscriber + service book entry within 5 working days",
+   "Clock 5 — first contribution credited within 20 days of application or end of joining month, whichever later"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 4(2)-(9)"
+  ],
+  "narration": "Count the clocks out loud once: three days HoO, three days DDO, three days PAO, five days HoO-intimation after PRAN arrives, twenty days to first contribution. Nine working days from your desk to the ledger is the design. In practice the CRA's turn-around time is independent — but the three-days each stop are legal duties on named officers, and Rule 8 turns those duties into interest liability and delinquency proceedings when they slip. If your service book lacks the PRAN entry, ask in writing; do not ask at the pension office."
+ },
+ {
+  "key": "c06_emoluments",
+  "kicker": "Part c · Rule 5",
+  "title": "Rule 5: What 'Emoluments' Actually Means",
+  "bullets": [
+   "Basic pay (FR 9(21)(a)(i)) + NPA (medical officers) + admissible DA in a month",
+   "Leave salary actually drawn (pay + DA) counts — with full pay or partial",
+   "Extraordinary leave (whole/part month) — pay/NPA/DA actually drawn counts",
+   "Suspension — subsistence allowance drawn counts as emoluments",
+   "Deputation in India — pay actually drawn counts",
+   "Foreign service / deputation outside India — notional pay would have drawn counts",
+   "Re-employed pensioner on reduced pay — pension element of reduction counts"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 5(1)-(7)"
+  ],
+  "narration": "Emoluments is the most misread word in the framework. Rule 5 defines it narrowly: your basic pay as defined in Fundamental Rule 9(21)(a)(i), plus the non-practicing allowance for medical officers in lieu of private practice, plus the dearness allowance admissible for the month. Leave salary actually drawn counts — but only what you actually drew. Extraordinary leave counts only to the extent you were paid. Subsistence allowance during suspension counts. Deputation in India counts as drawn. Foreign service counts on a notional basis — the pay you would have drawn had you stayed. And a re-employed pensioner whose pay was cut by the pension element gets the reduction counted too."
+ },
+ {
+  "key": "c07_subscriber",
+  "kicker": "Part c · Rule 6",
+  "title": "Rule 6: Your Ten Percent, Every Month",
+  "bullets": [
+   "Defined contribution basis; 10% of emoluments (or notified rate) monthly",
+   "Rounded up to the next rupee — always",
+   "Suspension: may opt to continue contributing; absence with no pay — no contribution",
+   "If suspension later treated as duty: difference credited with PPF-rate interest",
+   "DDO deducts by 20th; PAO/CDDO uploads SCF by 25th; remits by last working day",
+   "March contribution goes to Trustee Bank on the first working day of April",
+   "Arrears from retrospective pay fix = contribution for the month the payment lands",
+   "Provisional on excess voluntary contribution — procedure as notified by Authority"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 6(1)-(10)"
+  ],
+  "narration": "Your share is ten percent of emoluments as defined in Rule 5, rounded up to the next rupee, every single month. In suspension you may volunteer to keep contributing — and if the final order treats suspension as duty later, the difference lands in your account with Public Provident Fund interest. Leave without pay — no contribution. Arrears of pay from a retrospective raise count as contribution for the month the money is paid, not for the month it was earned. Operationally, by the twentieth the DDO tells the PAO; by the twenty-fifth the PAO uploads the subscription contribution file and gets a transaction ID; by the last working day the money reaches the Trustee Bank — with March's money moving on the first working day of April."
+ },
+ {
+  "key": "c08_government",
+  "kicker": "Part c · Rule 7",
+  "title": "Rule 7: The Government's Fourteen Percent",
+  "bullets": [
+   "14% of emoluments (or notified rate) monthly — rounded up to next rupee",
+   "Suspension — govt contributes on subsistence allowance basis",
+   "If suspension later treated as duty: difference credited with PPF-rate interest",
+   "Medical / civil commotion / higher-studies leave — 14% on notional pay (not at nil pay)",
+   "Foreign service / outside India — per DoPT instructions + Authority procedure",
+   "Same remittance timelines as Rule 6; delay => interest per Rule 8"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 7(1)-(6)"
+  ],
+  "narration": "The government matches with fourteen percent since April 2019 — and before that, ten. The rule mirrors your side almost exactly: subsistence-allowance basis during suspension, with a PPF-interest top-up if suspension is later treated as duty; fourteen percent on the notional pay when you are on leave without pay for medical reasons, civil commotion, or higher studies the government considers useful; foreign service regulated by DoPT instructions and PFRDA procedure; and the same hard timelines — DDO by the twentieth, PAO file by the twenty-fifth, money to the Trustee Bank by the last working day. And if either side is late for reasons not your fault, Rule 8 pays interest, automatically."
+ },
+ {
+  "key": "c09_interest_rule8",
+  "kicker": "Part c · Rule 8",
+  "title": "Rule 8: The Interest Rule With Teeth",
+  "bullets": [
+   "Delay not attributable to you => contribution due + interest — automatically",
+   "Interest credited within 30 days of the contribution credit",
+   "Rate = PPF rate 'as decided by the Government from time to time'",
+   "For 2004-2012: DFS F.No. 1/3/2016-PR (31.01.2019) & Expenditure OM 1(21)/EV/2018 (12.04.2019)",
+   "Every delay must be examined by HoD/CCA — responsibility fixed or exonerated",
+   "Delinquent officials may pay pecuniary loss — like s.201(1A) TDS recovery",
+   "Without prejudice to disciplinary action against responsible officials"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 8(1)-(2)"
+  ],
+  "narration": "Rule 8 converts slack into money. Three triggers: delay in registration beyond Rule 4 limits, delay in your deduction or crediting beyond Rule 6, delay in the government's remittance beyond Rule 7 — all where the delay is not your fault. The contribution goes in with interest at the PPF rate in force from time to time, and the interest must reach your account within thirty days of the contribution itself. For the first period, 2004 to 2012, the rates come from a Department of Financial Services notification of January 2019 and an Expenditure O.M. of April 2019. Every single delay must be examimed by the head of department or chief controller of accounts — responsibility is either fixed, or the officer is exonerated. There is no third outcome, and delinquent officials can be made to pay like under section 201(1A) of the Income Tax Act."
+ },
+ {
+  "key": "c10_investment",
+  "kicker": "Part c · Rule 9",
+  "title": "Rule 9: Who Invests and How",
+  "bullets": [
+   "Corpus invested by pension funds in the manner notified by PFRDA",
+   "Investment pattern splits assets between equity / corporate debt / govt securities",
+   "Default pattern applies if you never make a choice — verify current composition at npstrust.org.in",
+   "One switch of PFM or pattern per year, within defined limits and charges",
+   "Extra voluntary contribution also lands here — same funds, same NAV clock"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 9; PFRDA investment guidelines"
+  ],
+  "narration": "Rule 9 is short because it hands the keys to PFRDA: your accumulated corpus is invested by notified pension funds, in the manner the Authority notifies. The investment pattern allocates your money across equity, corporate debt and government securities — and the default pattern applies unless you choose otherwise. I will not read a percentage table on this slide deliberately; PFRDA revises the ceilings and the default by circular, and a stale number would be worse than no number. The live position always lives at npstrust.org.in and in the CRA statements. One switch a year, charges on the switch, and that is the whole of your control over a twenty-five-year portfolio."
+ },
+ {
+  "key": "c11_rule10_option",
+  "kicker": "Part c · Rule 10",
+  "title": "Rule 10: The Option That Decides Your Early-Exit Benefits",
+  "bullets": [
+   "At joining, every NPS subscriber exercises Form 1 — NPS benefits or CCS (Pension) Rules 1972 (now 2021)",
+   "Serving employees covered by NPS must also exercise it 'as soon as possible' after notification",
+   "Option covers: death during service, boarding out on disablement, invalidation retirement",
+   "HoO verifies, files in service book, forwards copy to CRA via DDO and PAO",
+   "PAO marks the online system — the option is now visible to claims processors"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 10(1)-(2)"
+  ],
+  "narration": "Rule 10 is the fuse that arms the benefit. At joining, every NPS subscriber must say — in writing, in Form 1 — whether, on early exit by death, disablement or invalidation, they take the NPS benefits or the old pension rules benefits. Serving subscribers were told to exercise it as soon as possible after notification. The Head of Office verifies and files it in the service book, sends a copy onward to the CRA — it rides the same DDO, PAO relay — and the PAO marks the online system so a claims officer sees it years later. Pick this option like you pick a nominee: slowly, once, and with the family told."
+ },
+ {
+  "key": "c12_rule10_family",
+  "kicker": "Part c · Rule 10",
+  "title": "Form 2: Your Family Is the File",
+  "bullets": [
+   "Form 2 goes with Form 1 — family details on day one of service",
+   "No family yet? Furnish as soon as you acquire one",
+   "Report every change — marriage, births, deaths — including children's marriage",
+   "Child with disability (proviso to Rule 54(6) CCS Pension Rules 1972) — medical certificate Civil Surgeon rank+",
+   "Disability notification also indicated in Form 2 by HoO; legal guardian acts at claim stage"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rule 10(3)"
+  ],
+  "narration": "Form 2 is the family annexure without which Form 1 is half a decision. You file family details with the option at joining — or the day you first acquire a family. You must tell the office every change forever after, including your children getting married, because the definition of 'family' determines who is paid what, and for how long, if the worst happens. A child with a disability covered by the old proviso to Rule 54(6) needs a Civil Surgeon-grade certificate, and the Head of Office notes it in Form 2 so the claims desk knows years later. The legal guardian claims on behalf of that child."
+ },
+ {
+  "key": "c13_clocks_table",
+  "kicker": "Part c · Quick reference",
+  "title": "Rules 4-10 on One Page",
+  "type": "table",
+  "columns": ["Rule", "Obligation", "Deadline", "Who"],
+  "col_fracs": [0.55, 1.9, 1.25, 1.15],
+  "rows": [
+   ["4(2)", "Countersign registration application", "3 working days", "Head of Office"],
+   ["4(3)", "Forward to PAO/CDDO", "3 working days", "DDO"],
+   ["4(4)", "Online forward to CRA", "3 working days", "PAO/CDDO"],
+   ["4(8)", "PRAN into service book + intimate", "5 working days", "HoO"],
+   ["4(9)", "First contribution credited", "20 days / join-month-end", "PAO + CRA"],
+   ["6(8)", "DDO deduction + bill to PAO", "20th of month", "DDO"],
+   ["6(10)", "SCF upload + Transaction ID", "25th of month", "PAO/CDDO"],
+   ["6(10)", "Remit to Trustee Bank", "last working day (March: 1st Apr)", "PAO/CDDO"],
+   ["8(1)", "Interest credit for delayed deposit", "30 days of contribution credit", "CRA via PAO"],
+   ["10(2)", "Copy of Form 1/2 to CRA + online entry", "same cycle", "HoO → DDO → PAO"]
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 4-10"
+  ],
+  "narration": "Pin this page by the DDO's window. Ten obligations, ten clocks, named owners. Registration relay — three, three, three, five, twenty. Monthly money — twentieth, twenty-fifth, last working day. Interest on failure — thirty days, automatically. Option forms — filed once, copied through the same relay, marked online. If your file shows a broken clock, the fix is an email asking for interest and responsibility fixation under Rule 8 — never a plea, always a right."
+ },
+ {
+  "key": "c14_traps",
+  "kicker": "Part c · Traps",
+  "title": "Seven Ways Service Books Lie",
+  "bullets": [
+   "PRAN never entered in service book — invisible at retirement until it is fatal",
+   "Form 1 never exercised — early-exit benefit defaults to NPS even if you wanted pension rules",
+   "Form 2 outdated — child married, spouse changed, extra entries unclaimed",
+   "Suspension contribution never topped up after reinstatement as duty",
+   "EOL months skipped as if never worked — missing units you were owed interest on",
+   "Foreign service posting — DoPT clearance not filed; corpus frozen at 0 NAV growth",
+   "March contribution booked in April — harmless, but mis-read as missing"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 4-10"
+  ],
+  "narration": "Seven silent failure modes. The service book without a PRAN entry is a service book that will fail you at retirement. A missing Form 1 means your early-exit benefit defaults to whichever the rules default to — not whichever you assumed. A stale Form 2 pays the wrong family. Reinstated-as-duty suspension without the contribution top-up is money missing with interest you never asked for. Extraordinary leave silently uncounted costs corpus. Foreign service without the DoPT papers freezes your account entirely. And March money booked in April looks like a gap in March — it is not. Fix the ledger, not the story."
+ },
+ {
+  "key": "c15_worked",
+  "kicker": "Part c · Worked example",
+  "title": "Contribution Maths on a Real Payslip",
+  "bullets": [
+   "Assume basic Rs 60,000; DA 63% => emoluments Rs 97,800",
+   "Employee contribution: 10% = Rs 9,780 / month (rounded up to Rs 9,780)",
+   "Government contribution: 14% = Rs 13,692 / month",
+   "Total into IPA each month: Rs 23,472 — about 24% of emoluments",
+   "UPS opted instead: 10% match Rs 9,780 + ~8.5% pool Rs 8,313 (indicative)",
+   "Annual flow into corpus ≈ Rs 2.82 lakh before growth"
+  ],
+  "sources": [
+   "G.S.R. 227(E), Rules 5-7; UPS Notification para (contributions)"
+  ],
+  "narration": "Do it once with real numbers. Basic sixty thousand, DA at sixty-three percent — emoluments are ninety-seven thousand eight hundred. Your ten percent is nine thousand seven hundred eighty. The government's fourteen is thirteen thousand six hundred ninety-two. Together, twenty-three thousand four hundred seventy-two hits your PRAN every month — nearly a quarter of your emoluments, before any market growth. Across thirty years that is the quiet engine behind everything this film promises you. And if you opted for UPS, the government match is the same ten percent match, plus roughly eight-and-a-half percent into the pool corpus — which funds everyone's assured payouts, not just yours."
+ },
+ {
+  "key": "c16_new_joinee",
+  "kicker": "Part c · Practice",
+  "title": "Your First 30 Days, Step by Step",
+  "type": "flowchart",
+  "nodes": [
+   "Joining day — get PRAN form, Form 1 (option), Form 2 (family) from HoO",
+   "Week 1 — submit all three to HoO; get date-stamped receipt",
+   "Week 2 — HoO countersigns; check Form 1 chosen option marked in service book copy",
+   "Week 3 — DDO/PAO escalate if no PRAN; Rule 8 interest becomes payable",
+   "Week 4 — first payslip: deduction line present? PRAN statement? Ask for both",
+   "Month 2 — register on cra-nsdl / KFintech portal; check KYC vs service book",
+   "Month 3 — file nominee form with CRA (separate from Form 2); keep both updated",
+   "Year 1 — verify first statement shows 2-3 contributions + government share"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 4-6; PFRDA KYC norms"
+  ],
+  "narration": "Here is the new joinee checklist worth taping inside your cupboard. Day one: take the three forms, get them date-stamped. Week two: confirm the service book carries the Form 1 option. Week three: if the PRAN has not moved, escalate in writing — Rule 8 interest is not a threat, it is a remedy. First payslip: is there a deduction line? Second month: create your CRA portal login and compare KYC against the service book letter by letter. Third month: file the CRA nominee — remember, it is a third document besides Form 1 and Form 2. And in year one, verify at least two or three contributions landed with the government's fourteen percent riding on top."
+ },
+ {
+  "key": "c17_orders",
+  "kicker": "Part c · Orders desk",
+  "title": "The Orders Under the Rules",
+  "bullets": [
+   "DFS Notification F.No. 1/3/2016-PR, 31.01.2019 — PPF interest rates 2004-2012 for Rule 8",
+   "Expenditure OM No. 1(21)/EV/2018, 12.04.2019 — matching interest-rate authority",
+   "DoPT foreign service instructions — contributions/deposits during foreign service",
+   "PFRDA circulars — default pattern, scheme charges, turn-around times — by year",
+   "PAO responsibility audit under Rule 8 — s.201(1A)-style recovery for delinquency"
+  ],
+  "sources": [
+   "G.S.R. 227(E), Rule 8; notifications cited therein"
+  ],
+  "narration": "The rules point at the orders — here they are. For the 2004 to 2012 period, the interest rate on delayed NPS deposits comes from a Department of Financial Services notification of January 2019, cross-referenced by an Expenditure O.M. of April 2019. Foreign service contributions are DoPT instructions, not the rules themselves. Everything about turn-around times, default patterns and scheme charges comes from PFRDA circulars, which are the living appendix to every clause. And when a delay is fixed on an official, recovery runs like section 201(1A) of the Income Tax Act against TDS delinquency — that comparison in the rule is deliberate: the government means it."
+ },
+ {
+  "key": "c18_handoff",
+  "kicker": "Part c · Wrap-up",
+  "title": "What You Now Know That Mattered",
+  "bullets": [
+   "NPS is defined contribution — you and the government both pay in, forever",
+   "The entire service-side machine runs on Rule 4 clocks and Rule 8 teeth",
+   "Form 1 = early-exit benefits; Form 2 = your family is the file",
+   "PRAN in the service book is not optional hygiene — it is retirement plumbing",
+   "Emoluments = basic + NPA + DA — narrow definition, plan your projections accordingly"
+  ],
+  "sources": [
+   "G.S.R. 227(E), 31.03.2021, Rules 1-10"
+  ],
+  "narration": "Ten rules, one machine. The NPS is defined contribution: ten percent from you, fourteen from the government, rounded up, every month, until exit. The service-side reliability comes from Rule 4's clocks and Rule 8's interest teeth. Form 1 decides your early-exit benefit — pick it once, pick it well. Form 2 decides who your family is on the worst day — maintain it like your will. And remember the narrow emoluments definition: basic plus NPA plus DA. Every projection you will ever build off this film must start from that, or from your CRA statement — never from gross salary. Next: rules eleven to thirty — the retirement engine itself."
+ }
+]
